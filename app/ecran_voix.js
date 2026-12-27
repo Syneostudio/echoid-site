@@ -1,0 +1,106 @@
+// « Sa voix » : qui parle, son allure, comment il décroche, sa façon de parler, les mots qu'il doit reconnaître. Et ce qui ne change jamais.
+// Celui qu'on entend a son nom au cœur du trou noir, et la lumière suit sa voix.
+// Écouter ne change rien et ne coûte rien : ce sont des exemples enregistrés avec sa voix du téléphone (exemples.js). Une voix répond au téléphone
+// seulement quand on touche « Prendre cette voix ». Son allure et sa façon de parler, elles, se choisissent en les touchant, et on les entend aussitôt.
+// Ce que le patron écrit lui-même s'entend en appelant ECHOID.
+import { ecouter, taire } from './ecouter.js'
+import { action, champ, choix, h, ico, joli } from './elements.js'
+import { PHRASES, QUESTION, adresse } from './exemples.js'
+
+const TONS = [
+  { valeur: '', texte: 'chaleureux' },
+  { valeur: 'Tu vouvoies tout le monde. Direct : poli, mais jamais un mot de trop. Par exemple : « Très bien. Quel jour ? »', texte: 'direct' },
+  { valeur: 'Tu vouvoies tout le monde. Élégant, comme dans une grande maison : des tournures soignées, « Je vous en prie », « Souhaiteriez-vous… », « Avec grand plaisir », et jamais un mot familier.', texte: 'élégant' },
+  { valeur: 'Tu tutoies tout le monde. Détendu et complice, comme avec un habitué du salon, avec des mots de tous les jours : « Ça marche ! », « Pas de souci », « Tu passes quand ? ».', texte: 'complice' },
+]
+const VIVANTE = [{ valeur: 20, texte: 'posée' }, { valeur: null, texte: 'naturelle' }, { valeur: 80, texte: 'vivante' }]
+const DES = { dit: 'Il parlera comme ça dès le prochain appel.' }
+
+export const voix = {
+  nom: 'Sa voix', signe: 'voix',
+  exemples: (tout) => [`Prends la voix de ${tout.voix.find((v) => v.nom !== (tout.salon.voix ?? tout.voix[0].nom)).nom}`, 'Tutoie tout le monde', 'Parle plus lentement'],
+  quitter(x) { taire(); Object.assign(x.ui, { accords: null, entend: null, entendue: null, accueil: null }) },
+
+  dessiner(x) {
+    const { tout, ui, faire, ciel } = x, s = tout.salon, sienne = tout.voix.find((v) => v.nom === s.voix) ?? tout.voix[0]
+    const regler = (cle, valeur, dit) => faire('regler', { reglages: { [cle]: valeur } }, { dit, defaire: ['regler', { reglages: { [cle]: s[cle] } }] })
+    const redessiner = () => { if (x.ici === 'voix') x.redessiner() }
+    const quelle = (v) => v.description.replace(/ La voix habituelle\.$/, '')
+    if (!ui.accords) { ui.accords = {}; x.demander('accords').then((r) => { if (r.ok) ui.accords = r; ui.montrer() }).catch(() => {}) }
+    const reste = (cle) => { const e = h('p', { class: 'second petit-mot' }, 'Votre choix est gardé. On ne l’entend pas encore au téléphone : il reste une autorisation à donner.'); vivants.push(() => { e.hidden = ui.accords?.[cle] !== false }); return e }
+    const vivante = s.expressivite == null ? null : s.expressivite < 34 ? 20 : s.expressivite > 66 ? 80 : null, ton = TONS.find((t) => t.valeur === (s.ton ?? ''))
+
+    // ——— L'entendre. « cle » : ce qu'on a touché. Pendant qu'il parle, l'écran ne se redessine pas : seuls ces mots-là changent (un texte qu'on
+    // est en train d'écrire ne se perd donc jamais).
+    const vivants = [], montrer = () => { for (const f of vivants) f(ui.entend?.cle); if (x.ici === 'voix') x.essentiel(coeur()) }
+    ui.montrer = montrer
+    const entendre = (cle, { nom = sienne.nom, allure = vivante, phrase = 'accueil', encore = false } = {}) => {
+      if (ui.entend?.cle === cle && !encore) return taire()
+      const moi = { cle, nom }
+      const source = ecouter(adresse(nom, VIVANTE.find((a) => a.valeur === allure).texte, phrase), (cause) => {
+        if (ui.entend !== moi) return
+        ui.entend = null; ciel?.entendre(null); ui.montrer()
+        if (cause) x.dire(cause, null, true)
+      })
+      ui.entend = moi; if (cle.startsWith('voix')) ui.entendue = nom
+      ciel?.entendre(source); ui.montrer()
+    }
+    // au cœur : qui parle. On le touche pour l'entendre.
+    const coeur = () => (ui.entend ? { petit: ui.entend.nom === sienne.nom ? 'Au téléphone, c’est' : 'Vous écoutez', geant: ui.entend.nom, quoi: 'Arrêter', signe: 'arreter', titre: 'Arrêter', toucher: taire }
+      : { petit: 'Au téléphone, c’est', geant: sienne.nom, quoi: 'Écouter', signe: 'ecouter', titre: `Écouter ${sienne.nom}`, toucher: () => entendre('sienne') })
+    // un mot qu'on touche est choisi, et on l'entend ; le toucher encore l'arrête, puis on le réentend
+    const choisir = (cle, options, choisi, quoi, noter) => {
+      const g = choix(options, choisi, (v) => {
+        const neuf = v !== choisi; choisi = v
+        if (neuf) { noter(v).then((r) => { if (!r.ok) redessiner() }); for (const [i, b] of [...g.children].entries()) b.setAttribute('aria-pressed', String(options[i].valeur === v)) }
+        entendre(cle, { ...quoi(v), encore: neuf })
+      }, cle)
+      g.classList.add('egal')
+      vivants.push((la) => { g.dataset.etat = la === cle ? 'parle' : '' })
+      return g
+    }
+    const enAppelant = (cle) => action('L’appeler pour l’entendre', () => x.aller('essai'), { signe: 'appeler', 'data-cle': cle })
+
+    // ——— Quand il décroche ———
+    const accueil = ui.accueil ?? s.accueil ?? tout.dit.accueil
+    const decrocher = async (v) => { ui.accueil = null; const r = await regler('accueil', !v || v === (s.accueil ? '' : tout.dit.accueil) ? null : v, 'Il décrochera comme ça.'); if (!r.ok) { ui.accueil = v; redessiner() } }
+    const phrase = champ({ nom: 'Quand il décroche', valeur: accueil, lignes: 3, max: 300, surFin: decrocher, options: { class: 'champ ecrit' } })
+
+    // ——— Sa façon de parler : sous le mot choisi, ce qu'il répond à une cliente. Avec les mots du patron, il n'y a pas d'exemple : il faut l'appeler. ———
+    const echange = h('div', { class: 'echange', 'aria-live': 'polite' })
+    const repondre = (mot) => {
+      const age = Math.round(performance.now() - (ui.neuve ?? -9999))                  // (l'écran se redessine quand l'agenda répond : la phrase finit d'apparaître)
+      echange.replaceChildren(h('p', { class: 'personne' }, joli(QUESTION)), h('p', { class: `echoid ${age < 500 ? 'neuve' : ''}`, style: { 'animation-delay': `${-age}ms` } }, joli(PHRASES[mot])))
+    }
+    if (ton) repondre(ton.texte)
+    const parler = (v) => { const { texte } = TONS.find((t) => t.valeur === v); if (v !== ton?.valeur) ui.neuve = performance.now(); repondre(texte); return { phrase: texte } }
+    const mots = champ({ nom: 'Avec vos mots', valeur: s.ton ?? tout.dit.ton, lignes: 3, max: 500, surFin: (v) => regler('ton', !v || v === (s.ton ? '' : tout.dit.ton) ? null : v, DES.dit) })
+
+    // une voix : on l'écoute à gauche, on la prend à droite. Celle qui répond au téléphone est blanche.
+    const rangee = (v) => {
+      const la = v === sienne, cle = `voix ${v.nom}`, jouer = h('button', { type: 'button', class: 'jouer', 'data-cle': `e-${cle}`, surClick: () => entendre(cle, { nom: v.nom }) })
+      const e = h('div', { class: `rang une-voix ${la ? 'choisi' : ''}` }, jouer, h('button', { type: 'button', class: 'elle', tabIndex: -1, 'aria-hidden': 'true', surClick: () => entendre(cle, { nom: v.nom }) }, h('span', { class: 'nom' }, v.nom), h('span', { class: 'quoi' }, quelle(v))),
+        la ? h('span', { class: 'sienne' }, ico('fait'), 'Sa voix') : h('button', { type: 'button', class: 'action prendre', 'data-cle': `p-${v.nom}`, surClick: () => regler('voix', v === tout.voix[0] ? null : v.nom, `Au téléphone, c’est maintenant ${v.nom}.`) }, 'Prendre cette voix'))
+      vivants.push((ici) => { const parle = ici === cle; e.classList.toggle('parle', parle); e.classList.toggle('entendue', !la && ui.entendue === v.nom); jouer.replaceChildren(ico(parle ? 'arreter' : 'ecouter')); jouer.ariaLabel = `${parle ? 'Arrêter' : 'Écouter'} ${v.nom}` })
+      return e
+    }
+
+    const ecran = {
+      essentiel: null, fiche: null, titre: 'Sa voix', sous: 'Écouter ne change rien, et ne coûte rien.',
+      gauche: [
+        h('section', { class: 'les-voix' }, h('h2', {}, 'Qui répond au téléphone'), tout.voix.map(rangee), reste('voix')),
+        h('section', { class: 'allure' }, h('h2', {}, 'Son allure'), choisir('Son allure', VIVANTE, vivante, (v) => ({ allure: v }), (v) => regler('expressivite', v, DES.dit)))],
+      centre: [
+        h('section', { class: 'facon' }, h('h2', {}, 'Sa façon de parler'), choisir('Sa façon de parler', TONS, s.ton ?? '', parler, (v) => regler('ton', v || null, DES.dit)), echange),
+        h('section', { class: 'vos-mots' }, h('h2', {}, ton ? 'Ou dites-lui comment parler, avec vos mots' : 'Sa façon de parler, avec vos mots'), mots, !ton && h('div', { class: 'touches' }, enAppelant('appeler-mots')))],
+      droite: [
+        h('section', { class: 'decrocher' }, h('h2', {}, 'Quand il décroche'), phrase,
+          h('div', { class: 'touches' }, enAppelant('appeler-accueil'), s.accueil && action('Reprendre la phrase d’avant', () => { ui.accueil = null; regler('accueil', null, 'Il décrochera comme avant.') }, { signe: 'annuler' }))),
+        h('section', { class: 'reconnaitre' }, h('h2', {}, 'Les mots à reconnaître'), champ({ nom: 'Les mots à reconnaître', valeur: s.mots_a_entendre ?? '', indication: 'Prénoms de l’équipe, marques, mots du métier', lignes: 2, max: 600, surFin: (v) => regler('mots_a_entendre', v || null, 'Il les reconnaîtra mieux.') }), reste('mots')),
+        h('section', { class: 'toujours' }, h('h2', {}, 'Ce qu’il fait toujours'), h('ul', {}, ['Il dit qu’il est une IA, comme la loi le demande.', 'Il relit le rendez-vous et attend un « oui » avant de le noter.', 'Il ne donne jamais le rendez-vous de quelqu’un d’autre.'].map((l) => h('li', {}, ico('fait'), joli(l)))))],
+    }
+    for (const f of vivants) f(ui.entend?.cle)
+    ecran.essentiel = coeur()
+    return ecran
+  },
+}
