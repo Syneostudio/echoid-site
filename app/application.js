@@ -6,7 +6,7 @@ import { geante, icone, mots as enMots, net, phraseQuiTient, SIGNES } from './ec
 import { feuille } from './agenda.js'
 import { joli } from './elements.js'
 import { oreille } from './espace/oreille.js'
-import { seReconnaitre } from './alertes.js'
+import { seReconnaitre, surveiller } from './alertes.js'
 import { direFait, lireMessage } from './journal.js'
 import { creerMonde } from './lumiere/monde.js'
 import { creerMots } from './mots.js'
@@ -513,6 +513,7 @@ function demarrer() {
   corps.classList.add('ouvert'); globalThis.pret = performance.now()
   if (Q.has('alerte')) { const d = Object.fromEntries(Q); for (const c of ['alerte', 'id', 'rendez_vous', 'journal']) Q.delete(c); history.replaceState(history.state, '', `./${`${Q}` && `?${Q}`.replace(/=(?=&|$)/g, '')}`); setTimeout(() => ouvrirLAlerte(d), fige || CALME.matches ? 0 : 1500) }
   if (Q.has('telephone') && !enLigne) import('./telephone.js').then((x) => x.montrer(dire)).catch((x) => console.error(x))
-  seReconnaitre(tout).then((r) => { if (r?.salon) recevoir(r); if (r && e.ici === 'salon' && !pages.occupe()) { pages.perimer(); peindre({ leger: true, vite: true }) } }).catch(() => {})
+  const redire = () => { if (e.ici === 'salon' && !pages.occupe()) { pages.perimer(); peindre({ leger: true, vite: true }) } }
+  surveiller(redire); seReconnaitre(tout).then((r) => { if (r?.salon) recevoir(r); if (r) redire() }).catch(() => {})
 }
 demarrer(); suivre(); guetter()

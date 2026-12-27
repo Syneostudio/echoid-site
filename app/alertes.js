@@ -6,12 +6,39 @@ const OUI = 'echoid-alertes'                                  // ce que cet appa
 let empreinte = null                                          // de quoi le reconnaître dans la liste de l'agenda
 const lire = () => { try { return localStorage.getItem(OUI) } catch { return null } }, garder = (v) => { try { if (v) localStorage.setItem(OUI, v); else localStorage.removeItem(OUI) } catch { /* rien n'est gardé */ } }
 
-// Peut-il en recevoir ? Sinon, quoi faire, en une phrase.
+// Peut-il en recevoir ? Sinon, quoi faire, en une phrase : le chemin de cet appareil-là, et un seul.
+// Android : quand Chrome bloque les notifications de tous les sites, il ne pose jamais la question, et son petit menu n'en parle pas toujours. Installé,
+// ECHOID a son autorisation à lui, et c'est le téléphone qui demande. Seulement depuis Android 13 : avant, il faut passer par les paramètres de Chrome.
+const U = navigator.userAgent, ANDROID = /Android/.test(U), CHROME = /Chrome\//.test(U) && !/SamsungBrowser|OPR\/|EdgA\//.test(U) && !navigator.brave
+let ancien = false, invite = null, posee = false, change = () => {}
+if (ANDROID) {
+  navigator.userAgentData?.getHighEntropyValues?.(['platformVersion']).then((d) => { ancien = parseInt(d.platformVersion) < 13; change() }).catch(() => {})
+  addEventListener('beforeinstallprompt', (x) => { x.preventDefault(); invite = x; change() })          // (Chrome propose de l'installer : on garde sa question pour la bonne touche)
+}
+const parIcone = () => !matchMedia('(display-mode: browser)').matches                                    // (ouverte avec son icône, l'application n'a pas de barre d'adresse)
+export const installable = () => !!invite && !ancien && Notification.permission === 'denied'
+export async function installer() { const x = invite; invite = null; x.prompt(); posee = (await x.userChoice).outcome === 'accepted'; change() }
+
 export function empechement() {
   if (!('serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window)) return iphone ? 'Sur un iPhone, mettez d’abord ECHOID sur l’écran d’accueil : « Partager », puis « Sur l’écran d’accueil ».' : 'Ce navigateur ne reçoit pas de notifications.'
-  // (ouverte avec son icône, l'application n'a pas de barre d'adresse)
-  if (Notification.permission === 'denied') return `Ce navigateur bloque les notifications d’ECHOID. Pour les permettre : ${matchMedia('(display-mode: browser)').matches ? 'le petit signe à gauche de l’adresse, puis « Notifications »' : 'les trois points, en haut de la fenêtre, puis les autorisations du site'}.`
-  return ''
+  if (Notification.permission !== 'denied') return ''
+  if (iphone) return 'Les notifications d’ECHOID sont bloquées. Pour les permettre : « Réglages », « Notifications », puis « ECHOID ».'
+  if (!ANDROID) return `Ce navigateur bloque les notifications d’ECHOID. Pour les permettre : ${parIcone() ? 'les trois points, en haut de la fenêtre, puis les autorisations du site' : 'tout en haut, le petit signe juste avant l’adresse, puis « Notifications »'}.`
+  if (parIcone() && !ancien) return 'Les notifications d’ECHOID sont bloquées. Pour les permettre : les paramètres du téléphone, « Applications », « ECHOID », puis « Notifications ».'
+  if (posee) return 'ECHOID s’installe. Ouvrez-le par son icône, puis revenez dans « Vos alertes ».'
+  const qui = CHROME ? 'Chrome' : 'Ce navigateur'
+  if (!ancien && invite) return `${qui} bloque les notifications. Installez ECHOID sur cet appareil : c’est lui qui vous préviendra.`
+  if (!ancien && CHROME) return 'Chrome bloque les notifications. Installez ECHOID : les trois points de Chrome, « Installer et créer un raccourci », puis « Installer ». Ouvrez-le ensuite par son icône.'
+  return `${qui} bloque les notifications. Pour les permettre : ${CHROME ? 'les trois points de Chrome, « Paramètres », « Paramètres des sites », puis « Notifications »' : 'ses paramètres, puis les autorisations des sites'}.`
+}
+// Pendant que l'appareil attend sa réponse.
+export const consigne = () => (ANDROID || iphone ? 'Une question s’affiche : touchez « Autoriser ».' : 'Votre navigateur vous demande l’accord, en haut de la fenêtre : touchez « Autoriser ». S’il ne montre rien, touchez la petite cloche.')
+// L'accord peut changer pendant que l'application est ouverte, dans les réglages du téléphone : l'écran suit.
+export function surveiller(f) {
+  let su = globalThis.Notification?.permission; change = f
+  const voir = () => { const p = globalThis.Notification?.permission; if (p !== su) { su = p; f() } }
+  document.addEventListener('visibilitychange', voir)
+  navigator.permissions?.query({ name: 'notifications' }).then((p) => p.addEventListener('change', voir)).catch(() => {})
 }
 const nom = () => {
   const u = navigator.userAgent, avec = /Edg/.test(u) ? 'Edge' : /SamsungBrowser/.test(u) ? 'Samsung Internet' : /Firefox|FxiOS/.test(u) ? 'Firefox' : /Chrome|CriOS/.test(u) ? 'Chrome' : 'Safari'

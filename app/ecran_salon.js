@@ -165,8 +165,8 @@ export const salon = {
     }))
     return [
       h('div', { class: 'groupes' },
-        groupe('Une notification sur cet appareil', non ? h('p', { class: 'second milieu' }, non) : choix(enChoix(ICI), la, (v) => this.sonnerIci(x, v), 'Une notification sur cet appareil'),
-          ui.attend && h('p', { class: 'second milieu' }, 'Votre navigateur vous demande l’accord, en haut de la fenêtre : touchez « Autoriser ». S’il ne montre rien, touchez la petite cloche.')),
+        groupe('Une notification sur cet appareil', non ? [h('p', { class: 'second milieu' }, non), alertes.installable() && h('div', { class: 'touches' }, action('Installer ECHOID', alertes.installer, { signe: 'plus', 'data-cle': 'installer' }))] : choix(enChoix(ICI), la, (v) => this.sonnerIci(x, v), 'Une notification sur cet appareil'),
+          ui.attend && h('p', { class: 'second milieu' }, alertes.consigne())),
         groupe('Un e-mail', choix(enChoix(EMAIL), email, (v) => {
           ui.regle = 'email'; if (v === email) return
           if (v !== 'jamais' && !s.alerte_email) { ui.email = v; redessiner(); return requestAnimationFrame(() => document.querySelector('#page [data-cle="Votre adresse e-mail"]')?.focus()) }
