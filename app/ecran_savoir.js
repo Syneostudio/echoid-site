@@ -5,7 +5,7 @@ import { action, champ, groupe, h, ico, joli, mot, plein } from './elements.js'
 const IDEES = [
   [/paie|paye|carte|esp[eè]ces|ch[eè]que/i, 'Comment payer', 'Paiement : '], [/parking|garer|stationn/i, 'Où se garer', 'Parking : '], [/retard/i, 'Les retards', 'Retard : '],
   [/annul/i, 'Les annulations', 'Annulation : '], [/sans rendez-vous/i, 'Venir sans rendez-vous', 'Sans rendez-vous : '], [/cadeau/i, 'Les cartes cadeaux', 'Cartes cadeaux : '],
-  [/fauteuil roulant|accessib|marche|handicap/i, 'L’accès en fauteuil roulant', 'Accès en fauteuil roulant : '], [/enfant|b[ée]b[ée]/i, 'Les enfants', 'Enfants : '], [/allerg/i, 'Les allergies', 'Allergies : '],
+  [/fauteuil roulant|accessib|marche|handicap/i, 'L’accès en fauteuil roulant', 'Accès en fauteuil roulant : ', 'Fauteuil roulant'], [/enfant|b[ée]b[ée]/i, 'Les enfants', 'Enfants : '], [/allerg/i, 'Les allergies', 'Allergies : '],
   [/chien|animal|animaux/i, 'Les animaux', 'Animaux : '], [/wi-?fi/i, 'Le wifi', 'Wifi : '], [/shampoing/i, 'Le shampoing', 'Shampoing : '], [/produit|marque/i, 'Vos produits', 'Produits : '], [/domicile/i, 'Le travail à domicile', 'À domicile : '],
 ]
 
@@ -31,7 +31,7 @@ export const savoir = {
     const ajout = champ({ nom: 'Une chose de plus', valeur: '', indication: 'Le café est offert, par exemple', lignes: 2, max: 600, cle: 'ajout', surFin: (v) => { if (utile(v)) apprendre(v) } })
 
     return {
-      essentiel: ouverte != null ? { petit: 'Il le sait', geant: partager(ouverte)[0] || `N°\u00a0${ui.ouvert + 1}`, quoi: `Chose ${ui.ouvert + 1} sur ${lignes.length}` } : idee ? { petit: 'Vos clients demandent souvent', geant: idee[2].replace(/\s*:\s*$/, ''), quoi: ['Il ne sait pas encore quoi répondre.', 'Il ne sait pas encore'] }
+      essentiel: ouverte != null ? { petit: 'Il le sait', geant: partager(ouverte)[0] || `N°\u00a0${ui.ouvert + 1}`, quoi: `Chose ${ui.ouvert + 1} sur ${lignes.length}` } : idee ? { petit: ['Vos clients demandent souvent', 'Souvent demandé', 'On demande'], ras: true, geant: idee[2].replace(/\s*:\s*$/, ''), court: idee[3], quoi: ['Il ne sait pas encore quoi répondre.', 'Il ne sait pas encore'] }
         : { petit: 'ECHOID sait', geant: String(lignes.length), qui: lignes.length > 1 ? 'choses, avec vos mots' : 'chose, avec vos mots' },
       titre: 'Ce qu’il sait', sous: 'Ce qu’ECHOID peut dire à vos clients, avec vos mots.',
       gauche: [h('section', { class: 'su' }, h('h2', {}, lignes.length ? 'Il le sait déjà' : 'Il ne sait rien encore'), lignes.map((l, i) => { const [titre, suite] = partager(l), la = ui.ouvert === i; return h('button', { type: 'button', class: `rang phrase ${la ? 'choisi' : ''}`, 'aria-expanded': String(la), 'data-cle': `s${i}`, surClick: () => ouvrir(i) }, titre && h('b', {}, titre), h('span', {}, suite)) }), texte.length > 6500 && h('p', { class: 'second' }, `Il reste de la place pour ${8000 - texte.length} signes.`))],

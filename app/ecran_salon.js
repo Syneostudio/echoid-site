@@ -74,10 +74,10 @@ export const salon = {
     if (ui.regle === 'heures' && this.sonnent(tout)) return { petit: 'Les notifications', geant: `${heure(s.alerte_de)}\u2002à\u2002${heure(s.alerte_a)}`, quoi: ['La nuit, elles attendent le matin', 'Pas la nuit'] }
     if (ui.regle === 'email' || ui.regle === 'heures' || (!ui.regle && la === 'jamais' && email !== 'jamais')) {
       const manque = email !== 'jamais' && !s.alerte_email && 'Il manque votre adresse'
-      return { jamais: { petit: 'Par e-mail', geant: 'Jamais' }, soir: { petit: 'ECHOID vous écrit', geant: 'Le soir', quoi: manque || [`Un seul e-mail, à ${heure(s.alerte_a)}`, `À ${heure(s.alerte_a)}`] }, chaque: { petit: 'ECHOID vous écrit', geant: 'À chaque fois', quoi: manque || ['Un rendez-vous, un e-mail', 'Tout de suite'] } }[email]
+      return { jamais: { petit: 'Par e-mail', geant: 'Jamais' }, soir: { petit: ['ECHOID vous écrit', 'Par e-mail'], ras: true, geant: 'Le soir', quoi: manque || [`Un seul e-mail, à ${heure(s.alerte_a)}`, `À ${heure(s.alerte_a)}`] }, chaque: { petit: ['ECHOID vous écrit', 'Par e-mail'], ras: true, geant: 'À chaque fois', quoi: manque || ['Un rendez-vous, un e-mail', 'Tout de suite'] } }[email]
     }
     // (un autre appareil sonne peut-être : « jamais » ne vaut alors que pour celui-ci)
-    return la === 'jamais' ? { petit: ui.regle || this.sonnent(tout) ? ['Ici, ECHOID ne vous prévient', 'Sur cet appareil'] : ['ECHOID ne vous prévient', 'Vos alertes'], geant: 'Jamais' } : { petit: ['Ici, ECHOID vous prévient pour', 'Il vous prévient pour'], geant: la === 'tout' ? 'Tout' : 'L’essentiel' }
+    return la === 'jamais' ? { petit: ui.regle || this.sonnent(tout) ? ['Ici, ECHOID ne vous prévient', 'Sur cet appareil'] : ['ECHOID ne vous prévient', 'Vos alertes'], geant: 'Jamais' } : { petit: ['Ici, ECHOID vous prévient pour', 'Il vous prévient pour', 'Vos alertes'], ras: true, geant: la === 'tout' ? 'Tout' : 'L’essentiel' }
   },
   direLaFermeture(c) {
     if (!c.de) return { petit: 'Vous fermez', geant: 'Quand ?', quoi: ['Le premier jour, puis le dernier', 'Touchez un jour'] }

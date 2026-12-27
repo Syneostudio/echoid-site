@@ -46,8 +46,8 @@ export const voix = {
       ciel?.entendre(source); ui.montrer()
     }
     // au cœur : qui parle. On le touche pour l'entendre.
-    const coeur = () => (ui.entend ? { petit: ui.entend.nom === sienne.nom ? 'Au téléphone, c’est' : 'Vous écoutez', geant: ui.entend.nom, quoi: 'Arrêter', signe: 'arreter', titre: 'Arrêter', toucher: taire }
-      : { petit: 'Au téléphone, c’est', geant: sienne.nom, quoi: 'Écouter', signe: 'ecouter', titre: `Écouter ${sienne.nom}`, toucher: () => entendre('sienne') })
+    const coeur = () => (ui.entend ? { petit: ui.entend.nom === sienne.nom ? ['Au téléphone, c’est', 'Au téléphone'] : 'Vous écoutez', ras: true, geant: ui.entend.nom, quoi: 'Arrêter', signe: 'arreter', titre: 'Arrêter', toucher: taire }
+      : { petit: ['Au téléphone, c’est', 'Au téléphone'], ras: true, geant: sienne.nom, quoi: 'Écouter', signe: 'ecouter', titre: `Écouter ${sienne.nom}`, toucher: () => entendre('sienne') })
     // un mot qu'on touche est choisi, et on l'entend ; le toucher encore l'arrête, puis on le réentend
     const choisir = (cle, options, choisi, quoi, noter) => {
       const g = choix(options, choisi, (v) => {

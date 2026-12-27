@@ -1,6 +1,6 @@
 // Les quatre autres écrans : Mon salon, Ce qu'il sait, Sa voix, L'essayer. Chacun dit ce qu'il montre (ecran_*.js) ; ici, on le pose sous l'horizon, dans
 // la même grille que l'Agenda. Ce qu'on touche s'ouvre juste sous le cœur, et le cœur dit en grand ce qu'on est en train de régler.
-import { BASE, enBas, enTete, feuille, mesures, ouvrirFoyer, quiTient } from './agenda.js'
+import { AIR, BASE, enBas, enTete, feuille, mesures, ouvrirFoyer, quiTient } from './agenda.js'
 import { geste, net, phraseQuiTient } from './ecriture.js'
 import { essai } from './ecran_essai.js'
 import { salon } from './ecran_salon.js'
@@ -17,8 +17,10 @@ const grand = (texte) => net(texte).replace(/(\d+)[ \u00a0]h[ \u00a0](\d\d)/g, '
 export function coeurDePage(f, t, c, { cx, hz, R, tel = false }) {
   const k = R / (tel ? 148 : 226), { pose, zone } = f
   const t1 = tel ? Math.max(11.6, 13.2 * k) : Math.max(13.2, 14.6 * k), y1 = (tel ? 100 : c.bouton ? 156 : 148) * k, y2 = (tel ? (c.bouton ? 70 : 64) : c.bouton ? 108 : 95) * k, y3 = tel ? 26 * k : 42 * k, t3 = tel ? Math.max(12.6, 17 * k) : Math.max(15.5, 20.5 * k)
-  if (c.petit?.length) pose('coeur1', quiTient(c.petit, R, y1 + t1 * .36, t1, t.large), { x: cx, y: hz - y1, t: t1 }, 'c moyen')
-  const html = grand(c.geant), mot = /^\D/.test(c.geant), plein = (tel ? (mot ? 34 : 46.5) : mot ? 50 : 66) * k, place = 2 * Math.sqrt(Math.max(1, (.83 * R) ** 2 - (y2 + plein * .3) ** 2)), l = t.mesurer(html, plein), g = Math.max(tel ? 13 : 17, l > place ? plein * place / l : plein)
+  // (« ras » : au téléphone, une phrase peut venir à trois points du cercle avant qu'on prenne la plus courte)
+  if (c.petit?.length) pose('coeur1', quiTient(c.petit, tel && c.ras ? (R - 3) / AIR : R, y1 + t1 * .36, t1, t.large), { x: cx, y: hz - y1, t: t1 }, 'c moyen')
+  // (« court » : la même chose en moins de mots, si l'écran est trop petit pour l'écrire lisiblement)
+  const mot = /^\D/.test(c.geant), mini = tel ? 13 : 17, plein = (tel ? (mot ? 34 : 46.5) : mot ? 50 : 66) * k, place = 2 * Math.sqrt(Math.max(1, (.83 * R) ** 2 - (y2 + plein * .3) ** 2)), html = [c.geant, c.court].filter(Boolean).map(grand).find((x, i, tous) => i === tous.length - 1 || plein * place / t.mesurer(x, plein) >= mini), l = t.mesurer(html, plein), g = Math.max(mini, l > place ? plein * place / l : plein)
   pose('coeur2', html, { x: cx, y: hz - y2, t: g, i: (tel ? 46.5 : 66) * k }, `c heure ${c.chiffres ? 'chrono' : ''}`)
   if (c.bouton) {
     const w = tel ? (c.bouton.length > 9 ? 130 : 104) : 124; f.pieces.push({ cle: 'essayer', type: tel ? 'capsule' : 'essayer', x: cx, y: hz - y3, l: w }); pose('essayer', geste(c.signe, c.bouton, tel ? 14 : 15, 8), { x: cx, y: hz - y3, t: tel ? 14.5 : 15.5, g: 500 }, 'c')
