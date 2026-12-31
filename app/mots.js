@@ -52,11 +52,15 @@ export function creerMots(hote, touches) {
     for (const n of l) { n.l ||= n.e.getBoundingClientRect().width / S; ecrireALaLumiere(n, n.m) } for (let k = 0; k < 18; k++) await image(); scene.remove()
   }
   // écrit d'avance, derrière un voile, ce que les autres vues diront : chaque mot y naît, y bouge et s'y pose comme il le fera. Le premier passage est alors aussi fluide que les suivants
-  async function chauffer(liste) {
+  // (calme : au doigt, deux mots à la fois, un repos entre deux, et seulement quand rien ne presse. Tant que l'appareil suit sans peine, un peu plus à chaque fois)
+  async function chauffer(liste, calme = null) {
     const image = () => new Promise(requestAnimationFrame), voile = document.createElement('div'); voile.ariaHidden = 'true'; voile.style.cssText = 'position:absolute;inset:0;opacity:.004;pointer-events:none'; hote.append(voile)
-    for (let i = 0; i < liste.length; i += 10) {
-      const g = liste.slice(i, i + 10).map((m) => { if (!m.filet) m.i ??= Math.round(m.t * 1.4); const { e } = naitre(m), s = e.style; s.opacity = m.o ?? ''; if (m.filet) Object.assign(s, { left: px(m.x), width: px(m.l), top: px(m.h ? m.y : m.y - m.epais / 2), height: px(m.h ?? m.epais), background: m.fond ?? '' }); else Object.assign(s, { left: px(m.d ?? m.x), top: px((m.b ?? m.y) - m.i / 2) }); return e })
-      voile.append(...g); for (const e of g) e.animate([{ opacity: .004, transform: 'translate(.37px, .61px) scale(.983)' }, {}], { duration: 50, easing: COURBE }); for (let k = 0; k < 7; k++) await image(); voile.replaceChildren()
+    let n = calme ? 2 : 10, assez = 10, repos = calme ? 240 : 0
+    for (let i = 0; i < liste.length;) {
+      if (calme && !await calme(repos)) break; let avant = performance.now(), pire = 0
+      const g = liste.slice(i, i + n).map((m) => { if (!m.filet) m.i ??= Math.round(m.t * 1.4); const { e } = naitre(m), s = e.style; s.opacity = m.o ?? ''; if (m.filet) Object.assign(s, { left: px(m.x), width: px(m.l), top: px(m.h ? m.y : m.y - m.epais / 2), height: px(m.h ?? m.epais), background: m.fond ?? '' }); else Object.assign(s, { left: px(m.d ?? m.x), top: px((m.b ?? m.y) - m.i / 2) }); return e })
+      voile.append(...g); for (const e of g) e.animate([{ opacity: .004, transform: 'translate(.37px, .61px) scale(.983)' }, {}], { duration: 50, easing: COURBE }); i += n; for (let k = 0; k < 7; k++) { await image(); const h = performance.now(); pire = Math.max(pire, h - avant); avant = h } voile.replaceChildren()
+      if (calme) { if (pire > 60) { assez = Math.max(2, n - 1); n = Math.max(2, n >> 1); repos = 240 } else { n = Math.min(assez, n + 1); repos = Math.max(0, repos - 40) } }          // (un à-coup : plus petit, plus tard)
     }
     voile.remove()
   }

@@ -79,15 +79,18 @@ export function creerPages(boite, o) {
   function placer(t) { for (const c of boite.children) { const p = places[c.dataset.nom]; if (p) ['left', 'top', 'width', 'height'].forEach((k, i) => { c.style[k] = `${p[i] * t.S}px` }); ombrer(c) } S = t.S }
   function ombrer(c) { c.classList.toggle('dessus', c.scrollTop > 4); c.classList.toggle('dessoute', c.scrollTop + c.clientHeight < c.scrollHeight - 4) }
 
-  // les trois écrans de réglages se dessinent une fois d'avance, derrière un voile invisible : la première fois qu'on y va, rien ne se fige
-  async function chauffer(t) {
+  // les trois écrans de réglages se dessinent une fois d'avance, derrière un voile invisible : la première fois qu'on y va, rien ne se fige. (calme : au doigt, un morceau à la fois, et seulement quand rien ne presse)
+  async function chauffer(t, calme = null) {
+    const ranger = () => { boite.hidden = true; boite.inert = false; boite.style.opacity = boite.className = ''; boite.replaceChildren() }
     for (const nom of ['salon', 'savoir', 'voix']) {
-      if (e.ici !== 'agenda') return; const y = ECRANS[nom].dessiner(Object.create(x, { ui: { value: { accords: {} } }, ici: { value: nom }, demander: { value: () => new Promise(() => {}) } }))
+      if (calme) await calme(600); if (e.ici !== 'agenda') return; const y = ECRANS[nom].dessiner(Object.create(x, { ui: { value: { accords: {} } }, ici: { value: nom }, demander: { value: () => new Promise(() => {}) } }))
       const l = t.tel ? [['seule', [...y.gauche, ...y.centre, ...y.droite]]] : ['gauche', 'centre', 'droite'].map((n) => [n, y[n]]); places = t.tel ? { seule: [24, 300, t.L - 48, t.H - 400] } : cases(t, ECRANS[nom])
-      boite.style.opacity = .004; boite.inert = true; boite.hidden = false; boite.className = 'arrive'; boite.replaceChildren(...l.map(([n, z]) => h('div', { class: `colonne ${n}`, 'data-nom': n }, fini(z)))); placer(t)
-      for (let i = 0; i < 9; i++) await new Promise(requestAnimationFrame)
+      boite.style.opacity = .004; boite.inert = true; boite.hidden = false; boite.className = 'arrive'; boite.replaceChildren(...l.map(([n, z]) => h('div', { class: `colonne ${n}`, 'data-nom': n }, fini(z)))); const suite = calme ? [...boite.children].flatMap((c) => [...c.children].map((m) => [c, m])) : []; for (const [, m] of suite) m.remove(); placer(t)
+      for (const [c, m] of suite) { await calme(120); if (e.ici !== 'agenda') return; c.append(m); for (let i = 0; i < 3; i++) await new Promise(requestAnimationFrame) }
+      if (calme) { await calme(120); if (e.ici !== 'agenda') return; placer(t) } for (let i = 0; i < 9; i++) await new Promise(requestAnimationFrame)          // (entière : l'ombre au bas des colonnes se prépare aussi)
+      if (calme && e.ici === 'agenda') ranger()
     }
-    if (e.ici !== 'agenda') return; boite.hidden = true; boite.inert = false; boite.style.opacity = boite.className = ''; boite.replaceChildren()
+    if (e.ici === 'agenda') ranger()
   }
 
   // ----- La feuille : ce que la lumière et les mots écrivent autour -----
