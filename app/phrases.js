@@ -194,12 +194,13 @@ function ceQuIlSait(tout, texte) {
   const siens = cles(texte), l = (tout.salon.connaissances ?? '').split('\n').filter((y) => y.trim()).map((ligne) => ({ ligne, n: cles(ligne).filter((m) => siens.includes(m)).length })).sort((a, b) => b.n - a.n)[0]
   return l?.n ? l.ligne.trim() : null
 }
+const nomDe = (message) => message.nom ?? 'Sans nom'
 // quelqu'un qu'on veut joindre : un client de l'agenda, ou une personne qui a laissé un message
 function joindre(p, tout) {
   const mots = p.split(/[^a-z0-9]+/), un = (nom) => motsDe(nom).some((m) => m.length > 2 && mots.includes(m)), c = trouverRendezVous(p, tout)[0] ?? tout.clients.find((y) => motsDe(y.nom).every((m) => mots.includes(m))) ?? tout.clients.find((y) => un(y.nom))
   if (c?.telephone) return c
-  const m = tout.messages.map((y) => y.texte.match(/^(.*?), (.*?) : /)).find((y) => y && un(y[1]))
-  return m ? { nom: m[1], telephone: m[2] } : null
+  const m = tout.messages.find((y) => y.nom && y.telephone && un(y.nom))
+  return m ? { nom: m.nom, telephone: m.telephone } : null
 }
 const direSemaine = (tout) => { const g = []; for (const j of JOURS) { const l = tout.horaires.filter(([y]) => y === j).map(([, a, b]) => [a, b]), d = g.at(-1); d && JSON.stringify(d.l) === JSON.stringify(l) ? d.jours.push(j) : g.push({ jours: [j], l }) } return g.map((y) => `${maj(direJours(y.jours))} : ${direPlages(y.l)}.`).join(' ') }
 
@@ -222,13 +223,13 @@ function repondre(p, tout, { prestation, date, periode }) {
   }
   // les messages, et ce qu'ECHOID a fait
   if (/\bmessages?\b|\b(?:qui|combien)\b.*\brappeler\b/.test(p)) {
-    const attente = tout.messages.filter((y) => !y.traite), mots = p.split(/[^a-z0-9]+/), un = tout.messages.find((y) => motsDe(y.texte.split(',')[0]).some((m) => m.length > 2 && mots.includes(m)))
+    const attente = tout.messages.filter((y) => !y.traite), mots = p.split(/[^a-z0-9]+/), un = tout.messages.find((y) => motsDe(y.nom ?? '').some((m) => m.length > 2 && mots.includes(m)))
     if (un) return { reponse: un.texte }
-    return { reponse: attente.length ? `${attente.length === 1 ? 'Un message vous attend' : `${attente.length} messages vous attendent`} : ${attente.slice(0, 5).map((y) => y.texte.split(',')[0]).join(', ')}.` : 'Aucun message ne vous attend.' }
+    return { reponse: attente.length ? `${attente.length === 1 ? 'Un message vous attend' : `${attente.length} messages vous attendent`} : ${attente.slice(0, 5).map(nomDe).join(', ')}.` : 'Aucun message ne vous attend.' }
   }
   if (/\bqui (?:a|m'a|t'a|nous a) (?:\w+ )?(?:appele|telephone|reserve|pris|annule)|\b(?:qu'est-ce que|qu'as|qu'a|quoi)\b.*\b(?:fait|note|pris)\b|\btu as (?:fait|note|pris)\b/.test(p)) {
     const faits = tout.faits.filter((y) => T.dateDe(y.le) === jour).map((f) => { const r = tout.agenda.find((y) => y.id === f.rendez_vous), quand = r && `${T.direJour(r.debut, maintenant)} à ${T.direHeure(r.debut)}`; return !r?.nom ? f.texte : f.type === 'rendez-vous annulé' ? `${r.nom} a annulé` : f.type === 'rendez-vous déplacé' ? `${r.nom} passe à ${quand}` : `${r.nom} vient ${quand}` })
-    const tous = [...faits, ...tout.messages.filter((y) => T.dateDe(y.le) === jour).map((y) => `un message de ${y.texte.split(',')[0]}`)]
+    const tous = [...faits, ...tout.messages.filter((y) => T.dateDe(y.le) === jour).map((y) => `un message de ${nomDe(y)}`)]
     return { reponse: tous.length ? `${maj(dit)}, ECHOID a noté : ${tous.slice(0, 6).join(' ; ')}.` : `${maj(dit)}, ECHOID n’a encore rien noté.` }
   }
   if (l.length && !/\bcombien\b/.test(p)) return { reponse: l.slice(0, 3).map((r) => `${r.nom} : ${T.direJour(r.debut, maintenant)} à ${T.direHeure(r.debut)}, ${nomPrestation(tout, r).toLowerCase()}`).join('. ') + '.' }
@@ -313,8 +314,8 @@ export function comprendre(phrase, tout, ecran = 'jour') {
 
   // 3. Les messages : « c'est fait pour Nguyen », « j'ai rappelé Nguyen »
   if (/\b(c'est (?:fait|regle|bon) (?:pour|avec)|j'ai (?:rappele|appele|vu|eu))\b/.test(p)) {
-    const l = tout.messages.filter((y) => !y.traite), siens = l.filter((y) => motsDe(y.texte.split(',')[0]).some((w) => w.length > 2 && p.split(/[^a-z]+/).includes(w)))
-    if (siens.length === 1) { const nom = siens[0].texte.split(',')[0]; return { dit: `${nom} : c’est fait.`, geste: 'message', donnees: { id: siens[0].id, fait: true }, defaire: ['message', { id: siens[0].id, fait: false }], fait: `${nom} : c’est fait.` } }
+    const l = tout.messages.filter((y) => !y.traite), siens = l.filter((y) => motsDe(y.nom ?? '').some((w) => w.length > 2 && p.split(/[^a-z]+/).includes(w)))
+    if (siens.length === 1) { const nom = nomDe(siens[0]); return { dit: `${nom} : c’est fait.`, geste: 'message', donnees: { id: siens[0].id, fait: true }, defaire: ['message', { id: siens[0].id, fait: false }], fait: `${nom} : c’est fait.` } }
     if (!siens.length) return { manque: 'Je ne trouve pas de message à ce nom.' }
   }
 
