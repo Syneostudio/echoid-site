@@ -3,7 +3,7 @@
 import { action, champ, choix, groupe, h, ico, pas, plein, prix } from './elements.js'
 import { direDelai, preparerFermeture } from './phrases.js'
 import { LETTRES, mois } from './mois.js'
-import { le } from './journal.js'
+import { le, prestationDAvant, unePose } from './journal.js'
 import * as alertes from './alertes.js'
 import * as T from './temps.js'
 
@@ -67,7 +67,7 @@ export const salon = {
     return { petit: 'Votre salon est', geant: la ? 'Ouvert' : 'Fermé', qui: la ? `jusqu’à ${T.direHeure(la[1])}` : suite ? `jusqu’à ${T.direJour(suite[0], m) === 'aujourd’hui' ? '' : `${T.direJour(suite[0], m)}, `}${T.direHeure(suite[0])}` : 'pour le moment' }
   },
   direLeJour: (j, l) => (l.length ? { petit: `Le ${j}`, geant: `${T.direHeure(l[0][0])}\u2002à\u2002${T.direHeure(l.at(-1)[1])}`, quoi: l.length > 1 ? `Pause de ${l.slice(1).map((p, i) => `${T.direHeure(l[i][1])} à ${T.direHeure(p[0])}`).join(', et de ')}` : 'Sans pause' } : { petit: `Le ${j}`, geant: 'Fermé', quoi: 'Toute la journée' }),
-  direLaPrestation: (p) => ({ petit: p.a_partir_de && p.prix != null ? 'À partir de' : '', geant: p.prix != null ? T.direPrix(p.prix) : p.reservable ? T.direDuree(p.duree ?? 30) : 'Au choix', qui: p.nom.trim() || 'Nouvelle prestation', quoi: [p.reservable ? T.direDuree(p.duree ?? 30) : 'ECHOID prend un message', p.jours && (p.jours.length > 2 ? `${p.jours.length} jours par semaine` : `le ${p.jours.join(' et le ')}`)].filter(Boolean).join(', ') }),
+  direLaPrestation: (p) => ({ petit: p.a_partir_de && p.prix != null ? 'À partir de' : '', geant: p.prix != null ? T.direPrix(p.prix) : p.reservable ? T.direDuree(p.duree ?? 30) : 'Au choix', qui: p.nom.trim() || 'Nouvelle prestation', quoi: [p.reservable ? `${T.direDuree(p.duree ?? 30)}${p.pose ? `, dont ${T.direDuree(p.pose)} de pose` : ''}` : 'ECHOID prend un message', p.jours && (p.jours.length > 2 ? `${p.jours.length} jours par semaine` : `le ${p.jours.join(' et le ')}`)].filter(Boolean).join(', ') }),
   direLaRegle: (nom, [geant, quoi]) => ({ petit: nom, geant, quoi: quoi.replace(/^./, (c) => c.toUpperCase()) }),
   direLesAlertes(tout, ui) {
     const s = { ...tout.salon, ...ui.heures }, la = alertes.ici(tout), email = ui.email ?? parEmail(s), heure = (v) => T.direHeure(v)
@@ -200,7 +200,9 @@ export const salon = {
 
   unePrestation(x, { p }) {
     const { ui, faire, redessiner, dire } = x, neuve = p === ui.neuve
-    const change = (d) => { if (neuve) { Object.assign(p, d); return redessiner() } return faire('prestation', { id: p.id, prestation: d }, { dit: `${d.nom ?? p.nom} : c’est à jour.`, defaire: ['prestation', { id: p.id, prestation: Object.fromEntries(Object.keys(d).map((k) => [k, p[k]])) }] }) }
+    const change = (d) => { if (neuve) { Object.assign(p, d); if (p.pose && p.pose_apres + p.pose >= p.duree) p.pose = p.pose_apres = null; return redessiner() } return faire('prestation', { id: p.id, prestation: d }, { dit: (r) => `${d.nom ?? p.nom} : c’est à jour.${r.pose_retiree ? ' Le temps de pose n’y tient plus : il est retiré.' : ''}`, defaire: prestationDAvant(p, d) }) }
+    // la pose : trente minutes d'abord, puis cinq par cinq ; toujours un peu de travail avant et après
+    const plusDePose = (v, s) => { const max = p.duree - (p.pose_apres ? p.pose_apres + 5 : 10); return !v ? (s > 0 && max >= 5 ? Math.min(30, Math.floor(max / 5) * 5) : 0) : v + 5 * s > max ? v : Math.max(0, v + 5 * s) }
     const montrer = (d) => { if (neuve) Object.assign(p, d); x.essentiel(this.direLaPrestation({ ...p, ...d }), { vif: true }) }          // (en grand, au cœur, pendant qu'on règle)
     const jours = p.jours ?? [], unJour = (j) => { const n = T.JOURS.filter((y) => (y === j ? !jours.includes(j) : jours.includes(y))); return change({ jours: n.length === 7 || !n.length ? null : n }) }
     const nom = champ({ nom: 'Le nom de la prestation', valeur: p.nom, indication: 'Son nom', max: 80, ...(neuve ? { surChange: (v) => montrer({ nom: v }) } : { cle: `nom${p.id}`, surFin: (v) => (v ? change({ nom: v }) : dire('Il faut un nom.', null, true)) }) })
@@ -209,11 +211,13 @@ export const salon = {
         neuve && groupe('Son nom', nom),
         groupe('Prix', h('div', { class: 'touches' }, prix({ nom: 'Le prix', valeur: p.prix, surChange: (v) => montrer({ prix: v }), surFin: (v) => change({ prix: v }) }), choix([{ valeur: false, texte: 'fixe' }, { valeur: true, texte: 'à partir de' }], !!p.a_partir_de, (v) => change({ a_partir_de: v }), 'Le prix est'))),
         p.reservable && groupe('Durée', pas({ nom: 'La durée', valeur: p.duree ?? 30, dire: T.direDuree, suivant: dansLaListe(DUREES), surChange: (v) => montrer({ duree: v }), surFin: (v) => change({ duree: v }) })),
+        p.reservable && (p.pose || p.duree >= 45) && groupe('Temps de pose', pas({ nom: 'Le temps de pose', valeur: p.pose ?? 0, dire: (v) => (v ? T.direDuree(v) : 'aucun'), suivant: plusDePose, surChange: (v) => montrer(unePose(p, v)), surFin: (v) => change(unePose(p, v)) }), p.pose && h('p', { class: 'second milieu' }, 'Pendant la pose, une autre personne peut venir.')),
+        p.reservable && p.pose && groupe('La pose commence après', pas({ nom: 'Le début de la pose', valeur: p.pose_apres, dire: T.direDuree, suivant: (v, s) => (v + 5 * s >= 5 && v + 5 * s + p.pose < p.duree ? v + 5 * s : v), surChange: (v) => montrer({ pose_apres: v }), surFin: (v) => change({ pose_apres: v, pose: p.pose }) })),
         groupe('Quand on la demande, ECHOID', choix([{ valeur: true, texte: 'la réserve' }, { valeur: false, texte: 'prend un message' }], !!p.reservable, (v) => change(v ? { reservable: true, duree: p.duree ?? 30 } : { reservable: false }), 'Quand on la demande')),
         p.reservable && groupe('Les jours où vous la faites', h('div', { class: 'semaine-jours', role: 'group', 'aria-label': 'Quels jours' }, h('button', { type: 'button', class: 'tous', 'aria-pressed': String(!p.jours), 'data-cle': 'jtous', surClick: () => p.jours && change({ jours: null }) }, 'tous'), T.JOURS.map((j) => h('button', { type: 'button', 'aria-pressed': String(jours.includes(j)), 'aria-label': j, title: j, 'data-cle': `j${j}`, surClick: () => unJour(j) }, LETTRES[j])))),
         !neuve && groupe('Son nom', nom)),
       h('div', { class: 'touches' }, neuve
-        ? plein('Ajouter', () => { if (!p.nom.trim()) { nom.focus(); return dire('Il manque le nom.', null, true) } faire('prestation', { prestation: { ...p, nom: p.nom.trim(), duree: p.reservable ? p.duree : null } }, { dit: `« ${p.nom.trim()} » est ajoutée.`, defaire: (r) => ['retirer_prestation', { id: r.id }], ensuite: () => { ui.neuve = ui.ouvert = null } }) }, { signe: 'fait' })
+        ? plein('Ajouter', () => { if (!p.nom.trim()) { nom.focus(); return dire('Il manque le nom.', null, true) } faire('prestation', { prestation: { ...p, nom: p.nom.trim(), ...(!p.reservable && { duree: null, pose_apres: null, pose: null }) } }, { dit: `« ${p.nom.trim()} » est ajoutée.`, defaire: (r) => ['retirer_prestation', { id: r.id }], ensuite: () => { ui.neuve = ui.ouvert = null } }) }, { signe: 'fait' })
         : action('Retirer cette prestation', () => { const { id, ...reste } = p; faire('retirer_prestation', { id }, { dit: `« ${p.nom} » est retirée.`, defaire: ['prestation', { prestation: reste }], ensuite: () => { ui.ouvert = null } }) }, { signe: 'retirer' })),
     ]
   },

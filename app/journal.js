@@ -13,7 +13,15 @@ export function direCorrection(x, id, quoi) {
   const r = x.tout.agenda.find((y) => y.id === id), duree = T.direDuree(T.minutesEntre(r.debut, r.fin)), n = (x.autres ?? 0) + (r.fin > x.tout.maintenant ? 1 : 0), partout = !x.autres ? '' : n > 1 ? `, sur ses ${n} rendez-vous à venir` : ', sur son rendez-vous à venir aussi'
   if (quoi === 'duree') return `${r.nom} : ${duree}, jusqu’à ${T.direHeure(r.fin)}.`
   if (quoi === 'prestation') { const p = x.tout.prestations.find((y) => y.id === r.prestation)?.nom ?? 'sans prestation'; return `${r.nom} : ${p[0].toLowerCase()}${p.slice(1)}, ${duree}${x.arrive ? ` seulement. ${x.arrive.nom} arrive à ${T.direHeure(x.arrive.debut)}` : ''}.` }
-  return x.a_la_place_de ? `${r.nom} prend la place ${deNom(x.a_la_place_de)}${x.restent ? ', pour ce rendez-vous seulement' : ''}.` : quoi === 'numero' ? `${r.nom} : ${r.telephone}${partout}.` : `${r.nom} : c’est corrigé${partout}.`
+  return x.a_la_place_de ? `${r.nom} prend la place ${deNom(x.a_la_place_de)}${x.restent ? ', pour ce rendez-vous seulement' : ''}.` : quoi === 'numero' ? `${r.nom} : ${r.telephone ?? 'sans numéro'}${partout}.` : `${r.nom} : c’est corrigé${partout}.`
+}
+// de quoi revenir en arrière quand une prestation change. (une durée devenue trop courte emporte la pose : le retour la rend)
+export const prestationDAvant = (p, change) => ['prestation', { id: p.id, prestation: { ...Object.fromEntries(Object.keys(change).map((k) => [k, p[k] ?? null])), ...('duree' in change && p.pose ? T.poseDe(p) : {}) } }]
+// où commence la pose quand le patron n'a encore rien choisi : au milieu, au quart d'heure rond
+export function unePose(p, pose) {
+  if (!pose) return { pose_apres: null, pose: null }
+  const milieu = (p.duree - pose) / 2, rond = Math.round(milieu / 15) * 15
+  return { pose_apres: p.pose_apres ?? (rond && rond + pose < p.duree ? rond : Math.max(5, Math.round(milieu / 5) * 5)), pose }
 }
 // tous les moments cités dans une ligne du journal
 export function moments(texte, depuis) { return [...texte.matchAll(/(\d{1,2})(?:er)? ([a-zûé]+) à (\d{1,2}) h(?: (\d\d))?/g)].map((l) => T.momentEcrit(l[0], depuis)).filter(Boolean) }

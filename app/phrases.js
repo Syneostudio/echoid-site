@@ -9,7 +9,7 @@
 //                                      { corriger, quoi, donne }                        l'écran ouvre ce rendez-vous au bon endroit : le patron y écrit la suite
 //                                      null                                             pas compris
 import { deNom } from './ecriture.js'
-import { direCorrection } from './journal.js'
+import { direCorrection, le, prestationDAvant, unePose } from './journal.js'
 import * as T from './temps.js'
 
 const plat = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’ʼ`]/g, '\'').replace(/œ/g, 'oe').replace(/€/g, ' euros ').replace(/\u00a0|\u202f/g, ' ').replace(/\s+/g, ' ').trim()
@@ -132,7 +132,9 @@ function trouverRendezVous(p, tout, passes = false) {
   return suite.filter((r) => motsDe(r.nom).some((m) => m.length > 2 && mots.includes(m)))
 }
 const nomPrestation = (tout, r) => tout.prestations.find((y) => y.id === r.prestation)?.nom ?? 'rendez-vous'
-const dejaPris = (pris, debut, fin) => ({ manque: pris.debut > debut ? `Il faut ${T.direDuree(T.minutesEntre(debut, fin))} : ça déborderait sur ${pris.nom}, à ${T.direHeure(pris.debut)}.` : `Cette heure est prise : ${pris.nom}, de ${T.direHeure(pris.debut)} à ${T.direHeure(pris.fin)}.` })
+// le premier client qui empêche de noter « voulu » à ce moment. (deux clients peuvent se croiser pendant la pose de l'un)
+const quiGene = (tout, voulu, sauf = null) => tout.agenda.filter((y) => y.statut === 'confirmé' && y.id !== sauf && T.empeche(y, voulu)).sort((a, b) => (a.debut < b.debut ? -1 : 1))[0]
+const dejaPris = (pris, debut, fin) => ({ manque: T.laPose(pris) && T.laPose(pris)[0] <= debut && T.laPose(pris)[1] > debut ? `Il faut ${T.direDuree(T.minutesEntre(debut, fin))}, et la pose ${deNom(pris.nom)} finit à ${T.direHeure(T.laPose(pris)[1])}.` : pris.debut > debut ? `Il faut ${T.direDuree(T.minutesEntre(debut, fin))} : ça déborderait sur ${pris.nom}, à ${T.direHeure(pris.debut)}.` : `Cette heure est prise : ${pris.nom}, de ${T.direHeure(pris.debut)} à ${T.direHeure(pris.fin)}.` })
 const direRdv = (tout, r) => `${r.nom}, ${T.direJour(r.debut, tout.maintenant)} à ${T.direHeure(r.debut)}`
 
 // ----- Fermer -----
@@ -200,11 +202,12 @@ function ceQuIlSait(tout, texte) {
 const nomDe = (message) => message.nom ?? 'Sans nom'
 // quelqu'un qu'on veut joindre : un client de l'agenda, ou une personne qui a laissé un message
 function joindre(p, tout) {
-  const mots = p.split(/[^a-z0-9]+/), un = (nom) => motsDe(nom).some((m) => m.length > 2 && mots.includes(m)), c = trouverRendezVous(p, tout)[0] ?? tout.clients.find((y) => motsDe(y.nom).every((m) => mots.includes(m))) ?? tout.clients.find((y) => un(y.nom))
-  if (c?.telephone) return c
+  const mots = p.split(/[^a-z0-9]+/), un = (nom) => motsDe(nom).some((m) => m.length > 2 && mots.includes(m)), venus = trouverRendezVous(p, tout), c = venus.find((r) => r.telephone) ?? (venus.length ? null : tout.clients.find((y) => motsDe(y.nom).every((m) => mots.includes(m))) ?? tout.clients.find((y) => un(y.nom)))
+  if (c) return c
   const m = tout.messages.find((y) => y.nom && y.telephone && un(y.nom))
-  return m ? { nom: m.nom, telephone: m.telephone } : null
+  return m ? { nom: m.nom, telephone: m.telephone } : venus[0] ?? null          // (noté sans son numéro)
 }
+const sansNumero = (c) => `${c.nom} : vous n’avez pas encore son numéro.`
 const direSemaine = (tout) => { const g = []; for (const j of JOURS) { const l = tout.horaires.filter(([y]) => y === j).map(([, a, b]) => [a, b]), d = g.at(-1); d && JSON.stringify(d.l) === JSON.stringify(l) ? d.jours.push(j) : g.push({ jours: [j], l }) } return g.map((y) => `${maj(direJours(y.jours))} : ${direPlages(y.l)}.`).join(' ') }
 
 const regler = (tout, cle, valeur, dit, fait) => ({ dit, geste: 'regler', donnees: { reglages: { [cle]: valeur } }, defaire: ['regler', { reglages: { [cle]: tout.salon[cle] } }], fait })
@@ -222,7 +225,7 @@ function repondre(p, tout, { prestation, date, periode }) {
   const de = (r) => `${T.direHeure(r.debut)}, ${r.nom}`
   if (/\b(numero|telephone|tel|joindre|contact)\b/.test(p)) {
     const c = joindre(p, tout)
-    return c ? { reponse: `${c.nom} : ${c.telephone}.`, appeler: c.telephone } : { manque: 'Je ne trouve personne à ce nom.' }
+    return c?.telephone ? { reponse: `${c.nom} : ${c.telephone}.`, appeler: c.telephone } : { manque: c ? sansNumero(c) : 'Je ne trouve personne à ce nom.' }
   }
   // les messages, et ce qu'ECHOID a fait
   if (/\bmessages?\b|\b(?:qui|combien)\b.*\brappeler\b/.test(p)) {
@@ -241,10 +244,10 @@ function repondre(p, tout, { prestation, date, periode }) {
     return { reponse: r ? `${direRdv(tout, r)}, ${nomPrestation(tout, r).toLowerCase()}.` : 'Personne pour l’instant.' }
   }
   if (/\b(?:je |j')(?:vais |peux )?(fini\w*|termine\w*|arrete\w*|commence\w*|attaque\w*)\b/.test(p) && /\b(?:a quelle heure|quand)\b/.test(p)) {
-    const fin = /\b(?:fini|termin|arret)/.test(p), du = T.rendezVousDu(tout, jour), r = fin ? du.at(-1) : du[0]
+    const fin = /\b(?:fini|termin|arret)/.test(p), du = T.rendezVousDu(tout, jour), r = fin ? [...du].sort((a, b) => (a.fin < b.fin ? -1 : 1)).at(-1) : du[0]
     return { reponse: r ? `${maj(dit)}, votre ${fin ? 'dernier rendez-vous finit' : 'premier rendez-vous est'} à ${T.direHeure(fin ? r.fin : r.debut)} : ${r.nom}.` : `Aucun rendez-vous ${dit}.` }
   }
-  if (prestation && /\bcombien\b|\bprix\b|\btarif|\bcoute|\bduree?\b/.test(p) && !/\b(?:rendez-vous|clients?|personnes|monde)\b/.test(p)) return { reponse: `${prestation.nom} : ${prestation.prix == null ? 'pas de prix noté' : T.direPrix(prestation.prix, prestation.a_partir_de)}${prestation.duree ? `, ${T.direDuree(prestation.duree)}` : ''}.${prestation.reservable ? '' : ' ECHOID prend un message.'}` }
+  if (prestation && /\bcombien\b|\bprix\b|\btarif|\bcoute|\bduree?\b/.test(p) && !/\b(?:rendez-vous|clients?|personnes|monde)\b/.test(p)) return { reponse: `${prestation.nom} : ${prestation.prix == null ? 'pas de prix noté' : T.direPrix(prestation.prix, prestation.a_partir_de)}${prestation.duree ? `, ${T.direDuree(prestation.duree)}` : ''}${prestation.pose ? `, dont ${T.direDuree(prestation.pose)} de pose` : ''}.${prestation.reservable ? '' : ' ECHOID prend un message.'}` }
   if (/\bhoraires?\b|\bheures d'ouverture\b/.test(p)) return { reponse: direSemaine(tout) }
   if (/\badresse\b|\bou (?:est|se trouve) (?:le|mon|notre) salon\b/.test(p)) return { reponse: tout.salon.adresse ? `Votre adresse : ${tout.salon.adresse}.` : 'Vous n’avez pas encore écrit votre adresse. Elle se règle dans « Mon salon ».' }
   if (/\b(libre|place|places|trou|trous|dispo\w*|creneau\w*)\b/.test(p) || (prestation && /\b(?:quand|caler|caser|possible)\b/.test(p))) {
@@ -259,7 +262,7 @@ function repondre(p, tout, { prestation, date, periode }) {
   if (/\bcombien\b.*\b(rendez-vous|clients?|personnes|monde|coute|prix|euros)|\bprix\b|\btarif|\bqui\b|\b(rendez-vous|clients?|journee|programme|planning|j'ai quoi)\b/.test(p)) {
     if (periode?.debut) { const n = tout.agenda.filter((r) => r.statut === 'confirmé' && T.dateDe(r.debut) >= periode.debut && T.dateDe(r.debut) <= periode.fin).length; return { reponse: `${n || 'Aucun'} rendez-vous du ${T.direDate(periode.debut)} au ${T.direDate(periode.fin)}.` } }
     const h = premiereHeure(p), du = T.rendezVousDu(tout, jour).filter((r) => jour !== T.dateDe(maintenant) || r.fin > maintenant)
-    if (h) { const r = du.find((q) => q.debut <= `${jour}T${h}` && q.fin > `${jour}T${h}`); return { reponse: r ? `${maj(dit)} à ${T.direHeure(h)} : ${r.nom}, ${nomPrestation(tout, r).toLowerCase()}.` : `Personne ${dit} à ${T.direHeure(h)}.` } }
+    if (h) { const la = du.filter((q) => q.debut <= `${jour}T${h}` && q.fin > `${jour}T${h}`), r = la.find((q) => T.occupe(q).some(([a, b]) => a <= `${jour}T${h}` && b > `${jour}T${h}`)) ?? la[0], pose = la.find((q) => q !== r); return { reponse: r ? `${maj(dit)} à ${T.direHeure(h)} : ${r.nom}, ${nomPrestation(tout, r).toLowerCase()}${pose ? `, pendant la pose ${deNom(pose.nom)}` : ''}.` : `Personne ${dit} à ${T.direHeure(h)}.` } }
     return { reponse: du.length ? `${maj(dit)}, ${du.length} rendez-vous : ${du.slice(0, 6).map(de).join(' ; ')}${du.length > 6 ? '…' : ''}.` : `Aucun rendez-vous ${dit}.` }
   }
   const su = ceQuIlSait(tout, p); if (su) return { reponse: `ECHOID sait : « ${su} »` }
@@ -298,7 +301,7 @@ function corriger(p, brute, tout, ecran, telephone, telBrut) {
   if (parle || (telephone && !date && !premiereHeure(sansTel) && !/^(?:not|inscri|reserv|prend|met|ajout|rendez-vous)/.test(p))) {
     const q = trouver(sansTel); if (!q || q.manque) return q && (telephone || verbe) ? q : null
     if (!telephone) return verbe || /\b(?:change de|nouveau|mauvais|pas le bon) (?:numero|telephone|portable)\b|\bfaux\b/.test(p) ? { corriger: q.r.id, quoi: 'numero' } : null
-    return telephone === q.r.telephone ? { manque: 'C’est déjà son numéro.' } : prete(q.r, 'numero', { telephone }, `Corriger le numéro ${deNom(q.r.nom)} : ${telephone}.`, `Au lieu du ${q.r.telephone}.`)
+    return telephone === q.r.telephone ? { manque: 'C’est déjà son numéro.' } : prete(q.r, 'numero', { telephone }, `${q.r.telephone ? 'Corriger' : 'Ajouter'} le numéro ${deNom(q.r.nom)} : ${telephone}.`, q.r.telephone ? `Au lieu du ${q.r.telephone}.` : '')
   }
   // la prestation ou la durée : seulement si la phrase ne dit rien d'autre (« Emma veut un balayage la prochaine fois » reste un mot à garder)
   const q = trouver(p); if (!q) return null
@@ -308,7 +311,7 @@ function corriger(p, brute, tout, ecran, telephone, telBrut) {
   let duree = jusqua ? T.minutesEntre(r.debut, `${T.dateDe(r.debut)}T${jusqua}`) : /\b(?:a|vers) \d{1,2} ?(?:h|heures?|:)/.test(p) && !plus && !moins ? null : lireDuree(p)
   if (duree && !jusqua && (plus || moins) && !/\ba \d/.test(p)) duree = avant + (plus ? duree : -duree)
   if (duree != null) {
-    const fin = T.plusMinutes(r.debut, duree), pris = tout.agenda.find((y) => y.statut === 'confirmé' && y.id !== r.id && y.debut < fin && y.fin > r.debut)
+    const fin = T.plusMinutes(r.debut, duree), pris = quiGene(tout, { ...T.poseDe(r.pose ? r : tout.prestations.find((y) => y.id === r.prestation)), debut: r.debut, fin }, r.id)
     if (duree < 5 || duree > 600) return { manque: 'La durée doit être entre 5 minutes et 10 heures.' }
     return duree === avant ? { manque: 'C’est déjà sa durée.' } : pris ? dejaPris(pris, r.debut, fin) : prete(r, 'duree', { duree }, `${ditQui} : ${T.direDuree(duree)}, au lieu de ${T.direDuree(avant)}.`, `${nomPrestation(tout, r)}, jusqu’à ${T.direHeure(fin)}.`)
   }
@@ -316,7 +319,7 @@ function corriger(p, brute, tout, ecran, telephone, telBrut) {
   const mots = motsDe(p).map(racine), l = tout.prestations.filter((x) => x.id !== r.prestation).map((x) => ({ x, siens: motsDe(x.nom).map(racine) })).filter((y) => y.siens.every((w) => mots.includes(w))).sort((a, b) => b.siens.length - a.siens.length), seule = l.length && l[1]?.siens.length !== l[0].siens.length ? l[0].x : l.length ? null : trouverPrestation(p, tout)
   if (seule && seule.id === r.prestation && !verbe) return { manque: 'C’est déjà sa prestation.' }
   if (seule && seule.id !== r.prestation) {
-    const veut = seule.duree ?? avant, arrive = tout.agenda.filter((y) => y.statut === 'confirmé' && y.id !== r.id && y.debut >= r.fin && y.debut < T.plusMinutes(r.debut, veut)).sort((a, b) => (a.debut < b.debut ? -1 : 1))[0]
+    const veut = seule.duree ?? avant, arrive = quiGene(tout, { ...T.poseDe(seule), debut: r.debut, fin: T.plusMinutes(r.debut, veut) }, r.id)
     return prete(r, 'prestation', { prestation: seule.id }, `${ditQui} : ${seule.nom.toLowerCase()}, au lieu de ${nomPrestation(tout, r).toLowerCase()}.`, arrive ? `${T.direDuree(T.minutesEntre(r.debut, arrive.debut))} seulement : ${arrive.nom} arrive à ${T.direHeure(arrive.debut)}.` : `${T.direDuree(veut)}, jusqu’à ${T.direHeure(T.plusMinutes(r.debut, veut))}.`)
   }
   return verbe && (!date?.jour || T.dateDe(r.debut) === date.jour) && !premiereHeure(p) && !/^change[rz]? .*rendez-vous/.test(p) ? { corriger: r.id, quoi: /\bnom\b/.test(p) ? 'nom' : /\b(?:prestation|service)\b/.test(p) || l.length ? 'prestation' : null } : null
@@ -406,9 +409,9 @@ export function comprendre(phrase, tout, ecran = 'jour') {
     }
     if (l.length && annule) {
       if (l.length > 1 && date?.jour) { const du = l.filter((r) => T.dateDe(r.debut) === date.jour); if (du.length) l = du }
-      const options = l.map((r) => ({ dit: `Annuler ${direRdv(tout, r)}.`, note: `${nomPrestation(tout, r)}. ECHOID ne prévient pas le client : pensez à l’appeler, ${r.telephone}.`, geste: 'annuler', donnees: { id: r.id }, defaire: ['retablir', { id: r.id }], fait: `${r.nom} : rendez-vous annulé.` }))
+      const options = l.map((r) => ({ dit: `Annuler ${direRdv(tout, r)}.`, note: `${nomPrestation(tout, r)}. ECHOID ne prévient pas le client : pensez à ${r.telephone ? `l’appeler, ${r.telephone}` : 'le prévenir'}.`, geste: 'annuler', donnees: { id: r.id }, defaire: ['retablir', { id: r.id }], fait: `${r.nom} : rendez-vous annulé.` }))
       const mots = p.split(/[^a-z0-9]+/)
-      if (l.length > 1 && l.length < 6 && / et |,/.test(p) && new Set(l.map((r) => r.nom)).size === l.length && l.every((r) => motsDe(r.nom).every((x) => mots.includes(x)))) return { dit: `Annuler ${l.map((r) => direRdv(tout, r)).join(' ; ')}.`, note: `ECHOID ne prévient pas les clients : pensez à les appeler. ${l.map((r) => `${r.nom}, ${r.telephone}`).join(' ; ')}.`, plusieurs: options, fait: `${l.length} rendez-vous annulés.` }
+      if (l.length > 1 && l.length < 6 && / et |,/.test(p) && new Set(l.map((r) => r.nom)).size === l.length && l.every((r) => motsDe(r.nom).every((x) => mots.includes(x)))) return { dit: `Annuler ${l.map((r) => direRdv(tout, r)).join(' ; ')}.`, note: `ECHOID ne prévient pas les clients : pensez à les appeler. ${l.map((r) => `${r.nom}, ${r.telephone ?? 'sans numéro'}`).join(' ; ')}.`, plusieurs: options, fait: `${l.length} rendez-vous annulés.` }
       return options.length === 1 ? options[0] : { question: 'Lequel ?', options: options.slice(0, 4) }
     }
     if (l.length && deplace) {
@@ -419,9 +422,9 @@ export function comprendre(phrase, tout, ecran = 'jour') {
       if (!heure) return { manque: `${r.nom}, ${T.direJour(j, maintenant)} : à quelle heure ?` }
       const debut = `${j ?? T.dateDe(r.debut)}T${heure}`, fin = T.plusMinutes(debut, T.minutesEntre(r.debut, r.fin))
       if (debut < maintenant) return { manque: 'Ce moment est déjà passé.' }
-      const pris = tout.agenda.find((y) => y.statut === 'confirmé' && y.id !== r.id && y.debut < fin && y.fin > debut)
+      const pris = quiGene(tout, { ...T.poseDe(r), debut, fin }, r.id)
       if (pris) return dejaPris(pris, debut, fin)
-      return { dit: `Déplacer ${r.nom} : ${T.direJour(debut, maintenant)} à ${T.direHeure(debut)}, au lieu ${T.direJour(r.debut, maintenant) === 'aujourd’hui' ? 'd’aujourd’hui' : `de ${T.direJour(r.debut, maintenant)}`} à ${T.direHeure(r.debut)}.`, note: `${nomPrestation(tout, r)}, jusqu’à ${T.direHeure(fin)}.${T.creneaux(tout, { duree: T.minutesEntre(r.debut, r.fin) }, debut, r.id, { delai: 0 }).length || T.plages(tout, debut).some(([a, b]) => a <= debut && b >= fin) ? '' : ' C’est en dehors de vos horaires.'}`, geste: 'deplacer', donnees: { id: r.id, debut }, defaire: ['deplacer', { id: r.id, debut: r.debut }], fait: `${r.nom} : ${T.direJour(debut, maintenant)} à ${T.direHeure(debut)}.` }
+      return { dit: `Déplacer ${r.nom} : ${T.direJour(debut, maintenant)} à ${T.direHeure(debut)}, au lieu ${T.direJour(r.debut, maintenant) === 'aujourd’hui' ? 'd’aujourd’hui' : `de ${T.direJour(r.debut, maintenant)}`} à ${T.direHeure(r.debut)}.`, note: `${nomPrestation(tout, r)}, jusqu’à ${T.direHeure(fin)}.${T.creneaux(tout, { duree: T.minutesEntre(r.debut, r.fin), ...T.poseDe(r) }, debut, r.id, { delai: 0 }).length || T.plages(tout, debut).some(([a, b]) => a <= debut && b >= fin) ? '' : ' C’est en dehors de vos horaires.'}`, geste: 'deplacer', donnees: { id: r.id, debut }, defaire: ['deplacer', { id: r.id, debut: r.debut }], fait: `${r.nom} : ${T.direJour(debut, maintenant)} à ${T.direHeure(debut)}.` }
     }
     if (deplace) return { manque: /\btou(?:t|s|te|tes)\b/.test(p) ? 'Un rendez-vous à la fois : dites-moi un nom.' : 'Je ne trouve pas ce rendez-vous. Dites-moi son nom.' }
     if (/\btou[st]e?s?\b/.test(p)) return { manque: 'Un rendez-vous à la fois : dites-moi un nom. Pour bloquer la journée : « Je ferme demain ».' }
@@ -434,11 +437,11 @@ export function comprendre(phrase, tout, ecran = 'jour') {
     const j = uneDate(sansTel, maintenant)?.jour ?? T.dateDe(maintenant), heure = premiereHeure(sansTel), duree = prestation?.duree ?? lireDuree(sansTel.replace(new RegExp(`(?:a|vers) ?${HEURE}`), ''))
     if (!heure) return { manque: `${nom} : à quelle heure ?` }
     if (!duree) return { manque: `${nom} : pour quelle prestation ?` }
-    if (!tel) return { manque: `${nom} : il me manque son numéro de téléphone.` }
-    const debut = `${j}T${heure}`, fin = T.plusMinutes(debut, duree), pris = tout.agenda.find((y) => y.statut === 'confirmé' && y.debut < fin && y.fin > debut)
+    if (!tel && connus.length) return { manque: `${nom} : vous en connaissez ${connus.length}. Dites-moi aussi son numéro.` }
+    const debut = `${j}T${heure}`, fin = T.plusMinutes(debut, duree), pris = quiGene(tout, { ...T.poseDe(prestation), debut, fin })
     if (debut < maintenant) return { manque: 'Ce moment est déjà passé.' }
     if (pris) return dejaPris(pris, debut, fin)
-    return { dit: `Noter ${nom}, ${T.direJour(debut, maintenant)} à ${T.direHeure(debut)}, ${prestation ? prestation.nom.toLowerCase() : T.direDuree(duree)}.`, note: `Jusqu’à ${T.direHeure(fin)}. ${tel}.${T.plages(tout, debut).some(([a, b]) => a <= debut && b >= fin) ? '' : ' C’est en dehors de vos horaires.'}`, geste: 'noter', donnees: { prestation: prestation?.id ?? null, debut, nom, telephone: tel, duree: prestation ? null : duree }, defaire: (r) => ['annuler', { id: r.id }], fait: `${nom} : c’est noté.` }
+    return { dit: `Noter ${nom}, ${T.direJour(debut, maintenant)} à ${T.direHeure(debut)}, ${prestation ? prestation.nom.toLowerCase() : T.direDuree(duree)}.`, note: `Jusqu’à ${T.direHeure(fin)}. ${tel ?? 'Sans numéro'}.${T.plages(tout, debut).some(([a, b]) => a <= debut && b >= fin) ? '' : ' C’est en dehors de vos horaires.'}`, geste: 'noter', donnees: { prestation: prestation?.id ?? null, debut, nom, telephone: tel, duree: prestation ? null : duree }, defaire: (r) => ['annuler', { id: r.id }], fait: `${nom} : c’est noté${tel ? '' : ', sans numéro'}.` }
   }
 
   // 6. Les règles de réservation
@@ -450,6 +453,16 @@ export function comprendre(phrase, tout, ecran = 'jour') {
   if (m) { const n = Number(m[1]) * (/^j/.test(m[2]) ? 1 : /^s/.test(m[2]) ? 7 : 30); return n < 1 || n > 730 ? { manque: 'Entre un jour et deux ans.' } : regler(tout, 'jours_max', n, `ECHOID prendra des rendez-vous jusqu’à ${n} jours à l’avance.`, 'C’est la nouvelle règle.') }
 
   // 7. Les prestations
+  // la pose : « le balayage a 45 minutes de pose, après 1 heure ». (« Pose de vernis » est le nom d'une prestation : là, le mot ne dit rien de plus)
+  if (prestation && prix == null && /\bposes?\b/.test(p) && !motsDe(prestation.nom).some((x) => /^poses?$/.test(x)) && !/\brendez-vous\b/.test(p) && (!/\bajout/.test(p) || /\bpose (?:de )?\d/.test(p))) {
+    const quand = p.match(/\b(?:apres|au bout (?:de |d'))\s*(\d[^,]*)/) ?? p.match(/(\d[^,]*?) apres (?:le )?debut/), debut = quand && lireDuree(quand[1]), long = lireDuree(quand ? p.replace(quand[0], ' ') : p), { id, nom, duree } = prestation
+    if (/\b(?:pas|plus|sans|aucune?|retir\w*|enlev\w*|supprim\w*|arret\w*)\b/.test(p) && !long && !debut) return prestation.pose ? { dit: `${nom} : plus de temps de pose.`, note: 'Plus personne ne pourra venir pendant ce temps-là.', geste: 'prestation', donnees: { id, prestation: unePose(prestation, 0) }, defaire: prestationDAvant(prestation, unePose(prestation, 0)), fait: `${nom} : c’est à jour.` } : { manque: 'Cette prestation n’a pas de temps de pose.' }
+    const pose = long ?? prestation.pose; if (!pose) return { manque: `${nom} : combien de temps de pose ? Par exemple : 45 minutes de pose, après 1 heure.` }
+    if (!duree) return { manque: `${nom} : donnez-moi d’abord sa durée.` }
+    const change = { pose_apres: debut || unePose(prestation, pose).pose_apres, pose }; if (change.pose_apres < 5 || pose < 5 || change.pose_apres + pose >= duree) return { manque: `La pose doit finir avant la fin : ${le(nom)} dure ${T.direDuree(duree)} en tout.` }
+    if (change.pose_apres === prestation.pose_apres && pose === prestation.pose) return { manque: 'C’est déjà réglé comme ça.' }
+    return { dit: `${nom} : ${T.direDuree(pose)} de pose, ${T.direDuree(change.pose_apres)} après le début.`, note: 'Pendant la pose, une autre personne peut venir. Les rendez-vous déjà pris suivent.', geste: 'prestation', donnees: { id, prestation: change }, defaire: prestationDAvant(prestation, change), fait: `${nom} : c’est à jour.` }
+  }
   if (/\b(tous (?:les|mes|nos) (?:prix|tarifs)|toutes (?:les|mes|nos) prestations|(?:les|mes|nos) (?:prix|tarifs) (?:augment|baiss|mont))/.test(p)) {
     const pour = p.match(/(\d+(?:[.,]\d+)?) ?%/), n = pour ? Number(pour[1].replace(',', '.')) : prix, sens = /\b(baiss|dimin|moins)/.test(p) ? -1 : 1, l = tout.prestations.filter((y) => y.prix != null)
     if (n == null) return { manque: 'De combien ? Par exemple : tous les prix augmentent de 2 €.' }
@@ -461,10 +474,10 @@ export function comprendre(phrase, tout, ecran = 'jour') {
   if (/\b(retir|enlev|supprim|arret|(?:ne |n')?(?:fais|fait|propose) plus)/.test(p)) {
     if (!prestation) return { manque: 'Je ne connais pas cette prestation.' }
     const x = motInconnu(p, prestation); if (x) return { manque: `Je ne connais pas « ${prestation.nom.toLowerCase()} ${x} ».` }
-    const { id, nom, duree: d, prix: px, a_partir_de, jours, reservable } = prestation
+    const { id, nom, duree: d, prix: px, a_partir_de, jours, reservable } = prestation, pose = prestation.pose ? T.poseDe(prestation) : {}
     const encore = tout.agenda.filter((r) => r.statut === 'confirmé' && r.prestation === id && r.debut >= maintenant), dernier = encore.at(-1)
     if (dernier) return { manque: `${encore.length === 1 ? `${dernier.nom} a encore ce rendez-vous,` : `${encore.length} rendez-vous à venir l’utilisent encore ; le dernier, c’est`} ${T.direDate(dernier.debut)} à ${T.direHeure(dernier.debut)}. Vous pourrez la retirer après.` }
-    return { dit: `Retirer « ${nom} ».`, note: 'ECHOID ne la proposera plus.', geste: 'retirer_prestation', donnees: { id }, defaire: ['prestation', { prestation: { nom, duree: d, prix: px, a_partir_de, jours, reservable } }], fait: `« ${nom} » est retirée.` }
+    return { dit: `Retirer « ${nom} ».`, note: 'ECHOID ne la proposera plus.', geste: 'retirer_prestation', donnees: { id }, defaire: ['prestation', { prestation: { nom, duree: d, prix: px, a_partir_de, jours, reservable, ...pose } }], fait: `« ${nom} » est retirée.` }
   }
   if (ajoute && (prix != null || duree || /\b(?:prestation|service)\b/.test(p)) && !/rendez-vous/.test(p)) {
     let nom = brute.replace(/^.*?(?:ajoute[rz]?|nouvelle prestation|nouveau service|je propose|on propose|crée[rz]?|cree[rz]?|je fais (?:maintenant|désormais|aussi))(?: aussi| maintenant| désormais)?[ :]*/i, '').replace(/^(?:une prestation|un service|la prestation)\s*[:,]?\s*/i, '').replace(/^(?:une?|le|la|les|du|des)\s+|^l['’]/i, '')
@@ -495,7 +508,7 @@ export function comprendre(phrase, tout, ecran = 'jour') {
     if (duree > 720) return { manque: 'Cette durée est trop longue.' }
     if (duree) { change.duree = duree; dits.push(`${T.direDuree(duree)}${prestation.duree ? ` au lieu de ${T.direDuree(prestation.duree)}` : ''}`) }
     if (Object.entries(change).every(([k, v]) => Number(prestation[k]) === Number(v))) return { manque: 'C’est déjà réglé comme ça.' }
-    return { dit: `${prestation.nom} : ${dits.join(', ')}.`, note: 'ECHOID le dira dès le prochain appel. Les rendez-vous déjà pris ne changent pas.', geste: 'prestation', donnees: { id: prestation.id, prestation: change }, defaire: ['prestation', { id: prestation.id, prestation: Object.fromEntries(Object.keys(change).map((k) => [k, prestation[k]])) }], fait: `${prestation.nom} : c’est à jour.` }
+    return { dit: `${prestation.nom} : ${dits.join(', ')}.`, note: `ECHOID le dira dès le prochain appel. Les rendez-vous déjà pris ne changent pas.${change.duree && prestation.pose && prestation.pose_apres + prestation.pose >= change.duree ? ' Le temps de pose n’y tient plus : il sera retiré.' : ''}`, geste: 'prestation', donnees: { id: prestation.id, prestation: change }, defaire: prestationDAvant(prestation, change), fait: `${prestation.nom} : c’est à jour.` }
   }
 
   // 8. Les horaires de chaque semaine, et les fermetures
@@ -561,9 +574,9 @@ export function comprendre(phrase, tout, ecran = 'jour') {
 
   m = brute.match(/^(?:(?:mon|le|notre) salon s['’]appelle|(?:change|mets|modifie) le nom du salon (?:pour|en|par|:)|(?:le|mon|notre) nom (?:du salon )?(?:est|devient|c['’]est)|(?:renomme|appelle) (?:le|mon) salon)\s*:?\s*[«"“]?\s*(.+?)\s*[»"”.]?$/i)
   if (m) return m[1] === salon.nom ? { manque: 'C’est déjà son nom.' } : { ...regler(tout, 'nom', m[1], `Votre salon s’appelle « ${m[1]} ».`, 'ECHOID décroche avec ce nom.'), note: salon.accueil?.includes(salon.nom) ? 'Pensez à changer aussi sa phrase d’accueil : elle dit l’ancien nom.' : 'ECHOID le dira en décrochant.' }
-  if (/\bje (?:suis|serai|vais etre) en retard\b|\bj'ai (?:du|\d+ ?min\w* de) retard\b/.test(p)) { const r = tout.agenda.filter((y) => y.statut === 'confirmé' && y.debut > maintenant).sort((a, b) => (a.debut < b.debut ? -1 : 1))[0]; return { reponse: `ECHOID ne prévient pas encore vos clients.${r ? ` Le prochain : ${direRdv(tout, r)}, ${r.telephone}.` : ''}`, appeler: r?.telephone } }
+  if (/\bje (?:suis|serai|vais etre) en retard\b|\bj'ai (?:du|\d+ ?min\w* de) retard\b/.test(p)) { const r = tout.agenda.filter((y) => y.statut === 'confirmé' && y.debut > maintenant).sort((a, b) => (a.debut < b.debut ? -1 : 1))[0]; return { reponse: `ECHOID ne prévient pas encore vos clients.${r ? ` Le prochain : ${direRdv(tout, r)}${r.telephone ? `, ${r.telephone}` : ''}.` : ''}`, appeler: r?.telephone } }
   if (/^rappelle[ -]moi\b/.test(p)) return { manque: 'ECHOID ne garde pas encore de rappels pour vous.' }
-  if (/^(?:appel|rappel|telephon|contact|join|envo|ecri|previen|preveni|sms)/.test(p)) { const c = joindre(p, tout), dit = /\bsms\b|\bmessage|\btexto|\bmail|^(?:envo|ecri)/.test(p) ? 'ECHOID n’envoie pas encore de SMS.' : 'ECHOID n’appelle pas encore vos clients lui-même.'; return c ? { reponse: `${dit} ${c.nom} : ${c.telephone}.`, appeler: c.telephone } : { manque: dit } }
+  if (/^(?:appel|rappel|telephon|contact|join|envo|ecri|previen|preveni|sms)/.test(p)) { const c = joindre(p, tout), dit = /\bsms\b|\bmessage|\btexto|\bmail|^(?:envo|ecri)/.test(p) ? 'ECHOID n’envoie pas encore de SMS.' : 'ECHOID n’appelle pas encore vos clients lui-même.'; return c?.telephone ? { reponse: `${dit} ${c.nom} : ${c.telephone}.`, appeler: c.telephone } : { manque: c ? `${dit} ${sansNumero(c)}` : dit } }
 
   // un mot sur quelqu'un qui vient : « Sophie Dubois arrive en retard », « Karim a la peau sensible »
   const siens = ecran === 'savoir' || tiers ? [] : trouverRendezVous(p, tout).sort((a, b) => (a.debut < b.debut ? -1 : 1))

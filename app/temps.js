@@ -47,6 +47,16 @@ export function direPeriode(debut, fin) {
 }
 export const direPrix = (p, aPartirDe) => p == null ? '' : `${aPartirDe ? 'à partir de ' : ''}${Number(p).toLocaleString('fr-FR', { minimumFractionDigits: Number.isInteger(Number(p)) ? 0 : 2 })}${N}€`
 
+// ----- La pose -----
+// Pendant qu'une couleur agit, le patron a les mains libres : un autre client peut venir. Les mêmes règles que « temps_occupe » et « empeche » dans l'agenda.
+// « r » est un rendez-vous, ou ce qu'on voudrait noter : { debut, fin, pose_apres, pose }.
+export const poseDe = (x) => ({ pose_apres: x?.pose_apres ?? null, pose: x?.pose ?? null })
+export const laPose = (r) => (r.pose_apres > 0 && r.pose > 0 && r.pose_apres + r.pose < minutesEntre(r.debut, r.fin) ? [plusMinutes(r.debut, r.pose_apres), plusMinutes(r.debut, r.pose_apres + r.pose)] : null)
+export const occupe = (r) => { const p = laPose(r); return p ? [[r.debut, p[0]], [p[1], r.fin]] : [[r.debut, r.fin]] }
+export const direLaPose = (r) => { const p = laPose(r); return p ? `pose de ${direHeure(p[0])} à ${direHeure(p[1])}` : '' }
+// (une fermeture empêche toujours, même pendant la pose)
+export const empeche = (la, voulu) => la.statut !== 'annulé' && la.debut < voulu.fin && la.fin > voulu.debut && (la.statut === 'indisponible' || occupe(la).some(([a, b]) => occupe(voulu).some(([c, d]) => a < d && b > c)))
+
 // ----- La journée du salon -----
 export const plages = (tout, jour) => tout.horaires.filter(([j]) => j === jourDe(jour)).map(([, a, b]) => [`${dateDe(jour)}T${a}`, `${dateDe(jour)}T${b}`])
 const vivants = (tout, statut, de, a) => tout.agenda.filter((r) => r.statut === statut && r.debut < a && r.fin > de)
@@ -66,8 +76,8 @@ export function absencesDu(tout, jour) {
 // les heures où le salon est vraiment ouvert ce jour-là, une fois les fermetures retirées
 export const ouvertures = (tout, jour) => plages(tout, jour).flatMap((p) => fermeturesDu(tout, jour).reduce((l, f) => l.flatMap(([a, b]) => f.fin <= a || f.debut >= b ? [[a, b]] : [[a, f.debut], [f.fin, b]].filter(([c, d]) => d > c)), [p]))
 
-// quelle part de la journée est déjà prise (0 : rien, 1 : complet)
-const minutes = (l) => l.reduce((s, [a, b]) => s + minutesEntre(a, b), 0)
+// quelle part de la journée est déjà prise (0 : rien, 1 : complet). Deux clients au même moment ne comptent qu'une fois.
+const minutes = (l) => { let s = 0, ici = ''; for (const [a, b] of [...l].sort((x, y) => (x[0] < y[0] ? -1 : 1))) { if (b > ici) { s += minutesEntre(a > ici ? a : ici, b); ici = b } } return s }
 export const occupation = (tout, jour) => { const ouvert = minutes(ouvertures(tout, jour)); return ouvert ? Math.min(1, minutes(rendezVousDu(tout, jour).map((r) => [r.debut, r.fin])) / ouvert) : 0 }
 
 // rendez-vous, fermetures et trous, dans l'ordre. Un trou de moins de dix minutes n'en est pas un.
@@ -86,14 +96,14 @@ export function journee(tout, jour) {
 }
 
 // Où peut-on mettre cette prestation ce jour-là ? Les mêmes règles que « creneaux_libres » dans l'agenda, qui reste le seul juge.
-export function creneaux(tout, { duree, jours = null }, jour, sauf = null, { delai = tout.salon.delai_min_minutes } = {}) {
+export function creneaux(tout, { duree, jours = null, pose_apres = null, pose = null }, jour, sauf = null, { delai = tout.salon.delai_min_minutes } = {}) {
   const tot = plusMinutes(tout.maintenant, delai)
   if (!duree || (jours && !jours.includes(jourDe(jour))) || joursEntre(tout.maintenant, jour) > tout.salon.jours_max) return []
   const pris = tout.agenda.filter((r) => r.statut !== 'annulé' && r.id !== sauf), places = []
   for (const [ouvre, ferme] of plages(tout, jour)) {
     for (let d = ouvre; plusMinutes(d, duree) <= ferme; d = plusMinutes(d, tout.salon.pas_minutes)) {
       const f = plusMinutes(d, duree)
-      if (d >= tot && !pris.some((r) => r.debut < f && r.fin > d)) places.push(d)
+      if (d >= tot && !pris.some((r) => empeche(r, { debut: d, fin: f, pose_apres, pose }))) places.push(d)
     }
   }
   return places
