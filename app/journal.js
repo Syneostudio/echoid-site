@@ -1,7 +1,7 @@
 // Ce qu'ECHOID a fait, dit en deux lignes courtes : qui et quoi, puis quand.
 import { mots, net } from './ecriture.js'
 import * as T from './temps.js'
-export const lireMessage = (m) => { const [, nom, telephone, texte] = m.texte.match(/^(.*?), (.*?) : ([\s\S]*)$/) ?? [, 'Un message', '', m.texte]; return { ...m, nom, telephone: /\d/.test(telephone) ? telephone : '', texte } }
+export const lireMessage = (m) => ({ ...m, nom: m.nom ?? 'Sans nom', telephone: /\d/.test(m.telephone ?? '') ? m.telephone : '', texte: m.message ?? m.texte })
 export const enAttente = (tout) => tout.messages.filter((m) => !m.traite).map(lireMessage)
 export const premierePhrase = (t) => t.split(/(?<=[.!?])\s/)[0].replace(/\.$/, '')
 const FEMININ = /^(coupe|barbe|couleur|coloration|permanente|frange|teinture|décoloration|mise|manucure|pédicure|épilation|pose|retouche|patine|mèche|extension|consultation)/i
