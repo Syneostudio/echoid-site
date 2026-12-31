@@ -2,12 +2,12 @@
 // L'agenda est le seul juge (AGENDA/patron.sql) : ici, on montre ce qu'il dit et on lui demande.
 import { auFauteuil, BASE, coeurDe, coeurDuClient, debutSemaine, duJour, echelleHaute, finDuMois, journeeFinie, ordinateur, prestation, prochain } from './agenda.js'
 import * as Dictee from './dictee.js'
-import { geante, icone, mots as enMots, net, phraseQuiTient, SIGNES } from './ecriture.js'
+import { geante, icone, mots as enMots, net, nomCourt, phraseQuiTient, SIGNES } from './ecriture.js'
 import { feuille } from './agenda.js'
 import { joli } from './elements.js'
 import { oreille } from './espace/oreille.js'
 import { seReconnaitre, surveiller } from './alertes.js'
-import { direFait, lireMessage } from './journal.js'
+import { direCorrection, direFait, lireMessage } from './journal.js'
 import { creerMonde } from './lumiere/monde.js'
 import { creerMots } from './mots.js'
 import { coeurDePage, creerPages, ECRANS } from './pages.js'
@@ -136,6 +136,7 @@ const agir = {
   appeler(r) { if (!souris.matches) return; e.numero = !e.numero; e.annonce = e.numero ? ['Appelez', net(r.telephone), net(r.nom)] : null; peindre({ w: 18, vite: true }) },
   annuler(r) { faire('annuler', { id: r.id }, { dit: `${r.nom} : rendez-vous annulé.`, defaire: ['retablir', { id: r.id }] }) },
   deplacer(r) { choisirQuand({ titre: `Déplacer ${r.nom}`, id: r.id, coeur: coeurDuClient(e, r), duree: T.minutesEntre(r.debut, r.fin), sauf: r.id, jour: T.dateDe(r.debut), non: r.debut, prendre: (m) => { e.apercu = null; e.annonce = [majuscule(T.direJour(m, tout.maintenant)), geante(m), net(r.nom)]; poser(r, m) }, apercu: (m) => [majuscule(T.direJour(m, tout.maintenant)), geante(m), net(r.nom)] }) },
+  corriger: (r, quoi, donne) => corrigerLe(r, quoi, donne),
   ajouter(quand = null) { nouveau({ quand }) },
   // une absence se règle dans « Mon salon », avec les autres fermetures
   fermeture(a) { pages.ouvrir('salon', `f${a.id}`) },
@@ -176,12 +177,33 @@ function nouveau({ nom: n = '', telephone: tel = '', quand = null }) {
   const p0 = { nom: n, telephone: tel }
   const quoi = () => { oublier(); e.foyer = { genre: 'nouveau', etape: 'quoi', titre: 'Pour quoi ?', coeur: quand && !n ? [majuscule(T.direJour(quand, tout.maintenant)), geante(quand), 'Nouveau rendez-vous'] : n ? ['Nouveau rendez-vous', '+', net(n)] : ['Nouveau', '+', 'rendez-vous'], choix: tout.prestations.filter((p) => p.duree).map((p) => ({ mot: p.nom, dit: T.direDuree(p.duree), faire: () => quandDonc(p) })) }; peindre({ w: 17, vite: true, retard: 10 }) }
   const quandDonc = (p) => (quand && T.creneaux(tout, { duree: p.duree, jours: p.jours }, T.dateDe(quand), null, { delai: 0 }).includes(quand) ? qui(p, quand) : choisirQuand({ titre: `${p.nom}, quand ?`, coeur: ['Nouveau', p.nom.length > 9 ? '+' : net(p.nom), T.direDuree(p.duree)], duree: p.duree, prestation: p, jour: quand ? T.dateDe(quand) : e.jour, prendre: (m) => qui(p, m), apercu: (m) => [majuscule(T.direJour(m, tout.maintenant)), geante(m), net(p.nom)] }))
-  const qui = (p, m) => {
-    const coeur = () => [majuscule(T.direJour(m, tout.maintenant)), geante(m), net(p0.nom.trim() || p.nom)], noter = () => { const [a, b] = [$('qui-nom').value.trim(), $('qui-tel').value.trim()]; if (!a) return $('qui-nom').focus(), dire('Il manque son nom.', null, true); if (!b) return $('qui-tel').focus(), dire('Il manque son numéro.', null, true); faire('noter', { prestation: p.id, debut: m, nom: a, telephone: b }, { dit: `${a} : ${T.direJour(m, tout.maintenant)} à ${T.direHeure(m)}.`, defaire: (r) => ['annuler', { id: r.id }], ensuite: (r) => { oublier(); e.jour = T.dateDe(m); e.choisi = r.id; e.libre = false } }) }
-    const montrer = () => { const v = p0.nom.trim().toLowerCase(), connus = v.length < 2 ? [] : tout.clients.filter((y) => y.nom.toLowerCase().split(' ').some((z) => z.startsWith(v)) && !(y.nom.toLowerCase() === v && y.telephone === $('qui-tel').value)).slice(0, 3); oublier(); e.foyer = { genre: 'nouveau', etape: 'qui', titre: `${p.nom}, ${T.direJour(m, tout.maintenant)} à ${T.direHeure(m)}`, coeur: coeur(), connus: connus.map((y) => ({ mot: `${y.nom}, ${y.telephone}`, faire: () => { $('qui-nom').value = p0.nom = y.nom; $('qui-tel').value = y.telephone; montrer(); $('qui-tel').focus() } })), gestes: [{ cle: 'noter', signe: 'fait', mot: 'Noter', faire: noter }, { cle: 'fermer', signe: 'croix', mot: 'Laisser', faire: fermer }] }; peindre({ w: 17, vite: true, force: true }) }
-    $('qui-nom').value = p0.nom; $('qui-tel').value = p0.telephone; $('qui-nom').oninput = () => { p0.nom = $('qui-nom').value; montrer() }; $('qui').onsubmit = (ev) => { ev.preventDefault(); if (document.activeElement === $('qui-nom') && !$('qui-tel').value) $('qui-tel').focus(); else noter() }; montrer(); $(p0.nom ? 'qui-tel' : 'qui-nom').focus()
-  }
+  const qui = (p, m) => quiEstCe({ ...p0, titre: `${p.nom}, ${T.direJour(m, tout.maintenant)} à ${T.direHeure(m)}`, mot: 'Noter', coeur: (n) => [majuscule(T.direJour(m, tout.maintenant)), geante(m), net(n || p.nom)],
+    fini: (a, b) => faire('noter', { prestation: p.id, debut: m, nom: a, telephone: b }, { dit: `${a} : ${T.direJour(m, tout.maintenant)} à ${T.direHeure(m)}.`, defaire: (r) => ['annuler', { id: r.id }], ensuite: (r) => { oublier(); e.jour = T.dateDe(m); e.choisi = r.id; e.libre = false } }) })
   quoi()
+}
+// Son nom et son numéro : deux cases, et les clients qu'on connaît déjà. « fini » reçoit les deux.
+function quiEstCe({ id, titre, nom: n = '', telephone = '', coeur, mot, fini, laisser = fermer, champ }) {
+  let ecrit = n
+  const bon = () => { const [a, b] = [$('qui-nom').value.trim(), $('qui-tel').value.trim()]; if (!a) return $('qui-nom').focus(), dire('Il manque son nom.', null, true); if (!b) return $('qui-tel').focus(), dire('Il manque son numéro.', null, true); fini(a, b) }
+  const montrer = () => { const v = ecrit.trim().toLowerCase(), connus = v.length < 2 || (id && ecrit === n) ? [] : tout.clients.filter((y) => y.nom.toLowerCase().split(' ').some((z) => z.startsWith(v)) && !(y.nom.toLowerCase() === v && y.telephone === $('qui-tel').value)).slice(0, 3); oublier(); e.foyer = { genre: 'nouveau', etape: 'qui', id, titre, coeur: coeur(ecrit.trim()), connus: connus.map((y) => ({ mot: `${y.nom}, ${y.telephone}`, faire: () => { $('qui-nom').value = ecrit = y.nom; $('qui-tel').value = y.telephone; montrer(); $('qui-tel').focus() } })), gestes: [{ cle: 'noter', signe: 'fait', mot, faire: bon }, { cle: 'fermer', signe: 'croix', mot: 'Laisser', faire: laisser }] }; peindre({ w: 17, vite: true, force: true }) }
+  $('qui-nom').value = n; $('qui-tel').value = telephone; $('qui-nom').oninput = () => { ecrit = $('qui-nom').value; montrer() }; $('qui').onsubmit = (ev) => { ev.preventDefault(); if (document.activeElement === $('qui-nom') && !$('qui-tel').value) $('qui-tel').focus(); else bon() }; montrer(); $(champ ?? (n ? 'qui-tel' : 'qui-nom')).focus()
+}
+// Corriger un rendez-vous : on touche ce qui est faux, son nom, son numéro, la prestation ou la durée. L'heure se change avec « Déplacer ».
+// (« quoi » : on arrive tout de suite au bon endroit. « donne » : ce que le patron vient de dire, déjà écrit dans les cases)
+const COURTES = [15, 30, 45, 60, 75, 90, 105, 120, 135, 150, 165, 180], LONGUES = [210, 240, 300, 360, 420, 480, 540, 600]
+function corrigerLe(r, quoi = null, donne = {}) {
+  chezLAgenda(); aller(T.dateDe(r.debut)); e.repli = e.plus = 0; if (!(t.tel && e.vue === 'semaine')) e.vue = 'jour'; e.choisi = r.id; e.libre = false
+  const { id } = r, coeur = coeurDuClient(e, r), duree = T.minutesEntre(r.debut, r.fin), sienne = tout.prestations.find((p) => p.id === r.prestation), court = (x) => net(phraseQuiTient(x, 184, 15, large, 1)[0])
+  const revoir = () => { e.choisi = id; e.libre = false; if (t.tel) e.foyer = { genre: 'client', id } }, laisser = () => { oublier(); revoir(); peindre({ w: 17, vite: true }) }
+  const change = (rendez_vous, quoi_) => faire('corriger', { id, rendez_vous }, { dit: (x) => direCorrection(x, id, quoi_), defaire: (x) => ['corriger', { id, rendez_vous: x.avant }], ensuite: revoir, retour: revoir })
+  const ouvrir = (etape, titre, choix, plus) => { oublier(); e.annonce = null; e.foyer = { genre: 'nouveau', etape, id, titre, coeur, choix, ...plus }; peindre({ w: 17, vite: true, retard: 10 }) }
+  const qui = (champ) => quiEstCe({ id, champ, titre: 'Son nom et son numéro', nom: donne.nom ?? r.nom, telephone: donne.telephone ?? r.telephone, mot: 'Corriger', laisser, coeur: (n) => [coeur[0], coeur[1], net(n || r.nom)], fini: (a, b) => (a === r.nom && b === r.telephone ? laisser() : change({ nom: a, telephone: b }, a === r.nom ? 'numero' : 'nom')) })
+  const laquelle = () => { const l = tout.prestations.filter((p) => p.id !== r.prestation); if (!l.length) return dire('Les prestations s’ajoutent dans « Mon salon ».', null, true); ouvrir('quoi', 'Quelle prestation ?', l.map((p) => ({ mot: p.nom, dit: p.duree ? T.direDuree(p.duree) : '', faire: () => change({ prestation: p.id }, 'prestation') }))) }
+  // (jusqu'au client suivant : jamais deux clients à la même heure. Les très longues n'apparaissent que là où l'on en fait)
+  const combien = () => { const suivant = tout.agenda.filter((y) => y.statut === 'confirmé' && y.id !== id && y.debut >= r.fin).sort((a, b) => (a.debut < b.debut ? -1 : 1))[0], place = suivant ? T.minutesEntre(r.debut, suivant.debut) : 600, longues = Math.max(duree, ...tout.prestations.map((p) => p.duree ?? 0)) >= 180, l = [...new Set([...COURTES, ...(longues ? LONGUES : []), duree, sienne?.duree ?? duree])].filter((d) => d <= place).sort((a, b) => a - b)
+    ouvrir('duree', 'Combien de temps ?', l.map((d) => { const fin = T.plusMinutes(r.debut, d); return { mot: T.direDuree(d), choisi: d === duree, apercu: [coeur[0], coeur[1], `jusqu’à ${T.direHeure(fin)}`], faire: () => (d === duree ? laisser() : change({ duree: d }, 'duree')) } }), { dit: suivant && place < (longues ? 600 : 180) ? `${suivant.nom} arrive à ${T.direHeure(suivant.debut)}.` : '' }) }
+  const tous = () => ouvrir('quoi', 'Que faut-il corriger ?', [['Nom', net(nomCourt(r.nom, 184, (x) => large(x, 15))), () => qui('qui-nom')], ['Numéro', r.telephone, () => qui('qui-tel')], ['Prestation', court(sienne?.nom ?? 'Aucune'), laquelle], ['Durée', T.direDuree(duree), combien]].map(([mot, dit, faire]) => ({ mot, dit, faire })));
+  ({ nom: () => qui('qui-nom'), numero: () => qui('qui-tel'), prestation: laquelle, duree: combien }[quoi] ?? tous)()
 }
 
 // ——— Tirer un rendez-vous ailleurs, dans la semaine : l'heure où il tomberait s'écrit au cœur ———
@@ -280,6 +302,7 @@ function lire() {
   const repondre = (o) => { oublier(); e.annonce = null; e.foyer = { genre: 'reponse', ...o }; peindre({ w: 17, vite: true }); $('dit').textContent = o.dit }
   if (!r || r.aide) return repondre({ dit: r ? 'Dites-le comme vous le diriez à quelqu’un.' : 'Je n’ai pas compris.', note: `Par exemple : « ${EXEMPLES()} »`, gestes: [{ cle: 'bien', signe: 'fait', mot: 'D’accord', faire: () => { finir(); fermer() } }] })
   if (r.reponse) return repondre({ dit: r.reponse, gestes: [r.appeler && !souris.matches && { cle: 'appeler', signe: 'appeler', mot: 'Appeler', lien: `tel:${r.appeler.replaceAll(' ', '')}` }, { cle: 'bien', signe: 'fait', mot: 'D’accord', faire: () => { finir(); fermer() } }].filter(Boolean) })
+  if (r.corriger) { finir(); return agir.corriger(tout.agenda.find((y) => y.id === r.corriger), r.quoi, r.donne) }
   if (r.manque) return repondre({ dit: r.manque, gestes: [non] })
   if (r.question) return repondre({ dit: r.question, options: [...r.options.map((o) => ({ mot: o.dit, faire: () => oui(o) })), { mot: 'Aucun', faire: non.faire }] })
   // (le jour est déjà écrit au cœur : quand il ne change pas, on ne le répète pas)
@@ -291,7 +314,7 @@ function coeurDuGeste(r) {
   const d = r.donnees ?? {}, y = tout.agenda.find((z) => z.id === d.id), J = (x) => T.direJour(x, tout.maintenant), mois = (x) => T.MOIS[Number(x.slice(5, 7)) - 1]
   const fermeture = (mot, a, b) => { const entier = T.heureDe(a) === '00:00' && T.heureDe(b) === '00:00', n = T.joursEntre(a, b), fin = T.plusJours(T.dateDe(b), -1); return !entier ? [`${mot} ${J(a)}`, geante(a), `jusqu’à ${T.direHeure(b)}`] : n > 1 ? [mot, `${n} jours`, `du ${T.direDate(a, { jour: false })} au ${T.direDate(fin, { jour: false })}`] : [`${mot} ${T.jourDe(a)}`, String(Number(a.slice(8, 10))), mois(a)] }
   if (r.plusieurs) { const n = r.plusieurs.length, g = r.plusieurs[0].geste; return r.plusieurs.every((z) => z.geste === g) && { annuler: ['Vous annulez', String(n), 'rendez-vous'], fermer: ['Vous fermez', String(n), n > 1 ? 'fois' : 'fois'], deplacer: ['Vous déplacez', String(n), 'rendez-vous'] }[g] || null }
-  return { deplacer: () => [majuscule(J(d.debut)), geante(d.debut), net(y?.nom)], noter: () => [majuscule(J(d.debut)), geante(d.debut), net(d.nom)], annuler: () => [`Annuler, ${J(y.debut)}`, geante(y.debut), net(y.nom)], note: () => [majuscule(J(y.debut)), geante(y.debut), net(y.nom)], fermer: () => fermeture('Vous fermez', d.debut, d.fin), rouvrir: () => fermeture('Vous rouvrez', y.debut, y.fin) }[r.geste]?.() ?? null
+  return { deplacer: () => [majuscule(J(d.debut)), geante(d.debut), net(y?.nom)], noter: () => [majuscule(J(d.debut)), geante(d.debut), net(d.nom)], annuler: () => [`Annuler, ${J(y.debut)}`, geante(y.debut), net(y.nom)], note: () => [majuscule(J(y.debut)), geante(y.debut), net(y.nom)], corriger: () => [majuscule(J(y.debut)), geante(y.debut), net(d.rendez_vous.nom ?? y.nom)], fermer: () => fermeture('Vous fermez', d.debut, d.fin), rouvrir: () => fermeture('Vous rouvrez', y.debut, y.fin) }[r.geste]?.() ?? null
 }
 
 // ——— Le clavier et la molette ———

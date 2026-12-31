@@ -1,5 +1,5 @@
 // Ce qu'ECHOID a fait, dit en deux lignes courtes : qui et quoi, puis quand.
-import { mots, net } from './ecriture.js'
+import { deNom, mots, net } from './ecriture.js'
 import * as T from './temps.js'
 export const lireMessage = (m) => ({ ...m, nom: m.nom ?? 'Sans nom', telephone: /\d/.test(m.telephone ?? '') ? m.telephone : '', texte: m.message ?? m.texte })
 export const enAttente = (tout) => tout.messages.filter((m) => !m.traite).map(lireMessage)
@@ -8,6 +8,13 @@ const FEMININ = /^(coupe|barbe|couleur|coloration|permanente|frange|teinture|dé
 // « la coupe », « le balayage », « l’extension »
 export const le = (p) => `${/^[éeaiouy]/i.test(p) ? 'l’' : FEMININ.test(p) ? 'la ' : 'le '}${p[0].toLowerCase()}${p.slice(1)}`
 const un = (p) => `${FEMININ.test(p) ? 'une' : 'un'} ${p[0].toLowerCase()}${p.slice(1)}`, son = (p) => `${FEMININ.test(p) && !/^[éeaiouy]/i.test(p) ? 'sa' : 'son'} ${p[0].toLowerCase()}${p.slice(1)}`
+// ce qui vient d'être corrigé dans un rendez-vous, une fois que l'agenda l'a fait (« x » est sa réponse)
+export function direCorrection(x, id, quoi) {
+  const r = x.tout.agenda.find((y) => y.id === id), duree = T.direDuree(T.minutesEntre(r.debut, r.fin)), n = (x.autres ?? 0) + (r.fin > x.tout.maintenant ? 1 : 0), partout = !x.autres ? '' : n > 1 ? `, sur ses ${n} rendez-vous à venir` : ', sur son rendez-vous à venir aussi'
+  if (quoi === 'duree') return `${r.nom} : ${duree}, jusqu’à ${T.direHeure(r.fin)}.`
+  if (quoi === 'prestation') { const p = x.tout.prestations.find((y) => y.id === r.prestation)?.nom ?? 'sans prestation'; return `${r.nom} : ${p[0].toLowerCase()}${p.slice(1)}, ${duree}${x.arrive ? ` seulement. ${x.arrive.nom} arrive à ${T.direHeure(x.arrive.debut)}` : ''}.` }
+  return x.a_la_place_de ? `${r.nom} prend la place ${deNom(x.a_la_place_de)}${x.restent ? ', pour ce rendez-vous seulement' : ''}.` : quoi === 'numero' ? `${r.nom} : ${r.telephone}${partout}.` : `${r.nom} : c’est corrigé${partout}.`
+}
 // tous les moments cités dans une ligne du journal
 export function moments(texte, depuis) { return [...texte.matchAll(/(\d{1,2})(?:er)? ([a-zûé]+) à (\d{1,2}) h(?: (\d\d))?/g)].map((l) => T.momentEcrit(l[0], depuis)).filter(Boolean) }
 // (un appel qui n'a donné ni rendez-vous ni message a sa ligne aussi : on la touche pour le relire)

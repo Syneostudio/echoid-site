@@ -6,7 +6,10 @@
 //                                      { dit, plusieurs: [{ geste, donnees, defaire }] } plusieurs gestes d'un coup
 //                                      { reponse: 'phrase' }                            c'était une question
 //                                      { manque: 'phrase' }                             il manque quelque chose, ou c'est impossible
+//                                      { corriger, quoi, donne }                        l'écran ouvre ce rendez-vous au bon endroit : le patron y écrit la suite
 //                                      null                                             pas compris
+import { deNom } from './ecriture.js'
+import { direCorrection } from './journal.js'
 import * as T from './temps.js'
 
 const plat = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’ʼ`]/g, '\'').replace(/œ/g, 'oe').replace(/€/g, ' euros ').replace(/\u00a0|\u202f/g, ' ').replace(/\s+/g, ' ').trim()
@@ -122,8 +125,8 @@ function motInconnu(p, prestation) {
   const suivant = tous[i + 1]
   return suivant && !VIDES.has(suivant) && !VERBES.test(suivant) ? suivant : null
 }
-function trouverRendezVous(p, tout) {
-  const suite = tout.agenda.filter((r) => r.statut === 'confirmé' && r.fin > tout.maintenant)
+function trouverRendezVous(p, tout, passes = false) {
+  const suite = tout.agenda.filter((r) => r.statut === 'confirmé' && r.fin > tout.maintenant !== passes)
   const mots = p.split(/[^a-z0-9]+/), complets = suite.filter((r) => { const n = motsDe(r.nom); return n.length && n.every((m) => mots.includes(m)) })
   if (complets.length) return complets
   return suite.filter((r) => motsDe(r.nom).some((m) => m.length > 2 && mots.includes(m)))
@@ -263,6 +266,62 @@ function repondre(p, tout, { prestation, date, periode }) {
   return null
 }
 
+// ----- Corriger un rendez-vous : « le numéro d'Emma est le 06… », « Emma s'appelle Emma Leblanc », « mets une heure pour Emma », « Emma veut une coupe et barbe » -----
+// Il ne manque que la bonne valeur (« change le numéro d'Emma ») : l'écran s'ouvre au bon endroit.
+const AUTOUR = new Set('un une veut voudrait souhaite prefere prend prendra fait fera aura passe change changer changez modifie modifier modifiez corrige corriger corrigez rectifie remplace remplacer remplacez mets met mettez mettre est ce c s sera finalement plutot juste seulement simple en au lieu rendez vous prestation service par sa son lui il faut me compte comptez prevois prevoyez prevoir bloque garde dure durera duree doit durer jusqu rallonge rallonger allonge prolonge raccourcis raccourcir raccourci h heure heures min mn minute minutes'.split(' '))
+function corriger(p, brute, tout, ecran, telephone, telBrut) {
+  const verbe = /^(?:corrige|change|modifie|rectifie)[rz]?\b/.test(p), maintenant = tout.maintenant, sansTel = telBrut ? p.replace(plat(telBrut), ' ') : p, date = uneDate(sansTel, maintenant)
+  if (/\b(?:annul|supprim|enlev|retir|deplac|decal|repouss|report|avanc)/.test(p) || /^(?:appel|rappel|telephon|contact|join|envo|ecri|previen|sms)/.test(p) || (ecran === 'savoir' && !verbe)) return null
+  // la personne : son prochain rendez-vous (ou celui du jour dit), sinon le dernier passé
+  const trouver = (t) => {
+    let l = trouverRendezVous(t, tout).sort((a, b) => (a.debut < b.debut ? -1 : 1)); if (!l.length) l = trouverRendezVous(t, tout, true).sort((a, b) => (a.debut > b.debut ? -1 : 1))
+    const noms = [...new Set(l.map((r) => r.nom))]; return !l.length ? null : noms.length > 1 ? { manque: `Il y en a plusieurs : ${noms.slice(0, 4).join(', ')}. Dites-moi le nom entier.` } : { r: l.find((r) => date?.jour && T.dateDe(r.debut) === date.jour) ?? l[0] }
+  }
+  const prete = (r, quoi, rendez_vous, dit, note) => ({ dit, note, geste: 'corriger', donnees: { id: r.id, rendez_vous }, defaire: (x) => ['corriger', { id: r.id, rendez_vous: x.avant }], fait: (x) => direCorrection(x, r.id, quoi) }), quand = (r) => `${T.direJour(r.debut, maintenant)} à ${T.direHeure(r.debut)}`
+
+  // son nom, ou quelqu'un d'autre à sa place
+  let m = brute.match(/^(.{2,60}?) (?:s['’]appelle|s['’][ée]crit|se nomme)(?: en fait| plut[oô]t| maintenant)?,? (.{2,80})$/i) ?? brute.match(/^(?:corrige|change|modifie|rectifie|remplace)[rz]? (?:le nom (?:de |d['’]))?(.{2,60}?) (?:en|par|pour) (.{2,80})$/i) ?? brute.match(/^le (?:vrai |bon )?nom (?:de |d['’])(.{2,60}?) (?:est|c['’]est|:) (.{2,80})$/i)
+  if (m) {
+    let nom = (telBrut ? m[2].replace(telBrut, '') : m[2]).replace(/^[«"“\s]+|[\s,:.!»"”]+$/g, ''); if (!/\p{Lu}/u.test(nom)) nom = nom.replace(/(^|[\s'’-])(\p{Ll})/gu, (_, a, b) => a + b.toUpperCase())
+    if (/^\p{L}[\p{L}'’ .-]*$/u.test(nom) && nom.split(' ').length < 6 && !/^(?:une?|des?|du|le|la|les|au|à|a|ce|cet|son|sa|demain|après-demain)\b/i.test(nom) && !trouverPrestation(plat(nom), tout)) {
+      const q = trouver(plat(m[1])); if (q?.manque) return q
+      if (q) {
+        const { r } = q, connus = tout.clients.filter((c) => plat(c.nom) === plat(nom))
+        if (nom === r.nom && (!telephone || telephone === r.telephone)) return { manque: 'C’est déjà son nom.' }
+        if (/^remplac/.test(p)) { const tel = telephone ?? (connus.length === 1 ? connus[0].telephone : null); return tel ? prete(r, 'nom', { nom, telephone: tel }, `${nom} prend la place ${deNom(r.nom)}, ${quand(r)}.`, `${nomPrestation(tout, r)}. ${tel}.`) : { corriger: r.id, quoi: 'numero', donne: { nom, telephone: '' } } }
+        return prete(r, 'nom', { nom, ...(telephone && { telephone }) }, `Corriger son nom : ${nom}, au lieu ${deNom(r.nom)}.`, `${maj(quand(r))}, ${nomPrestation(tout, r).toLowerCase()}.${telephone ? ` ${telephone}.` : ''}`)
+      }
+    }
+  }
+  // son numéro
+  const parle = /\b(?:numero|telephone|portable|tel)\b/.test(p)
+  if (parle || (telephone && !date && !premiereHeure(sansTel) && !/^(?:not|inscri|reserv|prend|met|ajout|rendez-vous)/.test(p))) {
+    const q = trouver(sansTel); if (!q || q.manque) return q && (telephone || verbe) ? q : null
+    if (!telephone) return verbe || /\b(?:change de|nouveau|mauvais|pas le bon) (?:numero|telephone|portable)\b|\bfaux\b/.test(p) ? { corriger: q.r.id, quoi: 'numero' } : null
+    return telephone === q.r.telephone ? { manque: 'C’est déjà son numéro.' } : prete(q.r, 'numero', { telephone }, `Corriger le numéro ${deNom(q.r.nom)} : ${telephone}.`, `Au lieu du ${q.r.telephone}.`)
+  }
+  // la prestation ou la durée : seulement si la phrase ne dit rien d'autre (« Emma veut un balayage la prochaine fois » reste un mot à garder)
+  const q = trouver(p); if (!q) return null
+  const siens = new Set([...(q.r ? motsDe(q.r.nom) : []), ...tout.prestations.flatMap((x) => motsDe(x.nom)).map(racine)]), autres = (date?.mot ? p.replace(date.mot, ' ') : p).split(/[^a-z0-9]+/).filter((w) => w && !VIDES.has(w) && !AUTOUR.has(w) && !siens.has(w) && !siens.has(racine(w)) && !/^\d+(?:h\d*|min|mn)?$/.test(w) && w !== 'nom')
+  if (autres.length || q.manque) return verbe && !autres.length ? q : null
+  const { r } = q, avant = T.minutesEntre(r.debut, r.fin), plus = /\b(?:rallong|allong|prolong)/.test(p), moins = /\braccourci/.test(p), jusqua = chercherHeure(p, "jusqu'a"), ditQui = `${r.nom}, ${quand(r)}`
+  let duree = jusqua ? T.minutesEntre(r.debut, `${T.dateDe(r.debut)}T${jusqua}`) : /\b(?:a|vers) \d{1,2} ?(?:h|heures?|:)/.test(p) && !plus && !moins ? null : lireDuree(p)
+  if (duree && !jusqua && (plus || moins) && !/\ba \d/.test(p)) duree = avant + (plus ? duree : -duree)
+  if (duree != null) {
+    const fin = T.plusMinutes(r.debut, duree), pris = tout.agenda.find((y) => y.statut === 'confirmé' && y.id !== r.id && y.debut < fin && y.fin > r.debut)
+    if (duree < 5 || duree > 600) return { manque: 'La durée doit être entre 5 minutes et 10 heures.' }
+    return duree === avant ? { manque: 'C’est déjà sa durée.' } : pris ? dejaPris(pris, r.debut, fin) : prete(r, 'duree', { duree }, `${ditQui} : ${T.direDuree(duree)}, au lieu de ${T.direDuree(avant)}.`, `${nomPrestation(tout, r)}, jusqu’à ${T.direHeure(fin)}.`)
+  }
+  if (plus || moins || /\bduree\b/.test(p)) return { corriger: r.id, quoi: 'duree' }
+  const mots = motsDe(p).map(racine), l = tout.prestations.filter((x) => x.id !== r.prestation).map((x) => ({ x, siens: motsDe(x.nom).map(racine) })).filter((y) => y.siens.every((w) => mots.includes(w))).sort((a, b) => b.siens.length - a.siens.length), seule = l.length && l[1]?.siens.length !== l[0].siens.length ? l[0].x : l.length ? null : trouverPrestation(p, tout)
+  if (seule && seule.id === r.prestation && !verbe) return { manque: 'C’est déjà sa prestation.' }
+  if (seule && seule.id !== r.prestation) {
+    const veut = seule.duree ?? avant, arrive = tout.agenda.filter((y) => y.statut === 'confirmé' && y.id !== r.id && y.debut >= r.fin && y.debut < T.plusMinutes(r.debut, veut)).sort((a, b) => (a.debut < b.debut ? -1 : 1))[0]
+    return prete(r, 'prestation', { prestation: seule.id }, `${ditQui} : ${seule.nom.toLowerCase()}, au lieu de ${nomPrestation(tout, r).toLowerCase()}.`, arrive ? `${T.direDuree(T.minutesEntre(r.debut, arrive.debut))} seulement : ${arrive.nom} arrive à ${T.direHeure(arrive.debut)}.` : `${T.direDuree(veut)}, jusqu’à ${T.direHeure(T.plusMinutes(r.debut, veut))}.`)
+  }
+  return verbe && (!date?.jour || T.dateDe(r.debut) === date.jour) && !premiereHeure(p) && !/^change[rz]? .*rendez-vous/.test(p) ? { corriger: r.id, quoi: /\bnom\b/.test(p) ? 'nom' : /\b(?:prestation|service)\b/.test(p) || l.length ? 'prestation' : null } : null
+}
+
 // =====================================================================
 const garderUnMot = (tout, r, mot) => ({ dit: `Garder ce mot pour ${direRdv(tout, r)} : « ${mot}. »`, note: 'Pour vous seul : ECHOID ne le dit jamais.', geste: 'note', donnees: { id: r.id, note: r.note ? `${r.note.replace(/\.$/, '')}. ${mot}` : mot }, defaire: ['note', { id: r.id, note: r.note }], fait: 'C’est gardé avec son rendez-vous.' })
 export function comprendre(phrase, tout, ecran = 'jour') {
@@ -334,7 +393,8 @@ export function comprendre(phrase, tout, ecran = 'jour') {
     return !l.length ? { manque: 'Je ne trouve aucune fermeture à ce moment-là.' } : l.length === 1 ? options[0] : { question: 'Laquelle ?', options }
   }
 
-  // 5. Les rendez-vous
+  // 5. Les rendez-vous : d'abord corriger ce qui est faux
+  const correction = corriger(p, brute, tout, ecran, telephone, telBrut); if (correction) return correction
   const annule = /\b(annul|supprim|enlev|retir|decommand)/.test(p) || (/\bne (?:vien\w*|viendr\w*|pourra\w*|peut)\b.*\b(?:pas|plus)\b|\bdesist|\blapin\b/.test(p) && trouverRendezVous(p, tout).length > 0), deplace = /\b(deplac|decal|repouss|report|avanc|change[rz]? .*rendez-vous|met(?:s|tre|tez) .* a la place)/.test(p) && !/\ba l'avance\b/.test(p)
     || (/^(?:mets|mettez|passe|passez) /.test(p) && !prestation && !telephone && trouverRendezVous(p, tout).length > 0 && (!!date || !!premiereHeure(p)))
   if (annule || deplace) {
