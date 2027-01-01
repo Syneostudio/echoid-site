@@ -53,6 +53,9 @@ s { text-decoration: none } s:empty { margin: 0 .12em }
 input { font: inherit; color: var(--clair); caret-color: #9cc3ff; background: none; border: 0; outline: none; user-select: text; -webkit-user-select: text } input::placeholder { color: rgb(218 229 255 / .55); opacity: 1 }
 #dire { pointer-events: none } #dire.la { pointer-events: auto }
 #qui { position: absolute; inset: 0; z-index: 3; pointer-events: none } #qui[hidden] { display: none } #qui input { position: absolute; text-align: center; pointer-events: auto }
+/* la réponse à une question : la ligne grandit avec elle ; vide, le curseur attend juste devant « Votre réponse » */
+#reponse { position: absolute; z-index: 3; box-sizing: border-box; margin: 0; padding: 0; resize: none; overflow: hidden auto; scrollbar-width: none; font: inherit; color: var(--clair); caret-color: #9cc3ff; text-align: center; background: none; border: 0; outline: none; user-select: text; -webkit-user-select: text } #reponse[hidden] { display: none }
+#reponse::placeholder { color: rgb(218 229 255 / .55); opacity: 1 } #reponse:placeholder-shown { padding-left: calc(var(--demi) - 3.23em); text-align: left } #reponse.ecoute::placeholder { opacity: 0 }
 .cache { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
 /* relire une conversation */
 dialog { margin: auto; max-width: min(620px, calc(100vw - 40px)); max-height: min(720px, calc(100dvh - 80px)); border: 0; border-radius: 28px; padding: 34px 36px; color: var(--clair); background: rgb(4 8 18 / .92); box-shadow: 0 0 0 1px rgb(150 190 255 / .16), 0 -1px 0 rgb(210 228 255 / .35) inset, 0 40px 120px rgb(0 0 0 / .7); overflow: auto; font-size: 16px; line-height: 1.55 }

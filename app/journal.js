@@ -2,7 +2,14 @@
 import { deNom, mots, net } from './ecriture.js'
 import * as T from './temps.js'
 export const lireMessage = (m) => ({ ...m, nom: m.nom ?? 'Sans nom', telephone: /\d/.test(m.telephone ?? '') ? m.telephone : '', texte: m.message ?? m.texte })
-export const enAttente = (tout) => tout.messages.filter((m) => !m.traite).map(lireMessage)
+// ce qui attend le patron : les messages, et les questions dont ECHOID n'avait pas la réponse. Une question posée par plusieurs personnes n'y est
+// qu'une fois : « gens » dit qui, la dernière venue d'abord. (son numéro est celui de la première : il ne change pas quand quelqu'un s'ajoute)
+export function enAttente(tout) {
+  const l = []; for (const m of tout.messages) { if (m.traite) continue; const la = m.question && l.find((y) => y.question === m.question); if (la) { la.gens.push(m); la.id = m.id } else l.push({ ...lireMessage(m), gens: [m] }) } return l
+}
+export const titreDAttente = (l) => (!l.some((y) => y.question) ? 'À rappeler' : l.every((y) => y.question) ? 'On vous demande' : 'Ce qui vous attend')
+// qui a posé cette question, en quelques mots
+export function quiDemande(q) { const noms = [...new Set(q.gens.map((y) => y.nom).filter(Boolean))], n = q.gens.length; return !noms.length ? (n > 1 ? `${n} personnes` : 'ECHOID n’avait pas la réponse') : n === 1 ? noms[0] : n === 2 && noms.length === 2 ? `${noms[0]} et ${noms[1]}` : `${noms[0]} et ${n > 2 ? `${n - 1} autres` : 'une autre personne'}` }
 export const premierePhrase = (t) => t.split(/(?<=[.!?])\s/)[0].replace(/\.$/, '')
 const FEMININ = /^(coupe|barbe|couleur|coloration|permanente|frange|teinture|décoloration|mise|manucure|pédicure|épilation|pose|retouche|patine|mèche|extension|consultation)/i
 // « la coupe », « le balayage », « l’extension »

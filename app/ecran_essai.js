@@ -7,7 +7,7 @@ import { MOIS } from './temps.js'
 import { exemple as salonExemple, Souci } from './porte.js'
 import { oreille } from './espace/oreille.js'
 
-const GESTES = { renseigner: 'Il relit les informations', voir_les_places: 'Il cherche une place', reserver: 'Il demande le rendez-vous', retrouver: 'Il cherche le rendez-vous', deplacer: 'Il demande le changement', annuler: 'Il demande l’annulation', prendre_un_message: 'Il note le message' }
+const GESTES = { renseigner: 'Il relit les informations', voir_les_places: 'Il cherche une place', reserver: 'Il demande le rendez-vous', retrouver: 'Il cherche le rendez-vous', deplacer: 'Il demande le changement', annuler: 'Il demande l’annulation', prendre_un_message: 'Il note le message', noter_une_question: 'Il note votre question' }
 let x = null, enCours = null, tours = [], paroles = null, boucle = 0, boite = null
 let etat = 'repos', petit = '', dit = '0:00'
 

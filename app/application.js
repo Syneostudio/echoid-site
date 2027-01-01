@@ -7,7 +7,7 @@ import { feuille } from './agenda.js'
 import { joli } from './elements.js'
 import { oreille } from './espace/oreille.js'
 import { seReconnaitre, surveiller } from './alertes.js'
-import { direCorrection, direFait, lireMessage } from './journal.js'
+import { direCorrection, direFait, enAttente, lireMessage } from './journal.js'
 import { creerMonde } from './lumiere/monde.js'
 import { creerMots } from './mots.js'
 import { coeurDePage, creerPages, ECRANS } from './pages.js'
@@ -31,6 +31,8 @@ const dessin = (svg, t, r) => svg.replace('<svg ', `<svg style="height:calc(${t}
 const largeurs = new Map(), regle = Object.assign(document.createElement('div'), { className: 'mesure', ariaHidden: 'true' }); $('mots').append(regle)
 // la place que prend une phrase, en points
 function large(texte, taille_, g = 450) { const S = t?.S ?? 1, c = `${texte}|${g}|${taille_}|${S}`; let l = largeurs.get(c); if (l === undefined) { regle.innerHTML = `<span class="texte" style="font-size:${taille_ * S}px;font-weight:${g}">${enMots(net(texte))}</span>`; l = regle.firstChild.getBoundingClientRect().width / S; if (largeurs.size > 900) largeurs.clear(); largeurs.set(c, l) } return l }
+// combien de lignes prend ce qu'on écrit dans un champ de cette largeur
+function lignes(texte, taille_, l) { regle.innerHTML = `<div style="width:${l * t.S}px;font-size:${taille_ * t.S}px;line-height:20px;white-space:pre-wrap;overflow-wrap:break-word"></div>`; regle.firstChild.textContent = texte; return Math.max(1, Math.round(regle.firstChild.offsetHeight / 20)) }
 function mesurer(html, taille_) { const S = t?.S ?? 1, c = `${html}|${taille_}|${S}`; let l = largeurs.get(c); if (l === undefined) { regle.innerHTML = `<span class="texte heure" style="font-size:${taille_ * S}px">${html}</span>`; l = regle.firstChild.getBoundingClientRect().width / S; largeurs.set(c, l) } return l }
 function taille() {
   const W = innerWidth, H = innerHeight, tel = W < 960 || (W < 1100 && H > W)
@@ -70,7 +72,8 @@ function peindre(o = {}) {
     monde.traits(sous ? [...f.traits, sous] : f.traits, direct, bouge ? avant.horizon - f.monde.horizon : 0); monde.pieces(f.pieces, direct); monde.lueurs(f.lueurs, direct); if (!o.leger) masquer(direct); perle() }
   if (arme) { monde.courant(2.4); preparerPuis(eclairer) } else eclairer(); if (neuf && f.petite) setTimeout(() => derniere?.petite && monde.preparer([derniere.monde, derniere.petite]), prete ? 400 : 2600)
   const b = f.barre, s = $('dire').style; for (const [k, v] of [['left', b.x], ['top', b.y - 22], ['width', b.l], ['height', 44], ['fontSize', b.t]]) s[k] = `${v * t.S}px`; $('dire').classList.toggle('la', e.ecrit && (!t.tel || !e.foyer) && !(ECRANS[e.ici]?.grand)); $('dire').classList.toggle('milieu', !!b.milieu); $('dire').classList.toggle('ecoute', !!e.ecoute && e.ici === 'agenda'); $('phrase').placeholder = e.note ? 'Une note, pour vous seul' : t.tel ? 'Écrivez-lui' : ''
-  const c = f.champs; $('qui').hidden = !c; if (c) ['qui-nom', 'qui-tel'].forEach((id, i) => Object.assign($(id).style, { left: `${c.x * t.S}px`, top: `${(c.y[i] - 22) * t.S}px`, width: `${c.l * t.S}px`, height: `${44 * t.S}px`, fontSize: `${21 * t.S}px` })); derniere = f
+  const c = f.champs; $('qui').hidden = !c; if (c) ['qui-nom', 'qui-tel'].forEach((id, i) => Object.assign($(id).style, { left: `${c.x * t.S}px`, top: `${(c.y[i] - 22) * t.S}px`, width: `${c.l * t.S}px`, height: `${44 * t.S}px`, fontSize: `${21 * t.S}px` }))
+  const r = f.champ, z = $('reponse'); z.hidden = !r; if (r) { Object.assign(z.style, { left: `${r.x * t.S}px`, top: `${(r.y - r.i / 2) * t.S}px`, width: `${r.l * t.S}px`, height: `${r.i * r.n * t.S}px`, fontSize: `${r.t * t.S}px`, lineHeight: `${r.i * t.S}px` }); z.style.setProperty('--demi', `${r.l * t.S / 2}px`); z.classList.toggle('ecoute', e.ecoute) } derniere = f
 }
 const masquer = (direct) => monde.masquer(e.ici === 'agenda' ? mots.boites() : [...mots.boites(), ...pages.boites(t)], direct)
 // la perle fait le tour de l'anneau pendant l'heure qui précède le client
@@ -90,7 +93,7 @@ let finApercu = 0
 function apercevoir(c) { if (!souris.matches || e.tenu) return; clearTimeout(finApercu); finApercu = setTimeout(() => { if (JSON.stringify(e.apercu) === JSON.stringify(c)) return; e.apercu = c; peindre({ leger: true, w: 22 }) }, c ? 45 : 170) }
 
 // ——— Ce qu'on peut faire ———
-const oublier = () => { laisserLeNeuf(); laisserLaRevue(); if (defil.actif) { defil.n++; defil.actif = false; e.repli = Math.round(e.repli) } if (e.avis && !e.avis.defaire) { clearTimeout(finAvis); e.avis = null } e.foyer = null; e.apercu = null; e.numero = false; sous = null; clearTimeout(finApercu) }
+const oublier = () => { if (e.foyer?.question) { laisserLaDictee(); $('reponse').value = '' } laisserLeNeuf(); laisserLaRevue(); if (defil.actif) { defil.n++; defil.actif = false; e.repli = Math.round(e.repli) } if (e.avis && !e.avis.defaire) { clearTimeout(finAvis); e.avis = null } e.foyer = null; e.apercu = null; e.numero = false; sous = null; clearTimeout(finApercu) }
 const aller = (d) => { e.jour = d; e.tournee = false; e.reste = d === T.dateDe(tout.maintenant) }
 // ——— Au téléphone, la liste pousse l'horizon : l'arche se fait petite, toujours entière, et toute la journée se découvre ———
 // Un seul nombre mène tout : de combien on a poussé (T : l'arche est petite ; au-delà, la liste continue). Le doigt le tient ; quand il lâche, un ressort finit le geste.
@@ -106,7 +109,7 @@ function lacherLeDefil(but, vitesse = 0) {
 }
 const depuis = (d) => ({ jour: 0, semaine: 1, mois: 2 })[d]
 const agir = {
-  large: (x, s) => large(x, s, 480), get tactile() { return !souris.matches }, avant: true,
+  large: (x, s) => large(x, s, 480), reponse: () => $('reponse').value, lignes, get tactile() { return !souris.matches }, avant: true,
   // passer d'un écran à l'autre. (le bouton « retour » du téléphone ramène à l'agenda)
   ecran(nom, retour = false) {
     if (nom === e.ici) { if (!pages.fermer() && (e.foyer || e.ecrit)) fermer(); return }
@@ -140,12 +143,21 @@ const agir = {
   ajouter(quand = null) { nouveau({ quand }) },
   // une absence se règle dans « Mon salon », avec les autres fermetures
   fermeture(a) { pages.ouvrir('salon', `f${a.id}`) },
-  message(q) { const m = lireMessage(q.nom ? tout.messages.find((y) => y.id === q.id) : q); oublier(); e.foyer = { genre: 'message', id: `m${m.id}`, message: m, coeur: ['À rappeler', net(m.telephone || 'Message'), net(m.nom)], gestes: [m.telephone && !souris.matches && { cle: 'appeler', signe: 'appeler', mot: 'Appeler', lien: `tel:${m.telephone.replaceAll(' ', '')}` }, { cle: 'fait', signe: 'fait', mot: 'C’est fait', faire: () => { oublier(); faire('message', { id: m.id, fait: true }, { dit: `${m.nom} : c’est fait.`, defaire: ['message', { id: m.id, fait: false }] }) } }, m.telephone && { cle: 'noter', signe: 'plus', mot: 'Lui noter un rendez-vous', faire: () => nouveau({ nom: m.nom, telephone: m.telephone }) }, conversationDe(m) && { cle: 'relire', signe: 'relire', mot: 'Relire l’appel', faire: () => lireLaConversation(conversationDe(m)) }, { cle: 'fermer', signe: 'croix', mot: 'Fermer', faire: fermer }].filter(Boolean) }; peindre({ w: 17, vite: true }) },
+  message(q) { const m = lireMessage(q.nom ? tout.messages.find((y) => y.id === q.id) ?? q : q); if (m.question) return agir.question(m.question); oublier(); e.foyer = { genre: 'message', id: `m${m.id}`, message: m, coeur: ['À rappeler', net(m.telephone || 'Message'), net(m.nom)], gestes: [m.telephone && !souris.matches && { cle: 'appeler', signe: 'appeler', mot: 'Appeler', lien: `tel:${m.telephone.replaceAll(' ', '')}` }, { cle: 'fait', signe: 'fait', mot: 'C’est fait', faire: () => { oublier(); faire('message', { id: m.id, fait: true }, { dit: `${m.nom} : c’est fait.`, defaire: ['message', { id: m.id, fait: false }] }) } }, m.telephone && { cle: 'noter', signe: 'plus', mot: 'Lui noter un rendez-vous', faire: () => nouveau({ nom: m.nom, telephone: m.telephone }) }, conversationDe(m) && { cle: 'relire', signe: 'relire', mot: 'Relire l’appel', faire: () => lireLaConversation(conversationDe(m)) }, { cle: 'fermer', signe: 'croix', mot: 'Fermer', faire: fermer }].filter(Boolean) }; peindre({ w: 17, vite: true }) },
+  // une question dont ECHOID n'avait pas la réponse : elle s'écrit au cœur, et l'on répond juste dessous, en écrivant ou de vive voix. Rien ne presse : elle attend le temps qu'il faut
+  question(question, ecrit = '') {
+    chezLAgenda(); const q = enAttente(tout).find((y) => y.question === question); if (!q) return dire('Cette question n’attend plus.'); if (e.ecrit) rangerLaBarre(); oublier(); e.annonce = null
+    const { gens } = q, n = gens.length, z = $('reponse'), c = conversationDe(gens[0]), joints = [...new Map(gens.filter((y) => /\d/.test(y.telephone ?? '')).map((y) => [y.telephone, y])).values()].slice(0, 2)
+    e.foyer = { genre: 'question', id: `m${q.id}`, question: q, coeur: [[n > 1 ? `${n} personnes demandent` : gens[0].nom && `${gens[0].nom} demande`, 'On vous demande', 'On demande'].filter(Boolean), '', ''], joints: souris.matches ? joints.map((y) => [y.nom, y.telephone].filter(Boolean).join(', ')) : [],
+      gestes: [{ cle: 'noter', signe: 'fait', mot: 'Noter', faire: () => lire() }, { cle: 'fermer', signe: 'croix', mot: 'Fermer', faire: fermer }],
+      autres: [...(souris.matches ? [] : joints.map((y, i) => ({ cle: `appeler${i || ''}`, signe: 'appeler', mot: joints.length > 1 && y.nom ? `Appeler ${y.nom.split(' ')[0]}` : 'Appeler', nom: `Appeler ${y.nom ?? 'cette personne'}`, lien: `tel:${y.telephone.replaceAll(' ', '')}` }))), { cle: 'sans', signe: 'moins', mot: 'Ne pas répondre', faire: () => { oublier(); faire('message', { id: q.id, fait: true }, { dit: 'Cette question ne vous attend plus.', defaire: ['message', { id: q.id, fait: false }] }) } }, c && { cle: 'relire', signe: 'relire', mot: 'Relire l’appel', faire: () => lireLaConversation(c) }].filter(Boolean) }
+    z.value = ecrit; peindre({ w: 17, vite: true }); if (souris.matches) { z.focus({ preventScroll: true }); z.setSelectionRange(ecrit.length, ecrit.length) }
+  },
   fait(y) { if (y.appel) return lireLaConversation(y.appel); const r = tout.agenda.find((q) => q.id === y.rendez_vous); if (r && r.statut === 'confirmé') { if (e.vue === 'jour' && T.dateDe(r.debut) === e.jour) { oublier(); e.choisi = r.id; e.libre = false; peindre({ w: 17, vite: true }) } else agir.ouvrir(r) } else dire('Ce rendez-vous a été annulé.') },
-  ecrire() { if (ECRANS[e.ici]?.grand) agir.ecran('agenda'); if (t.tel) oublier(); e.ecrit = true; peindre({ leger: !t.tel, vite: true }); $('dire').classList.add('la'); $('phrase').focus() },
+  ecrire() { if (e.foyer?.genre === 'question') return $('reponse').focus(); if (ECRANS[e.ici]?.grand) agir.ecran('agenda'); if (t.tel) oublier(); e.ecrit = true; peindre({ leger: !t.tel, vite: true }); $('dire').classList.add('la'); $('phrase').focus() },
   // sa note, pour le patron seul : elle s'écrit dans la barre, « Entrée » et c'est noté
   ecrireLaNote(r) { const p = $('phrase'); laisserLaDictee(); if (t.tel) { oublier(); e.annonce = coeurDuClient(e, r) } e.note = { id: r.id, nom: r.nom, avant: r.note ?? '' }; e.ecrit = true; peindre({ leger: !t.tel, vite: true }); $('dire').classList.add('la'); p.maxLength = 500; p.value = e.note.avant; p.focus(); p.setSelectionRange(p.value.length, p.value.length) },
-  parler() { if (dictee) return dictee.arreter(); if (pages.enLecture()) return dire('Finissez votre lecture, ou touchez « Arrêter ».'); if (e.note) rangerLaBarre(); if (ECRANS[e.ici]?.grand) agir.ecran('agenda'); if (!Dictee.possible()) { agir.ecrire(); return dire('La dictée ne marche pas dans ce navigateur : écrivez-lui.') } if (t.tel) oublier(); e.ecrit = true; ecouter() },
+  parler() { if (dictee) return dictee.arreter(); if (pages.enLecture()) return dire('Finissez votre lecture, ou touchez « Arrêter ».'); if (e.note) rangerLaBarre(); if (ECRANS[e.ici]?.grand) agir.ecran('agenda'); if (!Dictee.possible()) { agir.ecrire(); return dire('La dictée ne marche pas dans ce navigateur : écrivez-lui.') } if (e.foyer?.question) { agir.question(e.foyer.question.question); return ecouter() } if (t.tel) oublier(); e.ecrit = true; ecouter() },
   // la conversation d'où vient un rendez-vous ou un message, quand on l'a
   conversation(r) { const c = conversationDe(r); return c ? () => lireLaConversation(c) : null },
   prendre: (r, ev) => tirer(r, ev),
@@ -256,8 +268,8 @@ function poserLeNeuf(f, o) {
 }
 // ce qu'il a fait pendant qu'on regarde ailleurs ou qu'on écrit : une phrase suffit
 function annoncer(f) {
-  e.recent = f.id; const r = f.type && tout.agenda.find((y) => y.id === f.rendez_vous), dit = f.type ? `${enTexte(direFait(tout, f).join(' '))}.` : `${lireMessage(f).nom} vous a laissé un message.`
-  if (e.repos) { const [a, b] = nouvelleDe(f) ?? []; e.nouvelle = { jusqua: performance.now() + 40_000, petit: f.type ? { 'rendez-vous pris': 'ECHOID vient de réserver', 'rendez-vous annulé': 'ECHOID note une annulation' }[f.type] ?? 'ECHOID vient de décaler' : 'ECHOID prend un message', geant: f.type && b ? T.direHeure(r.debut) : 'Message', qui: f.type && r ? T.direJour(r.debut, tout.maintenant) : 'à lire ici' }; monde.onde(1.3); return peindre({ w: 13, vite: true }) }
+  e.recent = f.id; const r = f.type && tout.agenda.find((y) => y.id === f.rendez_vous), dit = f.type ? `${enTexte(direFait(tout, f).join(' '))}.` : f.question ? `${f.nom ?? 'On'} vous demande\u00a0: «\u00a0${f.question}\u00a0»` : `${lireMessage(f).nom} vous a laissé un message.`
+  if (e.repos) { const [a, b] = nouvelleDe(f) ?? []; e.nouvelle = { jusqua: performance.now() + 40_000, petit: f.type ? { 'rendez-vous pris': 'ECHOID vient de réserver', 'rendez-vous annulé': 'ECHOID note une annulation' }[f.type] ?? 'ECHOID vient de décaler' : f.question ? 'On vous demande' : 'ECHOID prend un message', geant: f.type && b ? T.direHeure(r.debut) : f.question ? 'Question' : 'Message', qui: f.type && r ? T.direJour(r.debut, tout.maintenant) : 'à lire ici' }; monde.onde(1.3); return peindre({ w: 13, vite: true }) }
   if (e.ici === 'agenda' && /pris|déplacé/.test(f.type ?? '') && !e.foyer && !e.ecrit && !e.numero && !e.avis?.defaire && ecrireParLaLumiere(r, { fait: f, mot: /pris/.test(f.type) ? 'Réservé pour' : 'Décalé,' })) { $('dit').textContent = dit; return }
   if (!/INPUT/.test(document.activeElement?.tagName)) peindre({ w: 13, vite: true }); monde.onde(1.3); if (e.avis?.defaire) { $('dit').textContent = dit; ensuite = dit } else dire(dit)          // (« Revenir en arrière » garde sa place jusqu'au bout : la nouvelle se dit juste après)
 }
@@ -275,11 +287,11 @@ function poserAvis(f) {
 // Un geste à la fois : le suivant attend la réponse du précédent.
 let file = Promise.resolve()
 const envoyer = (geste, donnees) => { const r = file.then(() => demander(geste, typeof donnees === 'function' ? donnees() : donnees)); file = r.catch(() => {}); return r }
-async function faire(geste, donnees, { dit = 'C’est noté.', defaire, ensuite, retour } = {}) {
+async function faire(geste, donnees, { dit = 'C’est noté.', defaire, ensuite, retour, panne } = {}) {
   try {
     const r = await envoyer(geste, donnees); if (!r.ok) { e.annonce = null; await rafraichir(true); pages.perimer(); peindre({ vite: true }); dire(r.explication, null, true); return r }
     recevoir(r.tout); laisserLeNeuf(); e.foyer = null; e.annonce = null; e.numero = false; ensuite?.(r); if (geste !== 'noter' || !ecrireParLaLumiere(tout.agenda.find((y) => y.id === r.id), {})) { monde.onde(.8); peindre({ w: 14, vite: true }) } const c = typeof defaire === 'function' ? defaire(r) : defaire; dire(typeof dit === 'function' ? dit(r) : dit, c && (() => faire(...c, { dit: 'C’est remis comme avant.', ensuite: retour }))); return r
-  } catch (erreur) { if (!(erreur instanceof Souci)) console.error(erreur); e.annonce = null; pages.perimer(); peindre({ vite: true }); dire(erreur.message || 'Rien n’a changé.', null, true); return { ok: false } }
+  } catch (erreur) { if (!(erreur instanceof Souci)) console.error(erreur); e.annonce = null; pages.perimer(); peindre({ vite: true }); dire(panne ?? (erreur.message || 'Rien n’a changé.'), null, true); return { ok: false } }
 }
 async function faireTout(liste, { dit = 'C’est noté.' } = {}) {
   const contraires = [], retour = async () => { for (const [g, d] of contraires.splice(0).reverse()) { const r = await envoyer(g, d); if (r.ok) recevoir(r.tout) } }
@@ -295,9 +307,20 @@ const place = (r) => T.creneaux(tout, { duree: T.minutesEntre(r.debut, r.fin), .
 $('dire').addEventListener('submit', (ev) => { ev.preventDefault(); lire() })
 $('phrase').addEventListener('focus', () => { if (e.ecoute) { laisserLaDictee(); peindre({ leger: !t.tel, vite: true }) } if (!e.ecrit) { e.ecrit = true; peindre({ leger: true, vite: true }) } })
 $('phrase').addEventListener('blur', () => setTimeout(() => { if (e.note && document.activeElement !== $('phrase') && $('phrase').value.trim() === e.note.avant.trim()) return fermer(); if (!$('phrase').value && !e.note && document.activeElement !== $('phrase') && !e.ecoute) { e.ecrit = false; peindre({ leger: true, vite: true }) } }, 120))
+// (le champ de la réponse : « Entrée » la garde ; il grandit, et ce qui est dessous lui fait de la place)
+$('reponse').addEventListener('beforeinput', (ev) => { if (/^insert(LineBreak|Paragraph)$/.test(ev.inputType)) { ev.preventDefault(); lire() } })
+$('reponse').addEventListener('focus', () => { if (e.ecoute) { laisserLaDictee(); peindre({ leger: !t.tel, vite: true }) } })
+const grandir = () => { const { champ } = derniere ?? {}; if (!champ) return; const f = champ.forme(); if (f.n !== champ.n || f.t !== champ.t) peindre({ leger: true, vite: true, w: 20 }) }; $('reponse').addEventListener('input', grandir)
 $('phrase').addEventListener('input', () => { if (e.foyer?.genre === 'reponse') { e.foyer = null; e.annonce = null; peindre({ vite: true }) } })
-function lire() {
-  if (e.note) return ecrireLaNote(); const phrase = $('phrase').value.trim(); if (!phrase) return fermer(); let r = null; try { r = comprendre(phrase, tout, e.ici === 'agenda' ? 'jour' : e.ici) } catch (erreur) { console.error(erreur) }
+// Sa réponse à une question. Écrite, elle est gardée comme il l'a écrite. Dictée, ECHOID la relit d'abord : une oreille peut se tromper.
+function repondreALaQuestion(dicte) {
+  const q = e.foyer.question, z = $('reponse'), reponse = z.value.trim().replace(/\s+/g, ' '); if (!reponse) { z.focus(); return dire('Il manque votre réponse.', null, true) }
+  const garder = () => { const f = e.foyer; if (f.part) return; f.part = true; laisserLaDictee(); const long = setTimeout(() => { if (f.part && e.foyer === f) dire('Un instant…') }, 800); return faire('repondre', { id: q.id, reponse }, { panne: 'Votre réponse n’est pas encore notée : l’agenda ne répond pas.', dit: 'C’est noté. ECHOID le dira dès le prochain appel.', defaire: (x) => ['repondre', { id: q.id, avant: x.avant }], ensuite: () => { z.value = ''; z.blur() }, retour: () => agir.question(q.question, reponse) }).finally(() => { clearTimeout(long); f.part = false }) }
+  if (!dicte) return garder()
+  z.blur(); e.foyer = { ...e.foyer, genre: 'reponse', dit: `« ${majuscule(reponse)}${/[.!?…]$/.test(reponse) ? '' : '.'} »`, note: 'ECHOID le dira aux prochains clients.', gestes: [{ cle: 'oui', signe: 'fait', mot: 'Oui', faire: garder }, { cle: 'non', signe: 'croix', mot: 'Non', faire: () => agir.question(q.question, reponse) }] }; peindre({ w: 17, vite: true }); $('dit').textContent = e.foyer.dit
+}
+function lire(dicte = false) {
+  if (e.foyer?.question) return repondreALaQuestion(dicte); if (e.note) return ecrireLaNote(); const phrase = $('phrase').value.trim(); if (!phrase) return fermer(); let r = null; try { r = comprendre(phrase, tout, e.ici === 'agenda' ? 'jour' : e.ici) } catch (erreur) { console.error(erreur) }
   const finir = () => { laisserLaDictee(); rangerLaBarre() }, non = { cle: 'non', signe: 'croix', mot: 'Non', faire: () => { e.foyer = null; e.annonce = null; peindre({ vite: true }); $('phrase').focus() } }, oui = (o) => { finir(); e.foyer = null; e.annonce = null; return o.plusieurs ? faireTout(o.plusieurs, { dit: o.fait }) : faire(o.geste, o.donnees, { dit: o.fait, defaire: o.defaire }) }
   const repondre = (o) => { oublier(); e.annonce = null; e.foyer = { genre: 'reponse', ...o }; peindre({ w: 17, vite: true }); $('dit').textContent = o.dit }
   if (!r || r.aide) return repondre({ dit: r ? 'Dites-le comme vous le diriez à quelqu’un.' : 'Je n’ai pas compris.', note: `Par exemple : « ${EXEMPLES()} »`, gestes: [{ cle: 'bien', signe: 'fait', mot: 'D’accord', faire: () => { finir(); fermer() } }] })
@@ -325,7 +348,7 @@ addEventListener('keydown', (ev) => {
   if (ecrit || ev.ctrlKey || ev.metaKey || ev.altKey) return; const s = { ArrowLeft: -1, ArrowRight: 1 }[ev.key], p = { ArrowUp: -1, ArrowDown: 1 }[ev.key]
   if (e.ici !== 'agenda') { if (ev.key.length === 1 && /[\p{L}\d«]/u.test(ev.key) && !e.foyer && !ECRANS[e.ici].grand && !document.activeElement?.closest?.('#page button')) agir.ecrire(); return }
   if (s && !e.foyer) { ev.preventDefault(); if (s > 0 || agir.avant) agir.naviguer(s) } else if (p && e.vue === 'jour' && !e.foyer) { ev.preventDefault(); const l = duJour(tout, e.jour), i = l.findIndex((r) => r.id === e.choisi), r = l[i < 0 ? 0 : i + p]; if (r) { oublier(); e.choisi = r.id; e.libre = false; const q = l.indexOf(r); if (e.pages && (q <= e.pages.haut || q >= e.pages.haut + e.pages.max - 1)) e.haut = Math.max(0, q - 2); peindre({ w: 18, vite: true }) } }
-  else if (ev.key.length === 1 && /[\p{L}\d«]/u.test(ev.key) && !e.foyer) agir.ecrire()                              // on commence à écrire, n'importe où : c'est à ECHOID qu'on parle
+  else if (ev.key.length === 1 && /[\p{L}\d«]/u.test(ev.key) && (!e.foyer || e.foyer.genre === 'question')) agir.ecrire()                              // on commence à écrire, n'importe où : c'est à ECHOID qu'on parle
 })
 const roue = { t: 0, page: 0, somme: 0, fait: false }
 addEventListener('wheel', (ev) => {
@@ -375,28 +398,28 @@ let dictee = null
 const OUI = /^(oui|ouais|ok|okay|d['’ ]accord|vas[- ]y|allez[- ]y|c['’ ]est ça|c['’ ]est bon|exactement|parfait|très bien)\b/i, NON = /^(non|laisse|laissez|annule|annulez|stop|arrête|arrêtez|pas maintenant)\b/i
 function laisserLaDictee() { const d = dictee; dictee = null; e.ecoute = false; e.entendu = false; d?.laisser() }
 function ecouter(reponse = false) {
-  laisserLaDictee(); e.ecoute = true; if (!reponse) { $('phrase').value = ''; monde.onde(.7) } const foyer = e.foyer
+  laisserLaDictee(); e.ecoute = true; const plume = e.foyer?.question ? $('reponse') : $('phrase'); if (!reponse) { plume.value = ''; monde.onde(.7) } const foyer = e.foyer
   const moi = dictee = Dictee.dicter({
     auDoigt: !souris.matches, surForce: (f) => { if (dictee === moi || !dictee) monde.voix(.95 * f) },
-    surMots(m) { if (dictee !== moi || reponse) return; $('phrase').value = m; if (!e.entendu) { e.entendu = true; peindre({ leger: true, vite: true }) } },
+    surMots(m) { if (dictee !== moi || reponse) return; plume.value = m; if (!e.entendu) { e.entendu = true; peindre({ leger: true, vite: true }) } else grandir() },
     surFin(m, panne, bloquee) {
       if (dictee !== moi) return; dictee = null; e.ecoute = false; e.entendu = false
       if (reponse) {
         // (« oui », « non », le nom d'un des choix ; autre chose : c'est une nouvelle demande)
         if (!m || e.foyer !== foyer) return peindre({ leger: true, vite: true }); const g = foyer.gestes ?? [], choix = foyer.options?.find((z) => m.toLowerCase().includes(z.mot.toLowerCase()) || z.mot.toLowerCase().includes(m.toLowerCase()))
-        if (choix) return choix.faire(); if (OUI.test(m)) return (g.find((z) => z.cle === 'oui') ?? g.find((z) => z.cle === 'bien'))?.faire?.(); if (NON.test(m)) { fermer(); return }
-        $('phrase').value = m; return comprendreDeViveVoix()
+        if (choix) return choix.faire(); if (OUI.test(m)) return (g.find((z) => z.cle === 'oui') ?? g.find((z) => z.cle === 'bien'))?.faire?.(); if (NON.test(m)) return foyer.question ? g.find((z) => z.cle === 'non').faire() : fermer()
+        plume.value = m; return comprendreDeViveVoix()
       }
-      if (m) { $('phrase').value = m; return comprendreDeViveVoix() }
-      e.ecrit = bloquee; peindre({ leger: !t.tel, vite: true }); if (bloquee && !t.tel) $('phrase').focus(); if (panne) dire(panne, null, true)
+      if (m) { plume.value = m; return comprendreDeViveVoix() }
+      e.ecrit = bloquee && !foyer?.question; peindre({ leger: !t.tel, vite: true }); if (bloquee && !t.tel) plume.focus(); if (panne) dire(panne, null, true)
     },
   })
   peindre({ leger: !t.tel, vite: true })
 }
-function comprendreDeViveVoix() { lire(); if (e.foyer?.genre === 'reponse' && (e.foyer.options || e.foyer.gestes?.some((z) => z.cle === 'oui'))) setTimeout(() => { if (e.foyer?.genre === 'reponse' && !dictee) ecouter(true) }, 350) }
+function comprendreDeViveVoix() { lire(true); if (e.foyer?.genre === 'reponse' && (e.foyer.options || e.foyer.gestes?.some((z) => z.cle === 'oui'))) setTimeout(() => { if (e.foyer?.genre === 'reponse' && !dictee) ecouter(true) }, 350) }
 
 // ——— Relire une conversation ———
-const GESTES = { renseigner: 'Il relit les informations', voir_les_places: 'Il cherche une place', reserver: 'Il demande le rendez-vous', retrouver: 'Il cherche le rendez-vous', deplacer: 'Il demande le changement', annuler: 'Il demande l’annulation', prendre_un_message: 'Il note le message' }
+const GESTES = { renseigner: 'Il relit les informations', voir_les_places: 'Il cherche une place', reserver: 'Il demande le rendez-vous', retrouver: 'Il cherche le rendez-vous', deplacer: 'Il demande le changement', annuler: 'Il demande l’annulation', prendre_un_message: 'Il note le message', noter_une_question: 'Il note votre question' }
 function montrerLesTours(titre, tours) { $('lecture-titre').textContent = titre; $('tours').replaceChildren(...tours.map((l) => Object.assign(document.createElement('p'), { className: l.qui, textContent: l.texte }))); if (!$('lecture').open) $('lecture').showModal() }
 async function lireLesConversations() {
   if (fige) return; const r = await demander('conversations').catch(() => null); if (!r?.ok) return
@@ -436,13 +459,13 @@ async function guetter() {
 
 // ——— Ce qui a changé sans lui ———
 // Ce navigateur garde le numéro de la dernière chose qu'il a pu voir. Quand il revient, tout ce qui s'est passé depuis s'allume, une chose après l'autre, une seule fois.
-const VU = exemple ? 'echoid-vu-exemple' : 'echoid-vu', dernierId = (x) => Math.max(0, ...x.faits.map((y) => y.id), ...x.messages.map((y) => y.id)), plusRecents = (id) => [...tout.faits, ...tout.messages].filter((f) => f.id > id).sort((a, b) => a.id - b.id)
+const VU = exemple ? 'echoid-vu-exemple' : 'echoid-vu', dernierId = (x) => Math.max(0, ...x.faits.map((y) => y.id), ...x.messages.map((y) => y.id)), plusRecents = (id) => [...tout.faits, ...tout.messages.filter((m) => !m.question || !tout.messages.some((y) => y.question === m.question && y.id < m.id && y.traite === m.traite))].filter((f) => f.id > id).sort((a, b) => a.id - b.id)
 let geste = performance.now(), vus = null, revues = 0
 const devant = () => !document.hidden && !e.repos && performance.now() - geste < 120_000
 const garder = (id) => { vus = id; try { localStorage.setItem(VU, String(id)) } catch { /* rien n'est gardé */ } }
 // (la toute première fois, ou si l'agenda a été remis à neuf : tout est déjà vu)
 function retenir() { const n = dernierId(tout); if (vus === null) { let g = null; try { g = localStorage.getItem(VU) } catch { /* rien n'est gardé */ } vus = g === null || Number(g) > n ? n : Number(g); if (vus === n) garder(n) } else garder(n) }
-const nouvelleDe = (f) => { if (!f.type) { const m = lireMessage(f); return ['À rappeler', net(m.telephone || 'Message'), net(m.nom)] } const r = tout.agenda.find((y) => y.id === f.rendez_vous); if (!r) return null; const j = jourCourt(r.debut), mot = /pris/.test(f.type) ? 'Réservé pour' : /annulé/.test(f.type) ? 'Annulé,' : 'Décalé,'; return [[`${mot} ${j}`, majuscule(j)], geante(r.debut), net(r.nom)] }
+const nouvelleDe = (f) => { if (!f.type) { const m = lireMessage(f); if (m.question) return ['On vous demande', 'Question', m.nom === 'Sans nom' ? 'à lire ici' : net(m.nom)]; return ['À rappeler', net(m.telephone || 'Message'), net(m.nom)] } const r = tout.agenda.find((y) => y.id === f.rendez_vous); if (!r) return null; const j = jourCourt(r.debut), mot = /pris/.test(f.type) ? 'Réservé pour' : /annulé/.test(f.type) ? 'Annulé,' : 'Décalé,'; return [[`${mot} ${j}`, majuscule(j)], geante(r.debut), net(r.nom)] }
 async function revenir() {
   if (!tout || !prete || fige || e.repos) return; const l = plusRecents(vus ?? Infinity).filter(nouvelleDe); garder(dernierId(tout)); if (!l.length || e.foyer || e.ecrit || e.tenu || e.neuf) return
   if (e.ici !== 'agenda') return dire(`Pendant votre absence : ${l.length > 1 ? `${l.length} nouvelles` : 'une nouvelle'}.`)

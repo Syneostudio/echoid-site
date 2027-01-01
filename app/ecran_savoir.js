@@ -10,7 +10,7 @@ const IDEES = [
 ]
 
 const couper = (t) => (t ?? '').split('\n').map((l) => l.trim()).filter(Boolean)
-const partager = (l) => { const [, titre, suite] = l.match(/^([^:.!?]{2,34}?)\s*:\s+([\s\S]+)$/) ?? [, '', l]; return [joli(titre), joli(suite[0].toUpperCase() + suite.slice(1))] }
+const partager = (l) => { const q = l.match(/^(.{3,300}?\?)\s+(\S[\s\S]*)$/); if (q) return [joli(q[1]), joli(q[2])]; const [, titre, suite] = l.match(/^([^:.!?]{2,34}?)\s*:\s+([\s\S]+)$/) ?? [, '', l]; return [joli(titre), joli(suite[0].toUpperCase() + suite.slice(1))] }
 const utile = (l) => l && !/^[^:]{2,34}:$/.test(l)                             // (« Wifi : » tout seul n'apprend rien)
 
 export const savoir = {
@@ -31,7 +31,7 @@ export const savoir = {
     const ajout = champ({ nom: 'Une chose de plus', valeur: '', indication: 'Le café est offert, par exemple', lignes: 2, max: 600, cle: 'ajout', surFin: (v) => { if (utile(v)) apprendre(v) } })
 
     return {
-      essentiel: ouverte != null ? { petit: 'Il le sait', geant: partager(ouverte)[0] || `N°\u00a0${ui.ouvert + 1}`, quoi: `Chose ${ui.ouvert + 1} sur ${lignes.length}` } : idee ? { petit: ['Vos clients demandent souvent', 'Souvent demandé', 'On demande'], ras: true, geant: idee[2].replace(/\s*:\s*$/, ''), court: idee[3], quoi: ['Il ne sait pas encore quoi répondre.', 'Il ne sait pas encore'] }
+      essentiel: ouverte != null ? { petit: 'Il le sait', geant: partager(ouverte)[0].replace(/^.*\?$/, '') || `N°\u00a0${ui.ouvert + 1}`, quoi: `Chose ${ui.ouvert + 1} sur ${lignes.length}` } : idee ? { petit: ['Vos clients demandent souvent', 'Souvent demandé', 'On demande'], ras: true, geant: idee[2].replace(/\s*:\s*$/, ''), court: idee[3], quoi: ['Il ne sait pas encore quoi répondre.', 'Il ne sait pas encore'] }
         : { petit: 'ECHOID sait', geant: String(lignes.length), qui: lignes.length > 1 ? 'choses, avec vos mots' : 'chose, avec vos mots' },
       titre: 'Ce qu’il sait', sous: 'Ce qu’ECHOID peut dire à vos clients, avec vos mots.',
       gauche: [h('section', { class: 'su' }, h('h2', {}, lignes.length ? 'Il le sait déjà' : 'Il ne sait rien encore'), lignes.map((l, i) => { const [titre, suite] = partager(l), la = ui.ouvert === i; return h('button', { type: 'button', class: `rang phrase ${la ? 'choisi' : ''}`, 'aria-expanded': String(la), 'data-cle': `s${i}`, surClick: () => ouvrir(i) }, titre && h('b', {}, titre), h('span', {}, suite)) }), texte.length > 6500 && h('p', { class: 'second' }, `Il reste de la place pour ${8000 - texte.length} signes.`))],

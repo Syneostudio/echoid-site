@@ -1,7 +1,7 @@
 // L'Agenda : la place de chaque chose, le jour, la semaine et le mois. Une seule grille de sept colonnes ; le passé à gauche, le présent sous le trou noir, la suite à droite.
 // Rien n'est dessiné ici : on dit seulement quels mots, quels traits de lumière, quels boutons, et où. Les nombres sont ceux de l'image validée (en points, pour un écran de 1920 sur 1080).
 import { aligne, enHeures, geante, geste, heure, icone, majuscule, mots, net, nomCourt, phraseQuiTient, pluriel, ronde, SIGNES } from './ecriture.js'
-import { direFait, enAttente, faitsRecents, lesPlusUtiles, premierePhrase } from './journal.js'
+import { direFait, enAttente, faitsRecents, lesPlusUtiles, premierePhrase, quiDemande, titreDAttente } from './journal.js'
 import * as T from './temps.js'
 
 export const prestation = (tout, r) => tout.prestations.find((p) => p.id === r.prestation)?.nom ?? r.note ?? 'Rendez-vous'
@@ -65,6 +65,14 @@ export function coeurDuClient(e, r) { const m = e.tout.maintenant, d = T.minutes
 export const AIR = .83, corde = (R, y) => 2 * Math.sqrt(Math.max(0, (AIR * R) ** 2 - y * y))
 export const quiTient = (l, R, y, t, large) => (Array.isArray(l) ? l.find((x) => large(x, t) <= corde(R, y)) ?? l.at(-1) : l)
 
+// une question, écrite au cœur : la plus grande écriture qui ne touche pas l'anneau, sur une à quatre lignes. (trop longue pour lui : « Question », et elle s'écrit entière dessous)
+export const entiere = (q) => net(q).replace(/[^\s«]+-[^\s»]+/g, '<span style="white-space:nowrap">$&</span>')          // (« est-ce » ne se coupe pas en deux)
+export function questionAuCoeur(q, { cx, hz, R, k }, haut, tailles, large) {
+  const milieu = (haut + 38 * R / 226) / 2
+  for (const t of tailles) for (let n = 1; n <= 4; n++) { const i = Math.round(t * 1.25), l = n * i / 2; if (l > haut - milieu) break; const max = corde(R, milieu + l); if (large(q, t, 300) * (n > 1 ? 1.1 : 1) <= max * n) return { x: cx, y: hz - milieu - (n - 1) * i / 2, t, i, g: 300, e: -.018, max, lignes: true } }
+  return null
+}
+
 // ----- L'ordinateur -----
 export const BASE = { jour: [492, 226], semaine: [392, 176], mois: [330, 150] }
 export const echelleHaute = (H) => Math.min(1.12, Math.max(.78, H / 1080))
@@ -80,7 +88,7 @@ export function enTete(f, e, t, agir, { G, D, cx, v }) {
 export function enLigne(f, e, x, y, t) { if (e.ligne) f.pose('en-ligne', 'En ligne avec un client', { x, y, t }, 'c moyen') }
 export function enBas(f, e, t, agir, { cx, bas }) {
   const { pose, zone } = f; f.pieces.push({ cle: 'barre', type: 'barre', x: cx - 36, y: bas, l: 544, reflet: 'barre' }, { cle: 'micro', type: 'micro', x: cx + 277, y: bas, l: 62 }); if (e.ecoute) f.lueurs.push({ cle: 'micro', x: cx + 277, y: bas, r: 31, f: 1, a: 0 })
-  pose('barre-signe', t.signe(19), { x: cx - 280, y: bas, i: 19 }); pose('barre-mot', e.ecoute ? (e.entendu ? '' : 'Je vous écoute…') : e.ecrit ? '' : `Dites-lui, par exemple : « ${net(e.exemple)} »`, { x: cx - 226, y: bas, t: 16.5, e: -.008, max: 440 }, 'moyen'); pose('micro', icone(SIGNES.micro, 24, 20, 1.6), { x: cx + 277, y: bas, i: 24 }, 'c nuit')
+  pose('barre-signe', t.signe(19), { x: cx - 280, y: bas, i: 19 }); pose('barre-mot', e.ecoute ? (e.entendu ? '' : 'Je vous écoute…') : e.foyer?.genre === 'question' ? 'Ou répondez de vive voix' : e.ecrit ? '' : `Dites-lui, par exemple : « ${net(e.exemple)} »`, { x: cx - 226, y: bas, t: 16.5, e: -.008, max: 440 }, 'moyen'); pose('micro', icone(SIGNES.micro, 24, 20, 1.6), { x: cx + 277, y: bas, i: 24 }, 'c nuit')
   zone('barre', cx - 308, bas - 31, 544, 62, 'Écrire à ECHOID', () => agir.ecrire(), { verre: 'barre', k: 'rond' }); zone('micro', cx + 246, bas - 31, 62, 62, e.ecoute ? 'J’ai fini de parler' : 'Parler à ECHOID', () => agir.parler(), { verre: 'micro', k: 'rond', choisi: e.ecoute || undefined })
   return { x: cx - 226, y: bas, l: 420, t: 16.5 }
 }
@@ -93,7 +101,8 @@ export function ordinateur(e, t, agir) {
 
   // au cœur
   const [c1, c2, c3] = e.annonce ?? e.apercu ?? e.foyer?.coeur ?? coeurDe(e) ?? coeurDuJour(e), petit = Math.max(13.2, 14.6 * k), numero = c2.length > 8 && !/<i>/.test(c2), sensCoeur = {}
-  pose('coeur1', quiTient(c1, R, 148 * k + petit * .36, petit, t.large), { x: cx, y: hz - 148 * k, t: petit, ...sensCoeur }, 'c moyen'); pose('coeur2', c2, { x: cx, y: hz - 95 * k, t: numero ? 37 * k : /^\D/.test(c2) ? 50 * k : 66 * k, i: 66 * k }, `c heure ${numero ? 'numero' : ''}`); const t3 = Math.max(16.5, 20.5 * k); pose('coeur3', nomCourt(c3, 300 * k, (n) => t.large(n, t3, 480)), { x: cx, y: hz - 42 * k, t: t3, g: 480, e: -.012, max: 320 * k }, 'c')
+  const q = !e.annonce && !e.apercu && e.foyer?.question && questionAuCoeur(e.foyer.question.question, { cx, hz, R, k }, 132 * k, [34, 30, 27, 24, 21.5, 19.5, 18], t.large), m2 = e.foyer?.question && !e.annonce && !e.apercu ? 'Question' : c2; f.auCoeur = !!q
+  pose('coeur1', quiTient(c1, R, 148 * k + petit * .36, petit, t.large), { x: cx, y: hz - 148 * k, t: petit, ...sensCoeur }, 'c moyen'); if (q) pose('coeur2', entiere(e.foyer.question.question), q, 'c'); else { pose('coeur2', m2, { x: cx, y: hz - 95 * k, t: numero ? 37 * k : /^\D/.test(m2) ? 50 * k : 66 * k, i: 66 * k }, `c heure ${numero ? 'numero' : ''}`); const t3 = Math.max(16.5, 20.5 * k); pose('coeur3', nomCourt(c3, 300 * k, (n) => t.large(n, t3, 480)), { x: cx, y: hz - 42 * k, t: t3, g: 480, e: -.012, max: 320 * k }, 'c') }
 
   // la date à gauche, les vues à droite : au même endroit dans les trois vues, sur les deux mêmes lignes
   const Y1 = 236 * v, Y2 = Y1 + 37, [t1, tout2] = titre(e), t2 = G + t.large(tout2, 16.5) + 116 > cx - R * 1.75 ? tout2.replace(/(, dès|\. Dernier| d’ici) .*$/, '.') : tout2       // (sur un petit écran, la phrase s'arrête avant l'arche)
@@ -107,15 +116,15 @@ export function ordinateur(e, t, agir) {
 
   const attente = enAttente(tout), faits = lesPlusUtiles(faitsRecents(e), 6)
   const nouvelle = (y, x, X, b, max) => { const [l1, l2] = direFait(tout, y), [s1, t1] = phraseQuiTient(l1, max, 17, (x, q) => t.large(x, q, 500)), hier = T.dateDe(y.le) !== auj, F = vue === 'jour' ? 'fait' : 'bas', retard = e.recent === y.id ? 200 : 0; f.place(`${F}${y.id}`, x, vue === 'jour' ? C(2) : D, b + (vue === 'jour' ? 44 : 38), { haut: vue === 'jour' ? 78 : 66 }); pose(`${F}${y.id}-h`, hier ? 'Hier' : heure(y.le), { x, b, t: 15, retard }, 'moyen'); pose(`${F}${y.id}-1`, s1, { x: X, b, t: t1, g: 500, e: -.006, max, retard }); pose(`${F}${y.id}-2`, l2, { x: X, b: b + 22.5, t: 15, max, retard }, 'moyen'); zone(`${F}${y.id}`, x - 10, b - 24, X - x + max + 10, 60, `${T.direHeure(y.le)}, ${sansBalises(l1)} ${sansBalises(l2)}`, () => agir.fait(y), { mots: [`${F}${y.id}-1`] }) }
-  const rappel = (cle, y) => { f.pieces.push({ cle, type: vue === 'jour' && y < bas - 30 ? 'rappel2' : 'rappel', x: G + 22, y, l: 44, reflet: 'rappel' }); f.lueurs.push({ cle, x: G + 22, y, r: 22, f: 1, a: 0 }); pose(`${cle}-signe`, icone(SIGNES.appeler, 18), { x: G + 22, y, i: 18 }, 'c') }
+  const rappel = (cle, y, q) => { f.pieces.push({ cle, type: vue === 'jour' && y < bas - 30 ? 'rappel2' : 'rappel', x: G + 22, y, l: 44, reflet: 'rappel' }); f.lueurs.push({ cle, x: G + 22, y, r: 22, f: 1, a: 0 }); if (q.question) pose(`${cle}-signe`, '?', { x: G + 22, y, t: 19, g: 420 }, 'c'); else pose(`${cle}-signe`, icone(SIGNES.appeler, 18), { x: G + 22, y, i: 18 }, 'c') }
 
   if (vue === 'jour') {
     const L1 = hz + 60, F1 = hz + 81, places = Math.max(1, Math.min(3, Math.floor((bas - 122 - (F1 + 78 * Math.min(2, faits.length)) + 20) / 64) + 1)), vus = attente.slice(0, places)
     // à gauche, ce qu'il a fait et ce qui vous attend
     pose('titre-faits', faits.length ? 'Pendant que vous coiffiez' : 'ECHOID est prêt', { x: G, b: L1, t: P }, 'moyen'); const nf = Math.max(1, Math.min(faits.length, Math.floor(((vus.length ? bas - 64 * (vus.length - 1) - 86 : bas + 30) - F1) / 78)))
     if (faits.length) lesPlusUtiles(faits, nf).forEach((y, i) => { filet(`filet-fait${i}`, G, C(2), F1 + i * 78, lum); nouvelle(y, G, G + 64, F1 + i * 78 + 34, 2 * col - 64) }); else { filet('filet-fait0', G, C(2), F1, lum); pose('pret', 'Ce qu’il fera pour vous s’écrira ici.', { x: G, b: F1 + 34, t: 15 }, 'moyen') }
-    if (vus.length) { const y0 = bas - 64 * (vus.length - 1); pose('titre-rappels', 'À rappeler', { x: G, b: y0 - 58, t: P }, 'moyen'); if (attente.length > vus.length) pose('autres-rappels', `et ${pluriel(attente.length - vus.length, 'autre')}`, { d: C(2), b: y0 - 58, t: P }, 'moyen'); filet('filet-rappels', G, C(2), y0 - 39, lum)
-      vus.forEach((q, i) => { const y = y0 + i * 64, cle = `m${q.id}`; rappel(cle, y); f.place(cle, G, C(2), y + 25, { haut: 60 }); const mx = Math.min(2 * col - 64, cx - 324 - G - 64); pose(`${cle}-nom`, net(nomCourt(q.nom, mx, (n) => t.large(n, 17, 500))), { x: G + 64, b: y - 5, t: 17, g: 500, e: -.006, max: mx }); const [dit, td] = phraseQuiTient(premierePhrase(q.texte), mx, 15, t.large); pose(`${cle}-quoi`, net(dit), { x: G + 64, b: y + 17.5, t: td, max: mx }, 'moyen'); zone(cle, G - 4, y - 30, Math.min(2 * col, cx - 312 - G), 60, `Rappeler ${q.nom} : ${q.texte}`, () => agir.message(q), { verre: cle, choisi: e.foyer?.id === cle, mots: [`${cle}-nom`] }) }) }
+    if (vus.length) { const y0 = bas - 64 * (vus.length - 1); pose('titre-rappels', titreDAttente(attente), { x: G, b: y0 - 58, t: P }, 'moyen'); if (attente.length > vus.length) pose('autres-rappels', `et ${pluriel(attente.length - vus.length, 'autre')}`, { d: C(2), b: y0 - 58, t: P }, 'moyen'); filet('filet-rappels', G, C(2), y0 - 39, lum)
+      vus.forEach((q, i) => { const y = y0 + i * 64, cle = `m${q.id}`; rappel(cle, y, q); f.place(cle, G, C(2), y + 25, { haut: 60 }); const mx = Math.min(2 * col - 64, cx - 324 - G - 64), [nom_, tn] = q.question ? phraseQuiTient(q.question, mx - 4, 17, (x, z) => t.large(x, z, 500)) : [nomCourt(q.nom, mx, (n) => t.large(n, 17, 500)), 17]; pose(`${cle}-nom`, net(nom_), { x: G + 64, b: y - 5, t: tn, g: 500, e: -.006, max: mx }); const [dit, td] = phraseQuiTient(q.question ? quiDemande(q) : premierePhrase(q.texte), mx, 15, t.large); pose(`${cle}-quoi`, net(dit), { x: G + 64, b: y + 17.5, t: td, max: mx }, 'moyen'); zone(cle, G - 4, y - 30, Math.min(2 * col, cx - 312 - G), 60, q.question ? `Répondre à cette question : ${q.question}` : `Rappeler ${q.nom} : ${q.texte}`, () => agir.message(q), { verre: cle, choisi: e.foyer?.id === cle, mots: [`${cle}-nom`] }) }) }
     // au centre : ce qu'on a touché, et ce qu'on peut en faire
     if (!foyer) { const r = e.choisi && tout.agenda.find((y) => y.id === e.choisi && y.statut === 'confirmé'); if (r) client(f, e, r, { cx, y: L1, max: 2.2 * col }, agir); else { const l = duJour(tout, e.jour); if (l.length) { pose('centre1', `De ${T.direHeure(l[0].debut)} à ${T.direHeure(l.map((r2) => r2.fin).sort().at(-1))}`, { x: cx, b: L1, t: 20, g: 500, e: -.012 }, 'c') } } }
     // à droite, tous les rendez-vous du jour ; le trait de lumière est au bas de celui qu'on regarde
@@ -129,7 +138,10 @@ export function ordinateur(e, t, agir) {
       pose(`${c}-h`, aligne(r.debut), { x: x - 14 * tH / 34, b, t: tH, o }); pose(`${c}-n`, net(nomCourt(r.nom, w - dn - dq - 4, (n) => t.large(n, etroit ? 18 : 20, 500))), { x: x + dn, b, t: etroit ? 18 : 20, g: 500, e: -.012, o, max: w - dn - dq }); pose(`${c}-q`, bouger ? 'à déplacer' : la ? `jusqu’à ${T.direHeure(r.fin)}` : net(prestation(tout, r)), { d: D, b, t: etroit ? 14 : P, g: bouger ? 500 : undefined, o, max: dq }, bouger ? '' : 'moyen')
       zone(c, x - 14, y, D - x + 28, pas, `${T.direHeure(r.debut)}, ${r.nom}, ${prestation(tout, r)}`, () => (apres ? agir.ouvrir(r) : agir.choisir(r)), { choisi: ici2, mots: [`${c}-h`, `${c}-n`, `${c}-q`], ligne: ici2 ? null : [x, D, y + pas] }) })
   } else {
-    if (attente.length) { rappel(`m${attente[0].id}`, bas); pose('gens', attente.length === 1 ? net(attente[0].nom) : `${attente.length} ${t.large(`${attente.length} personnes à rappeler`, 17, 500) > cx - 324 - G - 64 ? '' : 'personnes '}à rappeler`, { x: G + 64, b: bas - 5, t: 17, g: 500, e: -.006, max: cx - 324 - G - 64 }); const mq = Math.min(2 * col - 40, cx - 322 - G - 64), [qui, tq] = phraseQuiTient(attente.length === 1 ? premierePhrase(attente[0].texte) : attente.length === 2 ? `${attente[0].nom} et ${attente[1].nom}` : `${attente[0].nom}, ${attente[1].nom}…`, mq, 15, t.large); pose('gens-qui', net(qui), { x: G + 64, b: bas + 17.5, t: tq, max: mq }, 'moyen'); zone('gens', G - 4, bas - 32, Math.min(2 * col, cx - 312 - G), 64, pluriel(attente.length, 'personne') + ' à rappeler', () => agir.message(attente[0]), { verre: `m${attente[0].id}`, mots: ['gens'] }) }
+    if (attente.length) { const q = attente[0], n = attente.length, nq = attente.filter((y) => y.question).length, place = cx - 324 - G - 64, mq = Math.min(2 * col - 40, cx - 322 - G - 64); rappel(`m${q.id}`, bas, q)
+      const [mot, tm] = n === 1 && nq ? phraseQuiTient(q.question, place - 4, 17, (x, z) => t.large(x, z, 500)) : [n === 1 ? q.nom : nq === n ? `${n} questions pour vous` : nq ? `${n - nq} à rappeler, ${pluriel(nq, 'question')}` : `${n} ${t.large(`${n} personnes à rappeler`, 17, 500) > place ? '' : 'personnes '}à rappeler`, 17]
+      const [qui, tq] = phraseQuiTient(n === 1 ? (nq ? quiDemande(q) : premierePhrase(q.texte)) : q.question ?? (n === 2 && !nq ? `${q.nom} et ${attente[1].nom}` : `${q.nom}, ${attente[1].question ? premierePhrase(q.texte) : `${attente[1].nom}…`}`), mq, 15, t.large)
+      pose('gens', net(mot), { x: G + 64, b: bas - 5, t: tm, g: 500, e: -.006, max: place }); pose('gens-qui', net(qui), { x: G + 64, b: bas + 17.5, t: tq, max: mq }, 'moyen'); zone('gens', G - 4, bas - 32, Math.min(2 * col, cx - 312 - G), 64, nq ? pluriel(n, 'chose vous attend', 'choses vous attendent') : pluriel(n, 'personne') + ' à rappeler', () => agir.message(q), { verre: `m${q.id}`, mots: ['gens'] }) }
     // (la dernière nouvelle s'arrête exactement sur la marge de droite, quelle que soit sa longueur)
     if (faits.length && D - cx - 404 > 190) { const y = lesPlusUtiles(faits, 1)[0], [l1, l2] = direFait(tout, y), l = Math.min(D - cx - 404, Math.max(t.large(sansBalises(l1), 17, 500) - .102 * l1.length, t.large(sansBalises(l2), 15))); nouvelle(y, D - l - 74, D - l, bas - 5, l + 3) }
   }
@@ -236,12 +248,24 @@ export function client(f, e, r, { cx, y, max }, agir) {
   rangee(f, 'agir', [r.telephone && { cle: 'appeler', signe: 'appeler', mot: e.numero ? r.telephone : 'Appeler', nom: `Appeler ${r.nom}`, lien: agir.tactile ? `tel:${r.telephone.replaceAll(' ', '')}` : null, faire: () => agir.appeler(r) }, !passe && { cle: 'deplacer', signe: 'bouger', mot: 'Déplacer', faire: () => agir.deplacer(r) }, { cle: 'corriger', signe: 'corriger', mot: 'Corriger', faire: () => agir.corriger(r) }, !passe && { cle: 'annuler', signe: 'croix', mot: 'Annuler', faire: () => agir.annuler(r) }, agir.conversation?.(r) && { cle: 'relire', signe: 'relire', mot: 'Relire l’appel', faire: agir.conversation(r) }].filter(Boolean), { cx, y: yA, max: max + 30, egal: true }, agir.large)
 }
 // Déplacer, noter quelqu'un, lire un message, répondre à ECHOID : la même place, la même lecture.
-export function ouvrirFoyer(f, e, { cx, hz, y, bas, max, tel = false }, agir) {
+export function ouvrirFoyer(f, e, { cx, hz, y, bas, max, tel = false, serre = false }, agir) {
   const o = e.foyer, large = agir.large, lum = { cx, hz, tel }
   if (o.genre === 'reponse') { const g = o.dit.length > 70 ? 18 : tel ? 19 : 21, h = 29 * Math.ceil(large(o.dit, g, 500) / max), n = o.note ? Math.ceil(large(o.note, 15.5) / max) : 0; f.pose('centre1', net(o.dit), { x: cx, b: y, t: g, i: 29, g: 500, e: -.012, max, lignes: true }, 'c'); if (n) f.pose('centre2', net(o.note), { x: cx, b: y + h, t: 15.5, i: 22, max, lignes: true }, 'c moyen'); const y2 = y + h + (n ? 10 + 22 * n : 14)
     if (o.options) { o.options.forEach((a, i) => { const yy = y2 + i * 46; f.pose(`option${i}`, net(a.mot), { x: cx, y: yy + 8, t: 17, g: 500, max }, 'c'); f.zone(`option${i}`, cx - max / 2, yy - 14, max, 44, a.mot, a.faire, { mots: [`option${i}`] }) }); return }
     rangee(f, 'agir', o.gestes, { cx, y: y2 + 20, t: 17.5, air: 48, g: 520, max }, large); return }
   if (o.genre === 'message') { const q = o.message, w = Math.min(max, 460), h = 27 * Math.max(1, Math.ceil(large(q.texte, 18) / w + .12)); f.pose('centre1', net(q.texte), { x: cx, b: y, t: 18, i: 27, g: 450, max: w, lignes: true }, 'c'); rangee(f, 'agir', o.gestes, { cx, y: y + h + 30, air: 32, max }, large); return }
+  // une question dont ECHOID n'avait pas la réponse : la ligne pour répondre est juste sous le cercle où la question s'écrit
+  if (o.genre === 'question') { const q = o.question.question, l = Math.min(max, 460), petit = tel ? 14.5 : 15.5, autres = serre ? [] : o.autres.map((a) => ({ ...a, k: 'moyen' })), large_ = max + 30, air = tel ? 28 : 36
+    // ce qui est sous la ligne garde sa place ; la question, puis la réponse, se partagent le reste
+    let rangs = autres.length ? 1 : 0, place = 0; for (const a of autres) { const w = large(a.mot, 16) + 25; if (place && place + air + w > large_) { rangs++; place = w } else place += (place ? air : 0) + w }
+    const fin = serre ? 36 : 28 + (o.joints.length ? 24 : 0) + 92 + 44 * (rangs - 1), reste = bas - (serre ? 62 : tel ? 56 : 74) - y - fin - 24 - (tel ? 17 : 12)
+    const corps = [[18, 27], [16.5, 24.5], [15, 22], [13.8, 19.5]], nq = ([t]) => agir.lignes(q, t, max * .97), juste = reste - 6 - (serre ? 0 : 27), sans = !f.auCoeur && !serre && !corps.some((c) => nq(c) * c[1] <= juste), dispo = juste + (sans ? 28 : 0), [tq, iq] = corps.find((c) => nq(c) * c[1] <= dispo) ?? corps.at(-1), lq = f.auCoeur ? 0 : Math.min(nq([tq]), Math.max(2, Math.floor(dispo / iq))), hq = lq ? lq * iq + 6 : 0
+    if (lq) { let m = q; while (agir.lignes(m, tq, max * .97) > lq) m = m.replace(/\s*\S+$/, '').replace(/…$/, '') + '…'; f.pose('centre1', entiere(m), { x: cx, b: y, t: tq, i: iq, g: 450, max, lignes: true }, 'c') }
+    const forme = () => { const dit = agir.reponse(), [grand, moins] = tel ? [20, 17] : [22, 18], t = large(dit, grand) > 1.9 * l ? moins : grand; return { t, n: Math.min(Math.max(serre ? 1 : 2, Math.floor((reste + (sans ? 28 : 0) - hq) / (t * 1.36)) + 1), 6, agir.lignes(dit, t, l)) } }, { t, n } = forme(), i = Math.round(t * 1.36)
+    f.champ = { x: cx - l / 2, y: y + hq + (tel ? 17 : 12), l, t, i, n, forme }; let h = f.champ.y + i * (n - 1) + 24; f.filet('champ1-f', cx - l / 2, cx + l / 2, h, lum, 1.6); if (e.ecoute && tel) f.pose('ecoute', 'Je vous écoute…', { x: cx, y: f.champ.y, t: 18, o: e.entendu ? 0 : undefined }, 'c moyen')
+    // (le clavier du téléphone est ouvert : il ne reste que ce qu'on écrit, et de quoi le noter)
+    if (!serre) { if (!sans) { f.pose('centre2', 'ECHOID le dira aux prochains clients.', { x: cx, b: h + 28, t: petit }, 'c moyen'); h += 28 } if (o.joints.length) { f.pose('centre3', net(`Pour prévenir : ${o.joints.join(' ; ')}`), { x: cx, b: h + 24, t: petit, max: max + 60 }, 'c moyen'); h += 24 } }
+    rangee(f, 'agir', o.gestes, { cx, y: h + (serre ? 36 : 46), t: 17.5, air: 48, g: 520 }, large); if (!serre) rangee(f, 'plus', autres, { cx, y: h + 92, t: 16, air, max: large_, egal: true }, large); return }
   // une prestation, un jour, une heure : on touche, ça avance
   let yy = y; f.pose('centre1', net(o.titre), { x: cx, b: yy, t: tel ? 18.5 : 20, g: 500, e: -.012, max }, 'c')
   if (!tel && o.etape !== 'qui') { const x = cx + large(o.titre, 20, 500) / 2 + 26; f.pose('refermer', icone(SIGNES.croix, 15), { x, y: yy - 6.5, i: 15 }, 'c moyen'); f.zone('refermer', x - 22, yy - 28.5, 44, 44, 'Laisser comme c’est', () => agir.fermer(), { mots: ['refermer'] }) }
