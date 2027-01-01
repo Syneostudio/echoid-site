@@ -81,7 +81,7 @@ export function creerMonde(toile, { telephone = false, fige = false, matiere: ch
   const cible8 = (w, h) => { const t = texture(null, w, h), f = gl.createFramebuffer(); gl.bindFramebuffer(gl.FRAMEBUFFER, f); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, t, 0); return { t, f, w, h } }
 
   async function batir() {
-    if (!fige) reprendreLaFinesse()
+    if (!fige) try { const [q, le, fini] = JSON.parse(localStorage.getItem('echoid-finesse') ?? '[]'); if (PALIERS.includes(q) && Date.now() - le < 864e5) { E.qualite = q; cadence.fini = !!fini } } catch { /* rien n'est gardé */ }          // (le lendemain, il retente sa chance)
     gl = toile.getContext('webgl2', { alpha: false, antialias: false, depth: false, stencil: false, powerPreference: 'high-performance', preserveDrawingBuffer: fige }); if (!gl) throw new Error('pas de carte graphique')
     O = outils(gl); T = { rien: texture(new ImageData(1, 1)), plein: texture(new ImageData(new Uint8ClampedArray([255, 255, 255, 255]), 1, 1)) }; C = null
     const prets = O.programmes({ monde: MONDE, cuire: CUIRE, piece: PIECE, flaque: FLAQUE, flouter: FLOUTER, lumiere: LUMIERE, comete: COMETE, flou: FLOU, monte: MONTE, finir: FINIR, ...(ciel ? { filante: FILANTE } : {}), ...(quinze ? PROGRAMMES_ARCHE : duo ? PROGRAMMES_ALLIANCE : abime ? PROGRAMMES_ABIME : neuf ? PROGRAMMES_GOUFFRE : PROGRAMMES_TROU) })
@@ -214,25 +214,14 @@ export function creerMonde(toile, { telephone = false, fige = false, matiere: ch
   // (quand rien d'autre que la matière ne bouge, trente images par seconde suffisent : l'ordinateur reste frais toute la journée ; l'abîme en montre soixante tant que quelqu'un est là, une minute après son dernier geste, et pendant chaque étoile)
   function image(t) { E.prevu = 0; if (E.mort || !C || !E.B) return; const b = pas(t), plein = b || abime && E.vit && (N.agite || t < E.actif); if (plein || (N.joue ? N.neuve : t - E.vu > 30)) { suivreLaCadence(t - E.vu, b); dessiner(); E.vu = t } if (b || E.vit) demander() }
   // un appareil peu puissant calcule la lumière un peu moins finement : c'est la fluidité qui compte d'abord. Le texte, lui, reste toujours parfaitement net
-  const PALIERS = [1, .75, .56, .42], cadence = { calme: [0, 0], vive: [0, 0], b: null, lentes: 0, vu: {}, ref: {}, sur: 0, fini: false, bien: false, essai: false, refus: [0, 0, 0] }
-  function finesse(k) { E.qualite = PALIERS[k]; cadrer(E); if (E.B) placer(E.B.astres, 0); retenirLaFinesse() }
-  // la finesse que cet appareil suit est gardée d'un jour à l'autre : l'ouverture est fluide tout de suite. De loin en loin, à l'ouverture, elle retente un cran plus fin, au cas où ce n'était qu'un mauvais moment ;
-  // à chaque refus, elle attend deux fois plus longtemps avant de réessayer (un jour, deux, quatre… trente-deux au plus)
-  function retenirLaFinesse() { try { localStorage.setItem('echoid-finesse', JSON.stringify([E.qualite, Date.now(), cadence.fini, cadence.refus])) } catch { /* rien n'est gardé */ } }
-  function reprendreLaFinesse() {
-    try {
-      const [q, le, fini, refus] = JSON.parse(localStorage.getItem('echoid-finesse') ?? '[]'), c = cadence, k = PALIERS.indexOf(q), jours = (Date.now() - le) / 864e5; if (k < 0) return
-      c.refus = c.refus.map((_, i) => Number.isInteger(refus?.[i]) ? refus[i] : 4); c.sur = k; c.fini = !!fini && jours < 1          // (gardée par une version d'avant, elle a déjà été retrouvée jour après jour)
-      c.essai = k > 0 && !(jours < 2 ** Math.min(5, Math.max(0, c.refus[k - 1] - 1))); c.lentes = c.essai ? 1 : 0; E.qualite = PALIERS[c.essai ? k - 1 : k]
-    } catch { /* rien n'est gardé */ }
-  }
+  const PALIERS = [1, .75, .56, .42], cadence = { calme: [0, 0], vive: [0, 0], b: null, lentes: 0, vu: {}, ref: {}, sur: 0, fini: false, bien: false }
+  function finesse(k) { E.qualite = PALIERS[k]; cadrer(E); if (E.B) placer(E.B.astres, 0); try { localStorage.setItem('echoid-finesse', JSON.stringify([E.qualite, Date.now(), cadence.fini])) } catch { /* rien n'est gardé */ } }
   function suivreLaCadence(ms, b) {
-    const c = cadence; if (E.occupe) { c.b = null; return } if (c.fini || E.ne >= 0 || E.avance?.length) return; if (ms > 260 || b !== c.b) { c.b = b; return }          // (au repos et en mouvement, deux comptes séparés ; jamais pendant que d'autres écrans se préparent : ce ne serait pas elle qu'on mesure)
+    const c = cadence; if (E.occupe) { c.b = null; return } if (c.fini || E.ne >= 0 || E.avance?.length) return; if (ms > 260 || b !== c.b) { c.b = b; return }          // (au repos et en mouvement, deux comptes séparés ; jamais pendant que d'autres écrans se préparent : la finesse ne doit pas baisser à cause d'eux)
     const g = b ? 'vive' : 'calme', l = c[g]; l[1] += ms; if (++l[0] < (b ? 22 : 45)) return; const m = l[1] / l[0], k = PALIERS.indexOf(E.qualite), lent = m > (b ? 27 : 43); l[0] = l[1] = 0; c.bien = !lent
     // (si l'alléger n'a rien changé, ce n'est pas lui qui est lent : un téléphone qui s'économise, par exemple. On lui rend la finesse qui servait à quelque chose, et on n'y touche plus)
-    if (c.ref[g]) { if (lent && m > c.ref[g] * .9) { c.fini = true; c.refus[k - 1] = Math.max(0, c.refus[k - 1] - 1); return finesse(c.sur) } c.sur = k; c.ref = {} }
-    c.vu[g] = m; if (!lent) { c.lentes = 0; if (b && c.essai) { c.essai = false; c.refus[k] = 0; c.sur = k; retenirLaFinesse() } return }          // (un cran plus fin, et il suit aussi en mouvement : c'est lui qu'on garde)
-    if (++c.lentes > 1 && k < PALIERS.length - 1) { c.ref = c.vu; c.vu = {}; c.lentes = 0; c.essai = false; c.refus[k]++; finesse(k + 1) }
+    if (c.ref[g]) { if (lent && m > c.ref[g] * .9) { c.fini = true; return finesse(c.sur) } c.sur = k; c.ref = {} }
+    c.vu[g] = m; if (!lent) { c.lentes = 0; return } if (++c.lentes > 1 && k < PALIERS.length - 1) { c.ref = c.vu; c.vu = {}; c.lentes = 0; finesse(k + 1) }
   }
   const present = () => { E.actif = performance.now() + 6e4 }
   function demander() { if (!E.prevu && !fige) { E.prevu = requestAnimationFrame(image) } }
