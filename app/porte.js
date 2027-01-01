@@ -38,6 +38,22 @@ async function envoyer(corps) {
   throw new Souci(`L’agenda ne répond pas bien (${reponse.status}). Je réessaie tout seul.`)
 }
 
+// La voix du patron a son propre programme (MA_VOIX/index.ts), et la même clé d'entrée. -> sa réponse, ou { ok: true, son: les octets d'un exemple }
+const DE_LA_VOIX = {
+  places: 'Ce n’est pas possible aujourd’hui. Réessayez demain.', droit: 'ECHOID n’a pas encore le droit d’apprendre une voix.', credits: 'ECHOID ne peut pas apprendre votre voix pour l’instant.', cle: 'ECHOID ne peut pas apprendre votre voix pour l’instant.',
+  autre_voix: 'Votre voix n’est pas encore tout à fait prête. Réessayez dans une minute.', absente: 'Votre voix est introuvable. Recommencez l’enregistrement.',
+}
+export async function demanderMaVoix(geste, donnees = {}, patience = 15_000) {
+  const corps = new FormData(); for (const [nom, v] of Object.entries({ ...(exemple ? {} : cles[0]), geste, ...donnees })) corps.append(nom, v)
+  const reponse = await fetch(exemple ? '/exemple/ma-voix' : ADRESSE.replace(/parler$/, 'ma-voix'), { method: 'POST', body: corps, signal: AbortSignal.timeout(patience) }).catch(() => null)
+  if (!reponse) throw new Souci(navigator.onLine ? 'ECHOID ne répond pas. Réessayez dans une minute.' : 'Pas d’internet. Réessayez quand il revient.')
+  if (reponse.ok && reponse.headers.get('content-type') === 'audio/wav') return { ok: true, son: await reponse.arrayBuffer() }
+  const contenu = await reponse.json().catch(() => null)
+  if (contenu?.ok) return contenu
+  if (contenu?.raison) return { ...contenu, explication: DE_LA_VOIX[contenu.raison] ?? PANNES[contenu.raison] ?? contenu.explication }
+  throw new Souci('ECHOID ne répond pas bien. Réessayez dans une minute.')
+}
+
 // -> la réponse de l'agenda : { ok: true, … } ou { ok: false, raison, explication }
 export async function demander(geste, donnees = {}) {
   if (exemple) return envoyer({ geste, donnees })

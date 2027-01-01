@@ -120,7 +120,8 @@ export function creerPages(boite, o) {
   // le trait de lumière, au bas de ce qui est choisi
   function traits(t = { S }) {
     if (boite.hidden) return []; const o0 = boite.getBoundingClientRect(), s = t.S
-    return rangs().map((r, i) => { const b = r.getBoundingClientRect(), c = r.closest('.colonne').getBoundingClientRect(), y = b.bottom; return y > c.bottom - 4 || y < c.top + 6 ? null : { cle: `ici-page${i || ''}`, x: (b.left - o0.left) / s, x2: (b.right - o0.left) / s, y: (y - o0.top) / s, e: .75, f: [2.4, .34, 3.6, .78], voyage: true } }).filter(Boolean)
+    return rangs().map((r, i) => { const b = r.getBoundingClientRect(), c = r.closest('.colonne').getBoundingClientRect(), y = b.bottom - new DOMMatrixReadOnly(getComputedStyle(r).transform).m42;          // (là où la ligne sera posée, même si elle arrive encore)
+      return y > c.bottom - 4 || y < c.top + 6 ? null : { cle: `ici-page${i || ''}`, x: (b.left - o0.left) / s, x2: (b.right - o0.left) / s, y: (y - o0.top) / s, e: .75, f: [2.4, .34, 3.6, .78], voyage: true } }).filter(Boolean)
   }
 
   // la place de chaque mot près de l'horizon, pour que les étoiles s'en écartent
@@ -131,6 +132,7 @@ export function creerPages(boite, o) {
   }
 
   // ----- Refermer ce qu'on avait ouvert ; quitter l'écran -----
+  const enLecture = () => e.ici === 'voix' && uis.voix.ma?.etape === 'lit'                 // (le patron est en train de lire pour donner sa voix)
   function fermer() { if (!ouverte) return false; Object.assign(x.ui, { ouvert: null, cal: null, neuve: null, regle: null, email: null, heures: null }); x.redessiner(); return true }
   function quitter(nom) {
     ECRANS[nom]?.quitter?.(x); Object.assign(uis[nom] ?? {}, { ouvert: null, cal: null, neuve: null, regle: null, email: null, heures: null }); montree = ouverte = ''; d = null; perimee = true
@@ -142,7 +144,7 @@ export function creerPages(boite, o) {
   boite.addEventListener('pointerleave', () => o.sousLigne(null))
 
   return {
-    feuille: feuilleDePage, traits, boites, chauffer, fermer, quitter, ouvrir(nom, cle) { uis[nom].ouvert = cle; o.agir.ecran(nom) }, perimer() { perimee = true }, get ouverte() { return !!ouverte }, get x() { return x },
+    feuille: feuilleDePage, traits, boites, chauffer, enLecture, fermer, quitter, ouvrir(nom, cle) { uis[nom].ouvert = cle; o.agir.ecran(nom) }, perimer() { perimee = true }, get ouverte() { return !!ouverte }, get x() { return x },
     // (l'exemple écrit dans la barre doit y tenir en entier)
     exemples: (t) => { const l = ECRANS[e.ici].exemples(o.tout()), tient = l.filter((y) => t.tel || t.large(`Dites-lui, par exemple : « ${y} »`, 16.5) < 430); return tient.length ? tient : l }, occupe: () => !!ECRANS[e.ici]?.occupe?.() || boite.contains(document.activeElement) && /INPUT|TEXTAREA/.test(document.activeElement.tagName),
   }

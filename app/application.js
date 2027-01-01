@@ -145,7 +145,7 @@ const agir = {
   ecrire() { if (ECRANS[e.ici]?.grand) agir.ecran('agenda'); if (t.tel) oublier(); e.ecrit = true; peindre({ leger: !t.tel, vite: true }); $('dire').classList.add('la'); $('phrase').focus() },
   // sa note, pour le patron seul : elle s'écrit dans la barre, « Entrée » et c'est noté
   ecrireLaNote(r) { const p = $('phrase'); laisserLaDictee(); if (t.tel) { oublier(); e.annonce = coeurDuClient(e, r) } e.note = { id: r.id, nom: r.nom, avant: r.note ?? '' }; e.ecrit = true; peindre({ leger: !t.tel, vite: true }); $('dire').classList.add('la'); p.maxLength = 500; p.value = e.note.avant; p.focus(); p.setSelectionRange(p.value.length, p.value.length) },
-  parler() { if (dictee) return dictee.arreter(); if (e.note) rangerLaBarre(); if (ECRANS[e.ici]?.grand) agir.ecran('agenda'); if (!Dictee.possible()) { agir.ecrire(); return dire('La dictée ne marche pas dans ce navigateur : écrivez-lui.') } if (t.tel) oublier(); e.ecrit = true; ecouter() },
+  parler() { if (dictee) return dictee.arreter(); if (pages.enLecture()) return dire('Finissez votre lecture, ou touchez « Arrêter ».'); if (e.note) rangerLaBarre(); if (ECRANS[e.ici]?.grand) agir.ecran('agenda'); if (!Dictee.possible()) { agir.ecrire(); return dire('La dictée ne marche pas dans ce navigateur : écrivez-lui.') } if (t.tel) oublier(); e.ecrit = true; ecouter() },
   // la conversation d'où vient un rendez-vous ou un message, quand on l'a
   conversation(r) { const c = conversationDe(r); return c ? () => lireLaConversation(c) : null },
   prendre: (r, ev) => tirer(r, ev),

@@ -15,6 +15,18 @@ export function mesurer() {
 // Un son à la fois. surFin(cause) : à la fin, ou si on l'arrête ; cause : ce qui n'a pas marché.
 let enCours = null
 export function taire() { enCours?.() }
+// prive : le son n'a pas d'adresse, il arrive par la porte (la voix du patron). C'est alors une promesse de ses octets. surDebut() : on commence à l'entendre.
+export function ecouterPrive(octets, surFin, surDebut) {
+  taire()
+  const c = son(), mesure = mesurer(); let fini = false, source = null
+  const finir = (cause = '') => { if (fini) return; fini = true; if (enCours === finir) enCours = null; if (source) { source.onended = null; source.stop() } mesure.appareil.disconnect(); surFin(cause) }
+  enCours = finir
+  // (sans un geste juste avant, certains téléphones gardent le son coupé : on s'arrête sans bruit, et on l'écoute en touchant)
+  const ouvert = async () => { if (c.state !== 'running') await Promise.race([c.resume(), new Promise((r) => setTimeout(r, 500))]); return c.state === 'running' }
+  octets.then(async (o) => [await c.decodeAudioData(o.slice(0)), await ouvert()]).then(([tampon, entendu]) => { if (fini) return; if (!entendu) return finir(); source = c.createBufferSource(); source.buffer = tampon; source.connect(mesure.appareil).connect(c.destination); source.onended = () => finir(); source.start(); surDebut?.() })
+    .catch((erreur) => finir(erreur?.message && !(erreur instanceof DOMException) ? erreur.message : 'Votre voix ne se charge pas. Réessayez dans une minute.'))
+  return { dite: mesure.lire, recue: () => null }
+}
 export function ecouter(adresse, surFin) {
   taire()
   const c = son(), e = new Audio(), mesure = mesurer()

@@ -353,6 +353,12 @@ export function comprendre(phrase, tout, ecran = 'jour') {
   // 2. Sa voix et sa façon de parler
   m = brute.match(/^(?:quand (?:tu|vous) décroche[sz]?|pour décrocher|(?:ta|ton|votre) (?:accueil|phrase d['’]accueil|première phrase))[ ,]*(?:dis|dites|c['’]est|devient|sera|:)?[ :]*[«"“]?\s*(.+?)\s*[»"”]?$/i)
   if (m) return /\bIA\b|intelligence artificielle/i.test(m[1]) ? regler(tout, 'accueil', m[1], `En décrochant, ECHOID dira : « ${m[1]} »`, 'Il décrochera comme ça dès le prochain appel.') : { manque: 'Cette phrase doit dire que c’est une IA : c’est la loi.' }
+  // (la voix du patron : elle se prend d'une phrase ; l'enregistrer, la refaire ou l'effacer se fait à l'écran, jamais par surprise)
+  if (tout.ma_voix && /\b(?:ma|notre) (?:propre )?voix\b/.test(p) && !/\b(?:entend|reconnai|compren)/.test(p)) {
+    if (/\b(?:efface|supprime)/.test(p) && !(tout.ma_voix.prise || tout.ma_voix.prete)) return { manque: 'Vous n’avez pas enregistré votre voix : il n’y a rien à effacer.' }
+    if (/\b(?:efface|supprime|refai|enregistre|recommence|change|copie)/.test(p) || !(tout.ma_voix.prise || tout.ma_voix.prete)) return { manque: `Ouvrez « Sa voix », puis touchez « ${tout.ma_voix.prise || tout.ma_voix.prete ? 'Refaire ou effacer votre voix' : 'Utiliser votre propre voix'} ».` }
+    if (/\b(?:prends|prenez|mets|mettez|choisis|utilise|utilisez|reponds|repondez|parle|parlez|veux|prefere|passe|reprends|avec|remets)\b/.test(p)) return tout.ma_voix.prete ? regler(tout, 'voix', 'Votre voix', 'ECHOID parlera avec votre voix.', 'Sa voix : la vôtre.') : { manque: 'C’est déjà votre voix.' }
+  }
   // (des clients ont les mêmes prénoms que les voix. « Prends la voix de Claire » : c'est la voix, même si une cliente s'appelle Claire. « Mets Claire » :
   // la voix, si aucune cliente ne s'appelle ainsi. « Mets Claire jeudi à 10 h » : jamais la voix. Et « une voix claire » n'est pas celle de Claire)
   const ou = (v) => p.search(new RegExp(`\\b${plat(v.nom)}\\b`)), voix = tout.voix.filter((v) => ou(v) >= 0).sort((a, b) => ou(b) - ou(a))[0], son = voix && plat(voix.nom)
