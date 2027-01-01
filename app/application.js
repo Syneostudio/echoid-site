@@ -358,7 +358,8 @@ const pages = creerPages($('page'), {
   // (une colonne défile : le trait de lumière reste au bas de ce qui est choisi)
   tracer() { if (!derniere || !t) return; derniere.traits = [...derniere.traits.filter((z) => !z.cle.startsWith('ici-page')), ...pages.traits(t).map((z) => ({ ...z, sol: true }))]; monde.traits(derniere.traits, true) },
 })
-addEventListener('popstate', () => { if (e.ici !== 'agenda') agir.ecran('agenda', true) })
+// la touche « retour » : elle referme d'abord la fiche ouverte, puis ramène à l'agenda (une fiche déjà refermée au doigt ne demande pas de la toucher deux fois)
+addEventListener('popstate', (ev) => { if (e.ici === 'agenda' || pages.fermer()) return; if (ev.state?.ecran) history.back(); else agir.ecran('agenda', true) })
 
 // ——— Les voix dans l'anneau : il gonfle avec celle qui parle, la sienne ou celle qu'il écoute ———
 let bouclee = 0

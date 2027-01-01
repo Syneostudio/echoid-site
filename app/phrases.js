@@ -353,8 +353,12 @@ export function comprendre(phrase, tout, ecran = 'jour') {
   // 2. Sa voix et sa façon de parler
   m = brute.match(/^(?:quand (?:tu|vous) décroche[sz]?|pour décrocher|(?:ta|ton|votre) (?:accueil|phrase d['’]accueil|première phrase))[ ,]*(?:dis|dites|c['’]est|devient|sera|:)?[ :]*[«"“]?\s*(.+?)\s*[»"”]?$/i)
   if (m) return /\bIA\b|intelligence artificielle/i.test(m[1]) ? regler(tout, 'accueil', m[1], `En décrochant, ECHOID dira : « ${m[1]} »`, 'Il décrochera comme ça dès le prochain appel.') : { manque: 'Cette phrase doit dire que c’est une IA : c’est la loi.' }
-  const voix = tout.voix.find((v) => new RegExp(`\\b${plat(v.nom)}\\b`).test(p))
-  if (voix && /\bvoix\b|^(?:prends|mets|choisis|je veux|je prefere|passe a|utilise|avec)\b/.test(p) && !trouverRendezVous(p, tout).length) return salon.voix === voix.nom || (!salon.voix && voix === tout.voix[0]) ? { manque: `${voix.nom} est déjà sa voix.` } : regler(tout, 'voix', voix.nom, `ECHOID parlera avec la voix de ${voix.nom}.`, `Sa voix : ${voix.nom}.`)
+  // (des clients ont les mêmes prénoms que les voix. « Prends la voix de Claire » : c'est la voix, même si une cliente s'appelle Claire. « Mets Claire » :
+  // la voix, si aucune cliente ne s'appelle ainsi. « Mets Claire jeudi à 10 h » : jamais la voix. Et « une voix claire » n'est pas celle de Claire)
+  const ou = (v) => p.search(new RegExp(`\\b${plat(v.nom)}\\b`)), voix = tout.voix.filter((v) => ou(v) >= 0).sort((a, b) => ou(b) - ou(a))[0], son = voix && plat(voix.nom)
+  const dite = voix && new RegExp(`\\b(?:la|sa|ta) voix (?:de |d'|pour |a |(?:.* )?(?:par|pour) (?:celle (?:de |d'))?)?${son}\\b|\\b${son} (?:comme|pour) (?:la |sa |ta )?voix\\b`).test(p)
+  const seule = voix && new RegExp(`^(?:prends|mets|choisis|je veux|je prefere|passe a|utilise|avec) (?:plutot )?${son}(?: (?:au telephone|a la place|plutot|maintenant|stp|svp|s'il (?:te|vous) plait))*[ .!]*$`).test(p)
+  if (dite || (seule && (ecran === 'voix' || !trouverRendezVous(p, tout).length))) return salon.voix === voix.nom || (!salon.voix && voix === tout.voix[0]) ? { manque: `${voix.nom} est déjà sa voix.` } : regler(tout, 'voix', voix.nom, `ECHOID parlera avec la voix ${deNom(voix.nom)}.`, `Sa voix : ${voix.nom}.`)
   const tu = /\btuto(?:ie|yer|yez)/.test(p), vous = /\bvouvo(?:ie|yer|yez)/.test(p)
   if (tu || vous) {
     // « tutoie les enfants », « tutoie les habitués mais vouvoie les autres » : une consigne, telle quelle

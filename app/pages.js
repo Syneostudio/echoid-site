@@ -58,6 +58,8 @@ export function creerPages(boite, o) {
     const f = d.fiche, neuve = (f?.cle ?? '') !== ouverte; ouverte = f?.cle ?? ''; dessous = f ? h('p', { class: 'dessous' }, d.essentiel.qui && d.essentiel.quoi ? d.essentiel.quoi : '') : null
     const fiche = f && h('section', { class: `fiche ${neuve ? 'neuve' : ''}`, 'aria-label': f.nom }, dessous, fini(f.contenu.flat(9)), !t.tel && h('button', { type: 'button', class: 'action fermer', 'data-cle': 'fermer', surClick: () => fermer() }, ico('fermer'), h('span', {}, 'Fermer')))
     const colonne = (n, l) => h('div', { class: `colonne ${n}`, 'data-nom': n, surScroll: (ev) => { ombrer(ev.currentTarget); o.tracer(); clearTimeout(repose); repose = setTimeout(o.masquer, 160) } }, fini(l))
+    // (la touche « retour » du téléphone refermera d'abord cette fiche)
+    if (f && neuve && !history.state?.fiche) history.pushState({ ...history.state, fiche: true }, '')
     // (les mots de l'appel ne bougent pas quand l'agenda se met à jour)
     if (d.entier && !arrive && boite.contains(d.entier[0])) return placer(t)
     const l = d.entier ? [colonne('entier', d.entier)] : t.tel ? [colonne('seule', f ? [fiche] : [d.sous && h('p', { class: 'second sous' }, d.sous), ...d.gauche, ...d.centre, ...d.droite])] : [colonne('gauche', d.gauche), colonne('centre', f ? [fiche] : d.centre), colonne('droite', d.droite)]
