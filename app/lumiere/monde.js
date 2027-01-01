@@ -184,7 +184,7 @@ export function creerMonde(toile, { telephone = false, fige = false, matiere: ch
 
   // ----- La main pince les cordes : on lui donne son vrai chemin depuis la dernière image, point par point -----
   function pincer(dt) {
-    const l = E.chemin, R = E.R.x, la = E.main.f.but && E.ne < 0; E.chemin = la ? l.slice(-1) : []
+    const l = E.chemin, R = E.R.x, la = E.main.f.but && E.ne < 0; E.chemin = la ? l.slice(-1) : []; N.harpe.bord = E.L / 2 / R
     return N.passer(dt, la ? l.map(([x, y]) => [(x - E.L / 2) / R, (E.hz.x - y) / R]) : [], E.main.f.x)
   }
   const vagueA = (t) => { const p = Math.min(1, Math.max(0, (t - E.vague.t0) / E.vague.d)); return [16 - 11.2 * p ** 1.7, .24 - .13 * p, (.35 + .75 * p) * Math.min(1, p * 5)] }

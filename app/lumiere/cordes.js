@@ -1,7 +1,8 @@
 // La harpe : la main pince les fils de lumière du trou noir. Chaque fil touché lance deux aiguilles de lumière, une de chaque côté ; elles courent le long de
 // l'arche, plus vite près de l'anneau, tombent dans l'horizon, et l'horizon les emporte jusqu'aux bords de l'écran.
 // Rien n'est grossi, rien n'est déplacé : seule la lumière bouge. Chaque aiguille est calculée à l'instant exact, donc aussi nette au départ qu'à l'arrivée.
-const FILS = 72, COUPS = 6, LARGE = .72, RIN = 4.5, SMAX = 2.1848020, BC = 5.19615242, ANNEAU = .9906, HORIZON = 256, FLOUS = 6, PORTEE = 6
+const FILS = 72, COUPS = 6, LARGE = .72, RIN = 4.5, SMAX = 2.1848020, BC = 5.19615242, ANNEAU = .9906, HORIZON = 1024, FLOUS = 6, PORTEE = 24
+// (l'horizon : jusqu'à vingt-quatre rayons de chaque côté, toujours avec la même finesse. On n'en calcule que six, sauf quand l'écran en montre davantage)
 const REGLAGES = { vitesse: 2.7, ecart: .85, chute: .30, portee: 3.3, douce: .22, presence: .62, file: 4.4, loin: 2.6 }
 
 export const HARPE = `
@@ -28,20 +29,22 @@ export function creerCordes(gl) {
   const texture = (interne, w, l, forme, donnees, filtre) => { const t = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, t); for (const [k, v] of [[gl.TEXTURE_MIN_FILTER, filtre], [gl.TEXTURE_MAG_FILTER, filtre], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, k, v); gl.texImage2D(gl.TEXTURE_2D, 0, interne, w, l, 0, forme, gl.FLOAT, donnees); return t }
   const envoyer = (t, w, l, forme, donnees) => { gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, t); gl.texSubImage2D(gl.TEXTURE_2D, 0, 0, 0, w, l, forme, gl.FLOAT, donnees) }
   gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, false); const T = texture(gl.RGBA32F, W, FILS + 1, gl.RGBA, d, gl.NEAREST), H = texture(gl.RG16F, HORIZON, FLOUS, gl.RG, h, gl.LINEAR)
-  let heure = 0, fin = 0, elan = 0, souffle = 0, eclats = [], neuf = false, retenu = 0, tenue = [0, -9, 0], dernier = null
+  let heure = 0, fin = 0, course = 0, cases = 256, portee = 6, elan = 0, souffle = 0, eclats = [], neuf = false, retenu = 0, tenue = [0, -9, 0], dernier = null
   const duree = (s, om) => { const g = R.chute; return (-1 + Math.sqrt(1 + 4 * g * s / om)) / (2 * g) }
 
   // un fil est touché : à cet angle, à cet instant, avec cette force
   function toucher(i, a, t, f) {
     const o = i * W * 4, z = fils[i]; if (d[o + 2] > 0 && t - d[o + 1] < .07) return
     d.copyWithin(o + 4, o, o + (COUPS - 1) * 4); d[o] = a; d[o + 1] = t; d[o + 2] = f; d[o + 3] = 0; neuf = true; retenu += f * z.timbre * z.la
-    const om = R.vitesse * z.om; for (const cote of [0, 1]) { const s = Math.abs((cote ? 1 : -1) * Math.PI / 2 - a), reste = f * z.timbre * Math.exp(-((s / R.portee) ** 2)); if (reste < .02) continue; const q = t + duree(s, om); eclats.push({ cote, t: q, n: z.pied, f: reste }); fin = Math.max(fin, q + PORTEE / R.file + .4) }
+    const om = R.vitesse * z.om; for (const cote of [0, 1]) { const s = Math.abs((cote ? 1 : -1) * Math.PI / 2 - a), reste = f * z.timbre * Math.exp(-((s / R.portee) ** 2)); if (reste < .02) continue; const q = t + duree(s, om); eclats.push({ cote, t: q, n: z.pied, f: reste }); fin = Math.max(fin, q + 6 / R.file + .4); course = Math.max(course, q + portee / R.file + .4) }
   }
   return {
-    R, fils, texture: T, horizon: H, PORTEE, get souffle() { return souffle },
+    R, fils, texture: T, horizon: H, PORTEE, bord: 0, get souffle() { return souffle },
     // points : par où la main vient de passer, en rayons de l'ombre ; lire(x, y) : le fil et l'angle à cet endroit
+    // (bord : où l'écran s'arrête, en rayons ; les cases en plus servent à la lueur, qui s'étale)
     passer(dt, points, tient, lire) {
-      heure += dt; if (heure > 900 && heure > fin) { heure = 0; fin = 0; eclats = []; for (let i = 0; i <= FILS; i++) d.fill(0, i * W * 4, (i * W + COUPS) * 4); neuf = true }
+      cases = this.bord > 6 ? Math.min(HORIZON, Math.ceil((this.bord + 1.6) / PORTEE * HORIZON)) : 256; portee = cases / HORIZON * PORTEE
+      heure += dt; if (heure > 900 && heure > course) { heure = 0; fin = 0; course = 0; eclats = []; for (let i = 0; i <= FILS; i++) d.fill(0, i * W * 4, (i * W + COUPS) * 4); neuf = true }
       let long = 0; for (let i = 1; i < points.length; i++) long += Math.hypot(points[i][0] - points[i - 1][0], points[i][1] - points[i - 1][1]); let coupes = 0
       const ici = points.at(-1), ou = ici && lire(...ici); const vise = ou ? tient * surLaLumiere(ou.x) : 0, vient = tenue[2] + (vise - tenue[2]) * (1 - Math.exp(-dt * (vise > tenue[2] ? 13 : 8))); tenue = ou ? [ou.a, ou.x / LARGE * FILS, vient] : [tenue[0], tenue[1], vient]; const la = R.presence * vise; souffle = souffle > la ? la + (souffle - la) * Math.exp(-dt / .62) : la + (souffle - la) * Math.exp(-dt / .16)
       if (long > 0) {
@@ -56,13 +59,13 @@ export function creerCordes(gl) {
       // (la matière retient son souffle : vite, puis elle le reprend lentement)
       souffle += (1 - souffle) * (1 - Math.exp(-retenu * .22)); retenu = 0; if (neuf) { envoyer(T, W, FILS + 1, gl.RGBA, d); neuf = false }
       // ce que l'horizon emporte : chaque aiguille y entre où son fil le rejoint, puis file vers le bord
-      eclats = eclats.filter((z) => heure - z.t < PORTEE / R.file); h.fill(0); let file = false
-      for (const z of eclats) { const t = heure - z.t; if (t < 0) continue; file = true; const n = z.n + R.file * t, f = z.f * Math.exp(-(n - z.n) / R.loin) * Math.min(1, t * 30), k = n / PORTEE * HORIZON; for (let j = Math.max(0, Math.floor(k - 26)); j < Math.min(HORIZON, k + 4); j++) { const q = (j + .5 - k) / HORIZON * PORTEE; h[2 * j + z.cote] += f * (q > 0 ? Math.exp(-((q / .03) ** 2)) : Math.exp(q / .22)) * Math.min(1, Math.max(0, ((j + .5) / HORIZON * PORTEE - z.n) / .05)) } }
+      eclats = eclats.filter((z) => heure - z.t < portee / R.file); h.fill(0); let file = false
+      for (const z of eclats) { const t = heure - z.t; if (t < 0) continue; file = true; const n = z.n + R.file * t, f = z.f * Math.exp(-(n - z.n) / R.loin) * Math.min(1, t * 30), k = n / PORTEE * HORIZON; for (let j = Math.max(0, Math.floor(k - 26)); j < Math.min(cases, k + 4); j++) { const q = (j + .5 - k) / HORIZON * PORTEE; h[2 * j + z.cote] += f * (q > 0 ? Math.exp(-((q / .03) ** 2)) : Math.exp(q / .22)) * Math.min(1, Math.max(0, ((j + .5) / HORIZON * PORTEE - z.n) / .05)) } }
       if (file || this.file) {
-        for (let f = 1; f < FLOUS; f++) { const o = 2 * HORIZON, de = (f - 1) * o, a = f * o, m = 2 ** f; for (const c of [0, 1]) { for (let tour = 0; tour < 2; tour++) { const src = tour ? h.slice(a, a + o) : h.subarray(de, de + o); let s = 0; for (let j = -m; j <= m; j++) s += src[2 * Math.max(0, Math.min(HORIZON - 1, j)) + c]; for (let j = 0; j < HORIZON; j++) { h[a + 2 * j + c] = s / (2 * m + 1); s += src[2 * Math.min(HORIZON - 1, j + m + 1) + c] - src[2 * Math.max(0, j - m) + c] } } } }
-        envoyer(H, HORIZON, FLOUS, gl.RG, h)
+        for (let f = 1; f < FLOUS; f++) { const o = 2 * cases, de = (f - 1) * o, a = f * o, m = 2 ** f; for (const c of [0, 1]) { for (let tour = 0; tour < 2; tour++) { const src = tour ? h.slice(a, a + o) : h.subarray(de, de + o); let s = 0; for (let j = -m; j <= m; j++) s += src[2 * Math.max(0, Math.min(cases - 1, j)) + c]; for (let j = 0; j < cases; j++) { h[a + 2 * j + c] = s / (2 * m + 1); s += src[2 * Math.min(cases - 1, j + m + 1) + c] - src[2 * Math.max(0, j - m) + c] } } } }
+        envoyer(H, cases, FLOUS, gl.RG, h)
       } this.file = file
-      return heure < fin || tenue[2] > .01 || souffle > .004
+      return heure < course || tenue[2] > .01 || souffle > .004
     },
     valeurs(force = 1) { return { uCordes: T, uChant: [heure, heure < fin || tenue[2] > .01 || souffle > .004 ? force : 0, R.chute, R.portee], uTenue: [...tenue, souffle] } },
     jeter() { gl.deleteTexture(T); gl.deleteTexture(H) },
