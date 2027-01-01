@@ -177,7 +177,7 @@ export const salon = {
         } })),
         this.sonnent(tout) ? [heure('Les notifications, à partir de', 'alerte_de', 'alerte_a'), heure('jusqu’à', 'alerte_a', 'alerte_de')] : email === 'soir' && heure('Il part à', 'alerte_a', 'alerte_de')),
       alertes.lesAutres(tout).length > 0 && groupe('ECHOID prévient aussi', h('div', { class: 'touches' }, alertes.lesAutres(tout).map((a) => action(a.nom, () => faire('appareil', { empreinte: a.empreinte }, { dit: `${a.nom} : ECHOID ne le prévient plus.`, defaire: ['appareil', { empreinte: a.empreinte, quoi: a.quoi }] }), { signe: 'retirer', title: 'Ne plus le prévenir', 'data-cle': `a${a.empreinte}` })))),
-      h('p', { class: 'second milieu' }, attendent ? `${attendent > 1 ? `${attendent} e-mails attendent` : 'Un e-mail attend'} : l’envoi ne répond pas. ${attendent > 1 ? 'Ils partiront tout seuls' : 'Il partira tout seul'}.` : 'L’essentiel : les messages, les questions, et ce qui change aujourd’hui ou demain.'),
+      h('p', { class: 'second milieu egal' }, attendent ? `${attendent > 1 ? `${attendent} e-mails attendent` : 'Un e-mail attend'} : l’envoi ne répond pas. ${attendent > 1 ? 'Ils partiront tout seuls' : 'Il partira tout seul'}.` : 'L’essentiel : messages, questions, et\u00a0ce\u00a0qui\u00a0change aujourd’hui ou demain.'),
     ]
   },
   async sonnerIci(x, v) {
