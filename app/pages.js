@@ -40,7 +40,7 @@ export function creerPages(boite, o) {
   let repose = 0, d = null, perimee = true, montree = '', ouverte = '', dessous = null, S = 1
   const x = {
     get tout() { return o.tout() }, get ui() { return uis[e.ici] ?? {} }, get ici() { return e.ici },
-    faire: o.faire, dire: o.dire, demander: o.demander, rafraichir: o.rafraichir, montrerLesTours: o.montrerLesTours, ciel: { entendre: o.entendre, onde: o.onde },
+    faire: o.faire, dire: o.dire, demander: o.demander, rafraichir: o.rafraichir, montrerLesTours: o.montrerLesTours, ciel: { entendre: o.entendre, onde: o.onde, force: o.force },
     aller: (nom) => o.agir.ecran(nom),
     redessiner() { perimee = true; o.peindre({ w: 17, vite: true }) },
     // ce qu'on règle s'écrit au cœur pendant qu'on le règle (vif : à chaque pas, sans attendre)
@@ -127,7 +127,7 @@ export function creerPages(boite, o) {
   // la place de chaque mot près de l'horizon, pour que les étoiles s'en écartent
   function boites(t) {
     if (boite.hidden) return []; const z = boite.getBoundingClientRect(), s = t.S, l = document.createRange(), bas = z.top + z.height * .62, vues = []
-    for (const y of boite.querySelectorAll('h2, .nom, .quoi, .prix, .second, small, .phrase :is(b, span), .plages, .champ, .pas, .touches, .choix, .echange p, .plein, .jouer, .sienne, .prendre, .dessous')) { l.selectNodeContents(y); let r = l.getBoundingClientRect(); if (!r.width) r = y.getBoundingClientRect(); if (r.width && r.top < bas && r.bottom > z.top) vues.push([(r.left - z.left) / s, (r.top - z.top) / s, r.width / s, r.height / s]) }
+    for (const y of boite.querySelectorAll('h2, .nom, .quoi, .prix, .second, small, .phrase :is(b, span), .plages, .champ, .pas, .touches, .choix, .echange p, .plein, .jouer, .voyant, .dessous')) { l.selectNodeContents(y); let r = l.getBoundingClientRect(); if (!r.width) r = y.getBoundingClientRect(); if (r.width && r.top < bas && r.bottom > z.top) vues.push([(r.left - z.left) / s, (r.top - z.top) / s, r.width / s, r.height / s]) }
     return vues
   }
 

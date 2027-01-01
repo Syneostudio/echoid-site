@@ -1,7 +1,7 @@
 // « Sa voix » : qui parle, son allure, comment il décroche, sa façon de parler, les mots qu'il doit reconnaître. Et ce qui ne change jamais.
 // Celui qu'on entend a son nom au cœur du trou noir, et la lumière suit sa voix.
 // Écouter ne change rien et ne coûte rien : ce sont des exemples enregistrés avec sa voix du téléphone (exemples.js). Une voix répond au téléphone
-// seulement quand on touche « Prendre cette voix ». Au repos, trois voix : celle qui répond, puis deux autres bien différentes. « Voir les
+// seulement quand on allume son rond, à droite : un seul est allumé, le sien. Au repos, trois voix : celle qui répond, puis deux autres bien différentes. « Voir les
 // autres voix » ouvre la fiche des autres, sous le trou noir, femmes ou hommes ; elle se referme dès qu'une voix est prise. Son allure et sa façon de parler, elles, se choisissent en les touchant, et on les entend aussitôt.
 // Ce que le patron écrit lui-même s'entend en appelant ECHOID.
 // Juste dessous, « Utiliser votre propre voix » : ecran_ma_voix.js. Une fois enregistrée, elle se prend et s'écoute comme les autres.
@@ -21,10 +21,23 @@ const VIVANTE = [{ valeur: 20, texte: 'posée' }, { valeur: null, texte: 'nature
 const DEVANT = ['Lucie', 'Victoria', 'Guillaume']                                       // celles qu'on propose d'abord : une femme chaleureuse, une plus grave, un homme
 const DES = { dit: 'Il parlera comme ça dès le prochain appel.' }
 
+// Le bouton d'écoute : le même verre que les autres boutons ronds (lumiere/ecoute.webp). Pendant qu'une voix parle, une lumière court dans le bord
+// du verre et le laisse allumé derrière elle : on voit où elle en est. Son éclat suit la voix. Tout s'éteint avec elle, là où on l'a arrêtée.
+const TOUR = '<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48.2" pathLength="1"/></svg><i><b></b></i>'
+function bouton(nom, options, force) {
+  const e = h(nom, { ...options, class: 'jouer' }), signe = h('span', { class: 'signe' }); let tour = h('span', { class: 'tour' }), vu = null; e.append(tour, signe)
+  return { e, montrer(parle, entend) {
+    signe.replaceChildren(ico(parle ? 'arreter' : 'ecouter'))
+    if (!parle && vu) { const vieux = tour; vu = null; setTimeout(() => vieux.replaceChildren(), 700) }          // (éteinte, elle s'en va : rien ne reste à dessiner)
+    if (!parle || !entend?.debut || vu === entend.debut) return
+    vu = entend.debut; const neuf = h('span', { class: 'tour', style: { '--duree': `${entend.duree}s`, '--depuis': `${((entend.debut - performance.now()) / 1000).toFixed(3)}s` } }); neuf.innerHTML = TOUR; tour.replaceWith(neuf); tour = neuf
+    const eclat = neuf.querySelector('b'), suivre = () => { const v = Math.min(1, force() * 1.35); eclat.style.opacity = (.42 + .58 * v).toFixed(3); eclat.style.scale = (.72 + .5 * v).toFixed(3); if (neuf.isConnected && neuf.closest('.parle')) requestAnimationFrame(suivre) }; requestAnimationFrame(suivre) } }
+}
+
 export const voix = {
   nom: 'Sa voix', signe: 'voix',
   exemples: (tout) => [`Prends la voix ${deNom(DEVANT.find((n) => n !== (tout.salon.voix ?? tout.voix[0].nom)))}`, 'Tutoie tout le monde', 'Parle plus lentement'],
-  quitter(x) { taire(); lacher(x.ui); Object.assign(x.ui, { accords: null, entend: null, entendue: null, accueil: null, ouvert: null, genre: null }) },
+  quitter(x) { taire(); lacher(x.ui); Object.assign(x.ui, { accords: null, entend: null, entendue: null, accueil: null, ouvert: null, genre: null, devant: null, prise: null }) },
 
   dessiner(x) {
     const { tout, ui, faire, ciel } = x, s = tout.salon, vous = deVous(tout.ma_voix?.prise), deCote = deVous(tout.ma_voix?.prete), habituelle = tout.voix.find((v) => v.nom === s.voix) ?? tout.voix[0], sienne = vous ?? habituelle
@@ -38,7 +51,7 @@ export const voix = {
     // ——— L'entendre. « cle » : ce qu'on a touché. Pendant qu'il parle, l'écran ne se redessine pas : seuls ces mots-là changent (un texte qu'on
     // est en train d'écrire ne se perd donc jamais).
     const vivants = [], montrer = () => { for (const f of vivants) f(ui.entend?.cle); if (x.ici === 'voix') x.essentiel(coeur()) }
-    ui.montrer = montrer
+    ui.montrer = montrer; const force = () => ciel?.force?.() ?? 0
     const entendre = (cle, { nom = sienne.nom, copie = nom === sienne.nom ? sienne.copie : undefined, allure = vivante, phrase = 'accueil', encore = false } = {}) => {
       if (ui.entend?.cle === cle && !encore) return taire()
       const moi = { cle, nom, copie, attend: !!copie }, quelle_ = VIVANTE.find((a) => a.valeur === allure).texte
@@ -47,7 +60,8 @@ export const voix = {
         ui.entend = null; ciel?.entendre(null); ui.montrer()
         if (cause) x.dire(cause, null, true)
       }
-      const source = copie ? ecouterPrive(unExemple(copie, quelle_, phrase), fin, () => { moi.attend = false; ui.montrer() }) : ecouter(adresse(nom, quelle_, phrase), fin)
+      const debut = (duree, dit) => { if (ui.entend !== moi) return; Object.assign(moi, { attend: false, duree, debut: performance.now() - dit * 1000 }); ui.montrer() }
+      const source = copie ? ecouterPrive(unExemple(copie, quelle_, phrase), fin, debut) : ecouter(adresse(nom, quelle_, phrase), fin, debut)
       ui.entend = moi; if (cle.startsWith('voix')) ui.entendue = nom
       ciel?.entendre(source); ui.montrer()
     }
@@ -86,27 +100,36 @@ export const voix = {
     // (la fiche se referme, et l'on revient en haut : c'est là qu'on lit qui répond maintenant)
     // (sa propre voix : la neuve remplace l'ancienne pour de bon, on ne revient pas en arrière)
     const prendre = (v) => { const { ouvert } = ui; taire(); ui.ouvert = null; regler('voix', v === tout.voix[0] ? null : v.nom, `Au téléphone, c’est maintenant ${v.copie ? 'vous' : v.nom}.`, !(v.copie && vous)).then((r) => { if (r.ok && v.copie) preparerLaSuite(v.copie); const c = document.querySelector('#page .une-voix')?.closest('.colonne'); if (!r.ok) { ui.ouvert = ouvert; redessiner() } else if (c) c.scrollTop = 0 }) }
-    // une voix : on l'écoute à gauche, on la prend à droite. Celle qui répond au téléphone est blanche. (au téléphone, une longue description s'arrête à sa deuxième virgule : chaque voix tient sur deux lignes)
+    // Le rond, à droite : on le touche, il s'allume, et c'est cette voix qui répond. Il s'allume sous le doigt, sans attendre l'agenda ; l'autre s'éteint.
+    // (ui.prise : ce qu'on vient d'allumer. L'écran se redessine quand l'agenda répond : la lumière finit de monter là où elle en était)
+    const ronds = new Map(), laisse = (r, v, age) => { const la = ui.prise.nom === v.nom && ui.prise.copie === v.copie; r.setAttribute('aria-pressed', String(la)); r.classList.toggle('naît', la); r.classList.toggle('meurt', !la && ui.prise.avant === v.nom); r.style.setProperty('--age', `${-age}ms`) }
+    const allumer = (v) => { ui.prise = { nom: v.nom, copie: v.copie, avant: sienne.nom, le: performance.now() }; for (const [r, w] of ronds) laisse(r, w, 0) }
+    const rond = (v, toucher) => {
+      const la = v === sienne, r = h('button', { type: 'button', class: 'prendre', 'aria-pressed': String(la), 'aria-label': la ? `${v.copie ? 'Votre voix' : v.nom} répond au téléphone` : v.copie ? 'Prendre votre voix' : `Prendre la voix ${deNom(v.nom)}`, 'data-cle': `p-${v.nom}`, surClick: () => { if (v !== sienne) { allumer(v); toucher() } } }, h('span', { class: 'voyant' }, ico('fait')))
+      const age = Math.round(performance.now() - (ui.prise?.le ?? -9999)); ronds.set(r, v); if (age < 500 && ui.prise.nom === sienne.nom) laisse(r, v, age); return r
+    }
+    // une voix : on l'écoute à gauche, on la prend à droite. (au téléphone, « Femme » ou « Homme » ne s'écrit pas, et une longue description s'arrête à sa virgule : chaque voix tient sur deux lignes)
     const rangee = (v) => {
-      const la = v === sienne, cle = `voix ${v.nom}`, jouer = h('button', { type: 'button', class: 'jouer', 'data-cle': `e-${cle}`, surClick: () => entendre(cle, v) }), [, debut, suite] = (quelle(v).length > 36 && quelle(v).match(/^([^,]+, [^,]+)(, .+)\.$/)) || []
-      const e = h('div', { class: `rang une-voix ${la ? 'choisi' : ''}` }, jouer, h('button', { type: 'button', class: 'elle', tabIndex: -1, 'aria-hidden': 'true', surClick: () => entendre(cle, v) }, h('span', { class: 'nom' }, v.nom), h('span', { class: 'quoi' }, suite ? [debut, h('span', { class: 'suite' }, suite), '.'] : quelle(v))),
-        la ? h('span', { class: 'sienne' }, ico('fait'), 'Sa voix') : h('button', { type: 'button', class: 'action prendre', 'data-cle': `p-${v.nom}`, surClick: () => prendre(v) }, 'Prendre cette voix'))
-      vivants.push((ici) => { const parle = ici === cle; e.classList.toggle('parle', parle); e.classList.toggle('entendue', !la && ui.entendue === v.nom); jouer.replaceChildren(ico(parle ? 'arreter' : 'ecouter')); jouer.ariaLabel = `${parle ? 'Arrêter' : 'Écouter'} ${v.nom}` })
+      const la = v === sienne, cle = `voix ${v.nom}`, jouer = bouton('button', { type: 'button', 'data-cle': `e-${cle}`, surClick: () => entendre(cle, v) }, force), [, lequel, dite] = quelle(v).match(/^((?:Femme|Homme), )?(.+)$/), [, debut, suite] = (quelle(v).length > 36 && dite.match(/^([^,]+)(, .+)\.$/)) || []
+      const e = h('div', { class: `rang une-voix ${la ? 'choisi' : ''}` }, jouer.e, h('button', { type: 'button', class: 'elle', tabIndex: -1, 'aria-hidden': 'true', surClick: () => entendre(cle, v) }, h('span', { class: 'nom' }, v.nom), h('span', { class: 'quoi' }, lequel && h('span', { class: 'lequel' }, lequel), suite ? [debut, h('span', { class: 'suite' }, suite), '.'] : dite)), rond(v, () => prendre(v)))
+      vivants.push((ici) => { const parle = ici === cle; e.classList.toggle('parle', parle); e.classList.toggle('entendue', !la && ui.entendue === v.nom); jouer.montrer(parle, ui.entend); jouer.e.ariaLabel = `${parle ? 'Arrêter' : 'Écouter'} ${v.nom}` })
       return e
     }
-    // la fiche des autres voix : une ligne chacune. On la touche pour l'entendre, et « Prendre cette voix » y paraît (elle y reste une fois qu'il s'est tu)
+    // la fiche des autres voix : une ligne chacune. On la touche pour l'entendre, et son rond se met à briller, toujours vide (il brille encore une fois qu'il s'est tu). On touche le rond : on le voit s'allumer, puis la fiche se referme
     const genre = (v) => (/^Homme\b/.test(v.description) ? 'hommes' : 'femmes'), autres = tout.voix.filter((v) => v !== sienne).sort((a, b) => a.nom.localeCompare(b.nom, 'fr'))
     const ligne = (v, i) => {
       // (« femme » ou « homme » est déjà dit au-dessus ; une description trop longue pour tenir à côté de la touche s'arrête à sa première virgule)
       const cle = `voix ${v.nom}`, court = quelle(v).replace(/^(?:Femme|Homme), (.)/, (_, l) => l.toUpperCase()), quoi = court.length > 30 ? court.replace(/,.*$/, '.') : court
-      const signe = h('span', { class: 'signe' }), elle = h('button', { type: 'button', class: 'elle', 'data-cle': `e-${cle}`, surClick: () => entendre(cle, { nom: v.nom }) }, signe, h('span', { class: 'nom' }, v.nom), h('span', { class: 'quoi' }, joli(quoi)))
-      const e = h('div', { class: 'rang autre-voix', style: { '--i': i } }, elle, h('button', { type: 'button', class: 'action prendre', 'data-cle': `p-${v.nom}`, 'aria-label': `Prendre la voix ${deNom(v.nom)}`, surClick: () => prendre(v) }, 'Prendre cette voix'))
-      vivants.push((ici) => { const parle = ici === cle; e.classList.toggle('parle', parle); e.classList.toggle('entendue', ui.entendue === v.nom); signe.replaceChildren(ico(parle ? 'arreter' : 'ecouter')); elle.ariaLabel = `${parle ? 'Arrêter' : 'Écouter'} ${v.nom}. ${quoi}` })
+      const jouer = bouton('span', null, force), elle = h('button', { type: 'button', class: 'elle', 'data-cle': `e-${cle}`, surClick: () => entendre(cle, { nom: v.nom }) }, jouer.e, h('span', { class: 'nom' }, v.nom), h('span', { class: 'quoi' }, joli(quoi)))
+      const e = h('div', { class: 'rang autre-voix', style: { '--i': i } }, elle, rond(v, () => { taire(); setTimeout(() => prendre(v), 260) }))
+      vivants.push((ici) => { const parle = ici === cle; e.classList.toggle('parle', parle); e.classList.toggle('entendue', ui.entendue === v.nom); jouer.montrer(parle, ui.entend); elle.ariaLabel = `${parle ? 'Arrêter' : 'Écouter'} ${v.nom}. ${quoi}` })
       return e
     }
-    // celle qui répond est toujours la première ; les deux d'après sont choisies pour qu'il y ait au moins une femme et un homme
+    // celle qui répond est la première ; les deux d'après sont choisies pour qu'il y ait au moins une femme et un homme. Tant qu'on reste sur l'écran, les trois ne changent pas de place :
+    // celle qu'on allume s'allume là où elle est (une voix prise dans la fiche, elle, passe devant)
     // (sa propre voix, enregistrée mais de côté : elle se propose en premier)
-    const deux = (DEVANT.includes(sienne.nom) ? DEVANT : [DEVANT[0], DEVANT[2]]).map((n) => autres.find((v) => v.nom === n)).filter(Boolean), proposees = deCote && !vous ? [deCote, genre(sienne) === 'hommes' ? deux[0] : deux.at(-1)].filter(Boolean) : deux, reste = autres.filter((v) => !proposees.includes(v))
+    const deux = (DEVANT.includes(sienne.nom) ? DEVANT : [DEVANT[0], DEVANT[2]]).map((n) => autres.find((v) => v.nom === n)).filter(Boolean), proposees = deCote && !vous ? [deCote, genre(sienne) === 'hommes' ? deux[0] : deux.at(-1)].filter(Boolean) : deux
+    const retrouver = (n) => (n === NOM ? vous ?? deCote : tout.voix.find((v) => v.nom === n)), gardees = ui.devant?.map(retrouver), trois = gardees?.every(Boolean) && gardees.includes(sienne) && (!(vous ?? deCote) || gardees.includes(vous ?? deCote)) ? gardees : [sienne, ...proposees], reste = autres.filter((v) => !trois.includes(v)); ui.devant = trois.map((v) => v.nom)
     const ouvrir = (g) => { ui.ouvert = g ? 'voix' : null; ui.genre = g; ui.change = performance.now(); redessiner() }
     const voirLesAutres = reste.length > 0 && h('button', { type: 'button', class: 'rang voir-les-autres', 'data-cle': 'les-autres', 'aria-expanded': String(ui.ouvert === 'voix'), surClick: () => ouvrir(ui.ouvert === 'voix' ? null : genre(sienne)) }, h('span', { class: 'nom' }, reste.length > 1 ? `Voir les ${reste.length} autres voix` : 'Voir l’autre voix'), ico('apres'))
     const genres = ['femmes', 'hommes'].filter((g) => reste.some((v) => genre(v) === g)), g = genres.includes(ui.genre) ? ui.genre : genres[0]
@@ -119,7 +142,7 @@ export const voix = {
     const ecran = {
       essentiel: null, fiche, titre: 'Sa voix', sous: 'Écouter ne change rien, et ne coûte rien.',
       gauche: [
-        h('section', { class: 'les-voix' }, h('h2', {}, 'Qui répond au téléphone'), rangee(sienne), proposees.map(rangee), voirLesAutres, laVotre, garde('voix')),
+        h('section', { class: 'les-voix' }, h('h2', {}, 'Qui répond au téléphone'), trois.map(rangee), voirLesAutres, laVotre, garde('voix')),
         h('section', { class: 'allure' }, h('h2', {}, 'Son allure'), choisir('Son allure', VIVANTE, vivante, (v) => ({ allure: v }), (v) => regler('expressivite', v, DES.dit)))],
       centre: [
         h('section', { class: 'facon' }, h('h2', {}, 'Sa façon de parler'), choisir('Sa façon de parler', TONS, s.ton ?? '', parler, (v) => regler('ton', v || null, DES.dit)), echange),

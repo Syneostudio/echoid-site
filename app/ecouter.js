@@ -15,7 +15,8 @@ export function mesurer() {
 // Un son à la fois. surFin(cause) : à la fin, ou si on l'arrête ; cause : ce qui n'a pas marché.
 let enCours = null
 export function taire() { enCours?.() }
-// prive : le son n'a pas d'adresse, il arrive par la porte (la voix du patron). C'est alors une promesse de ses octets. surDebut() : on commence à l'entendre.
+// prive : le son n'a pas d'adresse, il arrive par la porte (la voix du patron). C'est alors une promesse de ses octets.
+// surDebut(durée, déjà dit) : on commence à l'entendre ; en secondes.
 export function ecouterPrive(octets, surFin, surDebut) {
   taire()
   const c = son(), mesure = mesurer(); let fini = false, source = null
@@ -23,11 +24,11 @@ export function ecouterPrive(octets, surFin, surDebut) {
   enCours = finir
   // (sans un geste juste avant, certains téléphones gardent le son coupé : on s'arrête sans bruit, et on l'écoute en touchant)
   const ouvert = async () => { if (c.state !== 'running') await Promise.race([c.resume(), new Promise((r) => setTimeout(r, 500))]); return c.state === 'running' }
-  octets.then(async (o) => [await c.decodeAudioData(o.slice(0)), await ouvert()]).then(([tampon, entendu]) => { if (fini) return; if (!entendu) return finir(); source = c.createBufferSource(); source.buffer = tampon; source.connect(mesure.appareil).connect(c.destination); source.onended = () => finir(); source.start(); surDebut?.() })
+  octets.then(async (o) => [await c.decodeAudioData(o.slice(0)), await ouvert()]).then(([tampon, entendu]) => { if (fini) return; if (!entendu) return finir(); source = c.createBufferSource(); source.buffer = tampon; source.connect(mesure.appareil).connect(c.destination); source.onended = () => finir(); source.start(); surDebut?.(tampon.duration, 0) })
     .catch((erreur) => finir(erreur?.message && !(erreur instanceof DOMException) ? erreur.message : 'Votre voix ne se charge pas. Réessayez dans une minute.'))
   return { dite: mesure.lire, recue: () => null }
 }
-export function ecouter(adresse, surFin) {
+export function ecouter(adresse, surFin, surDebut) {
   taire()
   const c = son(), e = new Audio(), mesure = mesurer()
   let fini = false
@@ -35,7 +36,7 @@ export function ecouter(adresse, surFin) {
   enCours = finir
   e.crossOrigin = 'anonymous'
   c.createMediaElementSource(e).connect(mesure.appareil).connect(c.destination)
-  e.onended = () => finir()
+  e.onended = () => finir(); e.onplaying = () => { if (!fini && Number.isFinite(e.duration)) surDebut?.(e.duration, e.currentTime) }          // (et de nouveau si internet l'a fait attendre)
   e.onerror = () => finir('Cette voix ne se charge pas. Vérifiez internet, puis touchez-la encore.')
   e.src = adresse
   e.play().catch(() => finir('Cette voix ne se charge pas. Vérifiez internet, puis touchez-la encore.'))

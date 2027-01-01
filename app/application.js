@@ -354,7 +354,7 @@ let mesure = 0; addEventListener('resize', () => { cancelAnimationFrame(mesure);
 
 // ——— Les autres écrans (pages.js) ———
 const pages = creerPages($('page'), {
-  e, agir, tout: () => tout, telephone: () => moduleTelephone, arrive: () => prete && !fige, peindre, faire, dire: (...a) => dire(...a), demander, rafraichir: () => rafraichir(), entendre, onde: (k) => monde?.onde(k), sousLigne: (l) => ligneSous(l), montrerLesTours, masquer: () => { if (t && e.ici !== 'agenda') masquer() },
+  e, agir, tout: () => tout, telephone: () => moduleTelephone, arrive: () => prete && !fige, peindre, faire, dire: (...a) => dire(...a), demander, rafraichir: () => rafraichir(), entendre, onde: (k) => monde?.onde(k), force: () => { const v = monde?.dedans().voix; return v?.x ?? v ?? 0 }, sousLigne: (l) => ligneSous(l), montrerLesTours, masquer: () => { if (t && e.ici !== 'agenda') masquer() },
   // (une colonne défile : le trait de lumière reste au bas de ce qui est choisi)
   tracer() { if (!derniere || !t) return; derniere.traits = [...derniere.traits.filter((z) => !z.cle.startsWith('ici-page')), ...pages.traits(t).map((z) => ({ ...z, sol: true }))]; monde.traits(derniere.traits, true) },
 })
