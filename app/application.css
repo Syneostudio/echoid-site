@@ -48,6 +48,8 @@ s { text-decoration: none } s:empty { margin: 0 .12em }
 /* lui écrire */
 #marges { position: absolute; visibility: hidden; padding: env(safe-area-inset-top, 0px) 0 env(safe-area-inset-bottom, 0px) }
 #dire { position: absolute; z-index: 3 } #dire.milieu input { text-align: center } #dire input { width: 100%; height: 100%; opacity: 0 } #dire.la input { opacity: 1 }
+/* (dans l'agenda, quand il écoute, « Je vous écoute… » s'écrit à cette place : l'indication du champ la lui laisse) */
+#dire input::placeholder { transition: opacity .2s .13s } #dire.ecoute input::placeholder { opacity: 0; transition: none }
 input { font: inherit; color: var(--clair); caret-color: #9cc3ff; background: none; border: 0; outline: none; user-select: text; -webkit-user-select: text } input::placeholder { color: rgb(218 229 255 / .55); opacity: 1 }
 #dire { pointer-events: none } #dire.la { pointer-events: auto }
 #qui { position: absolute; inset: 0; z-index: 3; pointer-events: none } #qui[hidden] { display: none } #qui input { position: absolute; text-align: center; pointer-events: auto }
