@@ -569,3 +569,9 @@
 01-02 13:51:38.042 E/StackScroll( 3527): Heads up view disappearing 0|fr.echoid.app|1|message-102|10193 for ANIMATION_TYPE_ADD
 01-02 13:51:39.760 I/AndroidRuntime( 9691): Using default boot image
 01-02 13:51:39.760 I/AndroidRuntime( 9691): Leaving lock profiling enabled
+01-02 13:51:41.888 I/ActivityTaskManager( 3326): START u0 {act=fr.echoid.app.ALERTE.message-102 flg=0x10000000 cmp=fr.echoid.app/.Accueil (has extras)} with LAUNCH_SINGLE_TOP from uid 10193 (realCallingUid=10168) (BAL_ALLOW_PENDING_INTENT) result code=0
+01-02 13:51:42.506 W/ziparchive( 3326): Unable to open '/data/app/~~ADrB9nP1xEAzD3iMFnSC6Q==/fr.echoid.app-PDTfjXwxrndHmqIbleQtIQ==/base.dm': No such file or directory
+01-02 13:51:42.507 I/ActivityTaskManager( 3326): Displayed fr.echoid.app/.Accueil for user 0: +624ms
+01-02 13:51:43.261 W/InputManager-JNI( 3326): Input channel object 'b1ae59e Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:51:43.980 W/InputManager-JNI( 3326): Input channel object '7d44513 fr.echoid.app/fr.echoid.app.Accueil (client)' was disposed without first being removed with the input manager!
+01-02 13:51:48.850 I/AlarmManager( 7754): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 736268]
