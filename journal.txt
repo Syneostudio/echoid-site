@@ -595,3 +595,10 @@
 01-02 13:16:26.534 I/AppsFilter( 3048): interaction: PackageSetting{2685efb fr.echoid.app/10193} -> PackageSetting{d2d15a5 com.google.android.contacts/10153} BLOCKED
 01-02 13:16:26.674 I/NetworkScheduler.Stats( 9058): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
 01-02 13:16:26.690 I/NetworkScheduler.Stats( 9058): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 31 uptime_millis: 31 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+01-02 13:16:36.551 I/AppsFilter( 3048): interaction: PackageSetting{2685efb fr.echoid.app/10193} -> PackageSetting{788b2c4 com.google.android.contacts/10153} BLOCKED
+01-02 13:16:38.652 I/A       ( 4101): The syncToken for corpus GDD_APA_BISTO is Ei4IzbzNiOGCmQPiPiIKIDZjNWQ2YjJjODVjZWJmOTFiZGRjMTViN2MzYTY1Njc5.
+01-02 13:16:38.652 I/A       ( 4101): The syncToken for corpus GDD_APA_SMART_ACTION_MODELS is EgkI+dHNiOGCmQM=.
+01-02 13:16:38.654 I/A       ( 4101): The syncToken for corpus GDD_APA_HEAD_SUGGEST is EgkIlMXNiOGCmQM=.
+01-02 13:16:43.583 I/NetworkScheduler.Stats( 9058): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 199 [CONTEXT service_id=218 ]
+01-02 13:16:43.586 W/TapAndPay( 9058): 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-02 13:16:43.588 I/NetworkScheduler.Stats( 9058): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 10 uptime_millis: 10 exec_start_elapsed_seconds: 199 [CONTEXT service_id=218 ]
