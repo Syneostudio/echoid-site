@@ -73,3 +73,6 @@
 
  333 s  — Chrome montre : la vraie lumière
  358 s  oui   la page s’ouvre
+ 367 s        {"ecran":[412,842,2.625],"lumiere":[[1082,2210]]}
+
+ 367 s  30 réussis, 3 ratés
