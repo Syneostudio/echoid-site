@@ -16,3 +16,18 @@
 01-02 14:44:14.549 I/GCM-GMS ( 3246): Scheduling task to register GMS
 01-02 14:44:16.753 I/fkev    ( 2765): Shared storage file not found for com.google.android.gms.gcm
 01-02 14:44:16.886 I/fkev    ( 2765): Unable to retrieve flag snapshot for com.google.android.gms.gcm, using defaults.
+01-02 14:44:27.669 I/SyncIntentOperation( 3246): Setting component enabled: com.google.android.gms.chromesync.sync.GcmBroadcastReceiver [CONTEXT service_id=80 ]
+01-02 14:44:29.255 I/AlarmManager( 2765): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 100951]
+01-02 14:44:29.267 W/WakeLock( 2765): GCM_HB_ALARM release without a matched acquire!
+01-02 14:44:29.411 W/WakeLock( 2765): GCM_HB_ALARM counter does not exist
+01-02 14:44:33.646 E/constellation( 3246): [event_manager] Couldn't get GCM token
+01-02 14:44:37.028 W/GmsTaskScheduler( 3246): com.google.android.gms.icing.service.IcingGcmTaskChimeraService is not available. This may cause the task to be lost.
+01-02 14:44:38.811 I/PackageManager( 2271): installation completed for package:fr.echoid.app. Final code path: /data/app/~~w0S567GzqUCsfzUBi-rd6A==/fr.echoid.app-9v7Kolk5O2KpPqm-jGw3rg==
+01-02 14:44:38.811 I/AppsFilter( 2271): interaction: PackageSetting{bd660bc com.android.microdroid.empty_payload/10205} -> PackageSetting{d333be8 fr.echoid.app/10216} BLOCKED
+01-02 14:44:39.286 I/SatelliteAppTracker( 2630): onPackageAdded : fr.echoid.app
+01-02 14:44:39.661 I/ActivityManager( 2271): Force stopping fr.echoid.app appid=10216 user=0: from pid 4329
+01-02 14:44:39.680 I/AppsFilter( 2271): interaction: PackageSetting{3a81617 com.android.microdroid.empty_payload/10205} -> PackageSetting{2169a04 fr.echoid.app/10216} BLOCKED
+01-02 14:44:41.109 I/ActivityManager( 2271): Killing 4077:com.android.chrome/u0a160 (adj 935): stop com.android.chrome due to set debug app
+01-02 14:44:41.728 W/VvmPkgInstalledRcvr( 2630): carrierVvmPkgAdded: carrier vvm packages doesn't contain fr.echoid.app
+01-02 14:44:42.136 I/AppsFilter( 2271): interaction: PackageSetting{3a81617 com.android.microdroid.empty_payload/10205} -> PackageSetting{59699d4 fr.echoid.app/10216} BLOCKED
+01-02 14:44:42.141 I/ActivityTaskManager( 2271): START u0 {flg=0x10000000 xflg=0x5 cmp=fr.echoid.app/.Ecran (has extras)} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
