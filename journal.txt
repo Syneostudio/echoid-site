@@ -502,3 +502,22 @@
 01-02 14:35:48.236 I/AndroidRuntime(13327): Using default boot image
 01-02 14:35:48.236 I/AndroidRuntime(13327): Leaving lock profiling enabled
 01-02 14:35:48.926 W/InputManager-JNI( 4124): Input channel object '8a719af Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 14:35:51.350 I/AndroidRuntime(13391): Using default boot image
+01-02 14:35:51.350 I/AndroidRuntime(13391): Leaving lock profiling enabled
+01-02 14:35:53.934 I/AndroidRuntime(13417): Using default boot image
+01-02 14:35:53.934 I/AndroidRuntime(13417): Leaving lock profiling enabled
+01-02 14:35:56.509 I/AndroidRuntime(13443): Using default boot image
+01-02 14:35:56.509 I/AndroidRuntime(13443): Leaving lock profiling enabled
+01-02 14:35:58.330 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 411 [CONTEXT service_id=218 ]
+01-02 14:35:58.332 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 6 uptime_millis: 6 exec_start_elapsed_seconds: 411 [CONTEXT service_id=218 ]
+01-02 14:35:59.007 I/AndroidRuntime(13478): Using default boot image
+01-02 14:35:59.007 I/AndroidRuntime(13478): Leaving lock profiling enabled
+01-02 14:36:01.577 I/AndroidRuntime(13498): Using default boot image
+01-02 14:36:01.577 I/AndroidRuntime(13498): Leaving lock profiling enabled
+01-02 14:36:03.473 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 417 [CONTEXT service_id=218 ]
+01-02 14:36:03.474 W/TapAndPay( 9891): 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-02 14:36:03.477 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 3 elapsed_millis: 8 uptime_millis: 8 exec_start_elapsed_seconds: 417 [CONTEXT service_id=218 ]
+01-02 14:36:04.098 I/AndroidRuntime(13519): Using default boot image
+01-02 14:36:04.098 I/AndroidRuntime(13519): Leaving lock profiling enabled
+01-02 14:36:06.594 I/AndroidRuntime(13541): Using default boot image
+01-02 14:36:06.595 I/AndroidRuntime(13541): Leaving lock profiling enabled
