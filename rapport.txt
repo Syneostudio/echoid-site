@@ -65,3 +65,6 @@
 
  363 s  — Sans Chrome : la vraie adresse, sans puis avec internet
  375 s  oui   elle le dit
+ 392 s  oui   elle s’ouvre dès qu’il revient : https://syneostudio.github.io/echoid-site/app/
+
+ 392 s  — Sans Chrome : la vraie lumière, calculée sans carte graphique
