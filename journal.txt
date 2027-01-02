@@ -603,3 +603,10 @@
 01-02 14:24:15.133 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 341 [CONTEXT service_id=218 ]
 01-02 14:24:15.457 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 388 uptime_millis: 388 exec_start_elapsed_seconds: 341 [CONTEXT service_id=218 ]
 01-02 14:24:27.545 W/fr.echoid.app( 9720): Cleared Reference was only reachable from finalizer (only reported once)
+01-02 14:24:35.983 W/WakeLock( 3033): GCM_HB_ALARM release without a matched acquire! [CONTEXT service_id=259 ]
+01-02 14:24:35.983 W/WakeLock( 3033): GCM_HB_ALARM counter does not exist
+01-02 14:24:36.429 W/WakeLock( 3033): GCM_HB_ALARM release without a matched acquire! [CONTEXT service_id=259 ]
+01-02 14:24:36.429 W/WakeLock( 3033): GCM_HB_ALARM counter does not exist
+01-02 14:24:39.065 I/AlarmManager( 3033): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2115586]
+01-02 14:24:39.135 I/AlarmManager( 3033): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2115656]
+01-02 14:24:39.147 I/AlarmManager( 3033): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2115668]
