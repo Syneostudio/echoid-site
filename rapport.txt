@@ -25,3 +25,14 @@
  162 s  — Chrome montre : une alerte sous ses yeux
  162 s        (Essai 101 : acceptée par Google, essai 1, 0 s)
  162 s  oui   elle sonne : 450 ms
+ 172 s  oui   … puis se range toute seule : 8588 ms
+
+ 172 s  — Chrome montre : une alerte, ECHOID derrière
+ 175 s        (Essai 102 : acceptée par Google, essai 1, 0 s)
+ 175 s  oui   elle sonne : 343 ms
+ 186 s  oui   touchée, ECHOID revient : com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity
+ 186 s        pile : Task{16cbae3 #10 type=standard A=10217:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tr < Hist  #1: u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity t10} < Hist  #0: u0 fr.echoid.app/.Ecran t10} < Hist  #1: u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5} < Task{16cbae3 #10 type=standard A=10217:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tr
+ 188 s  oui   … sans se recharger
+ 188 s  oui   … sur ce message : 2 Jour Semaine Mois Mercredi 23 À rappeler 06 39 98 00 49 Client 16 Un message d’essai. Appeler C’est fait Lui noter un 
+
+ 188 s  — Chrome montre : le téléphone dort
