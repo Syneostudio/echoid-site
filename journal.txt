@@ -509,3 +509,10 @@
 01-02 14:59:05.548 I/AndroidRuntime(13733): Leaving lock profiling enabled
 01-02 14:59:08.131 I/AndroidRuntime(13752): Using default boot image
 01-02 14:59:08.131 I/AndroidRuntime(13752): Leaving lock profiling enabled
+01-02 14:59:22.432 I/AndroidRuntime(13811): Using default boot image
+01-02 14:59:22.432 I/AndroidRuntime(13811): Leaving lock profiling enabled
+01-02 14:59:24.534 I/AndroidRuntime(13836): Using default boot image
+01-02 14:59:24.534 I/AndroidRuntime(13836): Leaving lock profiling enabled
+01-02 14:59:26.552 I/AndroidRuntime(13865): Using default boot image
+01-02 14:59:26.552 I/AndroidRuntime(13865): Leaving lock profiling enabled
+01-02 14:59:28.122 I/AndroidRuntime(13882): VM exiting with result code 0, cleanup skipped.
