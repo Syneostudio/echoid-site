@@ -109,3 +109,34 @@
 01-02 13:21:35.084 E/GCM     ( 3946): Missing checkin config file
 01-02 13:21:35.084 W/GCM     ( 3946): GCM FAILED TO INITIALIZE - missing checkin
 01-02 13:21:35.783 I/Icing   ( 4288): doRemovePackageData fr.echoid.app
+01-02 13:21:39.113 E/GCM     ( 3946): Missing checkin config file
+01-02 13:21:39.113 W/GCM     ( 3946): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:21:43.626 E/GCM     ( 3946): Missing checkin config file
+01-02 13:21:43.626 W/GCM     ( 3946): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:21:44.892 I/SubscribedFeeds( 4288): Setting ComponentInfo{com.google.android.gms/com.google.android.gms.subscribedfeeds.GcmReceiverService} to 1 [CONTEXT service_id=250 ]
+01-02 13:21:45.320 E/GCM     ( 3946): Missing checkin config file
+01-02 13:21:45.321 W/GCM     ( 3946): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:21:45.510 E/GCM     ( 3946): Missing checkin config file
+01-02 13:21:45.510 W/GCM     ( 3946): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:21:46.005 I/NetworkScheduler.Stats( 3946): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 91 [CONTEXT service_id=218 ]
+01-02 13:21:46.039 I/GCM-GMS ( 4288): Registering GMS for direct boot.
+01-02 13:21:46.125 E/GCM     ( 3946): Missing checkin config file
+01-02 13:21:46.125 W/GCM     ( 3946): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:21:46.135 E/GCM     ( 3946): Missing checkin config file
+01-02 13:21:46.144 W/GCM     ( 3946): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:21:46.153 W/GCM-GMS ( 4288): Failed to get direct boot token: java.io.IOException: AUTHENTICATION_FAILED
+01-02 13:21:46.157 I/NetworkScheduler.Stats( 3946): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 3 elapsed_millis: 325 uptime_millis: 325 exec_start_elapsed_seconds: 91 [CONTEXT service_id=218 ]
+01-02 13:21:46.271 I/NetworkScheduler.Stats( 3946): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 91 [CONTEXT service_id=218 ]
+01-02 13:21:46.284 I/NetworkScheduler.Stats( 3946): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 30 uptime_millis: 30 exec_start_elapsed_seconds: 91 [CONTEXT service_id=218 ]
+01-02 13:21:46.594 I/GCM-GMS ( 4288): Registering GMS 745476177629
+01-02 13:21:46.594 I/NetworkScheduler.Stats( 3946): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 92 [CONTEXT service_id=218 ]
+01-02 13:21:46.683 W/GCM-GMS ( 4288): Failed to get registration: java.io.IOException: AUTHENTICATION_FAILED
+01-02 13:21:46.695 I/NetworkScheduler.Stats( 3946): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 3 elapsed_millis: 205 uptime_millis: 205 exec_start_elapsed_seconds: 92 [CONTEXT service_id=218 ]
+01-02 13:21:47.249 I/BugleNetwork( 5392): NewLightTickleFcmHandler: Handling firebase new token
+01-02 13:21:47.327 I/BugleNetwork( 5392): NewLightTickleFcmHandler: Handling firebase new token
+01-02 13:21:47.346 I/BugleNetwork( 5392): NewLightTickleFcmHandler: Successfully handled firebase new token.
+01-02 13:21:47.347 I/BugleNetwork( 5392): NewLightTickleFcmHandler: Successfully handled firebase new token.
+01-02 13:21:50.876 I/NetworkScheduler.Stats( 3946): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 96 [CONTEXT service_id=218 ]
+01-02 13:21:50.880 I/MediaProvider( 4196): Begin Intent { act=android.intent.action.PACKAGE_DATA_CLEARED dat=package:fr.echoid.app flg=0x1000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+01-02 13:21:50.882 I/MediaProvider( 4196): End Intent { act=android.intent.action.PACKAGE_DATA_CLEARED dat=package:fr.echoid.app flg=0x1000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+01-02 13:21:50.891 I/NetworkScheduler.Stats( 3946): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 23 uptime_millis: 23 exec_start_elapsed_seconds: 96 [CONTEXT service_id=218 ]

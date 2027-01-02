@@ -2,3 +2,7 @@
   71 s  oui   elle s’installe : Success
 
   71 s  — Chrome montre la page simple
+  87 s  RATÉ  elle vient de l’application, avec l’adresse de Google : {"venu":"android-app://fr.echoid.app/","accord":"granted","adresse":"","cle":87,"secret":22,"pour":0,"tablette":false}
+  90 s  RATÉ  Chrome montre la page simple : Invalid URL
+
+  90 s  1 réussis, 2 ratés
