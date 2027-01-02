@@ -126,3 +126,9 @@ INFO         | Increasing screen off timeout, logcat buffer size to 2M.
 INFO         | Changing language, country or locale...
 INFO         | Changing locale to fr-FR
 INFO         | Restarting framework.
+ERROR        | Failed to find ColorBuffer: 170
+ERROR        | Failed to bind to texture: invalid color buffer.
+ERROR        | Failed to find ColorBuffer: 234
+ERROR        | Failed to bind to texture: invalid color buffer.
+INFO         | Created VkInstance:0x55599b2e0000 for application:'Chromium' engine:''.
+INFO         | Created VkDevice:0x5559a2c4a000 for application:'Chromium' instance:0x55599b2e0000. ASTC emulation:on CPU decoding:off. Protected memory:off

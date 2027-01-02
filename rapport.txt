@@ -1,0 +1,4 @@
+  68 s  Android 12 (31), WebView 91.0.4472.114, Google 22.50.14 (190800-499278674), Chrome 91.0.4472.114, dictée googletts.google-speech-apk_20210729.00_p0.387528199.tnt
+  71 s  oui   elle s’installe : Success
+
+  71 s  — Chrome montre la page simple
