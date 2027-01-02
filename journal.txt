@@ -272,3 +272,6 @@
 01-02 13:46:06.775 I/AndroidRuntime(10643): VM exiting with result code 0, cleanup skipped.
 01-02 13:46:07.170 W/PhenotypeConfigurationU( 9980): Update for unknown DeviceConfig package com.google.android.gms.gcm [CONTEXT service_id=204 ]
 01-02 13:46:07.170 W/PhenotypeConfigurationU( 9980): bwix: No package exists for config package: com.google.android.gms.gcm
+01-02 13:46:08.516 W/PhenotypeConfigurationU( 9980): Update for unknown DeviceConfig package com.google.android.gms.gcm [CONTEXT service_id=204 ]
+01-02 13:46:08.516 W/PhenotypeConfigurationU( 9980): bwix: No package exists for config package: com.google.android.gms.gcm
+01-02 13:46:08.995 I/PTCommittedOperation( 9980): Receive new configuration for com.google.android.gms.gcm

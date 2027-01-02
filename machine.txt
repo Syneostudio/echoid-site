@@ -46,3 +46,18 @@ runner      2422  320 31.9 7409108 5232012 ?     Sl   13:43   9:06 /usr/local/li
 runner      2521  4.6  0.2 1133008 40280 ?       Sl   13:43   0:07 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
 root        1930  2.7  0.7 1439924 115108 ?      Sl   13:41   0:07 /tmp/provjobd3489294624
 runner      1999  1.2  0.8 274441708 136564 ?    Sl   13:42   0:02 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker sp
+[   10.823718] audit: type=1400 audit(1798897298.423:188): apparmor="DENIED" operation="capable" class="cap" profile="systemd-detect-virt" pid=1129 comm="systemd-detect-" capability=38  capname="perfmon"
+[   10.835048] audit: type=1400 audit(1798897298.434:189): apparmor="DENIED" operation="sendmsg" class="file" profile="systemd-detect-virt" name="/att/systemd-detect-virt/run/systemd/notify" pid=1129 comm="systemd-detect-" requested_mask="w" denied_mask="w" fsuid=0 ouid=0
+[   11.002205] block nvme0n1: No UUID available providing old NGUID
+[   11.065570] loop0: detected capacity change from 0 to 8
+[   11.086371] NET: Registered PF_QIPCRTR protocol family
+[   11.282868] audit: type=1400 audit(1798897298.882:190): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/usr/lib/snapd/snap-confine" pid=1272 comm="apparmor_parser"
+[   11.558911] audit: type=1400 audit(1798897299.158:191): apparmor="STATUS" operation="profile_load" profile="unconfined" name="docker-default" pid=1445 comm="apparmor_parser"
+[   11.843475] Initializing XFRM netlink socket
+[   11.860632] bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
+[   13.019034] systemd-fstab-generator[1733]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   15.429244] workqueue: drm_fb_helper_damage_work hogged CPU for >10000us 7 times, consider switching to WQ_UNBOUND
+[   20.681454] systemd-fstab-generator[1893]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   20.984012] Adding 3145724k swap on /swapfile.  Priority:-1 extents:23 across:153100288k SS
+[   48.838496] hv_balloon: Max. dynamic memory size: 16384 MB
+[  111.647847] kvm: kvm [2422]: vcpu0, guest rIP: 0xffffffff94664d95 Unhandled WRMSR(0xc0010007) = 0xffff
