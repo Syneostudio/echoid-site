@@ -281,3 +281,24 @@
 01-02 14:33:05.114 I/AndroidRuntime( 6994): Leaving lock profiling enabled
 01-02 14:33:07.145 I/AndroidRuntime( 7018): Using default boot image
 01-02 14:33:07.145 I/AndroidRuntime( 7018): Leaving lock profiling enabled
+01-02 14:33:11.817 I/NetworkScheduler.Stats( 3132): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 197 [CONTEXT service_id=218 ]
+01-02 14:33:11.828 I/NetworkScheduler.Stats( 3132): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 197 [CONTEXT service_id=218 ]
+01-02 14:33:11.830 I/NetworkScheduler.Stats( 3132): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 1 elapsed_millis: 7 uptime_millis: 7 exec_start_elapsed_seconds: 197 [CONTEXT service_id=218 ]
+01-02 14:33:11.834 I/NetworkScheduler.Stats( 3132): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 28 uptime_millis: 28 exec_start_elapsed_seconds: 197 [CONTEXT service_id=218 ]
+01-02 14:33:12.062 I/AndroidRuntime( 7045): Using default boot image
+01-02 14:33:12.062 I/AndroidRuntime( 7045): Leaving lock profiling enabled
+01-02 14:33:13.090 I/NetworkScheduler.Stats( 3132): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 198 [CONTEXT service_id=218 ]
+01-02 14:33:13.092 I/NetworkScheduler.Stats( 3132): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 5 uptime_millis: 5 exec_start_elapsed_seconds: 198 [CONTEXT service_id=218 ]
+01-02 14:33:14.088 I/AndroidRuntime( 7061): Using default boot image
+01-02 14:33:14.088 I/AndroidRuntime( 7061): Leaving lock profiling enabled
+01-02 14:33:18.501 I/ImeTracker( 2593): fr.echoid.app:ce0df8d1: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 14:33:18.510 I/GoogleInputMethodService( 3324): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 14:33:18.512 W/PackageConfigPersister( 2593): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 14:33:18.644 I/ImeTracker( 5258): fr.echoid.app:ce0df8d1: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 14:33:21.346 I/AndroidRuntime( 7092): Using default boot image
+01-02 14:33:21.346 I/AndroidRuntime( 7092): Leaving lock profiling enabled
+01-02 14:33:24.061 I/artd    ( 6873): GetBestInfo: odex next to the dex file (/data/app/~~YXBnbRlUJiu_QjqqVxNZfg==/fr.echoid.app-U-XBXyeOmbYHYsFTWMqdEA==/oat/x86_64/base.odex) is kOatUpToDate with filter 'verify' executable 'false'
+01-02 14:33:24.289 I/AndroidRuntime( 7112): Using default boot image
+01-02 14:33:24.290 I/AndroidRuntime( 7112): Leaving lock profiling enabled
+01-02 14:33:27.233 I/AndroidRuntime( 7127): Using default boot image
+01-02 14:33:27.233 I/AndroidRuntime( 7127): Leaving lock profiling enabled
