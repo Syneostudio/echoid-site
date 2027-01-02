@@ -298,3 +298,6 @@
 01-02 13:03:12.186 I/NetworkScheduler.Stats( 7253): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 25 uptime_millis: 25 exec_start_elapsed_seconds: 110 [CONTEXT service_id=218 ]
 01-02 13:03:12.558 I/NetworkScheduler.Stats( 7253): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 111 [CONTEXT service_id=218 ]
 01-02 13:03:12.579 I/NetworkScheduler.Stats( 7253): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 45 uptime_millis: 45 exec_start_elapsed_seconds: 111 [CONTEXT service_id=218 ]
+01-02 13:03:28.860 I/A       ( 4131): NGA Sync: MDD Task: MDD.MAINTENANCE.PERIODIC.GCM.TASK done.
+01-02 13:03:29.669 I/NetworkScheduler.Stats( 7253): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 128 [CONTEXT service_id=218 ]
+01-02 13:03:29.678 I/NetworkScheduler.Stats( 7253): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 16 uptime_millis: 16 exec_start_elapsed_seconds: 128 [CONTEXT service_id=218 ]
