@@ -66,3 +66,6 @@
 
  350 s  — Chrome montre : sans internet
  361 s  oui   elle le dit
+ 363 s  oui   ECHOID s’ouvre dès qu’il revient
+
+ 371 s  — Chrome montre : la vraie lumière

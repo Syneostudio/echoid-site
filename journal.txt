@@ -755,3 +755,28 @@
 01-02 13:26:47.806 I/AlarmManager( 7634): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2069884]
 01-02 13:26:47.807 E/WakeLock( 7634): GCM_CONN_ALARM release without a matched acquire!
 01-02 13:26:47.814 I/AlarmManager( 7634): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2069891]
+01-02 13:26:48.191 I/NetworkScheduler.Stats( 7634): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 360 [CONTEXT service_id=218 ]
+01-02 13:26:48.221 I/NetworkScheduler.Stats( 7634): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 44 uptime_millis: 44 exec_start_elapsed_seconds: 360 [CONTEXT service_id=218 ]
+01-02 13:26:49.762 I/AndroidRuntime(11876): Using default boot image
+01-02 13:26:49.762 I/AndroidRuntime(11876): Leaving lock profiling enabled
+01-02 13:26:52.042 E/WakeLock( 7634): GCM_HB_ALARM release without a matched acquire!
+01-02 13:26:52.042 W/WakeLock( 7634): GCM_HB_ALARM counter does not exist
+01-02 13:26:52.775 I/AlarmManager( 7634): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 924853]
+01-02 13:26:52.887 I/AlarmManager( 7634): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 924965]
+01-02 13:26:52.888 E/WakeLock( 7634): GCM_CONN_ALARM release without a matched acquire!
+01-02 13:26:52.889 I/AlarmManager( 7634): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 924967]
+01-02 13:26:59.830 I/Launcher.IconCache( 3534): Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:27:00.263 I/AndroidRuntime(11970): VM exiting with result code 0, cleanup skipped.
+01-02 13:27:00.554 I/ActivityTaskManager( 3112): Add Task{a8f6ea #16 type=standard A=10193:fr.echoid.app} to hidden list because adding Task{8c85774 #17 type=standard A=10193:fr.echoid.app}
+01-02 13:27:00.555 I/ActivityTaskManager( 3112): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 13:27:01.162 I/ActivityTaskManager( 3112): Displayed fr.echoid.app/.Ecran for user 0: +637ms
+01-02 13:27:01.163 W/InputManager-JNI( 3112): Input channel object 'b8f4bec fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 13:27:01.164 I/WindowManager( 3112): setOnBackInvokedCallback(): No window state for package:fr.echoid.app
+01-02 13:27:01.231 I/ImeTracker( 3112): fr.echoid.app:b6d42f13: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-02 13:27:01.231 I/ImeTracker( 3112): fr.echoid.app:b6d42f13: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-02 13:27:01.234 I/GoogleInputMethodService( 4021): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=0 fieldName=null extras=null}, false)
+01-02 13:27:01.757 W/InputManager-JNI( 3112): Input channel object '664985e Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:27:02.249 I/NetworkScheduler.Stats( 7634): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 374 [CONTEXT service_id=218 ]
+01-02 13:27:02.342 I/NetworkScheduler.Stats( 7634): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 130 uptime_millis: 130 exec_start_elapsed_seconds: 374 [CONTEXT service_id=218 ]
+01-02 13:27:04.284 I/AndroidRuntime(12186): Using default boot image
+01-02 13:27:04.285 I/AndroidRuntime(12186): Leaving lock profiling enabled
