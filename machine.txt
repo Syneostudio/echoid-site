@@ -112,3 +112,18 @@ runner      2634  286 37.8 8002684 6092888 ?     Sl   14:09  19:33 /usr/local/li
 runner      2732  2.8  0.2 1067504 38984 ?       Sl   14:09   0:11 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
 root        1824  1.7  0.7 1440528 116404 ?      Sl   14:08   0:08 /tmp/provjobd1529974358
 runner      1780  0.7  0.1 1732656 19300 ?       Ssl  14:08   0:03 /opt/hca/hosted-compute-agent
+[   18.852143] audit: type=1400 audit(1798898900.804:187): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="rsyslogd" pid=1262 comm="apparmor_parser"
+[   18.864028] audit: type=1400 audit(1798898900.816:188): apparmor="DENIED" operation="sendmsg" class="file" profile="systemd-detect-virt" name="/att/systemd-detect-virt/run/systemd/journal/socket" pid=1335 comm="systemd-detect-" requested_mask="w" denied_mask="w" fsuid=0 ouid=0
+[   18.866931] audit: type=1400 audit(1798898900.819:189): apparmor="DENIED" operation="capable" class="cap" profile="systemd-detect-virt" pid=1335 comm="systemd-detect-" capability=38  capname="perfmon"
+[   18.867968] audit: type=1400 audit(1798898900.820:190): apparmor="DENIED" operation="sendmsg" class="file" profile="systemd-detect-virt" name="/att/systemd-detect-virt/run/systemd/notify" pid=1335 comm="systemd-detect-" requested_mask="w" denied_mask="w" fsuid=0 ouid=0
+[   18.937002] loop2: detected capacity change from 0 to 8
+[   19.310903] audit: type=1400 audit(1798898901.263:191): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/usr/lib/snapd/snap-confine" pid=1497 comm="apparmor_parser"
+[   19.374847] nvme nvme0: using unchecked data buffer
+[   19.915215] NET: Registered PF_QIPCRTR protocol family
+[   22.597815] systemd-fstab-generator[1763]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   22.849139] zram: Added device: zram0
+[   22.860150] zram0: detected capacity change from 0 to 6291456
+[   22.864572] Adding 3145724k swap on /dev/zram0.  Priority:-1 extents:1 across:3145724k SS
+[   25.655600] audit: type=1400 audit(1798898907.614:192): apparmor="STATUS" operation="profile_load" profile="unconfined" name="docker-default" pid=1899 comm="apparmor_parser"
+[   26.016413] Initializing XFRM netlink socket
+[   26.069428] bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
