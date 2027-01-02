@@ -562,3 +562,42 @@
 01-02 14:23:51.498 W/WakeLock( 3033): GCM_CONN_ALARM counter does not exist
 01-02 14:23:53.507 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 319 [CONTEXT service_id=218 ]
 01-02 14:23:53.573 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 93 uptime_millis: 93 exec_start_elapsed_seconds: 319 [CONTEXT service_id=218 ]
+01-02 14:23:54.913 I/ActivityTaskManager( 2556): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 cmp=fr.echoid.app/.Ecran} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 14:23:54.916 I/AppsFilter( 2556): interaction: PackageSetting{724f08f com.android.microdroid.empty_payload/10195} -> PackageSetting{b3c156b fr.echoid.app/10217} BLOCKED
+01-02 14:23:54.918 I/AppWidgetServiceImpl( 2556): Updating package stopped masked state for uid 10217 package fr.echoid.app isStopped false
+01-02 14:23:54.932 I/ActivityManager( 2556): Start proc 9720:fr.echoid.app/u0a217 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:23:54.943 I/fr.echoid.app( 9720): Late-enabling -Xcheck:jni
+01-02 14:23:55.017 I/fr.echoid.app( 9720): Using CollectorTypeCMC GC.
+01-02 14:23:55.018 W/fr.echoid.app( 9720): Unexpected CPU variant for x86: x86_64.
+01-02 14:23:55.018 W/fr.echoid.app( 9720): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+01-02 14:23:55.128 I/fr.echoid.app( 9720): AssetManager2(0x721fc6876618) locale list changing from [] to [fr-FR]
+01-02 14:23:55.163 I/fr.echoid.app( 9720): AssetManager2(0x721fc687b438) locale list changing from [] to [fr-FR]
+01-02 14:23:55.660 I/ActivityTaskManager( 2556): Displayed fr.echoid.app/.Ecran for user 0: +745ms
+01-02 14:23:55.701 I/ImeTracker( 2556): fr.echoid.app:e7f39e00: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 14:23:55.703 I/ImeTracker( 9720): fr.echoid.app:e7f39e00: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 14:23:55.705 I/GoogleInputMethodService( 3261): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 14:23:55.706 W/PackageConfigPersister( 2556): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 14:23:56.326 I/fr.echoid.app( 9720): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+01-02 14:23:59.837 I/AndroidRuntime( 9750): Using default boot image
+01-02 14:23:59.837 I/AndroidRuntime( 9750): Leaving lock profiling enabled
+01-02 14:24:02.081 I/AlarmManager( 3033): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2078602]
+01-02 14:24:02.184 I/AlarmManager( 3033): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2078704]
+01-02 14:24:02.211 I/AlarmManager( 3033): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2078732]
+01-02 14:24:02.583 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 329 [CONTEXT service_id=218 ]
+01-02 14:24:02.777 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 236 uptime_millis: 236 exec_start_elapsed_seconds: 329 [CONTEXT service_id=218 ]
+01-02 14:24:06.743 W/WakeLock( 3033): GCM_HB_ALARM release without a matched acquire! [CONTEXT service_id=259 ]
+01-02 14:24:06.743 W/WakeLock( 3033): GCM_HB_ALARM counter does not exist
+01-02 14:24:06.745 I/AlarmManager( 3033): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 933266]
+01-02 14:24:06.778 I/AlarmManager( 3033): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 933299]
+01-02 14:24:06.779 W/WakeLock( 3033): GCM_CONN_ALARM release without a matched acquire! [CONTEXT service_id=259 ]
+01-02 14:24:06.779 W/WakeLock( 3033): GCM_CONN_ALARM counter does not exist
+01-02 14:24:06.780 I/AlarmManager( 3033): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 933301]
+01-02 14:24:11.399 I/ActivityManager( 2556): Killing 9849:com.android.chrome:privileged_process0/u0a160 (adj 0): stop com.android.chrome due to set debug app
+01-02 14:24:11.400 I/ActivityManager( 2556): Killing 9804:com.android.chrome/u0a160 (adj 0): stop com.android.chrome due to set debug app
+01-02 14:24:11.415 I/AndroidRuntime( 9897): VM exiting with result code 0, cleanup skipped.
+01-02 14:24:11.431 I/fr.echoid.app( 9720): AssetManager2(0x721fc6883138) locale list changing from [] to [fr-FR]
+01-02 14:24:12.685 I/ActivityTaskManager( 2556): Add Task{5ef934f #16 type=standard A=10217:fr.echoid.app} to hidden list because adding Task{2a04a99 #17 type=standard A=10217:fr.echoid.app}
+01-02 14:24:12.685 I/ActivityTaskManager( 2556): START u0 {flg=0x10000000 xflg=0x5 cmp=fr.echoid.app/.Ecran (has extras)} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 14:24:12.864 I/Launcher.IconCache( 2885): Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:24:13.931 I/WindowManager( 2556): setOnBackInvokedCallback(): No window state for package:fr.echoid.app
+01-02 14:24:15.133 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 341 [CONTEXT service_id=218 ]
