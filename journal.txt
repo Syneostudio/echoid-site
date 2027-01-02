@@ -1,0 +1,31 @@
+01-02 14:28:56.758 I/        (    0): AVX version of gcm_enc/dec engaged.
+01-02 14:29:05.271 I/AndroidRuntime(  338): Using default boot image
+01-02 14:29:05.271 I/AndroidRuntime(  338): Leaving lock profiling enabled
+01-02 14:29:10.146 W/PackageParsing(  537): Ignoring duplicate uses-permissions/uses-permissions-sdk-m: com.google.android.c2dm.permission.RECEIVE in package: com.google.android.gm at: Binary XML file line #334
+01-02 14:29:17.038 I/AndroidRuntime(  866): VM exiting with result code 0, cleanup skipped.
+01-02 14:29:30.854 W/gle.android.gm( 1238): Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.GmsIntentOperationChimeraService-Executor] processing com.google.android.gms.gcm.GcmModuleInitIntentOperation for action android.intent.action.LOCKED_BOOT_COMPLETED (2531) at void amee.i(android.content.Context)(:com.google.android.gms@225014047@22.50.14 (190800-499278674):19) waiters=0 in void amee.i(android.content.Context) for 283ms
+01-02 14:29:31.198 I/GCM-GMS ( 1238): Scheduling task to register GMS
+01-02 14:29:31.692 I/AlarmManager( 1105): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 41773]
+01-02 14:29:31.879 E/GCM     ( 1105): Missing checkin config file
+01-02 14:29:31.922 E/GCM     ( 1105): Missing checkin config file
+01-02 14:29:31.933 W/GCM     ( 1105): GCM FAILED TO INITIALIZE - missing checkin
+01-02 14:29:31.956 W/GCM     ( 1105): GCM FAILED TO INITIALIZE - missing checkin
+01-02 14:29:32.115 E/WakeLock( 1105): GCM_HB_ALARM release without a matched acquire!
+01-02 14:29:32.115 W/WakeLock( 1105): GCM_HB_ALARM counter does not exist
+01-02 14:29:32.187 I/SyncIntentOperation( 1238): Setting component enabled: com.google.android.gms.chromesync.sync.GcmBroadcastReceiver [CONTEXT service_id=80 ]
+01-02 14:29:32.760 E/GCM     ( 1105): Missing checkin config file
+01-02 14:29:32.760 W/GCM     ( 1105): GCM FAILED TO INITIALIZE - missing checkin
+01-02 14:29:32.760 E/GCM     ( 1105): Missing checkin config file
+01-02 14:29:32.760 W/GCM     ( 1105): GCM FAILED TO INITIALIZE - missing checkin
+01-02 14:29:33.460 E/GCM     ( 1105): Missing checkin config file
+01-02 14:29:33.460 W/GCM     ( 1105): GCM FAILED TO INITIALIZE - missing checkin
+01-02 14:29:33.462 E/constellation( 1238): [event_manager] Couldn't get GCM token
+01-02 14:29:33.695 W/BroadcastQueue(  537): Target SDK mismatch: receiver ActivityInfo{8fd3a71 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=537, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 14:29:34.131 E/GCM     ( 1105): Missing checkin config file
+01-02 14:29:34.131 W/GCM     ( 1105): GCM FAILED TO INITIALIZE - missing checkin
+01-02 14:29:34.131 E/WakeLock( 1105): GCM_HB_ALARM release without a matched acquire!
+01-02 14:29:34.131 W/WakeLock( 1105): GCM_HB_ALARM counter does not exist
+01-02 14:29:34.266 E/GCM     ( 1105): Missing checkin config file
+01-02 14:29:34.266 W/GCM     ( 1105): GCM FAILED TO INITIALIZE - missing checkin
+01-02 14:29:34.266 E/WakeLock( 1105): GCM_HB_ALARM release without a matched acquire!
+01-02 14:29:34.266 W/WakeLock( 1105): GCM_HB_ALARM counter does not exist
