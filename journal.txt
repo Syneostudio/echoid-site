@@ -417,3 +417,11 @@
 01-02 13:33:37.064 I/AndroidRuntime(12574): Using default boot image
 01-02 13:33:37.064 I/AndroidRuntime(12574): Leaving lock profiling enabled
 01-02 13:33:48.030 W/InputManager-JNI( 4381): Input channel object '41db64d fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 13:34:35.988 I/NetworkScheduler.Stats(10311): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 310 [CONTEXT service_id=218 ]
+01-02 13:34:35.999 W/TapAndPay(10311): 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-02 13:34:36.002 I/NetworkScheduler.Stats(10311): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 24 uptime_millis: 24 exec_start_elapsed_seconds: 310 [CONTEXT service_id=218 ]
+01-02 13:34:38.037 I/ActivityTaskManager( 4381): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=fr.echoid.app/.Ecran} from uid 2000
+01-02 13:34:38.262 W/ziparchive( 4381): Unable to open '/data/app/~~s_5RHvjm6h9c2PCUWc9Kmg==/fr.echoid.app-hfTCGwrVMT8FLkJLSHvaqQ==/base.dm': No such file or directory
+01-02 13:34:38.266 I/ActivityTaskManager( 4381): Displayed fr.echoid.app/.Ecran: +225ms
+01-02 13:34:38.331 W/InputManager-JNI( 4381): Input channel object 'ce3061a Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:34:38.369 I/GoogleInputMethodService( 5194): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)

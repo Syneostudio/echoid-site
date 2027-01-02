@@ -47,3 +47,5 @@
 
  250 s  — Chrome montre : la touche retour
  262 s  oui   le doigt ouvre « Mon salon »
+ 310 s  RATÉ  « retour » ramène à l’agenda : com.google.android.apps.nexuslauncher/.NexusLauncherActivity}
+ 315 s  oui   … puis quitte ECHOID : com.google.android.apps.nexuslauncher/.NexusLauncherActivity}
