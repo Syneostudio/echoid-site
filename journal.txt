@@ -228,3 +228,16 @@
 01-02 14:05:02.836 I/NetworkScheduler.Stats( 9059): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 164 [CONTEXT service_id=218 ]
 01-02 14:05:02.848 I/NetworkScheduler.Stats( 9059): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 19 uptime_millis: 19 exec_start_elapsed_seconds: 164 [CONTEXT service_id=218 ]
 01-02 14:05:02.853 I/AppsFilter( 4300): interaction: PackageSetting{226266e fr.echoid.app/10174} -> PackageSetting{ddc4bf7 com.google.android.gm/10144} BLOCKED
+01-02 14:05:06.663 I/PTCommittedOperation( 9059): Receive new configuration for com.google.android.gms.gcm
+01-02 14:05:06.685 I/NetworkScheduler.Stats( 9059): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 168 [CONTEXT service_id=218 ]
+01-02 14:05:06.690 I/NetworkScheduler.Stats( 9059): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 21 uptime_millis: 21 exec_start_elapsed_seconds: 168 [CONTEXT service_id=218 ]
+01-02 14:05:06.861 I/MlBenchmarkInstaller( 9154): COMMITTED Extra package name: com.google.android.gms.gcm [CONTEXT service_id=340 ]
+01-02 14:05:06.971 I/LPGcmTaskChimeraService( 9154): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 14:05:07.713 I/AndroidRuntime(10032): VM exiting with result code 0, cleanup skipped.
+01-02 14:05:08.860 I/NetworkScheduler.Stats( 9059): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 170 [CONTEXT service_id=218 ]
+01-02 14:05:08.881 I/NetworkScheduler.Stats( 9059): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 33 uptime_millis: 33 exec_start_elapsed_seconds: 170 [CONTEXT service_id=218 ]
+01-02 14:05:12.266 I/AndroidRuntime( 7763): VM exiting with result code 0, cleanup skipped.
+01-02 14:05:12.276 I/AndroidRuntime( 6842): VM exiting with result code 0, cleanup skipped.
+01-02 14:05:12.405 I/ActivityTaskManager( 4300): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} from uid 2000
+01-02 14:05:13.046 W/ziparchive( 4300): Unable to open '/data/app/~~6pqWnFMNxJTzervOa-eR0A==/fr.echoid.app-yz4qFVuRUWO8Bh_kRGafNA==/base.dm': No such file or directory
+01-02 14:05:13.180 I/GoogleInputMethodService( 5109): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)

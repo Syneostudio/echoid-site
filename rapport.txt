@@ -6,3 +6,11 @@
  125 s  oui   les choix restent là
  128 s  oui   il choisit : le téléphone redemande
  153 s        (pas encore : )
+ 176 s  RATÉ  Chrome montre : il refuse d’abord, puis il choisit : introuvable : #page [data-cle="Une notification sur cet appareil-tout"]
+
+ 176 s  — enquête : deux « retour », à 1.5 s
+ 184 s        au départ : Chrome 0 sur 1, page 0 1 agenda null false
+ 187 s        au salon : Chrome 0 sur 1, page 0 1 salon null true
+ 190 s        dans le réglage : Chrome 1 sur 2, page 1 2 salon {"fiche":true} true
+ 191 s        après un « retour » : Chrome 0 sur 2, page 0 2 salon null true
+ 191 s        la page : 27 pointerdown menu (0, agenda) | 28 pointerup menu (0, agenda) | 30 click menu (0, agenda) | 1553 pointerdown menu-salon (0, agenda) | 1553 pointerup menu-salon (0, agenda) | 1563 click menu-salon (0, agenda) | 3716 pointerdown alertes (0, salon) | 3716 pointerup alertes (0, salon) | 3723 click alertes (0, salon) | 3726 pushState {"fiche":true} (0, salon) | 6259 popstate null (0, salon) | 6563 … puis (0, salon)
