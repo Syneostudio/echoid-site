@@ -375,3 +375,5 @@
 01-02 14:14:13.725 W/ziparchive(11342): Unable to open '/data/app/~~sybggseDxShVVVk21Hm0CA==/fr.echoid.app-vF0Fzz100uFeDjWQoobWHA==/base.dm': No such file or directory
 01-02 14:14:14.137 I/fr.echoid.app(11342): Compiler allocated 4160KB to compile void android.widget.TextView.<init>(android.content.Context, android.util.AttributeSet, int, int)
 01-02 14:14:14.426 I/fr.echoid.app(11342): Compiler allocated 4355KB to compile void android.view.ViewRootImpl.performTraversals()
+01-02 14:15:49.409 I/ActivityTaskManager( 4193): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=fr.echoid.app/.Ecran} from uid 2000
+01-02 14:15:49.422 W/ProcessStats( 4193): Tracking association SourceState{5dcbf7b fr.echoid.app/10175 Top #14495} whose proc state 1 is better than process ProcessState{5ab7199 com.google.android.gms.persistent/10120 pkg=com.google.android.gms} proc state 4 (0 skipped)

@@ -34,3 +34,7 @@
  268 s  RATÉ  Chrome montre : tout est fermé : Cannot read properties of undefined (reading 'adresse')
 
  268 s  — Chrome montre : la touche retour
+ 361 s  RATÉ  Chrome montre : la touche retour : la page ne répond pas
+
+ 361 s  — Chrome montre : Chrome se met à jour, puis notre programme s’arrête
+ 364 s        pile : Hist  #0: u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity} t6} < Task{e27758b #10 type=standard A=10175:fr.echoid.app U=0 visible=false visibleRequested=false mode=fullscreen  < Hist  #0: u0 fr.echoid.app/.Ecran} t10} < Task{e27758b #10 type=standard A=10175:fr.echoid.app U=0 visible=false visibleRequested=false mode=fullscreen 
