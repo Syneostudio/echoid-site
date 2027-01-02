@@ -1,1 +1,44 @@
 01-02 13:28:34.445 I/        (    0): AVX version of gcm_enc/dec engaged.
+01-02 13:28:47.771 W/PackageParsing(  537): Ignoring duplicate uses-permissions/uses-permissions-sdk-m: com.google.android.c2dm.permission.RECEIVE in package: com.google.android.gm at: Binary XML file line #309
+01-02 13:29:00.453 I/AndroidRuntime( 1008): VM exiting with result code 0, cleanup skipped.
+01-02 13:29:15.030 I/AndroidRuntime( 2961): Using default boot image
+01-02 13:29:15.030 I/AndroidRuntime( 2961): Leaving lock profiling enabled
+01-02 13:29:17.662 I/AndroidRuntime( 3274): VM exiting with result code 0, cleanup skipped.
+01-02 13:29:21.078 E/AndroidRuntime( 3233): FATAL EXCEPTION: main
+01-02 13:29:21.078 E/AndroidRuntime( 3233): Process: com.android.systemui, PID: 3233
+01-02 13:29:21.078 E/AndroidRuntime( 3233): java.lang.IllegalArgumentException: subscriptionId 1 is not in the list of valid subscriptions
+01-02 13:29:21.078 E/AndroidRuntime( 3233): 	at com.android.systemui.statusbar.pipeline.mobile.data.repository.prod.MobileConnectionsRepositoryImpl.getRepoForSubId(go/retraceme 19693c2b0a8439b7183751b64d60893829dbf56dc1e08e0669fc0cfc55754948:7)
+01-02 13:29:21.078 E/AndroidRuntime( 3233): 	at com.android.systemui.statusbar.pipeline.mobile.data.repository.MobileRepositorySwitcher.getRepoForSubId(go/retraceme 19693c2b0a8439b7183751b64d60893829dbf56dc1e08e0669fc0cfc55754948:24)
+01-02 13:29:21.078 E/AndroidRuntime( 3233): 	at com.android.systemui.statusbar.pipeline.mobile.ui.viewmodel.MobileIconsViewModel.commonViewModelForSub(go/retraceme 19693c2b0a8439b7183751b64d60893829dbf56dc1e08e0669fc0cfc55754948:51)
+01-02 13:29:21.078 E/AndroidRuntime( 3233): 	at com.android.systemui.statusbar.pipeline.mobile.ui.viewmodel.MobileIconsViewModel.viewModelForSub(go/retraceme 19693c2b0a8439b7183751b64d60893829dbf56dc1e08e0669fc0cfc55754948:1)
+01-02 13:29:21.078 E/AndroidRuntime( 3233): 	at com.android.systemui.statusbar.phone.StatusBarIconController$IconManager.addHolder(go/retraceme 19693c2b0a8439b7183751b64d60893829dbf56dc1e08e0669fc0cfc55754948:91)
+01-02 13:29:21.078 E/AndroidRuntime( 3233): 	at com.android.systemui.statusbar.phone.StatusBarIconController$DarkIconManager.onIconAdded(go/retraceme 19693c2b0a8439b7183751b64d60893829dbf56dc1e08e0669fc0cfc55754948:1)
+01-02 13:29:21.078 E/AndroidRuntime( 3233): 	at com.android.systemui.statusbar.phone.StatusBarIconControllerImpl.addIconGroup(go/retraceme 19693c2b0a8439b7183751b64d60893829dbf56dc1e08e0669fc0cfc55754948:91)
+01-02 13:29:21.078 E/AndroidRuntime( 3233): 	at com.android.systemui.statusbar.phone.fragment.CollapsedStatusBarFragment.onViewCreated(go/retraceme 19693c2b0a8439b7183751b64d60893829dbf56dc1e08e0669fc0cfc55754948:315)
+01-02 13:29:21.078 E/AndroidRuntime( 3233): 	at android.app.FragmentManagerImpl.moveToState(FragmentManager.java:1313)
+01-02 13:29:21.078 E/AndroidRuntime( 3233): 	at android.app.FragmentManagerImpl.addAddedFragments(FragmentManager.java:2431)
+01-02 13:29:21.078 E/AndroidRuntime( 3233): 	at android.app.FragmentManagerImpl.executeOpsTogether(FragmentManager.java:2210)
+01-02 13:29:21.078 E/AndroidRuntime( 3233): 	at android.app.FragmentManagerImpl.removeRedundantOperationsAndExecute(FragmentManager.java:2166)
+01-02 13:29:21.078 E/AndroidRuntime( 3233): 	at android.app.FragmentManagerImpl.execPendingActions(FragmentManager.java:2067)
+01-02 13:29:21.078 E/AndroidRuntime( 3233): 	at android.app.FragmentManagerImpl$1.run(FragmentManager.java:742)
+01-02 13:29:21.078 E/AndroidRuntime( 3233): 	at android.os.Handler.handleCallback(Handler.java:958)
+01-02 13:29:21.078 E/AndroidRuntime( 3233): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+01-02 13:29:21.078 E/AndroidRuntime( 3233): 	at android.os.Looper.loopOnce(Looper.java:205)
+01-02 13:29:21.078 E/AndroidRuntime( 3233): 	at android.os.Looper.loop(Looper.java:294)
+01-02 13:29:21.078 E/AndroidRuntime( 3233): 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+01-02 13:29:21.078 E/AndroidRuntime( 3233): 	at java.lang.reflect.Method.invoke(Native Method)
+01-02 13:29:21.078 E/AndroidRuntime( 3233): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+01-02 13:29:21.078 E/AndroidRuntime( 3233): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+01-02 13:29:43.687 I/SyncIntentOperation( 4416): Setting component enabled: com.google.android.gms.chromesync.sync.GcmBroadcastReceiver [CONTEXT service_id=80 ]
+01-02 13:29:46.735 E/WakeLock( 3803): GCM_HB_ALARM release without a matched acquire!
+01-02 13:29:46.735 W/WakeLock( 3803): GCM_HB_ALARM counter does not exist
+01-02 13:29:46.863 I/AlarmManager( 3803): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 79803]
+01-02 13:29:47.208 E/WakeLock( 3803): GCM_HB_ALARM release without a matched acquire!
+01-02 13:29:47.208 W/WakeLock( 3803): GCM_HB_ALARM counter does not exist
+01-02 13:29:47.472 E/constellation( 4416): [event_manager] Couldn't get GCM token
+01-02 13:29:48.285 I/GCM-GMS ( 4416): Scheduling task to register GMS
+01-02 13:29:55.395 E/WakeLock( 3803): GCM_HB_ALARM release without a matched acquire!
+01-02 13:29:55.400 W/WakeLock( 3803): GCM_HB_ALARM counter does not exist
+01-02 13:29:55.624 E/WakeLock( 3803): GCM_HB_ALARM release without a matched acquire!
+01-02 13:29:55.624 W/WakeLock( 3803): GCM_HB_ALARM counter does not exist
+01-02 13:29:55.720 I/AlarmManager( 3803): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 94594]
