@@ -1,0 +1,32 @@
+01-02 13:43:20.143 I/        (    0): AVX version of gcm_enc/dec engaged.
+01-02 13:43:33.876 W/PackageParsing(  500): Ignoring duplicate uses-permissions/uses-permissions-sdk-m: com.google.android.c2dm.permission.RECEIVE in package: com.google.android.gm at: Binary XML file line #337
+01-02 13:43:44.710 I/AndroidRuntime(  913): VM exiting with result code 0, cleanup skipped.
+01-02 13:44:04.419 I/SyncIntentOperation( 1311): Setting component enabled: com.google.android.gms.chromesync.sync.GcmBroadcastReceiver [CONTEXT service_id=80 ]
+01-02 13:44:07.846 E/WakeLock( 1092): GCM_HB_ALARM release without a matched acquire!
+01-02 13:44:07.847 W/WakeLock( 1092): GCM_HB_ALARM counter does not exist
+01-02 13:44:07.852 I/AlarmManager( 1092): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 54835]
+01-02 13:44:07.927 E/WakeLock( 1092): GCM_HB_ALARM release without a matched acquire!
+01-02 13:44:07.927 W/WakeLock( 1092): GCM_HB_ALARM counter does not exist
+01-02 13:44:08.118 I/GCM-GMS ( 1311): Scheduling task to register GMS
+01-02 13:44:08.809 E/constellation( 1311): [event_manager] Couldn't get GCM token
+01-02 13:44:10.166 I/NetworkScheduler.Stats( 1092): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 49 [CONTEXT service_id=218 ]
+01-02 13:44:11.950 I/NetworkScheduler.Stats( 1092): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 3052 uptime_millis: 3052 exec_start_elapsed_seconds: 49 [CONTEXT service_id=218 ]
+01-02 13:44:12.751 I/NetworkScheduler.Stats( 1092): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 53 [CONTEXT service_id=218 ]
+01-02 13:44:12.754 I/NetworkScheduler.Stats( 1092): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 129 uptime_millis: 129 exec_start_elapsed_seconds: 53 [CONTEXT service_id=218 ]
+01-02 13:44:12.951 W/BroadcastQueue(  500): Target SDK mismatch: receiver ActivityInfo{1442420 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=500, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:44:13.564 W/BroadcastQueue(  500): Target SDK mismatch: receiver ActivityInfo{8ef0dfc com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=500, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:44:13.564 W/BroadcastQueue(  500): Target SDK mismatch: receiver ActivityInfo{a5a1b0b com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=500, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:44:14.006 E/WakeLock( 1092): GCM_HB_ALARM release without a matched acquire!
+01-02 13:44:14.006 W/WakeLock( 1092): GCM_HB_ALARM counter does not exist
+01-02 13:44:14.197 E/WakeLock( 1092): GCM_HB_ALARM release without a matched acquire!
+01-02 13:44:14.197 W/WakeLock( 1092): GCM_HB_ALARM counter does not exist
+01-02 13:44:14.200 I/GCM-GMS ( 1311): Registering GMS 745476177629
+01-02 13:44:14.208 I/AlarmManager( 1092): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 66948]
+01-02 13:44:14.272 W/GCM-GMS ( 1311): Failed to get registration: java.io.IOException: AUTHENTICATION_FAILED
+01-02 13:44:14.295 I/NetworkScheduler.Stats( 1092): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 55 [CONTEXT service_id=218 ]
+01-02 13:44:14.419 I/NetworkScheduler.Stats( 1092): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 3 elapsed_millis: 409 uptime_millis: 409 exec_start_elapsed_seconds: 55 [CONTEXT service_id=218 ]
+01-02 13:44:15.346 I/NetworkScheduler.Stats( 1092): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 56 [CONTEXT service_id=218 ]
+01-02 13:44:15.386 I/GCM-GMS ( 1311): Registering GMS for direct boot.
+01-02 13:44:16.599 I/AndroidRuntime( 4023): Using default boot image
+01-02 13:44:16.599 I/AndroidRuntime( 4023): Leaving lock profiling enabled
+01-02 13:44:18.692 I/AndroidRuntime( 4297): VM exiting with result code 0, cleanup skipped.
