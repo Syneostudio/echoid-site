@@ -51,3 +51,9 @@
  256 s  oui   le doigt ouvre « Mon salon »
  261 s  oui   … puis un réglage
  262 s  oui   « retour » ferme le réglage : com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity}
+ 309 s  RATÉ  … puis ramène à l’agenda : com.google.android.apps.nexuslauncher/.NexusLauncherActivity}
+ 312 s  oui   … puis quitte ECHOID : com.google.android.apps.nexuslauncher/.NexusLauncherActivity}
+ 318 s  oui   l’icône le rouvre
+ 319 s        pile : Task{ad5d7b7 #10 type=standard A=10175:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tr < Hist  #1: u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity} t10} < Hist  #0: u0 fr.echoid.app/.Ecran} t10} < Hist  #0: u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity} t6} < Task{ad5d7b7 #10 type=standard A=10175:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tr
+
+ 319 s  — Chrome montre : Chrome se met à jour, puis notre programme s’arrête
