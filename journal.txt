@@ -856,3 +856,18 @@
 01-02 14:25:31.462 I/Launcher.IconCache( 3507): Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{fr.echoid.app/fr.echoid.app.Ecran}
 01-02 14:25:33.516 E/ActivityTaskManager( 3028): setVisibility=false while transition is not collecting or finishing ActivityRecord{a562e8d u0 fr.echoid.app/.Ecran t19} caller=com.android.server.wm.ActivityRecord.setVisibility:5287 com.android.server.wm.ActivityRecord.makeInvisible:6077 com.android.server.wm.EnsureActivitiesVisibleHelper.setActivityVisibilityState:226 com.android.server.wm.EnsureActivitiesVisibleHelper.process:144 com.android.server.wm.TaskFragment.updateActivityVisibilities:1157 com.android.server.wm.Task.lambda$ensureActivitiesVisible$20:4878 com.android.server.wm.Task.$r8$lambda$glAS06h6u0gde7lZWW7SuxTbP1w:0 com.android.server.wm.Task$$ExternalSyntheticLambda16.accept:0 
 01-02 14:25:42.478 W/fr.echoid.app(12368): Cleared Reference was only reachable from finalizer (only reported once)
+01-02 14:25:51.345 E/WakeLock( 8920): GCM_HB_ALARM release without a matched acquire!
+01-02 14:25:51.345 W/WakeLock( 8920): GCM_HB_ALARM counter does not exist
+01-02 14:25:51.352 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 456776]
+01-02 14:25:51.361 E/WakeLock( 8920): GCM_CONN_ALARM release without a matched acquire!
+01-02 14:25:51.361 W/WakeLock( 8920): GCM_CONN_ALARM counter does not exist
+01-02 14:25:52.049 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2166260]
+01-02 14:25:52.087 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2166297]
+01-02 14:25:52.087 E/WakeLock( 8920): GCM_CONN_ALARM release without a matched acquire!
+01-02 14:25:52.089 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2166300]
+01-02 14:25:57.332 E/WakeLock( 8920): GCM_HB_ALARM release without a matched acquire!
+01-02 14:25:57.336 W/WakeLock( 8920): GCM_HB_ALARM counter does not exist
+01-02 14:25:58.065 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2172276]
+01-02 14:25:58.111 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2172322]
+01-02 14:25:58.112 E/WakeLock( 8920): GCM_CONN_ALARM release without a matched acquire!
+01-02 14:25:58.130 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2172341]
