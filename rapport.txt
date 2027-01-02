@@ -3,3 +3,11 @@
 
   80 s  — Chrome montre : la 1.0 devient la 1.1
   81 s        Success
+ 107 s  oui   la 1.0 reçoit les alertes
+ 110 s  oui   la 1.1 prend sa place : Success
+ 127 s  oui   Chrome montre la page
+ 127 s        {"venu":"android-app://fr.echoid.app/","adresse":"http://localhost:4180/?exemple&fige","plein":true,"ecran":[412,843,1.3125,915],"pont":false,"accord":"granted","ou":"https://fcm.googleapis.com/fcm/send/eTCV","longueurs":[87,22,87],"tablette":false,"lien":43}
+ 128 s        pile : Task{c7f875 #9 type=standard A=10193:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tran < Hist  #1: u0 com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabActivity t9} < Hist  #0: u0 fr.echoid.app/.Ecran t9} < Hist  #0: u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7} < Task{c7f875 #9 type=standard A=10193:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tran
+ 128 s  oui   même adresse chez Google, accord gardé, lien rendu
+
+ 128 s  — Chrome montre : la première fois
