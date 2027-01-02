@@ -148,3 +148,18 @@ runner      2432  324 33.0 7464960 5407104 ?     Sl   14:29  29:12 /usr/local/li
 runner      2557  3.0  0.2 1133004 40712 ?       Sl   14:29   0:16 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
 root        1935  2.3  0.7 1439924 116788 ?      Sl   14:26   0:17 /tmp/provjobd2684543147
 runner      2009  0.7  0.8 274425184 132648 ?    Sl   14:27   0:04 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker sp
+[    9.648737] audit: type=1400 audit(1798899993.864:187): apparmor="DENIED" operation="capable" class="cap" profile="systemd-detect-virt" pid=1105 comm="systemd-detect-" capability=38  capname="perfmon"
+[    9.648741] audit: type=1400 audit(1798899993.864:188): apparmor="DENIED" operation="sendmsg" class="file" profile="systemd-detect-virt" name="/att/systemd-detect-virt/run/systemd/notify" pid=1105 comm="systemd-detect-" requested_mask="w" denied_mask="w" fsuid=0 ouid=0
+[    9.657848] audit: type=1400 audit(1798899993.873:189): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="rsyslogd" pid=1006 comm="apparmor_parser"
+[    9.869054] block nvme0n1: No UUID available providing old NGUID
+[    9.963787] loop0: detected capacity change from 0 to 8
+[   10.021258] NET: Registered PF_QIPCRTR protocol family
+[   10.191520] audit: type=1400 audit(1798899994.407:190): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/usr/lib/snapd/snap-confine" pid=1301 comm="apparmor_parser"
+[   10.575056] audit: type=1400 audit(1798899994.791:191): apparmor="STATUS" operation="profile_load" profile="unconfined" name="docker-default" pid=1454 comm="apparmor_parser"
+[   10.811798] systemd-fstab-generator[1611]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   10.845919] Initializing XFRM netlink socket
+[   10.861603] bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
+[   14.564190] systemd-fstab-generator[1883]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   14.908144] Adding 3145724k swap on /swapfile.  Priority:-1 extents:23 across:153100288k SS
+[   48.836488] hv_balloon: Max. dynamic memory size: 16384 MB
+[  210.721390] kvm: kvm [2432]: vcpu0, guest rIP: 0xffffffffa1009cbd Unhandled WRMSR(0xc0010007) = 0xffff
