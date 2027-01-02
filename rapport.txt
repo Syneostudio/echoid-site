@@ -11,3 +11,4 @@
  128 s  oui   même adresse chez Google, accord gardé, lien rendu
 
  128 s  — Chrome montre : la première fois
+ 134 s  oui   le téléphone demande l’accord
