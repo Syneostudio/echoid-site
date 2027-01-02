@@ -4,3 +4,43 @@
 01-02 14:29:03.819 I/AndroidRuntime( 3053): Using default boot image
 01-02 14:29:03.819 I/AndroidRuntime( 3053): Leaving lock profiling enabled
 01-02 14:29:06.231 I/AndroidRuntime( 3356): VM exiting with result code 0, cleanup skipped.
+01-02 14:29:27.685 I/SyncIntentOperation( 4261): Setting component enabled: com.google.android.gms.chromesync.sync.GcmBroadcastReceiver [CONTEXT service_id=80 ]
+01-02 14:29:28.515 I/AlarmManager( 3857): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 72037]
+01-02 14:29:28.571 E/WakeLock( 3857): GCM_HB_ALARM release without a matched acquire!
+01-02 14:29:28.571 W/WakeLock( 3857): GCM_HB_ALARM counter does not exist
+01-02 14:29:28.731 E/WakeLock( 3857): GCM_HB_ALARM release without a matched acquire!
+01-02 14:29:28.731 W/WakeLock( 3857): GCM_HB_ALARM counter does not exist
+01-02 14:29:33.409 I/GCM-GMS ( 4261): Scheduling task to register GMS
+01-02 14:29:36.135 E/constellation( 4261): [event_manager] Couldn't get GCM token
+01-02 14:29:37.244 I/AlarmManager( 3857): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 88044]
+01-02 14:29:38.175 E/WakeLock( 3857): GCM_HB_ALARM release without a matched acquire!
+01-02 14:29:38.175 W/WakeLock( 3857): GCM_HB_ALARM counter does not exist
+01-02 14:29:38.237 E/WakeLock( 3857): GCM_HB_ALARM release without a matched acquire!
+01-02 14:29:38.237 W/WakeLock( 3857): GCM_HB_ALARM counter does not exist
+01-02 14:29:39.707 I/NetworkScheduler.Stats( 3857): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 74 [CONTEXT service_id=218 ]
+01-02 14:29:39.981 I/NetworkScheduler.Stats( 3857): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 1695 uptime_millis: 1695 exec_start_elapsed_seconds: 74 [CONTEXT service_id=218 ]
+01-02 14:29:41.241 I/GCM-GMS ( 4261): Registering GMS for direct boot.
+01-02 14:29:41.244 I/NetworkScheduler.Stats( 3857): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 76 [CONTEXT service_id=218 ]
+01-02 14:29:41.912 I/NetworkScheduler.Stats( 3857): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 77 [CONTEXT service_id=218 ]
+01-02 14:29:41.920 I/NetworkScheduler.Stats( 3857): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 1078 uptime_millis: 1078 exec_start_elapsed_seconds: 77 [CONTEXT service_id=218 ]
+01-02 14:29:41.959 W/GCM-GMS ( 4261): Failed to get direct boot token: java.io.IOException: AUTHENTICATION_FAILED
+01-02 14:29:42.846 I/GCM-GMS ( 4261): Registering GMS 745476177629
+01-02 14:29:42.857 I/NetworkScheduler.Stats( 3857): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 78 [CONTEXT service_id=218 ]
+01-02 14:29:42.906 I/NetworkScheduler.Stats( 3857): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 3 elapsed_millis: 2213 uptime_millis: 2213 exec_start_elapsed_seconds: 76 [CONTEXT service_id=218 ]
+01-02 14:29:42.966 W/GCM-GMS ( 4261): Failed to get registration: java.io.IOException: AUTHENTICATION_FAILED
+01-02 14:29:43.159 I/NetworkScheduler.Stats( 3857): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 3 elapsed_millis: 313 uptime_millis: 313 exec_start_elapsed_seconds: 78 [CONTEXT service_id=218 ]
+01-02 14:29:43.671 I/SdkSandboxManager( 3125): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10192, mPackageName='fr.echoid.app, mAppProcessToken='null'}
+01-02 14:29:43.718 I/SafetyLabelChangedBroadcastReceiver( 3452): received broadcast packageName: fr.echoid.app, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+01-02 14:29:43.742 I/ActivityManager( 3125): Force stopping fr.echoid.app appid=10192 user=0: from pid 6399
+01-02 14:29:43.798 I/ActivityManager( 3125): Force stopping fr.echoid.app appid=10192 user=-1: deletePackageX
+01-02 14:29:43.992 I/ActivityManager( 3125): Force stopping fr.echoid.app appid=10192 user=0: pkg removed
+01-02 14:29:44.796 I/ConditionProviders( 3125): Disallowing condition provider fr.echoid.app (userSet: true)
+01-02 14:29:44.825 I/RollbackManager( 3125): broadcast=ACTION_PACKAGE_FULLY_REMOVED pkg=fr.echoid.app
+01-02 14:29:44.825 W/WifiService( 3125): Couldn't get PackageInfo for package:fr.echoid.app
+01-02 14:29:44.835 I/PasspointManager( 3125): No app ops listener found for fr.echoid.app
+01-02 14:29:44.835 W/WifiService( 3125): Couldn't get PackageInfo for package:fr.echoid.app
+01-02 14:29:44.840 I/PasspointManager( 3125): No app ops listener found for fr.echoid.app
+01-02 14:29:44.907 I/Telecom ( 3125): CarModeTracker: Package fr.echoid.app is not tracked.: SSH.oR@AI8🔒
+01-02 14:29:45.443 I/ActivityManager( 3125): Killing 5272:com.android.chrome/u0a150 (adj 905): stop com.android.chrome due to set debug app
+01-02 14:29:45.492 E/UsbProfileGroupSettingsManager( 3125): handlePackageUpdate could not find package 0/fr.echoid.app
+01-02 14:29:45.492 E/UsbProfileGroupSettingsManager( 3125): android.content.pm.PackageManager$NameNotFoundException: fr.echoid.app
