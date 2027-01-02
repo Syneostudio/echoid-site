@@ -82,3 +82,7 @@
  335 s  oui   l’application prévient, et l’ancien navigateur ne sonne plus : [["Un téléphone, avec l’application","tout"]]
 
  335 s  — Chrome montre : sans internet
+ 347 s  oui   elle le dit
+ 348 s  oui   ECHOID s’ouvre dès qu’il revient
+
+ 353 s  — Chrome montre : la vraie lumière

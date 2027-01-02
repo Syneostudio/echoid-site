@@ -189,3 +189,13 @@ INFO         | Created VkDevice:0x56118ec47000 for application:'Chromium' instan
 ERROR        | flushColorBufferFromVk: Failed to find ColorBuffer:1092
 INFO         | Destroyed VkDevice:0x56118ec47000
 INFO         | Destroyed VkInstance:0x56118e4e1000 for application:'Chromium' engine:''.
+INFO         | Created VkInstance:0x5611b82a3800 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x5611b82a3800 for application:'' engine:''.
+INFO         | Created VkInstance:0x5611b82a3800 for application:'Chromium' engine:''.
+INFO         | Created VkDevice:0x561198dbb000 for application:'Chromium' instance:0x5611b82a3800. ASTC emulation:on CPU decoding:off. Protected memory:off
+INFO         | Destroyed VkDevice:0x561198dbb000
+INFO         | Destroyed VkInstance:0x5611b82a3800 for application:'Chromium' engine:''.
+INFO         | Created VkInstance:0x5611b82a6800 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x5611b82a6800 for application:'' engine:''.
+INFO         | Created VkInstance:0x5611b82a6800 for application:'Chromium' engine:''.
+INFO         | Created VkDevice:0x5611a2f60000 for application:'Chromium' instance:0x5611b82a6800. ASTC emulation:on CPU decoding:off. Protected memory:off

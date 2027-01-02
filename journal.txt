@@ -656,3 +656,28 @@
 01-02 14:15:23.271 I/GoogleInputMethodService( 3223): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
 01-02 14:15:23.433 W/PackageConfigPersister( 2493): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
 01-02 14:15:23.880 I/fr.echoid.app( 9923): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+01-02 14:15:27.406 I/AndroidRuntime( 9953): Using default boot image
+01-02 14:15:27.406 I/AndroidRuntime( 9953): Leaving lock profiling enabled
+01-02 14:15:29.832 I/AlarmManager( 3011): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2095610]
+01-02 14:15:29.887 I/AlarmManager( 3011): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2095665]
+01-02 14:15:29.892 I/AlarmManager( 3011): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2095670]
+01-02 14:15:30.239 I/NetworkScheduler.Stats( 3011): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 345 [CONTEXT service_id=218 ]
+01-02 14:15:30.318 I/NetworkScheduler.Stats( 3011): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 162 uptime_millis: 162 exec_start_elapsed_seconds: 345 [CONTEXT service_id=218 ]
+01-02 14:15:34.586 W/WakeLock( 3011): GCM_HB_ALARM release without a matched acquire! [CONTEXT service_id=259 ]
+01-02 14:15:34.586 W/WakeLock( 3011): GCM_HB_ALARM counter does not exist
+01-02 14:15:34.597 I/AlarmManager( 3011): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 950375]
+01-02 14:15:34.628 I/AlarmManager( 3011): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 950406]
+01-02 14:15:34.641 W/WakeLock( 3011): GCM_CONN_ALARM release without a matched acquire! [CONTEXT service_id=259 ]
+01-02 14:15:34.642 W/WakeLock( 3011): GCM_CONN_ALARM counter does not exist
+01-02 14:15:34.644 I/AlarmManager( 3011): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 950422]
+01-02 14:15:39.262 I/fr.echoid.app( 9923): AssetManager2(0x766f509c7698) locale list changing from [] to [fr-FR]
+01-02 14:15:39.649 I/ActivityTaskManager( 2493): Add Task{1a8868c #17 type=standard A=10217:fr.echoid.app} to hidden list because adding Task{8dd046c #18 type=standard A=10217:fr.echoid.app}
+01-02 14:15:39.650 I/ActivityTaskManager( 2493): START u0 {flg=0x10000000 xflg=0x5 cmp=fr.echoid.app/.Ecran (has extras)} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 14:15:40.517 I/ActivityTaskManager( 2493): Displayed fr.echoid.app/.Ecran for user 0: +865ms
+01-02 14:15:40.585 I/ImeTracker( 2493): fr.echoid.app:ec7d6395: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 14:15:40.586 I/ImeTracker( 9923): fr.echoid.app:ec7d6395: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 14:15:40.661 I/GoogleInputMethodService( 3223): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 14:15:40.670 W/PackageConfigPersister( 2493): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 14:15:41.681 I/Launcher.IconCache( 2874): Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:15:41.740 I/NetworkScheduler.Stats( 3011): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 357 [CONTEXT service_id=218 ]
+01-02 14:15:41.807 I/NetworkScheduler.Stats( 3011): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 66 uptime_millis: 66 exec_start_elapsed_seconds: 357 [CONTEXT service_id=218 ]
