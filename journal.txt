@@ -88,3 +88,27 @@
 01-02 14:59:45.968 I/GCM-GMS ( 4979): Registering GMS 745476177629
 01-02 14:59:45.985 I/NetworkScheduler.Stats( 4602): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 102 [CONTEXT service_id=218 ]
 01-02 14:59:45.986 I/NetworkScheduler.Stats( 4602): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 101 [CONTEXT service_id=218 ]
+01-02 14:59:46.860 I/AiAiEcho( 4850): EchoSearch: AppFetcherImpl is initialized with [19] apps [time=20, reason=fr.echoid.app is added]
+01-02 14:59:46.888 I/NetworkScheduler.Stats( 4602): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 2464 uptime_millis: 2464 exec_start_elapsed_seconds: 101 [CONTEXT service_id=218 ]
+01-02 14:59:49.212 I/Icing   ( 4979): doRemovePackageData fr.echoid.app
+01-02 14:59:49.697 I/AndroidRuntime( 7084): Using default boot image
+01-02 14:59:49.697 I/AndroidRuntime( 7084): Leaving lock profiling enabled
+01-02 14:59:51.161 W/ECHOID  ( 6642): The resource https://syneostudio.github.io/echoid-site/app/lumiere/ailes.webp was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. (https://syneostudio.github.io/echoid-site/app/?venu=:0)
+01-02 14:59:51.161 W/ECHOID  ( 6642): The resource https://syneostudio.github.io/echoid-site/app/lumiere/arche.webp was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. (https://syneostudio.github.io/echoid-site/app/?venu=:0)
+01-02 14:59:53.572 I/AndroidRuntime( 7224): Using default boot image
+01-02 14:59:53.572 I/AndroidRuntime( 7224): Leaving lock profiling enabled
+01-02 14:59:54.376 E/WakeLock( 4602): GCM_HB_ALARM release without a matched acquire!
+01-02 14:59:54.379 W/WakeLock( 4602): GCM_HB_ALARM counter does not exist
+01-02 14:59:54.642 E/WakeLock( 4602): GCM_HB_ALARM release without a matched acquire!
+01-02 14:59:54.642 W/WakeLock( 4602): GCM_HB_ALARM counter does not exist
+01-02 14:59:54.918 E/WakeLock( 4602): GCM_HB_ALARM release without a matched acquire!
+01-02 14:59:54.918 W/WakeLock( 4602): GCM_HB_ALARM counter does not exist
+01-02 14:59:54.920 I/AlarmManager( 4602): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 145392]
+01-02 14:59:56.444 I/NetworkScheduler.Stats( 4602): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 113 [CONTEXT service_id=218 ]
+01-02 14:59:56.456 I/GCM-GMS ( 4979): Registering GMS for direct boot.
+01-02 14:59:57.356 I/AndroidRuntime( 7329): Using default boot image
+01-02 14:59:57.356 I/AndroidRuntime( 7329): Leaving lock profiling enabled
+01-02 14:59:58.197 W/GCM-GMS ( 4979): Failed to get direct boot token: java.io.IOException: AUTHENTICATION_FAILED
+01-02 14:59:58.203 W/GCM-GMS ( 4979): Failed to get registration: java.io.IOException: AUTHENTICATION_FAILED
+01-02 14:59:58.232 I/NetworkScheduler.Stats( 4602): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 3 elapsed_millis: 1898 uptime_millis: 1898 exec_start_elapsed_seconds: 113 [CONTEXT service_id=218 ]
+01-02 14:59:58.459 I/NetworkScheduler.Stats( 4602): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 3 elapsed_millis: 12441 uptime_millis: 12441 exec_start_elapsed_seconds: 102 [CONTEXT service_id=218 ]
