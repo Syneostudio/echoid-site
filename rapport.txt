@@ -1,0 +1,7 @@
+  72 s  Android 12 (31), WebView 91.0.4472.114, Google 22.50.14 (190800-499278674), Chrome 91.0.4472.114, dictée googletts.google-speech-apk_20210729.00_p0.387528199.tnt
+  72 s  oui   elle s’installe : Success
+
+  72 s  — Chrome montre la page simple
+  78 s  oui   elle vient de l’application, avec l’adresse de Google : {"venu":"android-app://fr.echoid.app/","accord":"granted","adresse":"https://fcm.googleapis.com/fcm/send/cxZY","cle":87,"secret":22,"pour":87,"tablette":false}
+  80 s        (Essai 101 : acceptée par Google, essai 1, 0 s)
+  81 s  oui   ECHOID derrière, elle sonne : 317 ms

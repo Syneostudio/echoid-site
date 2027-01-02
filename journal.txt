@@ -147,3 +147,51 @@
 01-02 13:14:25.435 I/AlarmManager( 7743): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 587788]
 01-02 13:14:25.462 I/NetworkScheduler.Stats( 7743): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 57 [CONTEXT service_id=218 ]
 01-02 13:14:25.476 I/NetworkScheduler.Stats( 7743): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 31 uptime_millis: 31 exec_start_elapsed_seconds: 57 [CONTEXT service_id=218 ]
+01-02 13:14:28.744 I/NetworkScheduler.Stats( 7743): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 61 [CONTEXT service_id=218 ]
+01-02 13:14:28.744 I/NetworkScheduler.Stats( 7743): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 22 uptime_millis: 22 exec_start_elapsed_seconds: 61 [CONTEXT service_id=218 ]
+01-02 13:14:30.790 W/PhenotypeConfigurationU( 7743): Update for unknown DeviceConfig package com.google.android.gms.gcm [CONTEXT service_id=204 ]
+01-02 13:14:30.790 W/PhenotypeConfigurationU( 7743): bqxl: No package exists for config package: com.google.android.gms.gcm
+01-02 13:14:30.907 I/PTCommittedOperation( 7743): Receive new configuration for com.google.android.gms.gcm
+01-02 13:14:31.004 I/NetworkScheduler.Stats( 7743): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 63 [CONTEXT service_id=218 ]
+01-02 13:14:31.083 I/NetworkScheduler.Stats( 7743): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 83 uptime_millis: 83 exec_start_elapsed_seconds: 63 [CONTEXT service_id=218 ]
+01-02 13:14:31.772 I/LPGcmTaskChimeraService( 7757): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 13:14:32.889 I/PTCommittedOperation( 7743): Receive new configuration for com.google.android.gms.gcm
+01-02 13:14:32.893 W/PhenotypeConfigurationU( 7743): Update for unknown DeviceConfig package com.google.android.gms.gcm [CONTEXT service_id=204 ]
+01-02 13:14:32.893 W/PhenotypeConfigurationU( 7743): bqxl: No package exists for config package: com.google.android.gms.gcm
+01-02 13:14:32.953 I/NetworkScheduler.Stats( 7743): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 65 [CONTEXT service_id=218 ]
+01-02 13:14:32.973 I/NetworkScheduler.Stats( 7743): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 24 uptime_millis: 24 exec_start_elapsed_seconds: 65 [CONTEXT service_id=218 ]
+01-02 13:14:34.234 W/PhenotypeConfigurationU( 7743): Update for unknown DeviceConfig package com.google.android.gms.gcm [CONTEXT service_id=204 ]
+01-02 13:14:34.234 W/PhenotypeConfigurationU( 7743): bqxl: No package exists for config package: com.google.android.gms.gcm
+01-02 13:14:34.253 I/PTCommittedOperation( 7743): Receive new configuration for com.google.android.gms.gcm
+01-02 13:14:34.335 I/NetworkScheduler.Stats( 7743): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 66 [CONTEXT service_id=218 ]
+01-02 13:14:34.343 I/NetworkScheduler.Stats( 7743): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 22 uptime_millis: 22 exec_start_elapsed_seconds: 66 [CONTEXT service_id=218 ]
+01-02 13:14:37.840 I/MediaProvider( 4153): Invalidating LocalCallingIdentity cache for package fr.echoid.app. Reason: package android.intent.action.PACKAGE_ADDED
+01-02 13:14:37.841 W/BroadcastQueue( 3437): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+01-02 13:14:37.842 W/BroadcastQueue( 3437): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+01-02 13:14:37.842 W/BroadcastQueue( 3437): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+01-02 13:14:37.842 W/BroadcastQueue( 3437): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+01-02 13:14:37.843 W/BroadcastQueue( 3437): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+01-02 13:14:37.844 I/GsaVoiceInteractionSrv( 4167): O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) }
+01-02 13:14:37.865 W/GCM     ( 7743): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 13:14:37.866 W/GCM     ( 7743): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 13:14:37.868 I/FontLog ( 7743): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 13:14:37.887 E/VerityUtils( 3437): Failed to measure fs-verity, errno 1: /data/app/~~DoDRUpjgpDolPBC94GH1VQ==/fr.echoid.app-_5DJi0rUvzeHAHoYMc0irQ==/base.apk
+01-02 13:14:37.890 I/ActivityManager( 3437): Force stopping fr.echoid.app appid=10145 user=0: from pid 8410
+01-02 13:14:37.947 I/ActivityManager( 3437): Force stopping fr.echoid.app appid=10145 user=0: clear data
+01-02 13:14:37.948 I/ActivityManager( 3437): Force stopping fr.echoid.app appid=10145 user=-1: clearApplicationUserData
+01-02 13:14:38.059 I/ActivityTaskManager( 3437): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} from uid 2000
+01-02 13:14:38.077 I/ActivityManager( 3437): Start proc 8490:fr.echoid.app/u0a145 for pre-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:14:38.085 I/fr.echoid.app( 8490): Late-enabling -Xcheck:jni
+01-02 13:14:38.095 W/fr.echoid.app( 8490): Unexpected CPU variant for X86 using defaults: x86_64
+01-02 13:14:38.099 I/Icing   ( 7757): doRemovePackageData fr.echoid.app
+01-02 13:14:38.142 I/MediaProvider( 4153): Begin Intent { act=android.intent.action.PACKAGE_DATA_CLEARED dat=package:fr.echoid.app flg=0x1000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+01-02 13:14:38.143 I/MediaProvider( 4153): End Intent { act=android.intent.action.PACKAGE_DATA_CLEARED dat=package:fr.echoid.app flg=0x1000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+01-02 13:14:38.357 I/ActivityTaskManager( 3437): Displayed fr.echoid.app/.Ecran: +294ms
+01-02 13:14:38.816 W/InputManager-JNI( 3437): Input channel object '2cfae31 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:14:46.300 I/AlarmManager( 7743): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 638653]
+01-02 13:14:46.307 W/ChimeraUtils( 7743): Module com.google.android.gms.gcm has empty metadata display_name_string_id
+01-02 13:14:46.318 I/AlarmManager( 7743): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 638671]
+01-02 13:14:46.323 W/GCM     ( 7743): Invalid request, no callback for what: 3
+01-02 13:14:46.327 W/NotifBindPipeline( 3599): Row is not set so pipeline will not run. notif = 0|fr.echoid.app|1|message-101|10145
+01-02 13:14:49.287 I/AndroidRuntime( 8765): Using default boot image
+01-02 13:14:49.287 I/AndroidRuntime( 8765): Leaving lock profiling enabled
