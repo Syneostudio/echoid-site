@@ -297,3 +297,23 @@
 01-02 14:54:26.577 I/NetworkScheduler.Stats(10344): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 167 uptime_millis: 167 exec_start_elapsed_seconds: 205 [CONTEXT service_id=218 ]
 01-02 14:54:29.913 I/AndroidRuntime(11407): Using default boot image
 01-02 14:54:29.913 I/AndroidRuntime(11407): Leaving lock profiling enabled
+01-02 14:54:33.628 I/AndroidRuntime(11426): Using default boot image
+01-02 14:54:33.628 I/AndroidRuntime(11426): Leaving lock profiling enabled
+01-02 14:54:36.994 I/AndroidRuntime(11452): Using default boot image
+01-02 14:54:36.994 I/AndroidRuntime(11452): Leaving lock profiling enabled
+01-02 14:54:41.272 I/NetworkScheduler.Stats(10344): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 220 [CONTEXT service_id=218 ]
+01-02 14:54:41.322 I/NetworkScheduler.Stats(10344): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 64 uptime_millis: 64 exec_start_elapsed_seconds: 220 [CONTEXT service_id=218 ]
+01-02 14:54:41.448 W/TapAndPay(10344): 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-02 14:54:41.527 I/NetworkScheduler.Stats(10344): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 220 [CONTEXT service_id=218 ]
+01-02 14:54:41.527 I/NetworkScheduler.Stats(10344): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 3 elapsed_millis: 31 uptime_millis: 31 exec_start_elapsed_seconds: 220 [CONTEXT service_id=218 ]
+01-02 14:54:41.705 I/AndroidRuntime(11488): Using default boot image
+01-02 14:54:41.705 I/AndroidRuntime(11488): Leaving lock profiling enabled
+01-02 14:54:41.914 I/AndroidRuntime(11491): VM exiting with result code 0, cleanup skipped.
+01-02 14:54:44.701 I/LPGcmTaskChimeraService(10425): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 14:54:46.555 I/AndroidRuntime(11575): VM exiting with result code 0, cleanup skipped.
+01-02 14:54:48.929 I/AndroidRuntime(11599): VM exiting with result code 0, cleanup skipped.
+01-02 14:54:50.361 I/AndroidRuntime(11622): Using default boot image
+01-02 14:54:50.361 I/AndroidRuntime(11622): Leaving lock profiling enabled
+01-02 14:54:51.164 I/AndroidRuntime(11638): VM exiting with result code 0, cleanup skipped.
+01-02 14:54:54.276 I/NetworkScheduler.Stats(10344): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 233 [CONTEXT service_id=218 ]
+01-02 14:54:54.499 I/NetworkScheduler.Stats(10344): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 214 uptime_millis: 214 exec_start_elapsed_seconds: 233 [CONTEXT service_id=218 ]
