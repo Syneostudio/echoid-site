@@ -373,3 +373,29 @@
 01-02 13:32:49.307 I/NetworkScheduler.Stats(10311): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 204 [CONTEXT service_id=218 ]
 01-02 13:32:49.308 I/NetworkScheduler.Stats(10311): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 50 uptime_millis: 50 exec_start_elapsed_seconds: 204 [CONTEXT service_id=218 ]
 01-02 13:32:50.676 I/AlarmManager(10311): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 765442]
+01-02 13:33:10.321 I/AlarmManager(10311): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 785088]
+01-02 13:33:10.326 I/AlarmManager(10311): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 345092]
+01-02 13:33:10.342 W/GCM     (10311): Invalid request, no callback for what: 3
+01-02 13:33:10.636 W/BroadcastQueue( 4381): Background execution not allowed: receiving Intent { act=android.intent.action.ACTION_POWER_CONNECTED flg=0x4000010 (has extras) } to com.google.android.gms/.gcm.nts.SchedulerReceiver
+01-02 13:33:10.686 I/AlarmManager(10311): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 785452]
+01-02 13:33:10.981 I/NetworkScheduler.Stats(10311): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:10 exec_start_elapsed_seconds: 225 [CONTEXT service_id=218 ]
+01-02 13:33:10.984 W/TapAndPay(10311): 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-02 13:33:10.985 I/NetworkScheduler.Stats(10311): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:10 result: 3 elapsed_millis: 52 uptime_millis: 52 exec_start_elapsed_seconds: 225 [CONTEXT service_id=218 ]
+01-02 13:33:14.079 I/ActivityManager( 4381): Killing 9020:fr.echoid.app/u0a175 (adj 900): kill background
+01-02 13:33:14.086 W/UsageStatsService( 4381): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 158004366)
+01-02 13:33:14.093 I/WindowManager( 4381): WIN DEATH: Window{e6ab64e u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:33:14.094 W/InputManager-JNI( 4381): Input channel object 'e6ab64e fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 13:33:15.661 I/AlarmManager(10311): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 790428]
+01-02 13:33:15.666 I/AlarmManager(10311): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 350432]
+01-02 13:33:15.680 I/ActivityManager( 4381): Start proc 11799:fr.echoid.app/u0a175 for broadcast {fr.echoid.app/fr.echoid.app.Reception}
+01-02 13:33:15.684 I/fr.echoid.app(11799): Late-enabling -Xcheck:jni
+01-02 13:33:15.703 I/fr.echoid.app(11799): Using CollectorTypeCC GC.
+01-02 13:33:15.703 W/fr.echoid.app(11799): Unexpected CPU variant for x86: x86_64.
+01-02 13:33:15.703 W/fr.echoid.app(11799): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 13:33:15.738 W/ziparchive(11799): Unable to open '/data/app/~~s_5RHvjm6h9c2PCUWc9Kmg==/fr.echoid.app-hfTCGwrVMT8FLkJLSHvaqQ==/base.dm': No such file or directory
+01-02 13:33:15.738 W/ziparchive(11799): Unable to open '/data/app/~~s_5RHvjm6h9c2PCUWc9Kmg==/fr.echoid.app-hfTCGwrVMT8FLkJLSHvaqQ==/base.dm': No such file or directory
+01-02 13:33:15.762 W/GCM     (10311): Invalid request, no callback for what: 3
+01-02 13:33:16.176 I/NetworkScheduler.Stats(10311): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 230 [CONTEXT service_id=218 ]
+01-02 13:33:16.191 I/NetworkScheduler.Stats(10311): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 64 uptime_millis: 64 exec_start_elapsed_seconds: 230 [CONTEXT service_id=218 ]
+01-02 13:33:16.424 I/NetworkScheduler.Stats(10311): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 231 [CONTEXT service_id=218 ]
+01-02 13:33:16.460 I/NetworkScheduler.Stats(10311): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 113 uptime_millis: 113 exec_start_elapsed_seconds: 231 [CONTEXT service_id=218 ]
