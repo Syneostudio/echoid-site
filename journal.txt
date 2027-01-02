@@ -316,3 +316,14 @@
 01-02 14:20:36.643 I/ImeTracker( 6454): fr.echoid.app:24ab7133: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
 01-02 14:20:36.670 I/GoogleInputMethodService( 3261): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
 01-02 14:20:36.680 W/PackageConfigPersister( 2556): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 14:20:43.052 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 129 [CONTEXT service_id=218 ]
+01-02 14:20:43.086 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 43 uptime_millis: 43 exec_start_elapsed_seconds: 129 [CONTEXT service_id=218 ]
+01-02 14:20:45.662 I/AndroidRuntime( 6904): Using default boot image
+01-02 14:20:45.662 I/AndroidRuntime( 6904): Leaving lock profiling enabled
+01-02 14:20:46.127 I/LPGcmTaskChimeraService( 3519): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 14:20:46.536 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 133 [CONTEXT service_id=218 ]
+01-02 14:20:46.572 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 33 uptime_millis: 33 exec_start_elapsed_seconds: 133 [CONTEXT service_id=218 ]
+01-02 14:20:49.815 I/AndroidRuntime( 7120): Using default boot image
+01-02 14:20:49.815 I/AndroidRuntime( 7120): Leaving lock profiling enabled
+01-02 14:20:51.548 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 138 [CONTEXT service_id=218 ]
+01-02 14:20:51.551 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 14 uptime_millis: 14 exec_start_elapsed_seconds: 138 [CONTEXT service_id=218 ]
