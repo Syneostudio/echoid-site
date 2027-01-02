@@ -126,3 +126,5 @@ INFO         | Changing language, country or locale...
 INFO         | Changing locale to fr-FR
 INFO         | Restarting framework.
 ERROR        | bad color buffer handle 56
+INFO         | Created VkInstance:0x5651b6492800 for application:'Chromium' engine:''.
+INFO         | Created VkDevice:0x56519c613000 for application:'Chromium' instance:0x5651b6492800. ASTC emulation:on CPU decoding:off. Protected memory:off
