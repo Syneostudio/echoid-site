@@ -10,3 +10,9 @@ runner      2417  232 28.6 6742288 4695760 ?     Sl   14:43   1:36 /usr/local/li
 runner      2701  100  0.0  10100  4216 ?        R    14:43   0:00 ps aux --sort=-%cpu
 runner      2695 50.0  0.0  13400  5300 ?        S    14:43   0:00 /usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 
 runner      2691 12.5  0.0  96352  5556 ?        S    14:43   0:00 /usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 
+14:44:21
+Mem:           15983        5635         211          53       10534       10347
+runner      2417  278 29.8 6798660 4881776 ?     Sl   14:43   2:54 /usr/local/lib/android/sdk/emulator/qemu/linux-x86_64/qemu-syst
+root        1933  2.3  0.7 1440180 114632 ?      Sl   14:41   0:03 /tmp/provjobd3948537295
+runner      1986  1.6  0.8 274442684 136332 ?    Sl   14:41   0:02 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker sp
+root           1  1.6  0.1  25444 16764 ?        Ss   14:41   0:02 /sbin/init
