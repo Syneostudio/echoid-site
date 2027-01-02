@@ -245,3 +245,27 @@
 01-02 14:52:58.076 I/AndroidRuntime( 9200): Leaving lock profiling enabled
 01-02 14:52:58.669 I/NetworkScheduler.Stats( 8736): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 125 [CONTEXT service_id=218 ]
 01-02 14:52:58.812 I/NetworkScheduler.Stats( 8736): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 153 uptime_millis: 153 exec_start_elapsed_seconds: 125 [CONTEXT service_id=218 ]
+01-02 14:52:59.007 I/NetworkScheduler.Stats( 8736): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 125 [CONTEXT service_id=218 ]
+01-02 14:52:59.031 I/NetworkScheduler.Stats( 8736): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 42 uptime_millis: 42 exec_start_elapsed_seconds: 125 [CONTEXT service_id=218 ]
+01-02 14:53:00.194 I/AndroidRuntime( 9257): Using default boot image
+01-02 14:53:00.194 I/AndroidRuntime( 9257): Leaving lock profiling enabled
+01-02 14:53:01.314 I/AccessibilityNodeInfoDumper( 9257): Null child 0/2, parent: android.view.accessibility.AccessibilityNodeInfo@1bb5a; boundsInParent: Rect(0, 147 - 413, 935); boundsInScreen: Rect(0, 210 - 1084, 2276); packageName: com.android.chrome; className: android.webkit.WebView; text: ECHOID pour Android; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: true; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: true; importantForAccessibility: false; visible: true; actions: [AccessibilityAction: ACTION_NEXT_HTML_ELEMENT - null, AccessibilityAction: ACTION_PREVIOUS_HTML_ELEMENT - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null, AccessibilityAction: ACTION_CONTEXT_CLICK - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_CLEAR_FOCUS - null, AccessibilityAction: ACTION_CLEAR_ACCESSIBILITY_FOCUS - null]
+01-02 14:53:01.315 I/AccessibilityNodeInfoDumper( 9257): Null child 1/2, parent: android.view.accessibility.AccessibilityNodeInfo@1bb5a; boundsInParent: Rect(0, 147 - 413, 935); boundsInScreen: Rect(0, 210 - 1084, 2276); packageName: com.android.chrome; className: android.webkit.WebView; text: ECHOID pour Android; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: true; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: true; importantForAccessibility: false; visible: true; actions: [AccessibilityAction: ACTION_NEXT_HTML_ELEMENT - null, AccessibilityAction: ACTION_PREVIOUS_HTML_ELEMENT - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null, AccessibilityAction: ACTION_CONTEXT_CLICK - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_CLEAR_FOCUS - null, AccessibilityAction: ACTION_CLEAR_ACCESSIBILITY_FOCUS - null]
+01-02 14:53:01.992 W/PhenotypeConfigurationU( 8736): Update for unknown DeviceConfig package com.google.android.gms.gcm [CONTEXT service_id=204 ]
+01-02 14:53:01.992 W/PhenotypeConfigurationU( 8736): bqxl: No package exists for config package: com.google.android.gms.gcm
+01-02 14:53:01.993 I/PTCommittedOperation( 8736): Receive new configuration for com.google.android.gms.gcm
+01-02 14:53:03.525 I/NetworkScheduler.Stats( 8736): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 129 [CONTEXT service_id=218 ]
+01-02 14:53:03.846 I/NetworkScheduler.Stats( 8736): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 937 uptime_millis: 937 exec_start_elapsed_seconds: 129 [CONTEXT service_id=218 ]
+01-02 14:53:05.684 I/LPGcmTaskChimeraService( 8835): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 14:53:06.628 I/AndroidRuntime( 9322): Using default boot image
+01-02 14:53:06.628 I/AndroidRuntime( 9322): Leaving lock profiling enabled
+01-02 14:53:08.852 I/AndroidRuntime( 9348): Using default boot image
+01-02 14:53:08.852 I/AndroidRuntime( 9348): Leaving lock profiling enabled
+01-02 14:53:10.856 I/AndroidRuntime( 9367): Using default boot image
+01-02 14:53:10.856 I/AndroidRuntime( 9367): Leaving lock profiling enabled
+01-02 14:53:13.366 I/AndroidRuntime( 9388): Using default boot image
+01-02 14:53:13.366 I/AndroidRuntime( 9388): Leaving lock profiling enabled
+01-02 14:53:15.872 I/AndroidRuntime( 9408): Using default boot image
+01-02 14:53:15.872 I/AndroidRuntime( 9408): Leaving lock profiling enabled
+01-02 14:53:18.383 I/AndroidRuntime( 9426): Using default boot image
+01-02 14:53:18.383 I/AndroidRuntime( 9426): Leaving lock profiling enabled
