@@ -160,3 +160,11 @@ INFO         | Destroyed VkInstance:0x558d93111000 for application:'Chromium' en
 INFO         | Created VkInstance:0x558da8eeb000 for application:'' engine:''.
 INFO         | Destroyed VkInstance:0x558da8eeb000 for application:'' engine:''.
 INFO         | Created VkInstance:0x558da8eeb000 for application:'Chromium' engine:''.
+INFO         | Created VkDevice:0x558d92fd2000 for application:'Chromium' instance:0x558da8eeb000. ASTC emulation:on CPU decoding:off. Protected memory:off
+INFO         | Destroyed VkDevice:0x558d92fd2000
+INFO         | Destroyed VkInstance:0x558da8eeb000 for application:'Chromium' engine:''.
+ERROR        | bad color buffer handle 925
+INFO         | Created VkInstance:0x558da96d3800 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x558da96d3800 for application:'' engine:''.
+INFO         | Created VkInstance:0x558da96d3800 for application:'Chromium' engine:''.
+INFO         | Created VkDevice:0x558d94b57000 for application:'Chromium' instance:0x558da96d3800. ASTC emulation:on CPU decoding:off. Protected memory:off
