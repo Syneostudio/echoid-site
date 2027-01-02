@@ -179,3 +179,13 @@
 01-02 14:32:00.940 I/GCM-GMS ( 3514): Scheduling task to register GMS
 01-02 14:32:02.287 I/AndroidRuntime( 5768): Using default boot image
 01-02 14:32:02.287 I/AndroidRuntime( 5768): Leaving lock profiling enabled
+01-02 14:32:07.383 I/AndroidRuntime( 5888): Using default boot image
+01-02 14:32:07.383 I/AndroidRuntime( 5888): Leaving lock profiling enabled
+01-02 14:32:10.646 W/NetworkScheduler( 3132): Immediate task was not started com.google.android.gms/.tapandpay.gcmtask.TapAndPayGcmTaskService{u=0 tag="hce.dynamic_aid_registration.oneoff" trigger=window{start=0s,end=1s,earliest=-7s,latest=-6s} requirements=[NET_ANY,PREFERRED_CHARGING] attributes=[] scheduled=-7s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=PENDING retries=0 client_lib=GMS_TASK_SCHEDULER-252635000}. Rescheduling immediate tasks can cause excessive battery drain.
+01-02 14:32:19.980 I/AlarmManager( 3132): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 165664]
+01-02 14:32:21.184 I/GCM-GMS ( 3514): Scheduling task to register GMS
+01-02 14:32:21.939 W/BugleRcsEngine( 6019): There is already an FCM tickle listener for message: Request re-configuration! [CONTEXT thread_id=70 ]
+01-02 14:32:21.939 W/BugleRcsEngine( 6019): There is already an FCM tickle listener for message: Reset Provisioning Engine! [CONTEXT thread_id=70 ]
+01-02 14:32:21.940 W/BugleRcsEngine( 6019): There is already an FCM tickle listener for message: Send keep-alive! [CONTEXT thread_id=70 ]
+01-02 14:32:22.236 I/AndroidRuntime( 6122): Using default boot image
+01-02 14:32:22.236 I/AndroidRuntime( 6122): Leaving lock profiling enabled
