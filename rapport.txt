@@ -76,3 +76,6 @@
  359 s  — Chrome montre : bloquées dans les réglages
  380 s  oui   la page le sait, et propose la touche : Une notification sur cet appareil Les notifications d’ECHOID sont bloquées sur cet appareil. Les permettre Un e-mail jamais le soir à chaque fois Les notifications, à partir de 8 h jusqu’à 20 h ECHOID
  384 s  oui   la touche ouvre le réglage d’ECHOID : com.android.settings/.Settings$AppNotificationSettingsActivity
+ 390 s  oui   permises, la page le sait au retour : granted
+
+ 391 s  — Chrome montre : arriver d’un autre navigateur
