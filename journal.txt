@@ -382,3 +382,14 @@
 01-02 13:52:50.608 I/AndroidRuntime(11687): Using default boot image
 01-02 13:52:50.608 I/AndroidRuntime(11687): Leaving lock profiling enabled
 01-02 13:52:52.854 I/ActivityTaskManager( 4256): START u0 {act=fr.echoid.app.ALERTE.message-104 flg=0x10000000 cmp=fr.echoid.app/.Accueil (has extras)} from uid 10175
+01-02 13:52:54.512 W/ziparchive( 4256): Unable to open '/data/app/~~PYdYxJDazW_YkQ9n4BnqBA==/fr.echoid.app-ZrK6TqqqDREf8zOVYwJpyQ==/base.dm': No such file or directory
+01-02 13:52:54.531 I/GoogleInputMethodService( 5126): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 13:52:54.549 I/ActivityTaskManager( 4256): Displayed fr.echoid.app/.Ecran: +1s654ms
+01-02 13:52:55.200 W/InputManager-JNI( 4256): Input channel object '6077685 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:53:03.236 I/AndroidRuntime(12063): Using default boot image
+01-02 13:53:03.236 I/AndroidRuntime(12063): Leaving lock profiling enabled
+01-02 13:53:04.562 I/NetworkScheduler.Stats( 9309): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 242 [CONTEXT service_id=218 ]
+01-02 13:53:04.584 I/NetworkScheduler.Stats( 9309): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 52 uptime_millis: 52 exec_start_elapsed_seconds: 242 [CONTEXT service_id=218 ]
+01-02 13:53:06.859 I/ActivityTaskManager( 4256): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} from uid 2000
+01-02 13:53:07.161 W/ziparchive( 4256): Unable to open '/data/app/~~PYdYxJDazW_YkQ9n4BnqBA==/fr.echoid.app-ZrK6TqqqDREf8zOVYwJpyQ==/base.dm': No such file or directory
+01-02 13:53:07.275 I/GoogleInputMethodService( 5126): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
