@@ -72,3 +72,4 @@
  327 s  oui   ECHOID s’ouvre dès qu’il revient
 
  333 s  — Chrome montre : la vraie lumière
+ 358 s  oui   la page s’ouvre
