@@ -8,3 +8,6 @@
  119 s        dans une fiche : 2 dans [auto_toplevel:/?exemple, link:/?exemple, link:/?exemple], a été touchée : true, longueur 3, état {"ecran":"salon","fiche":true}
  123 s        2. application, du doigt, dans une fiche : toujours ECHOID, salon
  127 s           … encore : toujours ECHOID, agenda
+ 152 s  RATÉ  enquête : la touche retour : introuvable : button[data-cle="menu-salon"]
+
+ 152 s  1 réussis, 1 ratés
