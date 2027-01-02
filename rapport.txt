@@ -61,3 +61,10 @@
 
  277 s  — Chrome montre : les permettre
  291 s  RATÉ  la page sait qu’elles sont bloquées, et propose la touche : Une notification sur cet appareil jamais l’essentiel tout Un e-mail jamais le soir à chaque fois Les notifications, à partir de 8 h jusqu’à 20 h L’essentiel : messages, questions, et ce qui change auj
+ 303 s  RATÉ  Chrome montre : les permettre : introuvable : #page [data-cle="installer"]
+
+ 303 s  — Chrome montre : arriver d’un autre navigateur
+ 315 s  oui   il passe son lien : http://localhost:4180/?exemple&fige
+ 315 s  oui   l’application prévient, et l’ancien navigateur ne sonne plus : [["Un téléphone, avec l’application","tout"]]
+
+ 315 s  — Chrome montre : sans internet
