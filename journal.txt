@@ -645,3 +645,4 @@
 01-02 13:24:37.166 I/NetworkScheduler.Stats( 7634): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 71 uptime_millis: 71 exec_start_elapsed_seconds: 229 [CONTEXT service_id=218 ]
 01-02 13:24:38.839 I/AndroidRuntime(10619): Using default boot image
 01-02 13:24:38.839 I/AndroidRuntime(10619): Leaving lock profiling enabled
+01-02 13:24:52.211 W/InputManager-JNI( 3112): Input channel object '1e57ff9 fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
