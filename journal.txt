@@ -466,3 +466,30 @@
 01-02 14:58:28.088 E/VerityUtils( 4333): Failed to measure fs-verity, errno 1: /data/app/~~URP2qYPGIsjJYJxTsEwTSQ==/fr.echoid.app-5ZMWMXtGgqBKdqn1VBFANw==/base.apk
 01-02 14:58:28.250 E/VerityUtils( 4333): Failed to measure fs-verity, errno 1: /data/app/~~URP2qYPGIsjJYJxTsEwTSQ==/fr.echoid.app-5ZMWMXtGgqBKdqn1VBFANw==/base.apk
 01-02 14:58:28.626 W/SQLiteLog(10425): (28) double-quoted string literal: "fr.echoid.app"
+01-02 14:58:33.025 I/AndroidRuntime(13257): Using default boot image
+01-02 14:58:33.025 I/AndroidRuntime(13257): Leaving lock profiling enabled
+01-02 14:58:35.118 I/AndroidRuntime(13278): Using default boot image
+01-02 14:58:35.118 I/AndroidRuntime(13278): Leaving lock profiling enabled
+01-02 14:58:35.228 I/NetworkScheduler.Stats(10344): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 453 [CONTEXT service_id=218 ]
+01-02 14:58:35.229 W/TapAndPay(10344): 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-02 14:58:35.243 I/NetworkScheduler.Stats(10344): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 453 [CONTEXT service_id=218 ]
+01-02 14:58:35.288 I/NetworkScheduler.Stats(10344): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 168 uptime_millis: 168 exec_start_elapsed_seconds: 453 [CONTEXT service_id=218 ]
+01-02 14:58:35.360 I/NetworkScheduler.Stats(10344): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:9 result: 3 elapsed_millis: 148 uptime_millis: 148 exec_start_elapsed_seconds: 453 [CONTEXT service_id=218 ]
+01-02 14:58:37.708 I/AndroidRuntime(13322): Using default boot image
+01-02 14:58:37.708 I/AndroidRuntime(13322): Leaving lock profiling enabled
+01-02 14:58:40.220 I/AndroidRuntime(13347): Using default boot image
+01-02 14:58:40.220 I/AndroidRuntime(13347): Leaving lock profiling enabled
+01-02 14:58:42.729 I/AndroidRuntime(13378): Using default boot image
+01-02 14:58:42.729 I/AndroidRuntime(13378): Leaving lock profiling enabled
+01-02 14:58:45.272 I/AndroidRuntime(13407): Using default boot image
+01-02 14:58:45.272 I/AndroidRuntime(13407): Leaving lock profiling enabled
+01-02 14:58:47.392 I/ActivityTaskManager( 4333): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=fr.echoid.app/.Ecran} from uid 2000
+01-02 14:58:47.415 I/ActivityManager( 4333): Start proc 13445:fr.echoid.app/u0a175 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:58:47.427 I/fr.echoid.app(13445): Using CollectorTypeCC GC.
+01-02 14:58:47.427 W/fr.echoid.app(13445): Unexpected CPU variant for x86: x86_64.
+01-02 14:58:47.427 W/fr.echoid.app(13445): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 14:58:47.701 W/fr.echoid.app(13445): Entry not found
+01-02 14:58:49.212 I/ActivityTaskManager( 4333): Displayed fr.echoid.app/.Ecran: +1s751ms
+01-02 14:58:49.539 I/AndroidRuntime(13546): Using default boot image
+01-02 14:58:49.540 I/AndroidRuntime(13546): Leaving lock profiling enabled
+01-02 14:58:50.035 W/InputManager-JNI( 4333): Input channel object 'c835ac6 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!

@@ -124,3 +124,9 @@ runner      2628  353 32.3 7543808 5299592 ?     Sl   14:50  26:27 /usr/local/li
 runner      2726  3.6  0.2 1133004 43428 ?       Sl   14:50   0:16 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
 root        2119  3.2  0.7 1440180 114872 ?      Sl   14:49   0:18 /tmp/provjobd1436206618
 root         400  2.2  0.0   5572  4712 ?        Ss   14:48   0:12 /usr/lib/linux-tools/7.0.0-1024-azure/hv_kvp_daemon -n
+14:58:50
+Mem:           15983        6327         271         109        9839        9655
+runner      2628  341 33.9 8030912 5562652 ?     Sl   14:50  26:49 /usr/local/lib/android/sdk/emulator/qemu/linux-x86_64/qemu-syst
+runner      2726  3.5  0.2 1133004 43448 ?       Sl   14:50   0:16 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
+root        2119  3.2  0.7 1440180 115248 ?      Sl   14:49   0:19 /tmp/provjobd1436206618
+root         400  2.1  0.0   5572  4712 ?        Ss   14:48   0:12 /usr/lib/linux-tools/7.0.0-1024-azure/hv_kvp_daemon -n
