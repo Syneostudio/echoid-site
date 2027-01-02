@@ -1,0 +1,4 @@
+ 112 s  Android 13 (33), WebView undefined, Google undefined, Chrome undefined, dictée undefined
+ 125 s  oui   elle s’installe : Success
+
+ 125 s  — Chrome montre : six ouvertures, sans une image blanche
