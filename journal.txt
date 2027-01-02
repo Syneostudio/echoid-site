@@ -427,3 +427,11 @@
 01-02 13:24:22.439 W/PackageConfigPersister( 2611): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
 01-02 13:24:23.192 I/NetworkScheduler.Stats( 3105): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 232 [CONTEXT service_id=218 ]
 01-02 13:24:23.260 I/NetworkScheduler.Stats( 3105): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 77 uptime_millis: 77 exec_start_elapsed_seconds: 232 [CONTEXT service_id=218 ]
+01-02 13:24:23.959 I/NetworkScheduler.Stats( 3105): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 233 [CONTEXT service_id=218 ]
+01-02 13:24:23.960 I/NetworkScheduler.Stats( 3105): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 10 uptime_millis: 10 exec_start_elapsed_seconds: 233 [CONTEXT service_id=218 ]
+01-02 13:24:25.357 I/AndroidRuntime( 8561): Using default boot image
+01-02 13:24:25.357 I/AndroidRuntime( 8561): Leaving lock profiling enabled
+01-02 13:24:35.205 I/NotificationListener( 2993): Handling notification state refresh for fr.echoid.app#0
+01-02 13:24:35.674 I/fr.echoid.app( 7915): Background concurrent mark compact GC freed 1933KB AllocSpace bytes, 2(40KB) LOS objects, 49% free, 1781KB/3563KB, paused 39us,32.125ms total 150.271ms
+01-02 13:24:39.570 I/ActivityTaskManager( 2611): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 cmp=fr.echoid.app/.Ecran} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 13:24:40.107 I/ActivityTaskManager( 2611): Displayed fr.echoid.app/.Ecran for user 0: +523ms

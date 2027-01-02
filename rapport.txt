@@ -46,3 +46,5 @@
  231 s        pile : Task{16cbae3 #10 type=standard A=10217:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tr < Hist  #1: u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity t10} < Hist  #0: u0 fr.echoid.app/.Ecran t10} < Hist  #1: u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5} < Task{16cbae3 #10 type=standard A=10217:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tr
 
  232 s  — Chrome montre : la touche retour
+ 247 s  RATÉ  « retour » ramène à l’agenda
+ 251 s  oui   … puis quitte ECHOID : com.google.android.apps.nexuslauncher/.NexusLauncherActivity
