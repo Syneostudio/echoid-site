@@ -30,3 +30,5 @@
  402 s        touché : null
  410 s        [21_11] Silencieux | Effacer toutes les notifications silencieuses | Chrome | • | Il y a 3 minutes | Réduire | ECHOID.apk | Téléchargement terminé • 48,49 Ko | Système Android | Il y a 5 minutes | Développer | 2 | AT Translated Set 2 keyboard configuré | Disposition du clavier définie sur Français. Appuyez pour la modifier. | Console série activée | Les performances sont affectées. Pour désactiver la console série, vérifiez 
  425 s        touché : null
+ 433 s        [21_12] Silencieux | Effacer toutes les notifications silencieuses | Chrome | • | Il y a 4 minutes | Réduire | ECHOID.apk | Téléchargement terminé • 48,49 Ko | Système Android | Il y a 6 minutes | Développer | 2 | AT Translated Set 2 keyboard configuré | Disposition du clavier définie sur Français. Appuyez pour la modifier. | Console série activée | Les performances sont affectées. Pour désactiver la console série, vérifiez 
+ 450 s        touché : null

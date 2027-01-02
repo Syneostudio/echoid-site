@@ -471,3 +471,22 @@
 01-02 14:57:53.480 I/AndroidRuntime( 8578): Leaving lock profiling enabled
 01-02 14:57:56.666 I/AndroidRuntime( 8598): Using default boot image
 01-02 14:57:56.666 I/AndroidRuntime( 8598): Leaving lock profiling enabled
+01-02 14:58:04.316 I/AndroidRuntime( 8622): Using default boot image
+01-02 14:58:04.316 I/AndroidRuntime( 8622): Leaving lock profiling enabled
+01-02 14:58:07.167 I/artd    ( 7040): GetBestInfo: odex next to the dex file (/data/app/~~QzfrNAeoKHZ_pHIRrmxNAg==/fr.echoid.app-Fa_I56RNPxJnTuIyBtCmUA==/oat/x86_64/base.odex) is kOatUpToDate with filter 'verify' executable 'false'
+01-02 14:58:07.325 I/AndroidRuntime( 8643): Using default boot image
+01-02 14:58:07.325 I/AndroidRuntime( 8643): Leaving lock profiling enabled
+01-02 14:58:10.028 I/AndroidRuntime( 8659): Using default boot image
+01-02 14:58:10.028 I/AndroidRuntime( 8659): Leaving lock profiling enabled
+01-02 14:58:13.089 I/AndroidRuntime( 8676): Using default boot image
+01-02 14:58:13.093 I/AndroidRuntime( 8676): Leaving lock profiling enabled
+01-02 14:58:16.200 I/AndroidRuntime( 8694): Using default boot image
+01-02 14:58:16.200 I/AndroidRuntime( 8694): Leaving lock profiling enabled
+01-02 14:58:19.198 I/AndroidRuntime( 8711): Using default boot image
+01-02 14:58:19.198 I/AndroidRuntime( 8711): Leaving lock profiling enabled
+01-02 14:58:22.171 I/AndroidRuntime( 8727): Using default boot image
+01-02 14:58:22.171 I/AndroidRuntime( 8727): Leaving lock profiling enabled
+01-02 14:58:23.216 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 446 [CONTEXT service_id=218 ]
+01-02 14:58:23.232 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 33 uptime_millis: 33 exec_start_elapsed_seconds: 446 [CONTEXT service_id=218 ]
+01-02 14:58:23.563 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 447 [CONTEXT service_id=218 ]
+01-02 14:58:23.629 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 126 uptime_millis: 126 exec_start_elapsed_seconds: 447 [CONTEXT service_id=218 ]
