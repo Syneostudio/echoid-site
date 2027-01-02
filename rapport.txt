@@ -32,3 +32,8 @@
  398 s        touché : null
  406 s        [21_12] Activé | Internet,AndroidWifi | Internet | Bluetooth. | Bluetooth | Désactivé | Lampe de poche | Ne pas déranger. | Ne pas déranger | Système Android | Développer | 2 | Configurer le clavier physique | Appuyez pour sélectionner la langue et la disposition | Console série activée | Les performances sont affectées. Pour désactiver la console série, vérifiez le bootloader. | Silencieux | Effacer toutes les notifications
  423 s        touché : null
+ 430 s        [21_13] Activé | Internet,AndroidWifi | Internet | Bluetooth. | Bluetooth | Désactivé | Lampe de poche | Ne pas déranger. | Ne pas déranger | Système Android | Développer | 2 | Configurer le clavier physique | Appuyez pour sélectionner la langue et la disposition | Console série activée | Les performances sont affectées. Pour désactiver la console série, vérifiez le bootloader. | Silencieux | Effacer toutes les notifications
+ 447 s        touché : null
+ 447 s  RATÉ  la 1.1 prend la place de la 1.0, comme le ferait le patron : Télécharger quand même >  > source >  >  >  >  >  >  >  >  >  > 
+ 447 s        touchés : Télécharger quand même >  > source >  >  >  >  >  >  >  >  >  > 
+ 448 s  oui   la vraie application, prise sur le site, s’installe : Success
