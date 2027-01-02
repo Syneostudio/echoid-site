@@ -18,3 +18,5 @@
  225 s        touché : null
  235 s        [21_05] Activé | Internet,AndroidWifi | Internet | Bluetooth. | Bluetooth | Désactivé | Lampe de poche | Ne pas déranger. | Ne pas déranger | Système Android | Développer | 2 | Configurer le clavier physique | Appuyez pour sélectionner la langue et la disposition | Console série activée | Les performances sont affectées. Pour désactiver la console série, vérifiez le bootloader. | Silencieux | Effacer toutes les notifications
  251 s        touché : null
+ 258 s        [21_06] Activé | Internet,AndroidWifi | Internet | Bluetooth. | Bluetooth | Désactivé | Lampe de poche | Ne pas déranger. | Ne pas déranger | Système Android | Développer | 2 | Configurer le clavier physique | Appuyez pour sélectionner la langue et la disposition | Console série activée | Les performances sont affectées. Pour désactiver la console série, vérifiez le bootloader. | Silencieux | Effacer toutes les notifications
+ 275 s        touché : null
