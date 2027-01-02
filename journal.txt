@@ -471,3 +471,34 @@
 01-02 14:13:31.633 I/ImeTracker( 7889): fr.echoid.app:d18423b3: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
 01-02 14:13:32.839 I/NetworkScheduler.Stats( 3011): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 228 [CONTEXT service_id=218 ]
 01-02 14:13:33.081 I/NetworkScheduler.Stats( 3011): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 506 uptime_millis: 506 exec_start_elapsed_seconds: 228 [CONTEXT service_id=218 ]
+01-02 14:13:38.767 I/AndroidRuntime( 8372): Using default boot image
+01-02 14:13:38.767 I/AndroidRuntime( 8372): Leaving lock profiling enabled
+01-02 14:13:40.976 I/ActivityManager( 2493): Force stopping fr.echoid.app appid=10217 user=0: from pid 8421
+01-02 14:13:40.992 I/ActivityManager( 2493): Killing 7889:fr.echoid.app/u0a217 (adj 700): stop fr.echoid.app due to from pid 8421
+01-02 14:13:41.018 I/WindowManager( 2493): WIN DEATH: Window{fe5e5c6 u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:13:41.034 W/ActivityTaskManager( 2493): Force removing ActivityRecord{61386602 u0 fr.echoid.app/.Ecran t9 f}}: app died, no saved state
+01-02 14:13:41.049 I/AppsFilter( 2493): interaction: PackageSetting{fc7dbe7 com.android.microdroid.empty_payload/10207} -> PackageSetting{a81aa6 fr.echoid.app/10217} BLOCKED
+01-02 14:13:41.223 I/AppWidgetServiceImpl( 2493): Updating package stopped masked state for uid 10217 package fr.echoid.app isStopped true
+01-02 14:13:41.226 W/UsageStatsService( 2493): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 44420344)
+01-02 14:13:41.730 I/NotificationListener( 2874): received notification removed event - fr.echoid.app#UserHandle{0},category=-1
+01-02 14:13:41.730 I/NotificationListener( 2874): received notification removed event - fr.echoid.app#UserHandle{0},category=-1
+01-02 14:13:42.309 I/ActivityTaskManager( 2493): START u0 {flg=0x10000000 xflg=0x5 cmp=fr.echoid.app/.Ecran (has extras)} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 14:13:42.341 I/AppsFilter( 2493): interaction: PackageSetting{fc7dbe7 com.android.microdroid.empty_payload/10207} -> PackageSetting{4da05d8 fr.echoid.app/10217} BLOCKED
+01-02 14:13:42.346 I/AppWidgetServiceImpl( 2493): Updating package stopped masked state for uid 10217 package fr.echoid.app isStopped false
+01-02 14:13:42.378 I/ActivityManager( 2493): Start proc 8444:fr.echoid.app/u0a217 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:13:42.394 I/fr.echoid.app( 8444): Late-enabling -Xcheck:jni
+01-02 14:13:42.437 I/fr.echoid.app( 8444): Using CollectorTypeCMC GC.
+01-02 14:13:42.441 W/fr.echoid.app( 8444): Unexpected CPU variant for x86: x86_64.
+01-02 14:13:42.441 W/fr.echoid.app( 8444): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+01-02 14:13:43.163 I/fr.echoid.app( 8444): AssetManager2(0x766f509c3e58) locale list changing from [] to [fr-FR]
+01-02 14:13:43.225 I/fr.echoid.app( 8444): AssetManager2(0x766f509c2558) locale list changing from [] to [fr-FR]
+01-02 14:13:43.368 I/NetworkScheduler.Stats( 3011): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 239 [CONTEXT service_id=218 ]
+01-02 14:13:43.370 I/NetworkScheduler.Stats( 3011): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 20 uptime_millis: 20 exec_start_elapsed_seconds: 239 [CONTEXT service_id=218 ]
+01-02 14:13:43.541 I/ActivityTaskManager( 2493): Displayed fr.echoid.app/.Ecran for user 0: +1s258ms
+01-02 14:13:43.709 I/ImeTracker( 2493): fr.echoid.app:875e70dc: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 14:13:43.709 I/ImeTracker( 8444): fr.echoid.app:875e70dc: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 14:13:43.718 I/GoogleInputMethodService( 3223): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 14:13:43.719 W/PackageConfigPersister( 2493): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 14:13:44.041 I/fr.echoid.app( 8444): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+01-02 14:13:44.301 I/NetworkScheduler.Stats( 3011): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 240 [CONTEXT service_id=218 ]
+01-02 14:13:44.374 I/NetworkScheduler.Stats( 3011): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 124 uptime_millis: 124 exec_start_elapsed_seconds: 240 [CONTEXT service_id=218 ]

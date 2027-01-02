@@ -44,3 +44,12 @@
  216 s  — Chrome montre : tout est fermé
  220 s        (Essai 104 : acceptée par Google, essai 1, 0 s)
  221 s  oui   elle sonne : 1224 ms
+ 239 s  RATÉ  … et le mot de Chrome ne revient pas
+ 239 s  oui   touchée, elle ouvre ECHOID sur ce message : Mercredi 23 2 Jour Semaine Mois À rappeler 06 39 98 00 49 Client 16 Un message d’essai. Appeler C’est fait Lui noter un 
+ 239 s        pile : Task{a412c5b #9 type=standard A=10217:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tra < Hist  #1: u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity t9} < Hist  #0: u0 fr.echoid.app/.Ecran t9} < Hist  #1: u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5} < Task{a412c5b #9 type=standard A=10217:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tra
+
+ 239 s  — Chrome montre : la touche retour
+ 249 s  oui   le doigt ouvre « Mon salon »
+ 254 s  oui   … puis un réglage
+ 256 s  oui   « retour » ferme le réglage : com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity
+ 257 s  oui   … puis ramène à l’agenda : com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity
