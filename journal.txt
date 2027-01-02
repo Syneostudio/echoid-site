@@ -552,3 +552,4 @@
 01-02 14:25:38.786 I/ActivityTaskManager( 4437): Displayed fr.echoid.app/.Ecran: +564ms
 01-02 14:25:38.924 I/GoogleInputMethodService( 5276): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
 01-02 14:25:39.517 W/InputManager-JNI( 4437): Input channel object '62c5551 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 14:26:18.065 I/Launcher.IconCache( 4836): Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{fr.echoid.app/fr.echoid.app.Ecran}
