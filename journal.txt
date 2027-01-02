@@ -219,3 +219,10 @@
 01-02 14:45:43.453 I/NetworkScheduler.Stats( 9369): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 15 uptime_millis: 15 exec_start_elapsed_seconds: 167 [CONTEXT service_id=218 ]
 01-02 14:45:43.762 I/AndroidRuntime(10267): VM exiting with result code 0, cleanup skipped.
 01-02 14:45:43.830 I/AndroidRuntime(10285): VM exiting with result code 0, cleanup skipped.
+01-02 14:45:43.901 I/AndroidRuntime(10303): VM exiting with result code 0, cleanup skipped.
+01-02 14:45:45.061 W/TapAndPay( 9369): 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-02 14:45:45.077 I/NetworkScheduler.Stats( 9369): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 169 [CONTEXT service_id=218 ]
+01-02 14:45:45.098 I/NetworkScheduler.Stats( 9369): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 169 [CONTEXT service_id=218 ]
+01-02 14:45:45.099 I/NetworkScheduler.Stats( 9369): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:7 result: 3 elapsed_millis: 54 uptime_millis: 54 exec_start_elapsed_seconds: 169 [CONTEXT service_id=218 ]
+01-02 14:45:45.104 I/NetworkScheduler.Stats( 9369): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 35 uptime_millis: 35 exec_start_elapsed_seconds: 169 [CONTEXT service_id=218 ]
+01-02 14:46:01.402 I/A       ( 5510): NGA Sync: MDD Task: MDD.MAINTENANCE.PERIODIC.GCM.TASK done.
