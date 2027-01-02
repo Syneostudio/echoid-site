@@ -513,3 +513,20 @@
 01-02 14:35:33.575 I/AndroidRuntime(11870): Leaving lock profiling enabled
 01-02 14:35:36.108 I/AndroidRuntime(11897): Using default boot image
 01-02 14:35:36.108 I/AndroidRuntime(11897): Leaving lock profiling enabled
+01-02 14:35:38.587 I/AndroidRuntime(11922): Using default boot image
+01-02 14:35:38.587 I/AndroidRuntime(11922): Leaving lock profiling enabled
+01-02 14:35:40.606 I/ActivityTaskManager( 3460): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=fr.echoid.app/.Ecran} from uid 2000
+01-02 14:35:40.624 I/ActivityManager( 3460): Start proc 11954:fr.echoid.app/u0a146 for pre-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:35:40.639 W/fr.echoid.app(11954): Unexpected CPU variant for X86 using defaults: x86_64
+01-02 14:35:40.812 I/cr_VariationsUtils(11954): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed_new"
+01-02 14:35:40.813 I/cr_VariationsUtils(11954): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed"
+01-02 14:35:41.359 I/ActivityTaskManager( 3460): Displayed fr.echoid.app/.Ecran: +749ms
+01-02 14:35:41.873 W/InputManager-JNI( 3460): Input channel object '55b735a Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 14:35:54.036 I/NetworkScheduler.Stats( 8441): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 418 [CONTEXT service_id=218 ]
+01-02 14:35:54.094 I/NetworkScheduler.Stats( 8441): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 75 uptime_millis: 75 exec_start_elapsed_seconds: 418 [CONTEXT service_id=218 ]
+01-02 14:35:54.165 I/AndroidRuntime(12261): Using default boot image
+01-02 14:35:54.165 I/AndroidRuntime(12261): Leaving lock profiling enabled
+01-02 14:35:56.538 I/AndroidRuntime(12289): Using default boot image
+01-02 14:35:56.539 I/AndroidRuntime(12289): Leaving lock profiling enabled
+01-02 14:35:58.956 I/AndroidRuntime(12320): Using default boot image
+01-02 14:35:58.956 I/AndroidRuntime(12320): Leaving lock profiling enabled
