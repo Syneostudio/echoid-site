@@ -58,3 +58,65 @@
 01-02 13:39:47.724 I/AlarmManager( 3007): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 611472]
 01-02 13:39:47.896 I/AlarmManager( 3007): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 611644]
 01-02 13:39:47.940 I/ActivityManager( 2515): Start proc 4668:com.android.nfc/1027 for broadcast {com.android.nfc/com.android.nfc.NfcMigrationBootCompleteReceiver}
+01-02 13:39:48.420 I/AlarmManager( 3007): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 612168]
+01-02 13:39:53.430 I/PackageManager( 2515): installation completed for package:fr.echoid.app. Final code path: /data/app/~~l5w0zIgrqXYX4nmyPkaqTQ==/fr.echoid.app-dkich9xzf7-_alJALaZi5g==
+01-02 13:39:53.451 I/AppsFilter( 2515): interaction: PackageSetting{f7aff98 com.android.microdroid.empty_payload/10209} -> PackageSetting{7d97b19 fr.echoid.app/10216} BLOCKED
+01-02 13:39:53.658 I/GCM-GMS ( 3374): Registering GMS 745476177629
+01-02 13:39:53.922 I/SatelliteAppTracker( 2880): onPackageAdded : fr.echoid.app
+01-02 13:39:53.964 I/SdkSandboxManager( 2515): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10216, mPackageName='fr.echoid.app, mAppProcessToken='null'}
+01-02 13:39:53.978 I/SafetyLabelChangedBroadcastReceiver( 3062): received broadcast packageName: fr.echoid.app, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+01-02 13:39:53.990 I/AlarmManager( 3007): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 100701]
+01-02 13:39:54.000 I/ActivityManager( 2515): Force stopping fr.echoid.app appid=10216 user=0: from pid 4952
+01-02 13:39:54.013 I/AiAiEcho( 3389): AppFetcherImplV2 updateApps package:[fr.echoid.app], userId:[0], reason:[package is added.].
+01-02 13:39:54.077 I/AppsFilter( 2515): interaction: PackageSetting{ebbb219 com.android.microdroid.empty_payload/10209} -> PackageSetting{e84a2de fr.echoid.app/10216} BLOCKED
+01-02 13:39:54.268 I/AppWidgetServiceImpl( 2515): Updating package stopped masked state for uid 10216 package fr.echoid.app isStopped true
+01-02 13:39:54.289 I/AppsFilter( 2515): interaction: PackageSetting{ebbb219 com.android.microdroid.empty_payload/10209} -> PackageSetting{e84a2de fr.echoid.app/10216} BLOCKED
+01-02 13:39:54.334 I/SatelliteAppTracker( 2880): onPackageModified : fr.echoid.app
+01-02 13:39:54.351 W/VvmPkgInstalledRcvr( 2880): carrierVvmPkgAdded: carrier vvm packages doesn't contain fr.echoid.app
+01-02 13:39:54.710 I/AppsFilter( 2515): interaction: PackageSetting{e84a2de fr.echoid.app/10216} -> PackageSetting{bc4d4d0 com.google.android.healthconnect.controller/10190} BLOCKED
+01-02 13:39:54.728 I/NetworkScheduler.Stats( 3007): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 85 [CONTEXT service_id=218 ]
+01-02 13:39:55.128 I/ActivityTaskManager( 2515): START u0 {flg=0x10000000 xflg=0x5 cmp=fr.echoid.app/.Ecran (has extras)} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 13:39:55.172 I/AiAiEcho( 3389): AppIndexer Package:[fr.echoid.app] UserProfile:[0] Enabled:[true].
+01-02 13:39:55.172 I/AiAiEcho( 3389): AppFetcherImplV2 updateApps package:[fr.echoid.app], userId:[0], reason:[package is updated.].
+01-02 13:39:55.198 I/AppsFilter( 2515): interaction: PackageSetting{ebbb219 com.android.microdroid.empty_payload/10209} -> PackageSetting{16bfc0f fr.echoid.app/10216} BLOCKED
+01-02 13:39:55.247 I/AppWidgetServiceImpl( 2515): Updating package stopped masked state for uid 10216 package fr.echoid.app isStopped false
+01-02 13:39:55.297 I/ActivityManager( 2515): Start proc 5017:fr.echoid.app/u0a216 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:39:55.381 I/fr.echoid.app( 5017): Late-enabling -Xcheck:jni
+01-02 13:39:55.473 I/fr.echoid.app( 5017): Using CollectorTypeCMC GC.
+01-02 13:39:55.473 W/fr.echoid.app( 5017): Unexpected CPU variant for x86: x86_64.
+01-02 13:39:55.473 W/fr.echoid.app( 5017): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+01-02 13:39:55.512 I/GCM-GMS ( 3374): Scheduling task to register GMS
+01-02 13:39:55.847 I/GCM-GMS ( 3374): Got GMS registration
+01-02 13:39:56.038 I/fr.echoid.app( 5017): AssetManager2(0x7cc17e2144f8) locale list changing from [] to [fr-FR]
+01-02 13:39:56.312 I/fr.echoid.app( 5017): AssetManager2(0x7cc17e2157b8) locale list changing from [] to [fr-FR]
+01-02 13:39:56.435 W/GCM     ( 3007): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 13:39:56.442 I/FontLog ( 3007): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 13:39:56.456 I/Blockstore( 3374): [DataStoreImpl] Clearing Blockstore Data for package fr.echoid.app [CONTEXT service_id=258 ]
+01-02 13:39:56.630 I/NetworkScheduler.Stats( 3007): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 4280 uptime_millis: 4280 exec_start_elapsed_seconds: 85 [CONTEXT service_id=218 ]
+01-02 13:39:56.947 I/Authzen ( 3374): [AuthZenEventHandler] Handling event: com.google.android.gms.gcm.REGISTERED
+01-02 13:39:57.288 I/ActivityTaskManager( 2515): Displayed fr.echoid.app/.Ecran for user 0: +2s166ms
+01-02 13:39:57.331 I/GCoreUlr( 3007): GCM registration ID changed: Intent { act=com.google.android.gms.gcm.REGISTERED flg=0x10 xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/com.google.android.location.reporting.service.GcmRegistrationReceiver (has extras) }
+01-02 13:39:57.448 I/ImeTracker( 2515): fr.echoid.app:bde38258: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 13:39:57.472 I/ImeTracker( 5017): fr.echoid.app:bde38258: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 13:39:57.487 I/GoogleInputMethodService( 3274): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 13:39:57.541 W/PackageConfigPersister( 2515): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 13:39:58.086 I/Launcher.IconCache( 2889): Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:39:58.739 I/NetworkScheduler.Stats( 3007): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 90 [CONTEXT service_id=218 ]
+01-02 13:39:58.744 I/NetworkScheduler.Stats( 3007): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 1361 uptime_millis: 1361 exec_start_elapsed_seconds: 90 [CONTEXT service_id=218 ]
+01-02 13:39:58.790 I/AppsFilter( 2515): interaction: PackageSetting{16bfc0f fr.echoid.app/10216} -> PackageSetting{17c0a02 com.google.android.settings.intelligence/10136} BLOCKED
+01-02 13:39:58.813 I/AppsFilter( 2515): interaction: PackageSetting{16bfc0f fr.echoid.app/10216} -> PackageSetting{c690f13 com.google.android.settings.intelligence/10136} BLOCKED
+01-02 13:39:58.991 I/fr.echoid.app( 5017): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+01-02 13:40:01.409 I/AppsFilter( 2515): interaction: PackageSetting{16bfc0f fr.echoid.app/10216} -> PackageSetting{de6d89a com.google.android.settings.intelligence/10136} BLOCKED
+01-02 13:40:04.400 I/AppsFilter( 2515): interaction: PackageSetting{16bfc0f fr.echoid.app/10216} -> PackageSetting{ea2e151 com.google.android.apps.messaging/10146} BLOCKED
+01-02 13:40:04.554 I/AppsFilter( 2515): interaction: PackageSetting{16bfc0f fr.echoid.app/10216} -> PackageSetting{1ea06f3 com.google.android.apps.safetyhub/10137} BLOCKED
+01-02 13:40:05.349 I/AndroidRuntime( 5433): Using default boot image
+01-02 13:40:05.349 I/AndroidRuntime( 5433): Leaving lock profiling enabled
+01-02 13:40:06.980 I/NewModuleOp( 3374): Enable component: com.google.android.gms.languageprofile.GcmReceiverService [CONTEXT service_id=167 ]
+01-02 13:40:06.995 I/NewModuleOp( 3374): Enable component: com.google.android.gms.languageprofile.GcmTaskService [CONTEXT service_id=167 ]
+01-02 13:40:07.037 I/NewModuleOp( 3374): Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+01-02 13:40:07.037 I/LPGcmTaskChimeraService( 3374): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 13:40:07.167 I/Icing   ( 3374): MaintenanceDriver: Registering all GCM Tasks.
+01-02 13:40:08.266 I/GCM-GMS ( 3374): Registering GMS 745476177629
+01-02 13:40:08.266 I/GCM-GMS ( 3374): Got GMS registration
+01-02 13:40:08.395 I/AndroidRuntime( 5632): Using default boot image
+01-02 13:40:08.395 I/AndroidRuntime( 5632): Leaving lock profiling enabled
