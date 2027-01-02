@@ -354,3 +354,31 @@
 01-02 13:52:16.518 W/InputManager-JNI( 4256): Input channel object 'c2eef4a Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
 01-02 13:52:17.339 W/InputManager-JNI( 4256): Input channel object 'a7e1da2 fr.echoid.app/fr.echoid.app.Accueil (client)' was disposed without first being removed with the input manager!
 01-02 13:52:22.304 I/AlarmManager( 9309): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 760729]
+01-02 13:52:41.658 I/AlarmManager( 9309): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 780084]
+01-02 13:52:41.661 I/AlarmManager( 9309): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 340087]
+01-02 13:52:41.679 W/GCM     ( 9309): Invalid request, no callback for what: 3
+01-02 13:52:41.968 W/BroadcastQueue( 4256): Background execution not allowed: receiving Intent { act=android.intent.action.ACTION_POWER_CONNECTED flg=0x4000010 (has extras) } to com.google.android.gms/.gcm.nts.SchedulerReceiver
+01-02 13:52:42.309 I/AlarmManager( 9309): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 780735]
+01-02 13:52:42.728 I/NetworkScheduler.Stats( 9309): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:10 exec_start_elapsed_seconds: 220 [CONTEXT service_id=218 ]
+01-02 13:52:42.729 W/TapAndPay( 9309): 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-02 13:52:42.790 I/NetworkScheduler.Stats( 9309): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:10 result: 3 elapsed_millis: 271 uptime_millis: 271 exec_start_elapsed_seconds: 220 [CONTEXT service_id=218 ]
+01-02 13:52:45.674 I/ActivityManager( 4256): Killing 10262:fr.echoid.app/u0a175 (adj 900): kill background
+01-02 13:52:45.697 I/WindowManager( 4256): WIN DEATH: Window{f24b5bc u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:52:45.697 W/InputManager-JNI( 4256): Input channel object 'f24b5bc fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 13:52:45.703 W/UsageStatsService( 4256): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 132323005)
+01-02 13:52:47.300 I/AlarmManager( 9309): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 785726]
+01-02 13:52:47.305 I/AlarmManager( 9309): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 345730]
+01-02 13:52:47.317 I/ActivityManager( 4256): Start proc 11571:fr.echoid.app/u0a175 for broadcast {fr.echoid.app/fr.echoid.app.Reception}
+01-02 13:52:47.321 I/fr.echoid.app(11571): Late-enabling -Xcheck:jni
+01-02 13:52:47.336 I/fr.echoid.app(11571): Using CollectorTypeCC GC.
+01-02 13:52:47.336 W/fr.echoid.app(11571): Unexpected CPU variant for x86: x86_64.
+01-02 13:52:47.336 W/fr.echoid.app(11571): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 13:52:47.375 W/ziparchive(11571): Unable to open '/data/app/~~PYdYxJDazW_YkQ9n4BnqBA==/fr.echoid.app-ZrK6TqqqDREf8zOVYwJpyQ==/base.dm': No such file or directory
+01-02 13:52:47.375 W/ziparchive(11571): Unable to open '/data/app/~~PYdYxJDazW_YkQ9n4BnqBA==/fr.echoid.app-ZrK6TqqqDREf8zOVYwJpyQ==/base.dm': No such file or directory
+01-02 13:52:47.397 W/GCM     ( 9309): Invalid request, no callback for what: 3
+01-02 13:52:47.935 I/NetworkScheduler.Stats( 9309): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 226 [CONTEXT service_id=218 ]
+01-02 13:52:47.951 I/NetworkScheduler.Stats( 9309): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 30 uptime_millis: 30 exec_start_elapsed_seconds: 226 [CONTEXT service_id=218 ]
+01-02 13:52:49.491 E/StackScroll( 4441): Heads up view disappearing 0|fr.echoid.app|1|message-104|10175 for ANIMATION_TYPE_ADD
+01-02 13:52:50.608 I/AndroidRuntime(11687): Using default boot image
+01-02 13:52:50.608 I/AndroidRuntime(11687): Leaving lock profiling enabled
+01-02 13:52:52.854 I/ActivityTaskManager( 4256): START u0 {act=fr.echoid.app.ALERTE.message-104 flg=0x10000000 cmp=fr.echoid.app/.Accueil (has extras)} from uid 10175

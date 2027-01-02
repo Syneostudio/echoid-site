@@ -37,3 +37,9 @@
  201 s  oui   … sur ce message : 2 Jour Semaine Mois Mercredi 23 À rappeler 06 39 98 00 49 Client 16 Un message d’essai. Appeler C’est fait Lui noter un 
 
  201 s  — Chrome montre : le téléphone dort
+ 222 s        (Essai 103 : acceptée par Google, essai 1, 0 s)
+ 222 s  oui   endormi (IDLE), elle sonne : 297 ms
+
+ 224 s  — Chrome montre : tout est fermé
+ 228 s        (Essai 104 : acceptée par Google, essai 1, 0 s)
+ 228 s  oui   elle sonne : 296 ms
