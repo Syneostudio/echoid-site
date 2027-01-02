@@ -574,3 +574,13 @@
 01-02 13:23:12.776 I/NetworkScheduler.Stats( 7634): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 144 [CONTEXT service_id=218 ]
 01-02 13:23:12.782 I/NetworkScheduler.Stats( 7634): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 9 uptime_millis: 9 exec_start_elapsed_seconds: 144 [CONTEXT service_id=218 ]
 01-02 13:23:13.311 I/LPGcmTaskChimeraService( 7776): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 13:23:14.861 I/NetworkScheduler.Stats( 7634): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+01-02 13:23:14.886 I/NetworkScheduler.Stats( 7634): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 24 uptime_millis: 24 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+01-02 13:23:15.247 I/NetworkScheduler.Stats( 7634): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 147 [CONTEXT service_id=218 ]
+01-02 13:23:15.279 I/AndroidRuntime( 9331): Using default boot image
+01-02 13:23:15.279 I/AndroidRuntime( 9331): Leaving lock profiling enabled
+01-02 13:23:15.351 I/NetworkScheduler.Stats( 7634): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 158 uptime_millis: 158 exec_start_elapsed_seconds: 147 [CONTEXT service_id=218 ]
+01-02 13:23:22.099 I/AlarmManager( 7634): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 714176]
+01-02 13:23:22.236 I/AlarmManager( 7634): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 714313]
+01-02 13:23:22.259 W/GCM     ( 7634): Invalid request, no callback for what: 3
+01-02 13:23:35.322 I/AlarmManager( 7634): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 727400]
