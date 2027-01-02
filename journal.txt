@@ -370,3 +370,9 @@
 01-02 13:32:16.298 I/NotificationListener( 2727): received notification removed event - fr.echoid.app#UserHandle{0},category=-1
 01-02 13:32:21.847 I/AndroidRuntime( 7662): Using default boot image
 01-02 13:32:21.847 I/AndroidRuntime( 7662): Leaving lock profiling enabled
+01-02 13:32:41.399 I/AppsFilter( 2340): interaction: PackageSetting{b50f2a3 fr.echoid.app/10217} -> PackageSetting{37fe786 com.google.android.settings.intelligence/10136} BLOCKED
+01-02 13:32:45.539 I/AlarmManager( 2833): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 854254]
+01-02 13:32:45.543 I/AlarmManager( 2833): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 374258]
+01-02 13:32:45.554 I/AlarmManager( 2833): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 854269]
+01-02 13:32:45.765 I/NotificationListener( 2727): received notification posted event - fr.echoid.app#UserHandle{0},category=-1
+01-02 13:32:46.024 I/NotificationListener( 2727): Handling notification state refresh for fr.echoid.app#0
