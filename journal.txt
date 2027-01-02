@@ -375,3 +375,47 @@
 01-02 15:02:34.645 I/AndroidRuntime(11929): Leaving lock profiling enabled
 01-02 15:02:36.632 I/AndroidRuntime(11947): Using default boot image
 01-02 15:02:36.632 I/AndroidRuntime(11947): Leaving lock profiling enabled
+01-02 15:02:40.389 I/ActivityManager( 3913): Force stopping fr.echoid.app appid=10175 user=-1: installPackageLI
+01-02 15:02:40.390 I/ActivityManager( 3913): Killing 6642:fr.echoid.app/u0a175 (adj 920): stop fr.echoid.app due to installPackageLI
+01-02 15:02:40.390 I/PackageManager( 3913): Update package fr.echoid.app code path from /data/app/~~8DRUPlwle5QvBt4Y2RSzmw==/fr.echoid.app-DwaB8XT52yMvT3aWncLTtQ== to /data/app/~~3Jk6umg6H5MX0J1k2GGmIw==/fr.echoid.app-rTFFk2_VWIaTQRm8kANneg==; Retain data and using new
+01-02 15:02:40.397 W/ActivityTaskManager( 3913): Force removing ActivityRecord{3079915 u0 fr.echoid.app/.Ecran} t7 f}}: app died, no saved state
+01-02 15:02:40.401 W/InputManager-JNI( 3913): Input channel object '4f91ad6 fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 15:02:40.503 W/UsageStatsService( 3913): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Ecran event : 23 instanceId : 237654732)
+01-02 15:02:40.677 W/ziparchive( 3913): Unable to open '/data/app/~~3Jk6umg6H5MX0J1k2GGmIw==/fr.echoid.app-rTFFk2_VWIaTQRm8kANneg==/base.dm': No such file or directory
+01-02 15:02:40.679 I/PackageDexOptimizer( 3913): Running dexopt (dexoptNeeded=1) on: /data/app/~~3Jk6umg6H5MX0J1k2GGmIw==/fr.echoid.app-rTFFk2_VWIaTQRm8kANneg==/base.apk pkg=fr.echoid.app isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/~~3Jk6umg6H5MX0J1k2GGmIw==/fr.echoid.app-rTFFk2_VWIaTQRm8kANneg==/oat classLoaderContext=PCL[]{}
+01-02 15:02:40.734 W/dex2oat64(11985): /apex/com.android.art/bin/dex2oat64 --zip-fd=8 --zip-location=base.apk --oat-fd=9 --oat-location=/data/app/~~3Jk6umg6H5MX0J1k2GGmIw==/fr.echoid.app-rTFFk2_VWIaTQRm8kANneg==/oat/x86_64/base.odex --input-vdex-fd=-1 --output-vdex-fd=10 --swap-fd=11 --classpath-dir=/data/app/~~3Jk6umg6H5MX0J1k2GGmIw==/fr.echoid.app-rTFFk2_VWIaTQRm8kANneg== --class-loader-context=PCL[]{} --compact-dex-level=none --instruction-set=x86_64 --instruction-set-features=default --instruction-set-variant=x86_64 --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:36 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m
+01-02 15:02:40.735 I/dex2oat64(11985): /apex/com.android.art/bin/dex2oat64 --input-vdex-fd=-1 --output-vdex-fd=10 --classpath-dir=/data/app/~~3Jk6umg6H5MX0J1k2GGmIw==/fr.echoid.app-rTFFk2_VWIaTQRm8kANneg== --class-loader-context=PCL[]{} --compact-dex-level=none --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info
+01-02 15:02:41.054 I/ActivityManager( 3913): Force stopping fr.echoid.app appid=10175 user=0: pkg removed
+01-02 15:02:41.122 I/Telecom ( 3913): CarModeTracker: Package fr.echoid.app is not tracked.: SSH.oR@AWI
+01-02 15:02:41.170 W/AlarmManager( 3913): Package fr.echoid.app, uid 10175 lost permission to set exact alarms!
+01-02 15:02:41.224 I/SdkSandboxManager( 3913): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10175, mPackageName='fr.echoid.app'}
+01-02 15:02:41.413 I/SdkSandboxManager( 3913): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10175, mPackageName='fr.echoid.app'}
+01-02 15:02:41.469 I/ProximityAuth(10183): [RecentAppsMediator] Package added: (user=UserHandle{0}) fr.echoid.app
+01-02 15:02:41.472 E/VerityUtils( 3913): Failed to measure fs-verity, errno 1: /data/app/~~3Jk6umg6H5MX0J1k2GGmIw==/fr.echoid.app-rTFFk2_VWIaTQRm8kANneg==/base.apk
+01-02 15:02:41.495 I/FontLog (10183): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 15:02:41.512 W/SQLiteLog(10263): (28) double-quoted string literal: "fr.echoid.app"
+01-02 15:02:41.568 E/VerityUtils( 3913): Failed to measure fs-verity, errno 1: /data/app/~~3Jk6umg6H5MX0J1k2GGmIw==/fr.echoid.app-rTFFk2_VWIaTQRm8kANneg==/base.apk
+01-02 15:02:44.330 I/AndroidRuntime(12038): Using default boot image
+01-02 15:02:44.330 I/AndroidRuntime(12038): Leaving lock profiling enabled
+01-02 15:02:52.240 I/AndroidRuntime(12064): Using default boot image
+01-02 15:02:52.240 I/AndroidRuntime(12064): Leaving lock profiling enabled
+01-02 15:02:54.258 I/AndroidRuntime(12084): Using default boot image
+01-02 15:02:54.258 I/AndroidRuntime(12084): Leaving lock profiling enabled
+01-02 15:02:54.268 I/NetworkScheduler.Stats(10183): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 291 [CONTEXT service_id=218 ]
+01-02 15:02:54.287 I/NetworkScheduler.Stats(10183): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 291 [CONTEXT service_id=218 ]
+01-02 15:02:54.292 W/TapAndPay(10183): 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-02 15:02:54.298 I/NetworkScheduler.Stats(10183): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 41 uptime_millis: 41 exec_start_elapsed_seconds: 291 [CONTEXT service_id=218 ]
+01-02 15:02:54.470 I/NetworkScheduler.Stats(10183): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:9 result: 3 elapsed_millis: 21 uptime_millis: 21 exec_start_elapsed_seconds: 291 [CONTEXT service_id=218 ]
+01-02 15:02:54.574 I/NetworkScheduler.Stats(10183): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 291 [CONTEXT service_id=218 ]
+01-02 15:02:54.626 I/NetworkScheduler.Stats(10183): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 51 uptime_millis: 51 exec_start_elapsed_seconds: 291 [CONTEXT service_id=218 ]
+01-02 15:02:56.342 I/ActivityTaskManager( 3913): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=fr.echoid.app cmp=fr.echoid.app/.Ecran} from uid 10079
+01-02 15:02:56.426 I/ActivityManager( 3913): Start proc 12140:fr.echoid.app/u0a175 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 15:02:56.448 I/fr.echoid.app(12140): Using CollectorTypeCC GC.
+01-02 15:02:56.450 W/fr.echoid.app(12140): Unexpected CPU variant for x86: x86_64.
+01-02 15:02:56.450 W/fr.echoid.app(12140): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 15:02:56.495 I/AndroidRuntime(12137): Using default boot image
+01-02 15:02:56.495 I/AndroidRuntime(12137): Leaving lock profiling enabled
+01-02 15:02:56.920 W/fr.echoid.app(12140): Entry not found
+01-02 15:02:58.687 I/ActivityTaskManager( 3913): Displayed fr.echoid.app/.Ecran: +2s342ms
+01-02 15:02:58.760 I/GoogleInputMethodService( 4731): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 15:03:00.532 W/InputManager-JNI( 3913): Input channel object 'b6485de Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!

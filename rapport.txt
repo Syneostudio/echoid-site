@@ -26,3 +26,7 @@
  267 s        (il revient tout seul)
  274 s        [21_09] ECHOID | Voulez-vous mettre à jour cette appli ? | Annuler | Mettre à jour
  278 s        touché : Mettre à jour
+ 286 s        [21_10] ECHOID | Application installée. | OK | Ouvrir
+ 286 s  oui   la 1.1 prend la place de la 1.0, comme le ferait le patron : Télécharger quand même >  > Installer > Télécharger > Télécharger quand même > Ouvrir > Paramètres > source > Mettre à jour
+ 286 s        touchés : Télécharger quand même >  > Installer > Télécharger > Télécharger quand même > Ouvrir > Paramètres > source > Mettre à jour
+ 293 s        [22_installee] ECHOID | Application installée. | OK | Ouvrir
