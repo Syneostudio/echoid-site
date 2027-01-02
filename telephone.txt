@@ -138,3 +138,6 @@ INFO         | Created VkInstance:0x563ca5172800 for application:'' engine:''.
 INFO         | Destroyed VkInstance:0x563ca5172800 for application:'' engine:''.
 INFO         | Created VkInstance:0x563cbd96e800 for application:'' engine:''.
 INFO         | Destroyed VkInstance:0x563cbd96e800 for application:'' engine:''.
+INFO         | Created VkInstance:0x563caecc6000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x563caecc6000 for application:'' engine:''.
+ERROR        | bad color buffer handle 716

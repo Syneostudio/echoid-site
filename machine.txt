@@ -46,3 +46,9 @@ runner      2631  329 31.2 6860188 5119796 ?     Sl   13:51   9:24 /usr/local/li
 runner      3296  100  0.0  10100  4276 ?        R    13:54   0:00 ps aux --sort=-%cpu
 runner      2731  7.0  0.2 1067472 38056 ?       Sl   13:51   0:12 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
 root        3286  5.0  0.0  23496 15644 ?        R    13:54   0:00 /usr/bin/python3 -u bin/WALinuxAgent-2.16.0.2-py3.12.egg -colle
+13:55:12
+Mem:           15983        5909        1790          55        8683       10073
+runner      2631  332 31.3 6876784 5123164 ?     Sl   13:51  10:43 /usr/local/lib/android/sdk/emulator/qemu/linux-x86_64/qemu-syst
+runner      3387  100  0.0  10096  4280 ?        R    13:55   0:00 ps aux --sort=-%cpu
+runner      2731  6.8  0.2 1067472 39696 ?       Sl   13:51   0:13 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
+runner      3373  6.3  0.2 637348 47716 ?        Sl   13:55   0:00 python3 parler.py phrase.wav
