@@ -317,3 +317,19 @@
 01-02 14:54:51.164 I/AndroidRuntime(11638): VM exiting with result code 0, cleanup skipped.
 01-02 14:54:54.276 I/NetworkScheduler.Stats(10344): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 233 [CONTEXT service_id=218 ]
 01-02 14:54:54.499 I/NetworkScheduler.Stats(10344): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 214 uptime_millis: 214 exec_start_elapsed_seconds: 233 [CONTEXT service_id=218 ]
+01-02 14:54:54.790 I/NetworkScheduler.Stats(10344): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 233 [CONTEXT service_id=218 ]
+01-02 14:54:54.825 I/NetworkScheduler.Stats(10344): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 81 uptime_millis: 81 exec_start_elapsed_seconds: 233 [CONTEXT service_id=218 ]
+01-02 14:54:55.018 I/AndroidRuntime(11707): Using default boot image
+01-02 14:54:55.018 I/AndroidRuntime(11707): Leaving lock profiling enabled
+01-02 14:54:57.641 I/AndroidRuntime(11727): Using default boot image
+01-02 14:54:57.641 I/AndroidRuntime(11727): Leaving lock profiling enabled
+01-02 14:55:00.750 I/AndroidRuntime(11749): Using default boot image
+01-02 14:55:00.750 I/AndroidRuntime(11749): Leaving lock profiling enabled
+01-02 14:55:03.342 I/NetworkScheduler.Stats(10344): Task com.google.android.gms/com.google.android.gms.droidguard.DroidGuardGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 242 [CONTEXT service_id=218 ]
+01-02 14:55:03.356 I/NetworkScheduler.Stats(10344): Task com.google.android.gms/com.google.android.gms.droidguard.DroidGuardGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 43 uptime_millis: 43 exec_start_elapsed_seconds: 242 [CONTEXT service_id=218 ]
+01-02 14:55:04.529 I/AndroidRuntime(11777): Using default boot image
+01-02 14:55:04.529 I/AndroidRuntime(11777): Leaving lock profiling enabled
+01-02 14:55:07.718 I/AndroidRuntime(11832): Using default boot image
+01-02 14:55:07.718 I/AndroidRuntime(11832): Leaving lock profiling enabled
+01-02 14:55:15.049 I/AndroidRuntime(11876): Using default boot image
+01-02 14:55:15.049 I/AndroidRuntime(11876): Leaving lock profiling enabled
