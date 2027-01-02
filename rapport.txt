@@ -60,3 +60,4 @@
  344 s  oui   il refuse
  353 s  oui   les choix restent là
  376 s  RATÉ  il choisit : le téléphone redemande
+ 401 s        (pas encore : )
