@@ -838,3 +838,21 @@
 01-02 14:25:21.360 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2135570]
 01-02 14:25:21.925 E/WakeLock( 8920): GCM_HB_ALARM release without a matched acquire!
 01-02 14:25:21.925 W/WakeLock( 8920): GCM_HB_ALARM counter does not exist
+01-02 14:25:22.636 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 986846]
+01-02 14:25:22.734 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 986944]
+01-02 14:25:22.735 E/WakeLock( 8920): GCM_CONN_ALARM release without a matched acquire!
+01-02 14:25:22.740 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 986951]
+01-02 14:25:28.640 I/ActivityManager( 3028): Killing 12515:com.android.chrome:privileged_process0/u0a150 (adj 0): stop com.android.chrome due to set debug app
+01-02 14:25:28.641 I/ActivityManager( 3028): Killing 12454:com.android.chrome/u0a150 (adj 0): stop com.android.chrome due to set debug app
+01-02 14:25:29.103 I/ActivityTaskManager( 3028): Add Task{c741782 #18 type=standard A=10193:fr.echoid.app} to hidden list because adding Task{6eef842 #19 type=standard A=10193:fr.echoid.app}
+01-02 14:25:29.104 I/ActivityTaskManager( 3028): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 14:25:29.612 E/ActivityTaskManager( 3028): setVisibility=true while transition is not collecting or finishing ActivityRecord{a562e8d u0 fr.echoid.app/.Ecran t19} caller=com.android.server.wm.ActivityRecord.setVisibility:5287 com.android.server.wm.ActivityRecord.makeVisibleIfNeeded:6042 com.android.server.wm.EnsureActivitiesVisibleHelper.setActivityVisibilityState:214 com.android.server.wm.EnsureActivitiesVisibleHelper.process:144 com.android.server.wm.TaskFragment.updateActivityVisibilities:1157 com.android.server.wm.Task.lambda$ensureActivitiesVisible$20:4878 com.android.server.wm.Task.$r8$lambda$glAS06h6u0gde7lZWW7SuxTbP1w:0 com.android.server.wm.Task$$ExternalSyntheticLambda16.accept:0 
+01-02 14:25:29.879 W/InputManager-JNI( 3028): Input channel object 'bdfb18 fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 14:25:30.109 I/ActivityTaskManager( 3028): Displayed fr.echoid.app/.Ecran for user 0: +1s20ms
+01-02 14:25:30.196 I/ImeTracker( 3028): fr.echoid.app:3190260d: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-02 14:25:30.196 I/ImeTracker( 3028): fr.echoid.app:3190260d: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-02 14:25:30.224 I/GoogleInputMethodService( 3916): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=0 fieldName=null extras=null}, false)
+01-02 14:25:31.050 W/InputManager-JNI( 3028): Input channel object '4842689 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 14:25:31.462 I/Launcher.IconCache( 3507): Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:25:33.516 E/ActivityTaskManager( 3028): setVisibility=false while transition is not collecting or finishing ActivityRecord{a562e8d u0 fr.echoid.app/.Ecran t19} caller=com.android.server.wm.ActivityRecord.setVisibility:5287 com.android.server.wm.ActivityRecord.makeInvisible:6077 com.android.server.wm.EnsureActivitiesVisibleHelper.setActivityVisibilityState:226 com.android.server.wm.EnsureActivitiesVisibleHelper.process:144 com.android.server.wm.TaskFragment.updateActivityVisibilities:1157 com.android.server.wm.Task.lambda$ensureActivitiesVisible$20:4878 com.android.server.wm.Task.$r8$lambda$glAS06h6u0gde7lZWW7SuxTbP1w:0 com.android.server.wm.Task$$ExternalSyntheticLambda16.accept:0 
+01-02 14:25:42.478 W/fr.echoid.app(12368): Cleared Reference was only reachable from finalizer (only reported once)
