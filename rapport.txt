@@ -10,3 +10,4 @@
  206 s        6 : {"prete":true,"noir":[3548,3548],"lumiere":541}
 
  211 s  1 réussis, 0 ratés
+fini
