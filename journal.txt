@@ -248,3 +248,12 @@
 01-02 14:34:37.941 I/fr.echoid.app( 8046): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
 01-02 14:34:44.558 I/NetworkScheduler.Stats( 2960): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 186 [CONTEXT service_id=218 ]
 01-02 14:34:44.560 I/NetworkScheduler.Stats( 2960): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 6 uptime_millis: 6 exec_start_elapsed_seconds: 186 [CONTEXT service_id=218 ]
+01-02 14:34:50.092 I/ActivityManager( 2442): Killing 8149:com.android.chrome:privileged_process0/u0a161 (adj 0): stop com.android.chrome due to from pid 8348
+01-02 14:34:50.093 I/ActivityManager( 2442): Killing 8075:com.android.chrome/u0a161 (adj 0): stop com.android.chrome due to from pid 8348
+01-02 14:34:52.611 I/ActivityTaskManager( 2442): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 cmp=fr.echoid.app/.Ecran} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=2
+01-02 14:34:53.240 I/ImeTracker( 2442): fr.echoid.app:c609ce7f: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 14:34:53.256 I/GoogleInputMethodService( 3173): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 14:34:53.257 I/ImeTracker( 8046): fr.echoid.app:c609ce7f: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 14:34:53.258 W/PackageConfigPersister( 2442): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 14:35:04.555 I/NetworkScheduler.Stats( 2960): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 206 [CONTEXT service_id=218 ]
+01-02 14:35:04.557 I/NetworkScheduler.Stats( 2960): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 6 uptime_millis: 6 exec_start_elapsed_seconds: 206 [CONTEXT service_id=218 ]
