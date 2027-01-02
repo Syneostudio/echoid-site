@@ -208,3 +208,38 @@
 01-02 14:57:20.299 I/NetworkScheduler.Stats( 4108): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 268 uptime_millis: 268 exec_start_elapsed_seconds: 95 [CONTEXT service_id=218 ]
 01-02 14:57:22.234 I/MediaProvider( 4435): Begin Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:fr.echoid.app flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
 01-02 14:57:22.236 I/MediaProvider( 4435): End Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:fr.echoid.app flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+01-02 14:57:33.375 I/AndroidRuntime( 7336): Using default boot image
+01-02 14:57:33.375 I/AndroidRuntime( 7336): Leaving lock profiling enabled
+01-02 14:57:35.341 W/GCM     ( 4108): Failed sending response to request: 1
+01-02 14:57:35.505 I/AndroidRuntime( 7732): Using default boot image
+01-02 14:57:35.505 I/AndroidRuntime( 7732): Leaving lock profiling enabled
+01-02 14:57:37.605 I/AndroidRuntime( 7813): Using default boot image
+01-02 14:57:37.605 I/AndroidRuntime( 7813): Leaving lock profiling enabled
+01-02 14:57:38.014 I/RecoverableKeyStoreGms( 4537): [RecoverableKeyStoreGmsInitOperation] Enabling com.google.android.gms.auth.folsom.service.GcmReceiverService.
+01-02 14:57:38.318 I/AlarmManager( 4108): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 133984]
+01-02 14:57:38.342 I/NewModuleOp( 4537): Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+01-02 14:57:38.342 I/LPGcmTaskChimeraService( 4537): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 14:57:40.084 I/MediaProvider( 4435): Open with lower FS for /storage/emulated/0/Download/.pending-1799506660-ECHOID.apk. Uid: 10121
+01-02 14:57:40.672 I/BugleNetwork( 7011): NewLightTickleFcmHandler: Handling firebase new token
+01-02 14:57:41.294 I/BugleNetwork( 7011): NewLightTickleFcmHandler: Handling firebase new token
+01-02 14:57:41.311 I/BugleNetwork( 7011): NewLightTickleFcmHandler: Successfully handled firebase new token.
+01-02 14:57:41.313 I/BugleNetwork( 7011): NewLightTickleFcmHandler: Successfully handled firebase new token.
+01-02 14:57:41.412 I/WM-WorkerWrapper( 7011): Worker result SUCCESS for Work [ id=0b2d1c40-d251-4997-814d-6fb481a37bad, tags={ MDD.MAINTENANCE.PERIODIC.GCM.TASK, com.google.android.libraries.mdi.download.workmanager.workers.PeriodicWorker } ]
+01-02 14:57:41.480 I/AndroidRuntime( 8321): VM exiting with result code 0, cleanup skipped.
+01-02 14:57:41.723 I/RecoverableKeyStoreGms( 4537): [RecoverableKeyStoreGmsInitOperation] com.google.android.gms.auth.folsom.service.GcmReceiverService is already enabled. Ignore.
+01-02 14:57:42.150 I/GCoreUlr( 4108): GCM registration ID changed: Intent { act=com.google.android.gms.gcm.REGISTERED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/com.google.android.location.reporting.service.GcmRegistrationReceiver (has extras) }
+01-02 14:57:42.196 I/Authzen ( 4537): [AuthZenEventHandler] Handling event: com.google.android.gms.gcm.REGISTERED
+01-02 14:57:42.379 I/AlarmManager( 4108): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 648045]
+01-02 14:57:42.383 I/AndroidRuntime( 8432): VM exiting with result code 0, cleanup skipped.
+01-02 14:57:42.418 I/AlarmManager( 4108): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 648083]
+01-02 14:57:42.425 I/AlarmManager( 4108): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 648091]
+01-02 14:57:44.053 I/AndroidRuntime( 8650): Using default boot image
+01-02 14:57:44.053 I/AndroidRuntime( 8650): Leaving lock profiling enabled
+01-02 14:57:46.574 I/AndroidRuntime( 8756): Using default boot image
+01-02 14:57:46.574 I/AndroidRuntime( 8756): Leaving lock profiling enabled
+01-02 14:57:48.690 I/AndroidRuntime( 8892): Using default boot image
+01-02 14:57:48.691 I/AndroidRuntime( 8892): Leaving lock profiling enabled
+01-02 14:57:48.721 I/NetworkScheduler.Stats( 4108): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 124 [CONTEXT service_id=218 ]
+01-02 14:57:48.723 I/NetworkScheduler.Stats( 4108): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 7 uptime_millis: 7 exec_start_elapsed_seconds: 124 [CONTEXT service_id=218 ]
+01-02 14:57:48.735 I/NetworkScheduler.Stats( 4108): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 124 [CONTEXT service_id=218 ]
+01-02 14:57:48.748 I/NetworkScheduler.Stats( 4108): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 16 uptime_millis: 16 exec_start_elapsed_seconds: 124 [CONTEXT service_id=218 ]
