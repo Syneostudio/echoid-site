@@ -25,3 +25,4 @@
  266 s        la page : 3719 click alertes (1, salon) | 3721 pushState {"ecran":"salon","fiche":true} (1, salon) | 6262 popstate {"ecran":"salon"} (1, salon) | 6563 … puis (1, salon) | 10383 popstate null (0, agenda) | 10687 … puis (0, agenda)
 
  266 s  1 réussis, 2 ratés
+fini
