@@ -56,3 +56,9 @@
  279 s  oui   endormi (IDLE), elle sonne : 310 ms
 
  282 s  — Sans Chrome : le téléphone dort, et l’application est fermée
+ 309 s        (Essai 107 : acceptée par Google, essai 1, 0 s)
+ 309 s  oui   fermée (true), peu utilisée (40), endormi (IDLE), elle sonne : 319 ms
+
+ 309 s  — Sans Chrome : arriver du navigateur, avec son lien
+ 321 s        adresse : http://localhost:4180/?exemple&fige
+ 324 s  oui   elle demande l’accord toute seule
