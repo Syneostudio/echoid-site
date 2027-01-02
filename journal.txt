@@ -311,3 +311,48 @@
 01-02 14:53:46.683 I/AndroidRuntime( 9188): Leaving lock profiling enabled
 01-02 14:53:48.643 I/AndroidRuntime( 9206): Using default boot image
 01-02 14:53:48.643 I/AndroidRuntime( 9206): Leaving lock profiling enabled
+01-02 14:53:53.588 I/AndroidRuntime( 9321): Using default boot image
+01-02 14:53:53.588 I/AndroidRuntime( 9321): Leaving lock profiling enabled
+01-02 14:53:55.605 I/AndroidRuntime( 9339): Using default boot image
+01-02 14:53:55.605 I/AndroidRuntime( 9339): Leaving lock profiling enabled
+01-02 14:54:01.740 I/AndroidRuntime( 9362): Using default boot image
+01-02 14:54:01.740 I/AndroidRuntime( 9362): Leaving lock profiling enabled
+01-02 14:54:03.701 I/AndroidRuntime( 9385): Using default boot image
+01-02 14:54:03.701 I/AndroidRuntime( 9385): Leaving lock profiling enabled
+01-02 14:54:05.693 I/AndroidRuntime( 9403): Using default boot image
+01-02 14:54:05.693 I/AndroidRuntime( 9403): Leaving lock profiling enabled
+01-02 14:54:08.116 I/ActivityManager( 3391): Force stopping fr.echoid.app appid=10193 user=-1: installPackageLI
+01-02 14:54:08.118 I/ActivityManager( 3391): Killing 7652:fr.echoid.app/u0a193 (adj 910): stop fr.echoid.app due to installPackageLI
+01-02 14:54:08.158 W/ActivityTaskManager( 3391): Force removing ActivityRecord{eea2c1b u0 fr.echoid.app/.Ecran t7 f}}: app died, no saved state
+01-02 14:54:08.158 W/InputManager-JNI( 3391): Input channel object 'ece00bf fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 14:54:08.160 I/PackageManager( 3391): Update package fr.echoid.app code path from /data/app/~~gmk69GBLX4gZksc6JG4NNA==/fr.echoid.app-ZwTfIl76VR71XA_vmWp-_w== to /data/app/~~4AUvTSM8BrinXnLNOCinXA==/fr.echoid.app-cWb1LkwmA6CeKNpkYRd4bw==; Retain data and using new
+01-02 14:54:08.594 W/UsageStatsService( 3391): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Ecran event : 23 instanceId : 177159590)
+01-02 14:54:08.614 W/ziparchive( 9086): Unable to open '/data/app/~~4AUvTSM8BrinXnLNOCinXA==/fr.echoid.app-cWb1LkwmA6CeKNpkYRd4bw==/base.dm': No such file or directory
+01-02 14:54:08.614 W/ziparchive( 9086): Unable to open '/data/app/~~4AUvTSM8BrinXnLNOCinXA==/fr.echoid.app-cWb1LkwmA6CeKNpkYRd4bw==/base.dm': No such file or directory
+01-02 14:54:08.646 I/artd    ( 9086): Running dex2oat: /apex/com.android.art/bin/art_exec --drop-capabilities --set-task-profile=Dex2OatBootComplete --set-priority=background --keep-fds=7:8:9:10 -- /apex/com.android.art/bin/dex2oat64 --zip-fd=7 --zip-location=/data/app/~~4AUvTSM8BrinXnLNOCinXA==/fr.echoid.app-cWb1LkwmA6CeKNpkYRd4bw==/base.apk --oat-fd=8 --oat-location=/data/app/~~4AUvTSM8BrinXnLNOCinXA==/fr.echoid.app-cWb1LkwmA6CeKNpkYRd4bw==/oat/x86_64/base.odex --output-vdex-fd=9 --swap-fd=10 --class-loader-context=PCL[] --classpath-dir=/data/app/~~4AUvTSM8BrinXnLNOCinXA==/fr.echoid.app-cWb1LkwmA6CeKNpkYRd4bw== --instruction-set=x86_64 --instruction-set-features=default --instruction-set-variant=x86_64 --compiler-filter=verify --compilation-reason=install --compact-dex-level=none --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:36 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m --comments=app-version-name:1.1,app-version-code:2,art-version:340818082
+01-02 14:54:08.646 I/artd    ( 9086): Opened FDs: 7:/data/app/~~4AUvTSM8BrinXnLNOCinXA==/fr.echoid.app-cWb1LkwmA6CeKNpkYRd4bw==/base.apk 8:/data/app/~~4AUvTSM8BrinXnLNOCinXA==/fr.echoid.app-cWb1LkwmA6CeKNpkYRd4bw==/oat/x86_64/base.odex.PxdOYU.tmp 9:/data/app/~~4AUvTSM8BrinXnLNOCinXA==/fr.echoid.app-cWb1LkwmA6CeKNpkYRd4bw==/oat/x86_64/base.vdex.HNCX6Z.tmp 10:/data/app/~~4AUvTSM8BrinXnLNOCinXA==/fr.echoid.app-cWb1LkwmA6CeKNpkYRd4bw==/oat/x86_64/base.odex.swap.a6IMkd.tmp 
+01-02 14:54:08.767 W/dex2oat64( 9433): /apex/com.android.art/bin/dex2oat64 --zip-fd=7 --zip-location=/data/app/~~4AUvTSM8BrinXnLNOCinXA==/fr.echoid.app-cWb1LkwmA6CeKNpkYRd4bw==/base.apk --oat-fd=8 --oat-location=/data/app/~~4AUvTSM8BrinXnLNOCinXA==/fr.echoid.app-cWb1LkwmA6CeKNpkYRd4bw==/oat/x86_64/base.odex --output-vdex-fd=9 --swap-fd=10 --class-loader-context=PCL[] --classpath-dir=/data/app/~~4AUvTSM8BrinXnLNOCinXA==/fr.echoid.app-cWb1LkwmA6CeKNpkYRd4bw== --instruction-set=x86_64 --instruction-set-features=default --instruction-set-variant=x86_64 --compiler-filter=verify --compilation-reason=install --compact-dex-level=none --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:36 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m --comments=app-version-name:1.1,app-version-code:2,art-version:340818082
+01-02 14:54:08.767 I/dex2oat64( 9433): /apex/com.android.art/bin/dex2oat64 --output-vdex-fd=9 --class-loader-context=PCL[] --classpath-dir=/data/app/~~4AUvTSM8BrinXnLNOCinXA==/fr.echoid.app-cWb1LkwmA6CeKNpkYRd4bw== --compiler-filter=verify --compilation-reason=install --compact-dex-level=none --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --comments=app-version-name:1.1,app-version-code:2,art-version:340818082
+01-02 14:54:08.830 I/ArtService( 3391): Dexopt result: [packageName = fr.echoid.app] DexContainerFileDexoptResult{dexContainerFile=/data/app/~~4AUvTSM8BrinXnLNOCinXA==/fr.echoid.app-cWb1LkwmA6CeKNpkYRd4bw==/base.apk, primaryAbi=true, abi=x86_64, actualCompilerFilter=verify, status=PERFORMED, dex2oatWallTimeMillis=185, dex2oatCpuTimeMillis=50, sizeBytes=91076, sizeBeforeBytes=0}
+01-02 14:54:08.833 I/ActivityManager( 3391): Force stopping fr.echoid.app appid=10193 user=0: pkg removed
+01-02 14:54:08.867 I/Telecom ( 3391): CarModeTracker: Package fr.echoid.app is not tracked.: SSH.oR@AKs🔒
+01-02 14:54:08.894 I/SdkSandboxManager( 3391): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10193, mPackageName='fr.echoid.app, mAppProcessToken='null'}
+01-02 14:54:08.912 W/AlarmManager( 3391): Package fr.echoid.app, uid 10193 lost permission to set exact alarms!
+01-02 14:54:08.928 W/PackageConfigPersister( 3391): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 14:54:08.935 I/SdkSandboxManager( 3391): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10193, mPackageName='fr.echoid.app, mAppProcessToken='null'}
+01-02 14:54:09.174 I/SafetyLabelChangedBroadcastReceiver( 3702): received broadcast packageName: fr.echoid.app, current user: UserHandle{0}, packageChangeEvent: UPDATE, intent user: UserHandle{0}
+01-02 14:54:09.291 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 187 [CONTEXT service_id=218 ]
+01-02 14:54:09.293 W/TapAndPay( 7108): 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-02 14:54:09.302 I/AiAiEcho( 4337): AppFetcherImpl onPackageChanged fr.echoid.app.
+01-02 14:54:09.302 I/AiAiEcho( 4337): AppIndexer Package:[fr.echoid.app] UserProfile:[0] Enabled:[true].
+01-02 14:54:09.303 I/AiAiEcho( 4337): AppFetcherImplV2 updateApps package:[fr.echoid.app], userId:[0], reason:[package is updated.].
+01-02 14:54:09.304 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 198 uptime_millis: 198 exec_start_elapsed_seconds: 187 [CONTEXT service_id=218 ]
+01-02 14:54:09.546 W/SQLiteLog( 7178): (28) double-quoted string literal: "fr.echoid.app"
+01-02 14:54:09.567 I/ProximityAuth( 7108): [RecentAppsMediator] Package added: (user=UserHandle{0}) fr.echoid.app
+01-02 14:54:09.569 I/FontLog ( 7108): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 14:54:09.743 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 187 [CONTEXT service_id=218 ]
+01-02 14:54:09.744 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 129 uptime_millis: 129 exec_start_elapsed_seconds: 187 [CONTEXT service_id=218 ]
+01-02 14:54:10.327 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.droidguard.DroidGuardGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 188 [CONTEXT service_id=218 ]
+01-02 14:54:10.328 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.droidguard.DroidGuardGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 104 uptime_millis: 104 exec_start_elapsed_seconds: 188 [CONTEXT service_id=218 ]
+01-02 14:54:12.094 I/AndroidRuntime( 9530): Using default boot image
+01-02 14:54:12.094 I/AndroidRuntime( 9530): Leaving lock profiling enabled
