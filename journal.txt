@@ -359,3 +359,14 @@
 01-02 13:32:03.414 I/NotificationListener( 2727): received notification removed event - fr.echoid.app#UserHandle{0},category=-1
 01-02 13:32:04.071 I/NetworkScheduler.Stats( 2833): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 212 [CONTEXT service_id=218 ]
 01-02 13:32:04.077 I/NetworkScheduler.Stats( 2833): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 24 uptime_millis: 24 exec_start_elapsed_seconds: 212 [CONTEXT service_id=218 ]
+01-02 13:32:06.885 I/AlarmManager( 2833): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 815600]
+01-02 13:32:06.909 I/AlarmManager( 2833): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 335616]
+01-02 13:32:07.579 I/NotificationListener( 2727): received notification posted event - fr.echoid.app#UserHandle{0},category=-1
+01-02 13:32:11.412 I/NetworkScheduler.Stats( 2833): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 220 [CONTEXT service_id=218 ]
+01-02 13:32:11.425 I/NetworkScheduler.Stats( 2833): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 80 uptime_millis: 80 exec_start_elapsed_seconds: 220 [CONTEXT service_id=218 ]
+01-02 13:32:12.343 I/AndroidRuntime( 7580): Using default boot image
+01-02 13:32:12.348 I/AndroidRuntime( 7580): Leaving lock profiling enabled
+01-02 13:32:15.592 I/ActivityTaskManager( 2340): START u0 {act=fr.echoid.app.ALERTE.message-102 flg=0x10000000 xflg=0x4 cmp=fr.echoid.app/.Accueil (has extras)} with LAUNCH_SINGLE_TOP from uid 10217 (realCallingUid=10184) (BAL_ALLOW_NON_APP_VISIBLE_WINDOW [realCaller]) result code=0
+01-02 13:32:16.298 I/NotificationListener( 2727): received notification removed event - fr.echoid.app#UserHandle{0},category=-1
+01-02 13:32:21.847 I/AndroidRuntime( 7662): Using default boot image
+01-02 13:32:21.847 I/AndroidRuntime( 7662): Leaving lock profiling enabled
