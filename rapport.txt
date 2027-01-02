@@ -6,3 +6,13 @@
   78 s  oui   la 1.0 reçoit les alertes
   80 s  oui   la 1.1 prend sa place : Success
   80 s  oui   … et l’icône posée sur l’écran d’accueil reste bonne :     fr.echoid.app/.Ecran
+  89 s  oui   Chrome montre la page
+  89 s        {"venu":"android-app://fr.echoid.app/","adresse":"http://localhost:4180/?exemple&fige","plein":true,"ecran":[412,866,1.3125,915],"pont":false,"accord":"granted","ou":"https://fcm.googleapis.com/fcm/send/dhN1","longueurs":[87,22,87],"tablette":false,"lien":43}
+  89 s        pile : Task{e82d1c1 #8 type=standard A=10175:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tra < Hist  #1: u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity} t8} < Hist  #0: u0 fr.echoid.app/.Ecran} t8} < Hist  #0: u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity} t6} < Task{e82d1c1 #8 type=standard A=10175:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tra
+  89 s  oui   même adresse chez Google, accord gardé, lien rendu
+
+  89 s  — Chrome montre : la première fois
+  94 s  oui   le téléphone demande l’accord
+  99 s  oui   la page s’ouvre
+ 105 s        (un Chrome plus ancien ne l’écrit pas en bas)
+ 105 s  oui   le mot de Chrome, en bas, se ferme avec « OK »
