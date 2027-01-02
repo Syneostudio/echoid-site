@@ -338,3 +338,12 @@
 01-02 14:22:57.019 I/ActivityTaskManager( 4437): Displayed fr.echoid.app/.Accueil: +370ms
 01-02 14:22:57.668 W/InputManager-JNI( 4437): Input channel object '83d9ce7 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
 01-02 14:22:58.095 W/InputManager-JNI( 4437): Input channel object '1e33a39 fr.echoid.app/fr.echoid.app.Accueil (client)' was disposed without first being removed with the input manager!
+01-02 14:23:02.844 I/AlarmManager( 8941): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 793045]
+01-02 14:23:22.869 I/AlarmManager( 8941): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 813070]
+01-02 14:23:22.873 I/AlarmManager( 8941): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 373074]
+01-02 14:23:22.884 W/GCM     ( 8941): Invalid request, no callback for what: 3
+01-02 14:23:22.920 W/BroadcastQueue( 4437): Background execution not allowed: receiving Intent { act=android.intent.action.ACTION_POWER_CONNECTED flg=0x4000010 (has extras) } to com.google.android.gms/.gcm.nts.SchedulerReceiver
+01-02 14:23:23.085 I/AlarmManager( 8941): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 813286]
+01-02 14:23:23.884 I/NetworkScheduler.Stats( 8941): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 254 [CONTEXT service_id=218 ]
+01-02 14:23:23.886 W/TapAndPay( 8941): 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-02 14:23:24.179 I/NetworkScheduler.Stats( 8941): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 3 elapsed_millis: 206 uptime_millis: 206 exec_start_elapsed_seconds: 254 [CONTEXT service_id=218 ]
