@@ -483,3 +483,40 @@
 01-02 14:37:41.806 W/SQLiteLog( 3514): (28) double-quoted string literal: "fr.echoid.app"
 01-02 14:37:46.179 I/AndroidRuntime( 8953): Using default boot image
 01-02 14:37:46.179 I/AndroidRuntime( 8953): Leaving lock profiling enabled
+01-02 14:37:48.410 I/NetworkScheduler.Stats( 3132): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 474 [CONTEXT service_id=218 ]
+01-02 14:37:48.413 I/NetworkScheduler.Stats( 3132): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 7 uptime_millis: 7 exec_start_elapsed_seconds: 474 [CONTEXT service_id=218 ]
+01-02 14:37:48.423 I/AndroidRuntime( 8977): Using default boot image
+01-02 14:37:48.424 I/AndroidRuntime( 8977): Leaving lock profiling enabled
+01-02 14:37:51.577 I/AndroidRuntime( 9047): Using default boot image
+01-02 14:37:51.577 I/AndroidRuntime( 9047): Leaving lock profiling enabled
+01-02 14:37:55.430 I/AndroidRuntime( 9101): Using default boot image
+01-02 14:37:55.430 I/AndroidRuntime( 9101): Leaving lock profiling enabled
+01-02 14:37:57.949 I/AndroidRuntime( 9125): Using default boot image
+01-02 14:37:57.949 I/AndroidRuntime( 9125): Leaving lock profiling enabled
+01-02 14:37:59.934 I/ActivityTaskManager( 2593): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 cmp=fr.echoid.app/.Ecran} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 14:37:59.994 I/ActivityManager( 2593): Start proc 9155:fr.echoid.app/u0a217 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:38:00.027 I/fr.echoid.app( 9155): Using CollectorTypeCMC GC.
+01-02 14:38:00.027 W/fr.echoid.app( 9155): Unexpected CPU variant for x86: x86_64.
+01-02 14:38:00.027 W/fr.echoid.app( 9155): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+01-02 14:38:00.033 E/fr.echoid.app( 9155): Not starting debugger since process cannot load the jdwp agent.
+01-02 14:38:00.135 I/fr.echoid.app( 9155): AssetManager2(0x7d0b1de28378) locale list changing from [] to [fr-FR]
+01-02 14:38:00.194 I/fr.echoid.app( 9155): AssetManager2(0x7d0b1de2af38) locale list changing from [] to [fr-FR]
+01-02 14:38:00.373 I/fr.echoid.app( 9155): AssetManager2(0x7d0b1de2c1f8) locale list changing from [] to [fr-FR]
+01-02 14:38:00.380 I/fr.echoid.app( 9155): AssetManager2(0x7d0b1de2cb58) locale list changing from [] to [fr-FR]
+01-02 14:38:00.383 I/fr.echoid.app( 9155): AssetManager2(0x7d0b1de289b8) locale list changing from [] to [fr-FR]
+01-02 14:38:00.389 I/fr.echoid.app( 9155): AssetManager2(0x7d0b1de2e778) locale list changing from [] to [fr-FR]
+01-02 14:38:00.398 W/fr.echoid.app( 9155): Failed to find entry 'classes.dex': Entry not found
+01-02 14:38:00.523 I/cr_VariationsUtils( 9155): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed_new"
+01-02 14:38:00.524 I/cr_VariationsUtils( 9155): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed"
+01-02 14:38:00.625 I/fr.echoid.app( 9155): AssetManager2(0x7d0b1de25df8) locale list changing from [] to [fr-FR]
+01-02 14:38:00.645 I/fr.echoid.app( 9155): AssetManager2(0x7d0b1de20678) locale list changing from [] to [fr-FR]
+01-02 14:38:00.804 W/ProcessStats( 2593): Tracking association SourceState{c28b874 fr.echoid.app/10217 BTop #6106} whose proc state 2 is better than process ProcessState{349c184 com.google.android.webview:webview_service/10166 pkg=com.google.android.webview} proc state 15 (30 skipped)
+01-02 14:38:00.814 I/fr.echoid.app( 9155): AssetManager2(0x7d0b1de225b8) locale list changing from [] to [fr-FR]
+01-02 14:38:01.169 I/ActivityTaskManager( 2593): Displayed fr.echoid.app/.Ecran for user 0: +1s200ms
+01-02 14:38:01.238 I/AndroidRuntime( 9191): VM exiting with result code 0, cleanup skipped.
+01-02 14:38:01.665 I/AndroidRuntime( 9249): Using default boot image
+01-02 14:38:01.665 I/AndroidRuntime( 9249): Leaving lock profiling enabled
+01-02 14:38:04.622 I/AndroidRuntime( 9308): Using default boot image
+01-02 14:38:04.622 I/AndroidRuntime( 9308): Leaving lock profiling enabled
+01-02 14:38:07.156 I/AndroidRuntime( 9332): Using default boot image
+01-02 14:38:07.156 I/AndroidRuntime( 9332): Leaving lock profiling enabled
