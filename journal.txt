@@ -250,3 +250,47 @@
 01-02 14:53:03.559 I/AndroidRuntime( 8723): Leaving lock profiling enabled
 01-02 14:53:06.000 I/AndroidRuntime( 8743): Using default boot image
 01-02 14:53:06.000 I/AndroidRuntime( 8743): Leaving lock profiling enabled
+01-02 14:53:07.944 I/AndroidRuntime( 8763): Using default boot image
+01-02 14:53:07.944 I/AndroidRuntime( 8763): Leaving lock profiling enabled
+01-02 14:53:09.190 I/AlarmManager( 7108): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 141288]
+01-02 14:53:09.226 I/Icing   ( 7178): MaintenanceDriver: Registering all GCM Tasks.
+01-02 14:53:09.229 I/NewModuleOp( 7178): Enable component: com.google.android.gms.languageprofile.GcmReceiverService [CONTEXT service_id=167 ]
+01-02 14:53:09.229 I/NewModuleOp( 7178): Enable component: com.google.android.gms.languageprofile.GcmTaskService [CONTEXT service_id=167 ]
+01-02 14:53:09.231 I/NewModuleOp( 7178): Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+01-02 14:53:09.232 I/LPGcmTaskChimeraService( 7178): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 14:53:09.290 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.droidguard.DroidGuardGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 127 [CONTEXT service_id=218 ]
+01-02 14:53:09.314 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.droidguard.DroidGuardGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 59 uptime_millis: 59 exec_start_elapsed_seconds: 127 [CONTEXT service_id=218 ]
+01-02 14:53:09.409 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 127 [CONTEXT service_id=218 ]
+01-02 14:53:09.431 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 15 uptime_millis: 15 exec_start_elapsed_seconds: 127 [CONTEXT service_id=218 ]
+01-02 14:53:09.651 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 128 [CONTEXT service_id=218 ]
+01-02 14:53:09.653 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 5 uptime_millis: 5 exec_start_elapsed_seconds: 128 [CONTEXT service_id=218 ]
+01-02 14:53:09.660 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 128 [CONTEXT service_id=218 ]
+01-02 14:53:09.663 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 6 uptime_millis: 6 exec_start_elapsed_seconds: 128 [CONTEXT service_id=218 ]
+01-02 14:53:09.670 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 128 [CONTEXT service_id=218 ]
+01-02 14:53:09.672 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 4 uptime_millis: 4 exec_start_elapsed_seconds: 128 [CONTEXT service_id=218 ]
+01-02 14:53:09.691 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 128 [CONTEXT service_id=218 ]
+01-02 14:53:09.701 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 20 uptime_millis: 20 exec_start_elapsed_seconds: 128 [CONTEXT service_id=218 ]
+01-02 14:53:09.713 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 128 [CONTEXT service_id=218 ]
+01-02 14:53:09.715 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 8 uptime_millis: 8 exec_start_elapsed_seconds: 128 [CONTEXT service_id=218 ]
+01-02 14:53:09.728 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 128 [CONTEXT service_id=218 ]
+01-02 14:53:09.729 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 9 uptime_millis: 9 exec_start_elapsed_seconds: 128 [CONTEXT service_id=218 ]
+01-02 14:53:09.734 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 128 [CONTEXT service_id=218 ]
+01-02 14:53:09.735 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 3 uptime_millis: 3 exec_start_elapsed_seconds: 128 [CONTEXT service_id=218 ]
+01-02 14:53:10.093 I/MediaProvider( 4439): Open with lower FS for /storage/emulated/0/Download/.pending-1799506390-ECHOID.apk. Uid: 10149
+01-02 14:53:10.119 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 128 [CONTEXT service_id=218 ]
+01-02 14:53:10.123 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 31 uptime_millis: 31 exec_start_elapsed_seconds: 128 [CONTEXT service_id=218 ]
+01-02 14:53:14.115 I/AndroidRuntime( 8859): Using default boot image
+01-02 14:53:14.115 I/AndroidRuntime( 8859): Leaving lock profiling enabled
+01-02 14:53:16.127 I/AndroidRuntime( 8885): Using default boot image
+01-02 14:53:16.127 I/AndroidRuntime( 8885): Leaving lock profiling enabled
+01-02 14:53:18.083 I/AndroidRuntime( 8904): Using default boot image
+01-02 14:53:18.083 I/AndroidRuntime( 8904): Leaving lock profiling enabled
+01-02 14:53:19.999 I/MediaProvider( 4439): Open with lower FS for /storage/emulated/0/Download/.pending-1799506390-ECHOID.apk. Uid: 10149
+01-02 14:53:20.151 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 138 [CONTEXT service_id=218 ]
+01-02 14:53:20.220 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 48 uptime_millis: 48 exec_start_elapsed_seconds: 138 [CONTEXT service_id=218 ]
+01-02 14:53:24.238 I/AndroidRuntime( 8962): Using default boot image
+01-02 14:53:24.239 I/AndroidRuntime( 8962): Leaving lock profiling enabled
+01-02 14:53:26.215 I/AndroidRuntime( 8984): Using default boot image
+01-02 14:53:26.215 I/AndroidRuntime( 8984): Leaving lock profiling enabled
+01-02 14:53:28.233 I/AndroidRuntime( 9004): Using default boot image
+01-02 14:53:28.233 I/AndroidRuntime( 9004): Leaving lock profiling enabled
