@@ -36,3 +36,52 @@
 01-02 14:52:08.831 I/fkev    ( 2866): Unable to retrieve flag snapshot for com.google.android.gms.gcm, using defaults.
 01-02 14:52:15.730 I/WM-WorkerWrapper( 3088): Worker result SUCCESS for Work [ id=3d850d26-7757-4652-82b3-aabadaf1f73b, tags={ com.google.android.libraries.inputmethod.mdd.MDDTaskScheduler$Worker,mdd_periodical_task_MDD.MAINTENANCE.PERIODIC.GCM.TASK } ]
 01-02 14:52:18.694 I/SyncIntentOperation( 3305): Setting component enabled: com.google.android.gms.chromesync.sync.GcmBroadcastReceiver [CONTEXT service_id=80 ]
+01-02 14:52:19.314 I/fkev    ( 3305): Shared storage file not found for com.google.android.gms.gcm
+01-02 14:52:19.314 I/fkev    ( 3305): Unable to retrieve flag snapshot for com.google.android.gms.gcm, using defaults.
+01-02 14:52:20.803 I/GCM-GMS ( 3305): Scheduling task to register GMS
+01-02 14:52:22.679 W/ylu     ( 3236): 	at gcmx.c(PG:33)
+01-02 14:52:22.679 W/ylu     ( 3236): 	at gcmx.M(PG:23)
+01-02 14:52:22.679 W/ylu     ( 3236): 	at gcmx.O(PG:12)
+01-02 14:52:25.858 I/AlarmManager( 2866): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 103484]
+01-02 14:52:26.018 W/WakeLock( 2866): GCM_HB_ALARM release without a matched acquire!
+01-02 14:52:26.118 W/WakeLock( 2866): GCM_HB_ALARM counter does not exist
+01-02 14:52:27.532 E/constellation( 3305): [event_manager] Couldn't get GCM token
+01-02 14:52:27.818 W/ylu     ( 3236): 	at gcmx.c(PG:33)
+01-02 14:52:27.818 W/ylu     ( 3236): 	at gcmx.M(PG:23)
+01-02 14:52:27.818 W/ylu     ( 3236): 	at gcmx.O(PG:12)
+01-02 14:52:27.818 W/ylu     ( 3236): 	at gcmx.x(PG:10)
+01-02 14:52:30.886 E/ebbb    ( 3236): 	at gcmx.x(PG:10)
+01-02 14:52:31.017 E/ebbb    ( 3236): 	at gcmx.x(PG:10)
+01-02 14:52:32.708 I/GCM     ( 3305): Checking if the GCM ID is available and maybe schedule a task to register GMS if not.
+01-02 14:52:32.708 I/GCM-GMS ( 3305): Scheduling task to register GMS
+01-02 14:52:33.211 I/ActivityManager( 2351): Start proc 4528:com.android.nfc/1027 for broadcast {com.android.nfc/com.android.nfc.NfcMigrationBootCompleteReceiver}
+01-02 14:52:34.406 I/PackageManager( 2351): installation completed for package:fr.echoid.app. Final code path: /data/app/~~TQcyZ-dRkK2XEPpNe1w5MA==/fr.echoid.app-TMWndZJJz3SSZlSzoYScEw==
+01-02 14:52:34.406 I/AppsFilter( 2351): interaction: PackageSetting{ea8f56 com.android.microdroid.empty_payload/10203} -> PackageSetting{53f8ce2 fr.echoid.app/10216} BLOCKED
+01-02 14:52:34.749 I/ActivityManager( 2351): Force stopping fr.echoid.app appid=10216 user=0: from pid 4594
+01-02 14:52:34.761 I/AppsFilter( 2351): interaction: PackageSetting{ea8f56 com.android.microdroid.empty_payload/10203} -> PackageSetting{53f8ce2 fr.echoid.app/10216} BLOCKED
+01-02 14:52:34.967 I/AppsFilter( 2351): interaction: PackageSetting{b723cc9 com.android.microdroid.empty_payload/10203} -> PackageSetting{e764e0d fr.echoid.app/10216} BLOCKED
+01-02 14:52:35.066 I/ActivityManager( 2351): Force stopping fr.echoid.app appid=10216 user=-1: deletePackageX
+01-02 14:52:35.182 I/SdkSandboxManager( 2351): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10216, mPackageName='fr.echoid.app, mAppProcessToken='null'}
+01-02 14:52:35.202 I/AppWidgetServiceImpl( 2351): Updating package stopped masked state for uid 10216 package fr.echoid.app isStopped true
+01-02 14:52:35.468 I/SatelliteAppTracker( 2720): onPackageAdded : fr.echoid.app
+01-02 14:52:35.468 W/ylu     ( 3236): 	at gcmx.c(PG:33)
+01-02 14:52:35.468 W/ylu     ( 3236): 	at gcmx.M(PG:23)
+01-02 14:52:35.468 W/ylu     ( 3236): 	at gcmx.O(PG:12)
+01-02 14:52:35.468 W/ylu     ( 3236): 	at gcmx.x(PG:10)
+01-02 14:52:35.570 W/VvmPkgInstalledRcvr( 2720): carrierVvmPkgAdded: carrier vvm packages doesn't contain fr.echoid.app
+01-02 14:52:36.030 E/BackupTransportManager( 2351): [UserID:0] Trying to register transports from package not found fr.echoid.app
+01-02 14:52:36.448 E/NotificationPrefHelper( 2351): could not restore fr.echoid.app
+01-02 14:52:36.448 E/NotificationPrefHelper( 2351): android.content.pm.PackageManager$NameNotFoundException: fr.echoid.app
+01-02 14:52:36.620 E/NotificationPrefHelper( 2351): could not restore fr.echoid.app
+01-02 14:52:36.620 E/NotificationPrefHelper( 2351): android.content.pm.PackageManager$NameNotFoundException: fr.echoid.app
+01-02 14:52:36.768 W/hucc    ( 3305): 	at ggcm.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+01-02 14:52:37.325 I/ActivityManager( 2351): Force stopping fr.echoid.app appid=10216 user=0: pkg removed
+01-02 14:52:38.355 I/SatelliteAppTracker( 2720): onPackageRemoved : fr.echoid.app
+01-02 14:52:38.369 W/WifiService( 2351): Couldn't get PackageInfo for package:fr.echoid.app
+01-02 14:52:38.369 I/PasspointManager( 2351): No app ops listener found for fr.echoid.app
+01-02 14:52:38.373 I/AppWidgetServiceImpl( 2351): removeHostsAndProvidersForPackageLocked() pkg=fr.echoid.app userId=0
+01-02 14:52:38.383 I/RollbackManager( 2351): broadcast=ACTION_PACKAGE_FULLY_REMOVED pkg=fr.echoid.app
+01-02 14:52:38.471 W/WifiService( 2351): Couldn't get PackageInfo for package:fr.echoid.app
+01-02 14:52:38.479 I/PasspointManager( 2351): No app ops listener found for fr.echoid.app
+01-02 14:52:39.433 I/Telecom ( 2351): CarModeTracker: Package fr.echoid.app is not tracked.: SSH.oR@ANc🔒
+01-02 14:52:39.641 I/ConditionProviders( 2351): Disallowing condition provider fr.echoid.app (userSet: true)
