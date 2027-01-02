@@ -1,0 +1,2 @@
+01-02 14:18:17.285 I/        (    0): AVX version of gcm_enc/dec engaged.
+01-02 14:18:31.019 W/PackageParsing(  532): Ignoring duplicate uses-permissions/uses-permissions-sdk-m: com.google.android.c2dm.permission.RECEIVE in package: com.google.android.gm at: Binary XML file line #309
