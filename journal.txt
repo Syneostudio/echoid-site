@@ -796,3 +796,45 @@
 01-02 14:24:50.111 I/ImeTracker( 3028): fr.echoid.app:a644d38f: onCancelled at PHASE_SERVER_SHOULD_HIDE
 01-02 14:24:50.120 I/GoogleInputMethodService( 3916): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=0 fieldName=null extras=null}, false)
 01-02 14:24:52.514 E/ActivityTaskManager( 3028): setVisibility=false while transition is not collecting or finishing ActivityRecord{c44a4bc u0 fr.echoid.app/.Accueil t17} caller=com.android.server.wm.ActivityRecord.setVisibility:5287 com.android.server.wm.ActivityRecord.makeInvisible:6077 com.android.server.wm.EnsureActivitiesVisibleHelper.setActivityVisibilityState:226 com.android.server.wm.EnsureActivitiesVisibleHelper.process:144 com.android.server.wm.TaskFragment.updateActivityVisibilities:1157 com.android.server.wm.Task.lambda$ensureActivitiesVisible$20:4878 com.android.server.wm.Task.$r8$lambda$glAS06h6u0gde7lZWW7SuxTbP1w:0 com.android.server.wm.Task$$ExternalSyntheticLambda16.accept:0 
+01-02 14:25:04.505 I/ActivityManager( 3028): Force stopping fr.echoid.app appid=10193 user=0: from pid 12318
+01-02 14:25:04.513 I/ActivityManager( 3028): Killing 12105:fr.echoid.app/u0a193 (adj 700): stop fr.echoid.app due to from pid 12318
+01-02 14:25:04.514 W/ActivityTaskManager( 3028): Force removing ActivityRecord{c44a4bc u0 fr.echoid.app/.Accueil t17 f}}: app died, no saved state
+01-02 14:25:04.515 W/InputManager-JNI( 3028): Input channel object 'a6a2341 fr.echoid.app/fr.echoid.app.Accueil (client)' was disposed without first being removed with the input manager!
+01-02 14:25:04.556 W/UsageStatsService( 3028): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 236240794)
+01-02 14:25:04.873 I/ActivityManager( 3028): Killing 12218:com.android.chrome:privileged_process0/u0a150 (adj 0): stop com.android.chrome due to from pid 12323
+01-02 14:25:04.875 I/ActivityManager( 3028): Killing 12167:com.android.chrome/u0a150 (adj 0): stop com.android.chrome due to from pid 12323
+01-02 14:25:05.798 E/WakeLock( 8920): GCM_HB_ALARM release without a matched acquire!
+01-02 14:25:05.798 W/WakeLock( 8920): GCM_HB_ALARM counter does not exist
+01-02 14:25:05.814 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 411697]
+01-02 14:25:05.860 E/WakeLock( 8920): GCM_CONN_ALARM release without a matched acquire!
+01-02 14:25:05.860 W/WakeLock( 8920): GCM_CONN_ALARM counter does not exist
+01-02 14:25:05.862 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 411399]
+01-02 14:25:09.600 I/ActivityTaskManager( 3028): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=fr.echoid.app/.Ecran} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 14:25:09.645 I/ActivityManager( 3028): Start proc 12368:fr.echoid.app/u0a193 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:25:09.656 I/fr.echoid.app(12368): Late-enabling -Xcheck:jni
+01-02 14:25:09.681 I/fr.echoid.app(12368): Using CollectorTypeCC GC.
+01-02 14:25:09.682 W/fr.echoid.app(12368): Unexpected CPU variant for x86: x86_64.
+01-02 14:25:09.682 W/fr.echoid.app(12368): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+01-02 14:25:09.802 W/ziparchive(12368): Unable to open '/data/app/~~4rU-IyOsyZu9G-bFx9k9sA==/fr.echoid.app-UaMx0Ll2w-phHxK3l2_jEQ==/base.dm': No such file or directory
+01-02 14:25:09.802 W/ziparchive(12368): Unable to open '/data/app/~~4rU-IyOsyZu9G-bFx9k9sA==/fr.echoid.app-UaMx0Ll2w-phHxK3l2_jEQ==/base.dm': No such file or directory
+01-02 14:25:10.489 W/ziparchive( 3028): Unable to open '/data/app/~~4rU-IyOsyZu9G-bFx9k9sA==/fr.echoid.app-UaMx0Ll2w-phHxK3l2_jEQ==/base.dm': No such file or directory
+01-02 14:25:10.490 I/ActivityTaskManager( 3028): Displayed fr.echoid.app/.Ecran for user 0: +898ms
+01-02 14:25:10.597 I/ImeTracker( 3028): fr.echoid.app:f11843e1: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-02 14:25:10.598 I/ImeTracker( 3028): fr.echoid.app:f11843e1: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-02 14:25:10.621 I/GoogleInputMethodService( 3916): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=0 fieldName=null extras=null}, false)
+01-02 14:25:10.884 E/WakeLock( 8920): GCM_HB_ALARM release without a matched acquire!
+01-02 14:25:10.887 W/WakeLock( 8920): GCM_HB_ALARM counter does not exist
+01-02 14:25:10.894 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 425105]
+01-02 14:25:10.899 E/WakeLock( 8920): GCM_CONN_ALARM release without a matched acquire!
+01-02 14:25:11.236 W/InputManager-JNI( 3028): Input channel object 'ad029ce Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 14:25:14.741 I/AndroidRuntime(12404): Using default boot image
+01-02 14:25:14.741 I/AndroidRuntime(12404): Leaving lock profiling enabled
+01-02 14:25:18.154 I/NetworkScheduler.Stats( 8920): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 422 [CONTEXT service_id=218 ]
+01-02 14:25:18.179 I/NetworkScheduler.Stats( 8920): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 89 uptime_millis: 89 exec_start_elapsed_seconds: 422 [CONTEXT service_id=218 ]
+01-02 14:25:19.182 E/ActivityTaskManager( 3028): setVisibility=false while transition is not collecting or finishing ActivityRecord{cb42cd u0 fr.echoid.app/.Ecran t18} caller=com.android.server.wm.ActivityRecord.setVisibility:5287 com.android.server.wm.ActivityRecord.makeInvisible:6077 com.android.server.wm.EnsureActivitiesVisibleHelper.setActivityVisibilityState:226 com.android.server.wm.EnsureActivitiesVisibleHelper.process:144 com.android.server.wm.TaskFragment.updateActivityVisibilities:1157 com.android.server.wm.Task.lambda$ensureActivitiesVisible$20:4878 com.android.server.wm.Task.$r8$lambda$glAS06h6u0gde7lZWW7SuxTbP1w:0 com.android.server.wm.Task$$ExternalSyntheticLambda16.accept:0 
+01-02 14:25:21.064 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2135275]
+01-02 14:25:21.334 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2135544]
+01-02 14:25:21.334 E/WakeLock( 8920): GCM_CONN_ALARM release without a matched acquire!
+01-02 14:25:21.360 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2135570]
+01-02 14:25:21.925 E/WakeLock( 8920): GCM_HB_ALARM release without a matched acquire!
+01-02 14:25:21.925 W/WakeLock( 8920): GCM_HB_ALARM counter does not exist
