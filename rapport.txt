@@ -21,3 +21,13 @@
  145 s        pile : Task{8b29796 #10 type=standard A=10193:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tr < Hist  #1: u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity t10} < Hist  #0: u0 fr.echoid.app/.Ecran t10} < Hist  #0: u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7} < Task{8b29796 #10 type=standard A=10193:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tr
 
  148 s  — Chrome montre : vos alertes
+ 151 s  oui   ce téléphone est noté : ["Un téléphone, avec l’application","tout","https://fcm.googleapis.com/fcm/send/cT-Z",87,22]
+
+ 153 s  — Chrome montre : une alerte sous ses yeux
+ 153 s        (Essai 101 : acceptée par Google, essai 1, 0 s)
+ 153 s  oui   elle sonne : 362 ms
+ 163 s  oui   … puis se range toute seule : 8423 ms
+
+ 163 s  — Chrome montre : une alerte, ECHOID derrière
+ 166 s        (Essai 102 : acceptée par Google, essai 1, 0 s)
+ 166 s  oui   elle sonne : 346 ms

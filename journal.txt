@@ -560,3 +560,12 @@
 01-02 13:51:13.005 I/NetworkScheduler.Stats( 7754): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 108 uptime_millis: 108 exec_start_elapsed_seconds: 140 [CONTEXT service_id=218 ]
 01-02 13:51:18.594 I/NetworkScheduler.Stats( 7754): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
 01-02 13:51:18.596 I/NetworkScheduler.Stats( 7754): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 9 uptime_millis: 9 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+01-02 13:51:23.507 I/AlarmManager( 7754): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 710926]
+01-02 13:51:23.561 I/AlarmManager( 7754): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 710980]
+01-02 13:51:23.627 W/GCM     ( 7754): Invalid request, no callback for what: 3
+01-02 13:51:36.452 I/AlarmManager( 7754): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 723870]
+01-02 13:51:36.458 I/AlarmManager( 7754): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 283874]
+01-02 13:51:36.500 W/GCM     ( 7754): Invalid request, no callback for what: 3
+01-02 13:51:38.042 E/StackScroll( 3527): Heads up view disappearing 0|fr.echoid.app|1|message-102|10193 for ANIMATION_TYPE_ADD
+01-02 13:51:39.760 I/AndroidRuntime( 9691): Using default boot image
+01-02 13:51:39.760 I/AndroidRuntime( 9691): Leaving lock profiling enabled
