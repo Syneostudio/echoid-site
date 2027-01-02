@@ -7,3 +7,6 @@
  188 s        3 : {"prete":true,"noir":[6900,6900],"chargee":6944,"cadre":0,"lumiere":541}
  203 s        4 : {"prete":true,"noir":[3068,3068],"chargee":3125,"cadre":0,"lumiere":541}
  222 s        5 : {"prete":true,"noir":[4156,4156],"chargee":4191,"cadre":0,"lumiere":541}
+ 240 s        6 : {"prete":true,"noir":[3788,3788],"chargee":3816,"cadre":0,"lumiere":541}
+
+ 245 s  1 réussis, 0 ratés
