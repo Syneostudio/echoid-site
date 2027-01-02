@@ -400,3 +400,17 @@
 01-02 14:34:03.066 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 296 [CONTEXT service_id=218 ]
 01-02 14:34:03.067 W/TapAndPay( 9891): 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
 01-02 14:34:03.072 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 12 uptime_millis: 12 exec_start_elapsed_seconds: 296 [CONTEXT service_id=218 ]
+01-02 14:34:07.220 I/AndroidRuntime(12323): Using default boot image
+01-02 14:34:07.220 I/AndroidRuntime(12323): Leaving lock profiling enabled
+01-02 14:34:09.265 I/AndroidRuntime(12345): Using default boot image
+01-02 14:34:09.265 I/AndroidRuntime(12345): Leaving lock profiling enabled
+01-02 14:34:11.264 I/AndroidRuntime(12364): Using default boot image
+01-02 14:34:11.264 I/AndroidRuntime(12364): Leaving lock profiling enabled
+01-02 14:34:13.770 I/AndroidRuntime(12384): Using default boot image
+01-02 14:34:13.770 I/AndroidRuntime(12384): Leaving lock profiling enabled
+01-02 14:34:16.321 I/AndroidRuntime(12404): Using default boot image
+01-02 14:34:16.321 I/AndroidRuntime(12404): Leaving lock profiling enabled
+01-02 14:34:18.836 I/AndroidRuntime(12430): Using default boot image
+01-02 14:34:18.836 I/AndroidRuntime(12430): Leaving lock profiling enabled
+01-02 14:34:21.350 I/AndroidRuntime(12449): Using default boot image
+01-02 14:34:21.350 I/AndroidRuntime(12449): Leaving lock profiling enabled
