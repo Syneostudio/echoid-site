@@ -70,3 +70,6 @@
 
  360 s  — Sans Chrome : la vraie lumière, calculée sans carte graphique
  407 s  oui   la page s’ouvre
+ 418 s        {"ecran":[412,915,2.625],"lumiere":[[1082,2402]]}
+
+ 418 s  25 réussis, 1 ratés
