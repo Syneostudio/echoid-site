@@ -56,3 +56,63 @@
 01-02 13:02:25.049 W/WakeLock( 3227): GCM_HB_ALARM counter does not exist
 01-02 13:02:25.053 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 100664]
 01-02 13:02:25.294 E/constellation( 3756): [event_manager] Couldn't get GCM token
+01-02 13:02:32.203 I/ActivityManager( 2726): Start proc 4817:com.android.nfc/1027 for broadcast {com.android.nfc/com.android.nfc.NfcMigrationBootCompleteReceiver}
+01-02 13:02:32.381 I/GCM     ( 3756): Checking if the GCM ID is available and maybe schedule a task to register GMS if not.
+01-02 13:02:32.381 I/GCM-GMS ( 3756): Scheduling task to register GMS
+01-02 13:02:32.936 W/hucc    ( 3756): 	at ggcm.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+01-02 13:02:35.479 I/PackageManager( 2726): installation completed for package:fr.echoid.app. Final code path: /data/app/~~zhOhZaBEYjyY73eF4Aqscg==/fr.echoid.app-CrrQTNTRrnp0Dw6LBHwtLA==
+01-02 13:02:35.479 I/AppsFilter( 2726): interaction: PackageSetting{23422d com.android.microdroid.empty_payload/10211} -> PackageSetting{f18349 fr.echoid.app/10216} BLOCKED
+01-02 13:02:35.781 I/SdkSandboxManager( 2726): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10216, mPackageName='fr.echoid.app, mAppProcessToken='null'}
+01-02 13:02:35.802 W/VvmPkgInstalledRcvr( 3103): carrierVvmPkgAdded: carrier vvm packages doesn't contain fr.echoid.app
+01-02 13:02:35.807 I/SatelliteAppTracker( 3103): onPackageAdded : fr.echoid.app
+01-02 13:02:35.883 I/ActivityManager( 2726): Force stopping fr.echoid.app appid=10216 user=0: from pid 4978
+01-02 13:02:35.885 I/AppsFilter( 2726): interaction: PackageSetting{e89cc79 com.android.microdroid.empty_payload/10211} -> PackageSetting{b8f1dbe fr.echoid.app/10216} BLOCKED
+01-02 13:02:35.923 I/AppsFilter( 2726): interaction: PackageSetting{e89cc79 com.android.microdroid.empty_payload/10211} -> PackageSetting{b8f1dbe fr.echoid.app/10216} BLOCKED
+01-02 13:02:36.174 I/AppWidgetServiceImpl( 2726): Updating package stopped masked state for uid 10216 package fr.echoid.app isStopped true
+01-02 13:02:36.202 I/ActivityManager( 2726): Force stopping fr.echoid.app appid=10216 user=0: from pid 4985
+01-02 13:02:36.215 I/AppsFilter( 2726): interaction: PackageSetting{e89cc79 com.android.microdroid.empty_payload/10211} -> PackageSetting{b8f1dbe fr.echoid.app/10216} BLOCKED
+01-02 13:02:36.225 I/SatelliteAppTracker( 3103): onPackageModified : fr.echoid.app
+01-02 13:02:36.330 I/AiAiEcho( 3653): AppFetcherImplV2 updateApps package:[fr.echoid.app], userId:[0], reason:[package is added.].
+01-02 13:02:36.546 I/AppWidgetServiceImpl( 2726): Updating package stopped masked state for uid 10216 package fr.echoid.app isStopped true
+01-02 13:02:36.562 I/AiAiEcho( 3653): AppIndexer Package:[fr.echoid.app] UserProfile:[0] Enabled:[true].
+01-02 13:02:36.562 I/AiAiEcho( 3653): AppFetcherImplV2 updateApps package:[fr.echoid.app], userId:[0], reason:[package is updated.].
+01-02 13:02:36.953 I/ActivityTaskManager( 2726): START u0 {flg=0x10000000 xflg=0x5 cmp=fr.echoid.app/.Ecran (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 13:02:37.089 I/AppsFilter( 2726): interaction: PackageSetting{e89cc79 com.android.microdroid.empty_payload/10211} -> PackageSetting{b26df11 fr.echoid.app/10216} BLOCKED
+01-02 13:02:37.167 I/AppWidgetServiceImpl( 2726): Updating package stopped masked state for uid 10216 package fr.echoid.app isStopped false
+01-02 13:02:37.314 I/ActivityManager( 2726): Start proc 5019:fr.echoid.app/u0a216 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:02:37.320 I/SafetyLabelChangedBroadcastReceiver( 3301): received broadcast packageName: fr.echoid.app, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+01-02 13:02:37.445 I/fr.echoid.app( 5019): Late-enabling -Xcheck:jni
+01-02 13:02:37.468 I/fr.echoid.app( 5019): Using CollectorTypeCMC GC.
+01-02 13:02:37.476 W/fr.echoid.app( 5019): Unexpected CPU variant for x86: x86_64.
+01-02 13:02:37.476 W/fr.echoid.app( 5019): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+01-02 13:02:38.053 I/fr.echoid.app( 5019): AssetManager2(0x7cde697e6318) locale list changing from [] to [fr-FR]
+01-02 13:02:38.170 I/fr.echoid.app( 5019): AssetManager2(0x7cde697e4a18) locale list changing from [] to [fr-FR]
+01-02 13:02:38.336 I/fr.echoid.app( 5019): AssetManager2(0x7cde697e0238) locale list changing from [] to [fr-FR]
+01-02 13:02:38.339 I/fr.echoid.app( 5019): AssetManager2(0x7cde697ddfd8) locale list changing from [] to [fr-FR]
+01-02 13:02:38.348 I/fr.echoid.app( 5019): AssetManager2(0x7cde697df5b8) locale list changing from [] to [fr-FR]
+01-02 13:02:38.351 I/fr.echoid.app( 5019): AssetManager2(0x7cde697e4d38) locale list changing from [] to [fr-FR]
+01-02 13:02:38.355 W/fr.echoid.app( 5019): Failed to find entry 'classes.dex': Entry not found
+01-02 13:02:38.375 I/AppsFilter( 2726): interaction: PackageSetting{b26df11 fr.echoid.app/10216} -> PackageSetting{84228ba com.google.android.healthconnect.controller/10195} BLOCKED
+01-02 13:02:39.132 I/cr_VariationsUtils( 5019): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed_new"
+01-02 13:02:39.132 I/cr_VariationsUtils( 5019): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed"
+01-02 13:02:39.533 I/Blockstore( 3756): [DataStoreImpl] Clearing Blockstore Data for package fr.echoid.app [CONTEXT service_id=258 ]
+01-02 13:02:39.582 I/FontLog ( 3227): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 13:02:39.584 W/GCM     ( 3227): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 13:02:40.051 I/fr.echoid.app( 5019): AssetManager2(0x7cde697e3118) locale list changing from [] to [fr-FR]
+01-02 13:02:40.053 I/fr.echoid.app( 5019): AssetManager2(0x7cde697e5378) locale list changing from [] to [fr-FR]
+01-02 13:02:40.568 I/Launcher.IconCache( 3107): Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:02:40.659 I/fr.echoid.app( 5019): AssetManager2(0x7cde697eaaf8) locale list changing from [] to [fr-FR]
+01-02 13:02:41.445 I/AppsFilter( 2726): interaction: PackageSetting{b26df11 fr.echoid.app/10216} -> PackageSetting{6495ecb com.google.android.rkpdapp/10194} BLOCKED
+01-02 13:02:42.862 I/ActivityTaskManager( 2726): Displayed fr.echoid.app/.Ecran for user 0: +5s391ms
+01-02 13:02:42.897 I/ImeTracker( 2726): fr.echoid.app:9d82f19c: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 13:02:42.963 I/ImeTracker( 5019): fr.echoid.app:9d82f19c: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 13:02:43.057 I/GoogleInputMethodService( 3559): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 13:02:43.069 W/PackageConfigPersister( 2726): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 13:02:43.920 W/fr.echoid.app( 5019): Long monitor contention with owner ThreadPoolSingl (5152) at java.util.Map android.media.MediaCodecList.getGlobalSettings()(MediaCodecList.java:69) waiters=0 in void android.media.MediaCodecList.initCodecList() for 1.015s
+01-02 13:02:44.441 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 138051]
+01-02 13:02:44.703 I/GCM-GMS ( 3756): Scheduling task to register GMS
+01-02 13:02:44.758 I/AppsFilter( 2726): interaction: PackageSetting{b26df11 fr.echoid.app/10216} -> PackageSetting{e369938 com.google.android.settings.intelligence/10135} BLOCKED
+01-02 13:02:44.766 I/AppsFilter( 2726): interaction: PackageSetting{b26df11 fr.echoid.app/10216} -> PackageSetting{93e7d11 com.google.android.settings.intelligence/10135} BLOCKED
+01-02 13:02:45.457 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 633068]
+01-02 13:02:45.489 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 633100]
+01-02 13:02:45.827 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 633437]
