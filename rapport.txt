@@ -3,3 +3,7 @@
 
   90 s  — enquête : la touche retour
  113 s        au départ : 0 dans [auto_toplevel:/?exemple], a été touchée : true, longueur 1, état null
+ 127 s  RATÉ  enquête : la touche retour : introuvable : button[data-cle="menu-salon"]
+
+ 127 s  1 réussis, 1 ratés
+fini
