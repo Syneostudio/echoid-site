@@ -5,3 +5,4 @@
  175 s  RATÉ  Chrome montre : six ouvertures, sans une image blanche : la page ne répond pas
 
  176 s  1 réussis, 1 ratés
+fini
