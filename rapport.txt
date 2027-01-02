@@ -5,3 +5,4 @@
  114 s  oui   il refuse
  125 s  oui   les choix restent là
  128 s  oui   il choisit : le téléphone redemande
+ 153 s        (pas encore : )
