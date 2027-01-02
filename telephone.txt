@@ -178,3 +178,14 @@ INFO         | Created VkInstance:0x56118e4e2800 for application:'' engine:''.
 INFO         | Destroyed VkInstance:0x56118e4e2800 for application:'' engine:''.
 INFO         | Created VkInstance:0x56118e4e2800 for application:'Chromium' engine:''.
 INFO         | Created VkDevice:0x561190939000 for application:'Chromium' instance:0x56118e4e2800. ASTC emulation:on CPU decoding:off. Protected memory:off
+WARNING      | Process=null is exitting. Skip processing seqno=2647 on thread=0x93f296c0.
+INFO         | Destroyed VkDevice:0x561190939000
+INFO         | Destroyed VkInstance:0x56118e4e2800 for application:'Chromium' engine:''.
+ERROR        | bad color buffer handle 1064
+INFO         | Created VkInstance:0x56118e4e1000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x56118e4e1000 for application:'' engine:''.
+INFO         | Created VkInstance:0x56118e4e1000 for application:'Chromium' engine:''.
+INFO         | Created VkDevice:0x56118ec47000 for application:'Chromium' instance:0x56118e4e1000. ASTC emulation:on CPU decoding:off. Protected memory:off
+ERROR        | flushColorBufferFromVk: Failed to find ColorBuffer:1092
+INFO         | Destroyed VkDevice:0x56118ec47000
+INFO         | Destroyed VkInstance:0x56118e4e1000 for application:'Chromium' engine:''.
