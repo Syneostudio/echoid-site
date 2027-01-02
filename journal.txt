@@ -601,3 +601,11 @@
 01-02 13:56:06.332 W/WakeLock( 3133): GCM_CONN_ALARM release without a matched acquire! [CONTEXT service_id=259 ]
 01-02 13:56:06.333 I/AlarmManager( 3133): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2205782]
 01-02 13:56:10.497 W/fr.echoid.app(10523): Cleared Reference was only reachable from finalizer (only reported once)
+01-02 13:56:29.953 W/WakeLock( 3133): GCM_HB_ALARM release without a matched acquire! [CONTEXT service_id=259 ]
+01-02 13:56:29.953 W/WakeLock( 3133): GCM_HB_ALARM counter does not exist
+01-02 13:56:29.955 I/AlarmManager( 3133): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 1079404]
+01-02 13:56:29.991 I/AlarmManager( 3133): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 1079440]
+01-02 13:56:29.991 W/WakeLock( 3133): GCM_CONN_ALARM release without a matched acquire! [CONTEXT service_id=259 ]
+01-02 13:56:29.991 W/WakeLock( 3133): GCM_CONN_ALARM counter does not exist
+01-02 13:56:29.992 I/AlarmManager( 3133): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 1079441]
+01-02 13:56:42.377 I/Launcher.IconCache( 2993): Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{fr.echoid.app/fr.echoid.app.Ecran}
