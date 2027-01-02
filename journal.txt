@@ -309,3 +309,33 @@
 01-02 15:01:33.605 I/MediaProvider( 4796): Open with lower FS for /storage/emulated/0/Download/.pending-1799506893-ECHOID (1).apk. Uid: 10125
 01-02 15:01:33.785 I/NetworkScheduler.Stats(10183): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 210 [CONTEXT service_id=218 ]
 01-02 15:01:33.809 I/NetworkScheduler.Stats(10183): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 165 uptime_millis: 165 exec_start_elapsed_seconds: 210 [CONTEXT service_id=218 ]
+01-02 15:01:36.231 I/PTCommittedOperation(10183): Receive new configuration for com.google.android.gms.gcm
+01-02 15:01:36.283 I/AndroidRuntime(11023): VM exiting with result code 0, cleanup skipped.
+01-02 15:01:36.509 I/AndroidRuntime(11064): VM exiting with result code 0, cleanup skipped.
+01-02 15:01:36.651 I/AndroidRuntime(11084): VM exiting with result code 0, cleanup skipped.
+01-02 15:01:36.775 I/NetworkScheduler.Stats(10183): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 213 [CONTEXT service_id=218 ]
+01-02 15:01:36.787 I/NetworkScheduler.Stats(10183): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 23 uptime_millis: 23 exec_start_elapsed_seconds: 213 [CONTEXT service_id=218 ]
+01-02 15:01:36.817 I/NetworkScheduler.Stats(10183): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 213 [CONTEXT service_id=218 ]
+01-02 15:01:36.850 I/NetworkScheduler.Stats(10183): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 23 uptime_millis: 23 exec_start_elapsed_seconds: 213 [CONTEXT service_id=218 ]
+01-02 15:01:37.694 I/AndroidRuntime(11129): Using default boot image
+01-02 15:01:37.694 I/AndroidRuntime(11129): Leaving lock profiling enabled
+01-02 15:01:39.834 I/AndroidRuntime(11171): Using default boot image
+01-02 15:01:39.834 I/AndroidRuntime(11171): Leaving lock profiling enabled
+01-02 15:01:41.936 I/AndroidRuntime(11211): Using default boot image
+01-02 15:01:41.937 I/AndroidRuntime(11211): Leaving lock profiling enabled
+01-02 15:01:43.014 I/NetworkScheduler.Stats(10183): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 220 [CONTEXT service_id=218 ]
+01-02 15:01:43.016 W/TapAndPay(10183): 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-02 15:01:43.021 I/NetworkScheduler.Stats(10183): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 3 elapsed_millis: 13 uptime_millis: 13 exec_start_elapsed_seconds: 220 [CONTEXT service_id=218 ]
+01-02 15:01:44.178 I/NetworkScheduler.Stats(10183): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 221 [CONTEXT service_id=218 ]
+01-02 15:01:44.236 I/NetworkScheduler.Stats(10183): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 58 uptime_millis: 58 exec_start_elapsed_seconds: 221 [CONTEXT service_id=218 ]
+01-02 15:01:48.505 I/AndroidRuntime(11303): Using default boot image
+01-02 15:01:48.505 I/AndroidRuntime(11303): Leaving lock profiling enabled
+01-02 15:01:50.356 I/NetworkScheduler.Stats(10183): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 227 [CONTEXT service_id=218 ]
+01-02 15:01:50.382 I/NetworkScheduler.Stats(10183): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 38 uptime_millis: 38 exec_start_elapsed_seconds: 227 [CONTEXT service_id=218 ]
+01-02 15:01:50.591 I/AndroidRuntime(11340): Using default boot image
+01-02 15:01:50.592 I/AndroidRuntime(11340): Leaving lock profiling enabled
+01-02 15:01:52.720 I/AndroidRuntime(11360): Using default boot image
+01-02 15:01:52.720 I/AndroidRuntime(11360): Leaving lock profiling enabled
+01-02 15:01:54.606 I/AndroidRuntime(11385): VM exiting with result code 0, cleanup skipped.
+01-02 15:01:54.853 I/MediaProvider( 4796): Open with lower FS for /storage/emulated/0/Download/ECHOID (1).apk. Uid: 10125
+01-02 15:01:55.618 I/MediaProvider( 4796): Open with lower FS for /storage/emulated/0/Download/ECHOID (1).apk. Uid: 10079
