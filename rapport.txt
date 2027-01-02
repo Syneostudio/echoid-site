@@ -20,3 +20,11 @@
  198 s  oui   même illisible, elle sonne, et l’application était fermée : 170 ms
 
  198 s  — Sans Chrome : le clavier et la touche retour
+ 215 s  oui   le champ reste au-dessus du clavier : [332.19049072265625,429.73809814453125,915]
+ 222 s  oui   « retour » ramène à l’agenda : agenda
+ 224 s  oui   … puis sort de l’application, sans la fermer
+
+ 224 s  — Sans Chrome : le micro
+ 233 s  oui   le téléphone demande, puis le micro s’ouvre : 1
+
+ 233 s  — Sans Chrome : lui parler

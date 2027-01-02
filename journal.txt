@@ -332,3 +332,34 @@
 01-02 13:55:25.566 I/GoogleInputMethodService( 5260): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0xc0a1(WebEditText) imeOptions=0x12000004 privateImeOptions=null actionName=SEND actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
 01-02 13:55:25.570 I/GoogleInputMethodService( 5260): GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0xc0a1(WebEditText) imeOptions=0x12000004 privateImeOptions=null actionName=SEND actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
 01-02 13:55:25.630 I/AndroidIME( 5260): AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0xc0a1(WebEditText) imeOptions=0x12000004 privateImeOptions=null actionName=SEND actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null, IncognitoMode = false, DeviceLocked = false
+01-02 13:55:34.255 I/GoogleInputMethodService( 5260): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, true)
+01-02 13:55:37.666 I/ActivityTaskManager( 4276): moveTaskToBack: Task{318da19 #8 type=standard A=10174:fr.echoid.app}
+01-02 13:55:39.479 I/ActivityManager( 4276): Force stopping fr.echoid.app appid=10174 user=0: from pid 11136
+01-02 13:55:39.480 I/ActivityManager( 4276): Killing 10849:fr.echoid.app/u0a174 (adj 200): stop fr.echoid.app due to from pid 11136
+01-02 13:55:39.485 W/ActivityTaskManager( 4276): Force removing ActivityRecord{21294bf u0 fr.echoid.app/.Secours} t8 f}}: app died, no saved state
+01-02 13:55:39.487 W/InputManager-JNI( 4276): Input channel object 'd425727 fr.echoid.app/fr.echoid.app.Secours (client)' was disposed without first being removed with the input manager!
+01-02 13:55:39.571 I/ActivityTaskManager( 4276): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Secours (has extras)} from uid 2000
+01-02 13:55:39.603 I/ActivityManager( 4276): Start proc 11147:fr.echoid.app/u0a174 for next-top-activity {fr.echoid.app/fr.echoid.app.Secours}
+01-02 13:55:39.614 I/fr.echoid.app(11147): Late-enabling -Xcheck:jni
+01-02 13:55:39.652 I/fr.echoid.app(11147): Using CollectorTypeCC GC.
+01-02 13:55:39.653 W/fr.echoid.app(11147): Unexpected CPU variant for x86: x86_64.
+01-02 13:55:39.653 W/fr.echoid.app(11147): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 13:55:39.793 W/ziparchive(11147): Unable to open '/data/app/~~XjEVIerWKy0mEtf0StE4bQ==/fr.echoid.app-YljzHTrhom4GVWIjF4YrTg==/base.dm': No such file or directory
+01-02 13:55:39.793 W/ziparchive(11147): Unable to open '/data/app/~~XjEVIerWKy0mEtf0StE4bQ==/fr.echoid.app-YljzHTrhom4GVWIjF4YrTg==/base.dm': No such file or directory
+01-02 13:55:39.926 W/fr.echoid.app(11147): Entry not found
+01-02 13:55:39.986 W/fr.echoid.app(11147): Accessing hidden method Landroid/os/Trace;->isTagEnabled(J)Z (unsupported, reflection, allowed)
+01-02 13:55:39.986 W/fr.echoid.app(11147): Accessing hidden method Landroid/os/Trace;->traceBegin(JLjava/lang/String;)V (unsupported, reflection, allowed)
+01-02 13:55:39.986 W/fr.echoid.app(11147): Accessing hidden method Landroid/os/Trace;->traceEnd(J)V (unsupported, reflection, allowed)
+01-02 13:55:39.986 W/fr.echoid.app(11147): Accessing hidden method Landroid/os/Trace;->asyncTraceBegin(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+01-02 13:55:39.986 W/fr.echoid.app(11147): Accessing hidden method Landroid/os/Trace;->asyncTraceEnd(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+01-02 13:55:40.014 I/cr_VariationsUtils(11147): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed_new"
+01-02 13:55:40.281 W/fr.echoid.app(11147): Accessing hidden method Landroid/media/AudioManager;->getOutputLatency(I)I (unsupported, reflection, allowed)
+01-02 13:55:40.730 W/ziparchive( 4276): Unable to open '/data/app/~~XjEVIerWKy0mEtf0StE4bQ==/fr.echoid.app-YljzHTrhom4GVWIjF4YrTg==/base.dm': No such file or directory
+01-02 13:55:40.731 I/ActivityTaskManager( 4276): Displayed fr.echoid.app/.Secours: +1s151ms
+01-02 13:55:40.851 I/GoogleInputMethodService( 5260): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 13:55:41.404 W/InputManager-JNI( 4276): Input channel object '5ae998a Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:55:45.258 I/AndroidRuntime(11267): Using default boot image
+01-02 13:55:45.258 I/AndroidRuntime(11267): Leaving lock profiling enabled
+01-02 13:55:48.119 I/GoogleInputMethodService( 5260): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 13:55:48.407 I/ActivityTaskManager( 4276): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Secours (has extras)} from uid 2000
+01-02 13:55:48.531 I/fr.echoid.app(11147): Compiler allocated 4355KB to compile void android.view.ViewRootImpl.performTraversals()
