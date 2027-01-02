@@ -1,0 +1,49 @@
+01-02 14:09:45.830 I/        (    0): AVX version of gcm_enc/dec engaged.
+01-02 14:09:50.439 E/keystore2(  244):     0: system/security/keystore2/src/security_level.rs:674: While generating without a provided attestation key and params: [KeyParameter { tag: r#ALGORITHM, value: Algorithm(r#AES) }, KeyParameter { tag: r#KEY_SIZE, value: Integer(256) }, KeyParameter { tag: r#PURPOSE, value: KeyPurpose(r#ENCRYPT) }, KeyParameter { tag: r#PURPOSE, value: KeyPurpose(r#DECRYPT) }, KeyParameter { tag: r#BLOCK_MODE, value: BlockMode(r#GCM) }, KeyParameter { tag: r#PADDING, value: PaddingMode(r#NONE) }, KeyParameter { tag: r#MIN_MAC_LENGTH, value: Integer(128) }, KeyParameter { tag: r#NO_AUTH_REQUIRED, value: BoolValue(true) }, KeyParameter { tag: r#ROLLBACK_RESISTANCE, value: BoolValue(true) }, KeyParameter { tag: r#CREATION_DATETIME, value: DateTime(1798898990439) }].
+01-02 14:09:50.962 E/keystore2(  244):     0: system/security/keystore2/src/security_level.rs:674: While generating without a provided attestation key and params: [KeyParameter { tag: r#ALGORITHM, value: Algorithm(r#AES) }, KeyParameter { tag: r#KEY_SIZE, value: Integer(256) }, KeyParameter { tag: r#PURPOSE, value: KeyPurpose(r#ENCRYPT) }, KeyParameter { tag: r#PURPOSE, value: KeyPurpose(r#DECRYPT) }, KeyParameter { tag: r#BLOCK_MODE, value: BlockMode(r#GCM) }, KeyParameter { tag: r#PADDING, value: PaddingMode(r#NONE) }, KeyParameter { tag: r#MIN_MAC_LENGTH, value: Integer(128) }, KeyParameter { tag: r#NO_AUTH_REQUIRED, value: BoolValue(true) }, KeyParameter { tag: r#ROLLBACK_RESISTANCE, value: BoolValue(true) }, KeyParameter { tag: r#CREATION_DATETIME, value: DateTime(1798898990962) }].
+01-02 14:09:58.924 E/keystore2(  244):     0: system/security/keystore2/src/security_level.rs:674: While generating without a provided attestation key and params: [KeyParameter { tag: r#ALGORITHM, value: Algorithm(r#AES) }, KeyParameter { tag: r#KEY_SIZE, value: Integer(256) }, KeyParameter { tag: r#PURPOSE, value: KeyPurpose(r#ENCRYPT) }, KeyParameter { tag: r#PURPOSE, value: KeyPurpose(r#DECRYPT) }, KeyParameter { tag: r#BLOCK_MODE, value: BlockMode(r#GCM) }, KeyParameter { tag: r#PADDING, value: PaddingMode(r#NONE) }, KeyParameter { tag: r#MIN_MAC_LENGTH, value: Integer(128) }, KeyParameter { tag: r#NO_AUTH_REQUIRED, value: BoolValue(true) }, KeyParameter { tag: r#ROLLBACK_RESISTANCE, value: BoolValue(true) }, KeyParameter { tag: r#CREATION_DATETIME, value: DateTime(1798898998924) }].
+01-02 14:10:03.653 W/PackageParsing(  597): Ignoring duplicate uses-permissions/uses-permissions-sdk-m: com.google.android.c2dm.permission.RECEIVE in package: com.google.android.gm at: Binary XML file line #332
+01-02 14:10:09.042 W/AppIdPermissionPolicy(  597): Ignoring permission com.google.android.c2dm.permission.SEND declared in system package com.google.android.gsf: already declared in another system package com.google.android.gms
+01-02 14:10:09.043 W/AppIdPermissionPolicy(  597): Ignoring permission com.google.android.c2dm.permission.RECEIVE declared in system package com.google.android.gsf: already declared in another system package com.google.android.gms
+01-02 14:10:12.976 I/AndroidRuntime( 1085): VM exiting with result code 0, cleanup skipped.
+01-02 14:10:19.614 I/fkev    ( 1535): Unable to retrieve flag snapshot for com.google.android.gms.gcm, using defaults.
+01-02 14:10:19.755 I/GCM-GMS ( 1535): Scheduling task to register GMS
+01-02 14:10:19.755 I/fkev    ( 1391): Unable to retrieve flag snapshot for com.google.android.gms.gcm, using defaults.
+01-02 14:10:22.496 I/AlarmManager( 1391): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 46586]
+01-02 14:10:26.172 I/WM-WorkerWrapper( 1600): Worker result SUCCESS for Work [ id=28faccd5-c7f0-4a42-b1b9-f9cb844183fd, tags={ com.google.android.libraries.inputmethod.mdd.MDDTaskScheduler$Worker,mdd_periodical_task_MDD.MAINTENANCE.PERIODIC.GCM.TASK } ]
+01-02 14:10:28.323 W/ylu     ( 1808): 	at gcmx.c(PG:33)
+01-02 14:10:28.323 W/ylu     ( 1808): 	at gcmx.M(PG:23)
+01-02 14:10:28.323 W/ylu     ( 1808): 	at gcmx.O(PG:12)
+01-02 14:10:28.323 W/ylu     ( 1808): 	at gcmx.x(PG:10)
+01-02 14:10:28.347 W/WakeLock( 1391): GCM_HB_ALARM release without a matched acquire!
+01-02 14:10:28.347 W/WakeLock( 1391): GCM_HB_ALARM counter does not exist
+01-02 14:10:29.219 I/AndroidRuntime( 2434): Using default boot image
+01-02 14:10:29.222 I/AndroidRuntime( 2434): Leaving lock profiling enabled
+01-02 14:10:30.662 W/AppIdPermissionPolicy( 2493): Ignoring permission com.google.android.c2dm.permission.SEND declared in system package com.google.android.gsf: already declared in another system package com.google.android.gms
+01-02 14:10:30.662 W/AppIdPermissionPolicy( 2493): Ignoring permission com.google.android.c2dm.permission.RECEIVE declared in system package com.google.android.gsf: already declared in another system package com.google.android.gms
+01-02 14:10:31.512 I/AndroidRuntime( 2738): VM exiting with result code 0, cleanup skipped.
+01-02 14:10:41.132 I/GCM-GMS ( 3439): Scheduling task to register GMS
+01-02 14:10:41.226 I/fkev    ( 3439): Unable to retrieve flag snapshot for com.google.android.gms.gcm, using defaults.
+01-02 14:10:42.139 W/ylu     ( 3357): 	at gcmx.c(PG:33)
+01-02 14:10:42.139 W/ylu     ( 3357): 	at gcmx.M(PG:23)
+01-02 14:10:42.139 W/ylu     ( 3357): 	at gcmx.O(PG:12)
+01-02 14:10:42.382 I/fkev    ( 3011): Shared storage file not found for com.google.android.gms.gcm
+01-02 14:10:42.382 I/fkev    ( 3011): Unable to retrieve flag snapshot for com.google.android.gms.gcm, using defaults.
+01-02 14:10:44.087 I/AlarmManager( 3011): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 63493]
+01-02 14:10:44.678 W/WakeLock( 3011): GCM_HB_ALARM release without a matched acquire!
+01-02 14:10:44.679 W/WakeLock( 3011): GCM_HB_ALARM counter does not exist
+01-02 14:10:45.195 W/WakeLock( 3011): GCM_HB_ALARM release without a matched acquire!
+01-02 14:10:45.195 W/WakeLock( 3011): GCM_HB_ALARM counter does not exist
+01-02 14:10:45.524 W/WakeLock( 3011): GCM_CONN_ALARM counter does not exist
+01-02 14:10:46.092 W/WakeLock( 3011): GCM_HB_ALARM release without a matched acquire!
+01-02 14:10:46.092 W/WakeLock( 3011): GCM_HB_ALARM counter does not exist
+01-02 14:10:48.637 I/AlarmManager( 3011): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 71415]
+01-02 14:10:50.118 I/SyncIntentOperation( 3439): Setting component enabled: com.google.android.gms.chromesync.sync.GcmBroadcastReceiver [CONTEXT service_id=80 ]
+01-02 14:10:58.673 E/constellation( 3439): [event_manager] Couldn't get GCM token
+01-02 14:10:59.308 W/WakeLock( 3011): GCM_HB_ALARM release without a matched acquire!
+01-02 14:10:59.308 W/WakeLock( 3011): GCM_HB_ALARM counter does not exist
+01-02 14:10:59.381 I/AlarmManager( 3011): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 89159]
+01-02 14:10:59.596 I/GCM     ( 3439): Checking if the GCM ID is available and maybe schedule a task to register GMS if not.
+01-02 14:10:59.596 I/GCM-GMS ( 3439): Scheduling task to register GMS
+01-02 14:10:59.635 W/hucc    ( 3439): 	at ggcm.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+01-02 14:11:05.591 I/ActivityManager( 2493): Start proc 4706:com.android.nfc/1027 for broadcast {com.android.nfc/com.android.nfc.NfcMigrationBootCompleteReceiver}
