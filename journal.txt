@@ -493,3 +493,9 @@
 01-02 13:34:31.739 I/AndroidRuntime( 9618): Leaving lock profiling enabled
 01-02 13:34:34.444 I/AndroidRuntime( 9634): Using default boot image
 01-02 13:34:34.444 I/AndroidRuntime( 9634): Leaving lock profiling enabled
+01-02 13:34:37.433 I/AndroidRuntime( 9652): Using default boot image
+01-02 13:34:37.433 I/AndroidRuntime( 9652): Leaving lock profiling enabled
+01-02 13:34:40.043 I/AndroidRuntime( 9668): Using default boot image
+01-02 13:34:40.043 I/AndroidRuntime( 9668): Leaving lock profiling enabled
+01-02 13:34:43.001 I/AndroidRuntime( 9684): Using default boot image
+01-02 13:34:43.001 I/AndroidRuntime( 9684): Leaving lock profiling enabled
