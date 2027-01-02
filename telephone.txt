@@ -135,3 +135,5 @@ WARNING      | Process=null is exitting. Skip processing seqno=1731 on thread=0x
 WARNING      | Process=null is exitting. Skip processing seqno=1732 on thread=0x4a8a26c0.
 INFO         | Destroyed VkDevice:0x55fb94fa1000
 INFO         | Destroyed VkInstance:0x55fb8d905000 for application:'Chromium' engine:''.
+INFO         | Created VkInstance:0x55fb8eed1000 for application:'Chromium' engine:''.
+INFO         | Created VkDevice:0x55fb7e781000 for application:'Chromium' instance:0x55fb8eed1000. ASTC emulation:on CPU decoding:off. Protected memory:off
