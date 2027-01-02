@@ -496,3 +496,47 @@
 01-02 14:25:09.485 I/AndroidRuntime(13600): Using default boot image
 01-02 14:25:09.485 I/AndroidRuntime(13600): Leaving lock profiling enabled
 01-02 14:25:10.727 W/InputManager-JNI( 4437): Input channel object '5f01524 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 14:25:12.376 I/GoogleInputMethodService( 5276): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 14:25:16.791 I/ActivityManager( 4437): Force stopping fr.echoid.app appid=10175 user=0: from pid 13786
+01-02 14:25:16.793 I/ActivityManager( 4437): Killing 13572:fr.echoid.app/u0a175 (adj 0): stop fr.echoid.app due to from pid 13786
+01-02 14:25:16.802 W/ActivityTaskManager( 4437): Force removing ActivityRecord{5515851 u0 fr.echoid.app/.Accueil} t17 f}}: app died, no saved state
+01-02 14:25:16.803 W/InputManager-JNI( 4437): Input channel object 'a9a4752 fr.echoid.app/fr.echoid.app.Accueil (client)' was disposed without first being removed with the input manager!
+01-02 14:25:16.804 W/UsageStatsService( 4437): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 79207131)
+01-02 14:25:16.985 I/ActivityManager( 4437): Killing 13695:com.android.chrome:privileged_process0/u0a125 (adj 0): stop com.android.chrome due to from pid 13791
+01-02 14:25:16.986 I/ActivityManager( 4437): Killing 13647:com.android.chrome/u0a125 (adj 0): stop com.android.chrome due to from pid 13791
+01-02 14:25:17.605 E/WakeLock( 8941): GCM_HB_ALARM release without a matched acquire!
+01-02 14:25:17.605 W/WakeLock( 8941): GCM_HB_ALARM counter does not exist
+01-02 14:25:17.606 I/AlarmManager( 8941): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 373018]
+01-02 14:25:17.606 W/WakeLock( 8941): GCM_CONN_ALARM counter does not exist
+01-02 14:25:17.699 W/BroadcastQueue( 4437): Target SDK mismatch: receiver ActivityInfo{53b8212 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4437, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 14:25:17.784 E/WakeLock( 8941): GCM_HB_ALARM release without a matched acquire!
+01-02 14:25:17.784 W/WakeLock( 8941): GCM_HB_ALARM counter does not exist
+01-02 14:25:17.985 W/BroadcastQueue( 4437): Target SDK mismatch: receiver ActivityInfo{ff8af1f com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4437, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 14:25:18.107 E/WakeLock( 8941): GCM_HB_ALARM release without a matched acquire!
+01-02 14:25:18.107 W/WakeLock( 8941): GCM_HB_ALARM counter does not exist
+01-02 14:25:18.113 W/BroadcastQueue( 4437): Target SDK mismatch: receiver ActivityInfo{ad556cc com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4437, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 14:25:21.378 I/ActivityTaskManager( 4437): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=fr.echoid.app/.Ecran} from uid 2000
+01-02 14:25:21.402 I/ActivityManager( 4437): Start proc 13846:fr.echoid.app/u0a175 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:25:21.441 I/fr.echoid.app(13846): Late-enabling -Xcheck:jni
+01-02 14:25:21.488 I/fr.echoid.app(13846): Using CollectorTypeCC GC.
+01-02 14:25:21.488 W/fr.echoid.app(13846): Unexpected CPU variant for x86: x86_64.
+01-02 14:25:21.488 W/fr.echoid.app(13846): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 14:25:21.625 W/ziparchive(13846): Unable to open '/data/app/~~MB7SrpK_ZRA89JRvj8RR_Q==/fr.echoid.app-8RFHxEE87Evp4dqLxaSKyg==/base.dm': No such file or directory
+01-02 14:25:21.625 W/ziparchive(13846): Unable to open '/data/app/~~MB7SrpK_ZRA89JRvj8RR_Q==/fr.echoid.app-8RFHxEE87Evp4dqLxaSKyg==/base.dm': No such file or directory
+01-02 14:25:22.030 W/ziparchive( 4437): Unable to open '/data/app/~~MB7SrpK_ZRA89JRvj8RR_Q==/fr.echoid.app-8RFHxEE87Evp4dqLxaSKyg==/base.dm': No such file or directory
+01-02 14:25:22.036 I/ActivityTaskManager( 4437): Displayed fr.echoid.app/.Ecran: +640ms
+01-02 14:25:22.095 I/GoogleInputMethodService( 5276): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 14:25:22.574 W/InputManager-JNI( 4437): Input channel object '43a438a Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 14:25:22.830 E/WakeLock( 8941): GCM_HB_ALARM release without a matched acquire!
+01-02 14:25:22.830 W/WakeLock( 8941): GCM_HB_ALARM counter does not exist
+01-02 14:25:22.835 I/AlarmManager( 8941): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 381732]
+01-02 14:25:26.225 I/AndroidRuntime(13882): Using default boot image
+01-02 14:25:26.225 I/AndroidRuntime(13882): Leaving lock profiling enabled
+01-02 14:25:28.602 W/BroadcastQueue( 4437): Target SDK mismatch: receiver ActivityInfo{32a6540 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4437, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 14:25:28.770 I/AlarmManager( 8941): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2088969]
+01-02 14:25:28.826 I/AlarmManager( 8941): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2089027]
+01-02 14:25:28.837 I/AlarmManager( 8941): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2089035]
+01-02 14:25:33.228 W/BroadcastQueue( 4437): Target SDK mismatch: receiver ActivityInfo{990c86e com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4437, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 14:25:33.237 W/BroadcastQueue( 4437): Target SDK mismatch: receiver ActivityInfo{c977188 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4437, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 14:25:33.335 E/WakeLock( 8941): GCM_HB_ALARM release without a matched acquire!
+01-02 14:25:33.335 W/WakeLock( 8941): GCM_HB_ALARM counter does not exist
