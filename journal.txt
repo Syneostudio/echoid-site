@@ -155,3 +155,48 @@
 01-02 14:46:05.672 I/ActivityManager( 2271): Killing 6692:com.android.chrome/u0a160 (adj 0): stop com.android.chrome due to from pid 7070
 01-02 14:46:05.828 I/AndroidRuntime( 6918): VM exiting with result code 0, cleanup skipped.
 01-02 14:46:06.155 I/AppsFilter( 2271): interaction: PackageSetting{59699d4 fr.echoid.app/10216} -> PackageSetting{8933a56 com.google.android.apps.messaging/10146} BLOCKED
+01-02 14:46:08.783 I/ActivityTaskManager( 2271): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 cmp=fr.echoid.app/.Ecran} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=2
+01-02 14:46:10.480 I/ImeTracker( 2271): fr.echoid.app:7be312fd: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 14:46:10.481 I/ImeTracker( 6641): fr.echoid.app:7be312fd: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 14:46:10.493 I/GoogleInputMethodService( 3015): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 14:46:10.748 W/PackageConfigPersister( 2271): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 14:46:12.277 I/AppsFilter( 2271): interaction: PackageSetting{59699d4 fr.echoid.app/10216} -> PackageSetting{3a488b9 com.google.android.apps.messaging/10146} BLOCKED
+01-02 14:46:12.360 I/AlarmManager( 2765): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 208056]
+01-02 14:46:12.368 W/BugleRcsEngine( 6708): There is already an FCM tickle listener for message: Request re-configuration! [CONTEXT thread_id=98 ]
+01-02 14:46:12.375 W/BugleRcsEngine( 6708): There is already an FCM tickle listener for message: Reset Provisioning Engine! [CONTEXT thread_id=98 ]
+01-02 14:46:12.375 W/BugleRcsEngine( 6708): There is already an FCM tickle listener for message: Send keep-alive! [CONTEXT thread_id=98 ]
+01-02 14:46:13.321 I/NetworkScheduler.Stats( 2765): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 194 [CONTEXT service_id=218 ]
+01-02 14:46:14.650 I/NetworkScheduler.Stats( 2765): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 1950 uptime_millis: 1950 exec_start_elapsed_seconds: 194 [CONTEXT service_id=218 ]
+01-02 14:46:16.382 I/NetworkScheduler.Stats( 2765): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 196 [CONTEXT service_id=218 ]
+01-02 14:46:16.573 I/NetworkScheduler.Stats( 2765): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 1505 uptime_millis: 1505 exec_start_elapsed_seconds: 196 [CONTEXT service_id=218 ]
+01-02 14:46:17.803 I/RecoverableKeyStoreGms( 3246): [RecoverableKeyStoreGmsInitOperation] Enabling com.google.android.gms.auth.folsom.service.GcmReceiverService.
+01-02 14:46:21.126 I/NewModuleOp( 3246): Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+01-02 14:46:21.126 I/LPGcmTaskChimeraService( 3246): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 14:46:21.553 I/GCM-GMS ( 3246): Registering GMS 745476177629
+01-02 14:46:21.553 I/GCM-GMS ( 3246): Got GMS registration
+01-02 14:46:21.726 I/NetworkScheduler.Stats( 2765): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 203 [CONTEXT service_id=218 ]
+01-02 14:46:21.747 I/NetworkScheduler.Stats( 2765): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 228 uptime_millis: 228 exec_start_elapsed_seconds: 203 [CONTEXT service_id=218 ]
+01-02 14:46:22.683 I/NetworkScheduler.Stats( 2765): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 204 [CONTEXT service_id=218 ]
+01-02 14:46:22.955 I/NetworkScheduler.Stats( 2765): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 448 uptime_millis: 448 exec_start_elapsed_seconds: 204 [CONTEXT service_id=218 ]
+01-02 14:46:23.596 I/ActivityManager( 2271): Killing 7272:com.android.chrome:privileged_process0/u0a160 (adj 200): stop com.android.chrome due to from pid 7566
+01-02 14:46:23.605 I/ActivityManager( 2271): Killing 7117:com.android.chrome/u0a160 (adj 200): stop com.android.chrome due to from pid 7566
+01-02 14:46:24.494 I/ActivityManager( 2271): Killing 6641:fr.echoid.app/u0a216 (adj 700): kill background
+01-02 14:46:24.503 W/UsageStatsService( 2271): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 193751105)
+01-02 14:46:24.543 I/WindowManager( 2271): WIN DEATH: Window{265846b u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:46:24.590 W/NetworkScheduler( 2765): Immediate task was not started com.google.android.gms/.pay.gcmtask.PayGcmTaskService{u=0 tag="passnotification.reschedule.oneoff" trigger=window{start=0s,end=1s,earliest=-1s,latest=0s} requirements=[NET_ANY,PREFERRED_CHARGING] attributes=[] scheduled=-1s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=PENDING retries=0 client_lib=GMS_TASK_SCHEDULER-252635000}. Rescheduling immediate tasks can cause excessive battery drain.
+01-02 14:46:25.367 W/NetworkScheduler( 2765): Immediate task was not started com.google.android.gms/.pay.gcmtask.PayGcmTaskService{u=0 tag="issuerlocationsoneoff.sync" trigger=window{start=0s,end=1s,earliest=-2s,latest=-1s} requirements=[NET_UNMETERED,PREFERRED_NET_UNMETERED,PREFERRED_CHARGING] attributes=[] scheduled=-2s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=PENDING retries=0 client_lib=GMS_TASK_SCHEDULER-252635000}. Rescheduling immediate tasks can cause excessive battery drain.
+01-02 14:46:25.630 W/NetworkScheduler( 2765): Immediate task was not started com.google.android.gms/.pay.gcmtask.PayGcmTaskService{u=0 tag="accountfreshener.oneoff" trigger=window{start=0s,end=1s,earliest=-2s,latest=-1s} requirements=[NET_ANY,PREFERRED_CHARGING] attributes=[] scheduled=-2s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=PENDING retries=0 client_lib=GMS_TASK_SCHEDULER-252635000}. Rescheduling immediate tasks can cause excessive battery drain.
+01-02 14:46:25.963 W/NetworkScheduler( 2765): Immediate task was not started com.google.android.gms/.pay.gcmtask.PayGcmTaskService{u=0 tag="hceserviceinitoneoff.sync" trigger=window{start=0s,end=1s,earliest=-2s,latest=-1s} requirements=[NET_ANY,PREFERRED_CHARGING] attributes=[PERSISTED] scheduled=-2s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=PENDING retries=0 client_lib=GMS_TASK_SCHEDULER-252635000}. Rescheduling immediate tasks can cause excessive battery drain.
+01-02 14:46:27.338 I/ActivityTaskManager( 2271): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 cmp=fr.echoid.app/.Ecran} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=2
+01-02 14:46:27.416 I/fr.echoid.app( 7602): Late-enabling -Xcheck:jni
+01-02 14:46:27.426 I/ActivityManager( 2271): Start proc 7602:fr.echoid.app/u0a216 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:46:27.458 I/fr.echoid.app( 7602): Using CollectorTypeCMC GC.
+01-02 14:46:27.458 W/fr.echoid.app( 7602): Unexpected CPU variant for x86: x86_64.
+01-02 14:46:27.458 W/fr.echoid.app( 7602): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+01-02 14:46:27.683 I/fr.echoid.app( 7602): AssetManager2(0x7be4f0e9e758) locale list changing from [] to [fr-FR]
+01-02 14:46:27.936 I/fr.echoid.app( 7602): AssetManager2(0x7be4f0ea3578) locale list changing from [] to [fr-FR]
+01-02 14:46:28.932 I/ActivityTaskManager( 2271): Displayed fr.echoid.app/.Ecran for user 0: +1s556ms
+01-02 14:46:29.370 I/ImeTracker( 2271): fr.echoid.app:922aca75: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 14:46:29.390 I/ImeTracker( 7602): fr.echoid.app:922aca75: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 14:46:29.588 I/GoogleInputMethodService( 3015): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 14:46:29.598 W/PackageConfigPersister( 2271): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
