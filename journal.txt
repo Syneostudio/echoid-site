@@ -13,3 +13,26 @@
 01-02 14:52:00.667 W/BroadcastQueue(  491): Target SDK mismatch: receiver ActivityInfo{954dba4 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=491, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
 01-02 14:52:01.114 I/NetworkScheduler.Stats( 1107): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 57 [CONTEXT service_id=218 ]
 01-02 14:52:01.449 I/NetworkScheduler.Stats( 1107): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 2374 uptime_millis: 2374 exec_start_elapsed_seconds: 57 [CONTEXT service_id=218 ]
+01-02 14:52:03.460 I/GCM-GMS ( 1375): Registering GMS 745476177629
+01-02 14:52:03.784 W/GCM-GMS ( 1375): Failed to get registration: java.io.IOException: AUTHENTICATION_FAILED
+01-02 14:52:05.892 I/NetworkScheduler.Stats( 1107): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 61 [CONTEXT service_id=218 ]
+01-02 14:52:06.323 I/NetworkScheduler.Stats( 1107): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 3 elapsed_millis: 1015 uptime_millis: 1015 exec_start_elapsed_seconds: 61 [CONTEXT service_id=218 ]
+01-02 14:52:09.381 E/WakeLock( 1107): GCM_HB_ALARM release without a matched acquire!
+01-02 14:52:09.381 W/WakeLock( 1107): GCM_HB_ALARM counter does not exist
+01-02 14:52:09.396 E/WakeLock( 1107): GCM_HB_ALARM release without a matched acquire!
+01-02 14:52:09.397 W/WakeLock( 1107): GCM_HB_ALARM counter does not exist
+01-02 14:52:10.647 I/AndroidRuntime( 4264): Using default boot image
+01-02 14:52:10.647 I/AndroidRuntime( 4264): Leaving lock profiling enabled
+01-02 14:52:13.185 I/AndroidRuntime( 4539): VM exiting with result code 0, cleanup skipped.
+01-02 14:52:16.622 I/SdkSandboxManager( 4333): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10174, mPackageName='fr.echoid.app'}
+01-02 14:52:16.952 I/ActivityManager( 4333): Force stopping fr.echoid.app appid=10174 user=0: from pid 5193
+01-02 14:52:17.234 I/ActivityManager( 4333): Force stopping fr.echoid.app appid=10174 user=-1: deletePackageX
+01-02 14:52:17.745 I/ActivityManager( 4333): Force stopping fr.echoid.app appid=10174 user=0: pkg removed
+01-02 14:52:17.781 I/ConditionProviders( 4333): Disallowing condition provider fr.echoid.app (userSet: true)
+01-02 14:52:17.789 W/WifiService( 4333): Couldn't get PackageInfo for package:fr.echoid.app
+01-02 14:52:17.882 I/RollbackManager( 4333): broadcast=ACTION_PACKAGE_FULLY_REMOVED pkg=fr.echoid.app
+01-02 14:52:17.883 I/PasspointManager( 4333): No app ops listener found for fr.echoid.app
+01-02 14:52:17.884 W/WifiService( 4333): Couldn't get PackageInfo for package:fr.echoid.app
+01-02 14:52:17.888 I/PasspointManager( 4333): No app ops listener found for fr.echoid.app
+01-02 14:52:18.110 I/GameManagerService( 4333): Disabling downscale for fr.echoid.app
+01-02 14:52:18.128 I/Telecom ( 4333): CarModeTracker: Package fr.echoid.app is not tracked.: SSH.oR@ACs
