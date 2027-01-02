@@ -5,3 +5,9 @@
   78 s  oui   elle vient de l’application, avec l’adresse de Google : {"venu":"android-app://fr.echoid.app/","accord":"granted","adresse":"https://fcm.googleapis.com/fcm/send/cxZY","cle":87,"secret":22,"pour":87,"tablette":false}
   80 s        (Essai 101 : acceptée par Google, essai 1, 0 s)
   81 s  oui   ECHOID derrière, elle sonne : 317 ms
+  90 s  oui   touchée, la même page revient, avec l’alerte, sans se recharger : {"venu":"android-app://fr.echoid.app/","marque":1,"accord":"granted","adresse":"https://fcm.googleapis.com/fcm/send/cxZY","cle":87,"secret":22,"pour":87,"tablette":false,"alerte":{"rendez_vous":0,"journal":4}}
+  90 s        mResumedActivity: ActivityRecord{1b9f673 u0 com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabActivity t10}
+  ResumedActivity: ActivityRecord{1b9f673 u0 com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabActivity t10}
+  95 s  oui   « retour » quitte ECHOID
+
+  95 s  5 réussis, 0 ratés

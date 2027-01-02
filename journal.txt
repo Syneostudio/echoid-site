@@ -195,3 +195,8 @@
 01-02 13:14:46.327 W/NotifBindPipeline( 3599): Row is not set so pipeline will not run. notif = 0|fr.echoid.app|1|message-101|10145
 01-02 13:14:49.287 I/AndroidRuntime( 8765): Using default boot image
 01-02 13:14:49.287 I/AndroidRuntime( 8765): Leaving lock profiling enabled
+01-02 13:14:50.372 I/NetworkScheduler.Stats( 7743): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 82 [CONTEXT service_id=218 ]
+01-02 13:14:50.373 I/NetworkScheduler.Stats( 7743): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 6 uptime_millis: 6 exec_start_elapsed_seconds: 82 [CONTEXT service_id=218 ]
+01-02 13:14:51.243 I/ActivityTaskManager( 3437): START u0 {act=fr.echoid.app.ALERTE.message-101 flg=0x10000000 cmp=fr.echoid.app/.Accueil (has extras)} from uid 10145
+01-02 13:14:51.512 W/InputManager-JNI( 3437): Input channel object '77e345c fr.echoid.app/fr.echoid.app.Accueil (client)' was disposed without first being removed with the input manager!
+01-02 13:14:58.790 W/InputManager-JNI( 3437): Input channel object '77ec9b0 fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
