@@ -3,3 +3,6 @@
 
  102 s  — Chrome montre : il refuse d’abord, puis il choisit
  135 s  RATÉ  il refuse
+ 226 s  RATÉ  Chrome montre : il refuse d’abord, puis il choisit : la page ne répond pas
+
+ 226 s  — enquête : deux « retour », à 1.5 s
