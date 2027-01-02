@@ -7,7 +7,7 @@ import { feuille } from './agenda.js'
 import { joli } from './elements.js'
 import { oreille } from './espace/oreille.js'
 import { reprendre, seReconnaitre, surveiller } from './alertes.js'
-import { ancienneIcone, appareil, relais } from './appareil.js'
+import { ancienneIcone, appareil, noirAffiche, relais } from './appareil.js'
 import { direCorrection, direFait, enAttente, lireMessage } from './journal.js'
 import { creerMonde } from './lumiere/monde.js'
 import { creerMots } from './mots.js'
@@ -551,7 +551,7 @@ navigator.serviceWorker?.addEventListener('message', ({ data }) => entendreLAler
 // ——— En route : l'horizon se tire, l'arche s'allume, puis les mots, dans l'ordre où on les lit ———
 const ouvrir = () => { monde.cacher(); monde.naitre(); mots.vider(); peindre({ attente: 520, retard: 30, sens: [0, 12], force: true }) }
 // (une carte graphique trop vieille, ou absente : le trou noir se montre en photo, et tout le reste marche)
-async function laLumiere(o) { try { if (Q.has('photo')) throw new Error('en photo, pour essayer'); return await creerMonde($('lumiere'), o).ouvrir() } catch (x) { corps.dataset.lumiere = `en photo : ${x.message}`; return (await import('./lumiere/fixe.js')).creerMondeFixe($('lumiere'), o) } }
+async function laLumiere(o) { try { if (Q.has('photo')) throw new Error('en photo, pour essayer'); await noirAffiche; return await creerMonde($('lumiere'), o).ouvrir() } catch (x) { corps.dataset.lumiere = `en photo : ${x.message}`; return (await import('./lumiere/fixe.js')).creerMondeFixe($('lumiere'), o) } }
 // (la version 34 gardait une lumière moins fine d'un jour à l'autre : refusé. Sa note s'efface, et la lumière repart comme avant)
 try { if (JSON.parse(localStorage.getItem('echoid-finesse') ?? '[]').length > 3) localStorage.removeItem('echoid-finesse') } catch { /* rien n'est gardé */ }
 await Promise.all([rafraichir(), Promise.all([200, 270, 450, 500].map((g) => document.fonts.load(`${g} 16px Inter`))).then(() => (fige || CALME.matches ? 0 : mots.apprendre(taille().S))), (async () => { const forme = taille().tel; if (forme) { moduleTelephone = await import('./agenda_telephone.js'); ({ telephone } = moduleTelephone) } monde = await laLumiere({ telephone: forme, fige, matiere: Q.get('matiere') ?? 'vingt-quinze', filantes: Q.has('filantes') || !Q.has('matiere') }) })()])

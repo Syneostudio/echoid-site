@@ -68,6 +68,14 @@ if (relais && !appareil) {
 }
 export const oublierLeRelais = () => { if (relais && !appareil && !parElle) lu(() => localStorage.removeItem(APPLI)) }          // (elle n'est plus là)
 
+// L'application ouvre la page derrière un voile noir. Chrome le retire à la première image de la page, ou dès que la page se dit chargée : si l'image tarde,
+// on voyait du blanc, une seconde. Jusqu'à cette première image, la page ne se dit donc pas chargée (un cadre vide et caché, laissé ouvert, suffit à la retenir),
+// et la lumière, qui occupe toute la carte graphique dès qu'elle se prépare, attend aussi. Cinq secondes au plus.
+export const noirAffiche = !relais || appareil || !parElle ? null : new Promise((f) => {
+  const cadre = Object.assign(document.createElement('iframe'), { hidden: true }), fini = () => { f(); cadre.contentDocument?.close(); setTimeout(() => cadre.remove()) }
+  try { document.body.append(cadre); cadre.contentDocument.open(); setTimeout(fini, 5000); new PerformanceObserver((l, o) => { o.disconnect(); fini() }).observe({ type: 'paint', buffered: true }) } catch { fini() }
+})
+
 // Il est passé du navigateur à la vraie application, et l'icône d'avant est encore là : les deux se ressemblent, l'ancienne se présente.
 export const ancienneIcone = () => { try { return !appareil && !parElle && !!localStorage.getItem('echoid-parti') && !matchMedia('(display-mode: browser)').matches } catch { return false } }
 // (bloqué deux fois, le micro ne se redemande plus tout seul)
