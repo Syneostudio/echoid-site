@@ -40,3 +40,5 @@
  256 s  oui   endormi (IDLE), elle sonne : 317 ms
 
  258 s  — Chrome montre : tout est fermé
+ 262 s        (Essai 104 : acceptée par Google, essai 1, 0 s)
+ 262 s  oui   elle sonne : 516 ms
