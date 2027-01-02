@@ -634,3 +634,45 @@
 01-02 14:22:39.700 E/ActivityTaskManager( 3028): setVisibility=false while transition is not collecting or finishing ActivityRecord{457becb u0 fr.echoid.app/.Ecran t10} caller=com.android.server.wm.ActivityRecord.setVisibility:5287 com.android.server.wm.ActivityRecord.makeInvisible:6077 com.android.server.wm.EnsureActivitiesVisibleHelper.setActivityVisibilityState:226 com.android.server.wm.EnsureActivitiesVisibleHelper.process:144 com.android.server.wm.TaskFragment.updateActivityVisibilities:1157 com.android.server.wm.Task.lambda$ensureActivitiesVisible$20:4878 com.android.server.wm.Task.$r8$lambda$glAS06h6u0gde7lZWW7SuxTbP1w:0 com.android.server.wm.Task$$ExternalSyntheticLambda16.accept:0 
 01-02 14:22:45.424 I/NetworkScheduler.Stats( 8920): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 269 [CONTEXT service_id=218 ]
 01-02 14:22:45.486 I/NetworkScheduler.Stats( 8920): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 278 uptime_millis: 278 exec_start_elapsed_seconds: 269 [CONTEXT service_id=218 ]
+01-02 14:22:51.836 I/NetworkScheduler.Stats( 8920): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 275 [CONTEXT service_id=218 ]
+01-02 14:22:51.944 I/NetworkScheduler.Stats( 8920): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 255 uptime_millis: 255 exec_start_elapsed_seconds: 275 [CONTEXT service_id=218 ]
+01-02 14:22:53.128 I/NetworkScheduler.Stats( 8920): Task com.google.android.gms/com.google.android.gms.droidguard.DroidGuardGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 277 [CONTEXT service_id=218 ]
+01-02 14:22:53.198 I/NetworkScheduler.Stats( 8920): Task com.google.android.gms/com.google.android.gms.droidguard.DroidGuardGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 98 uptime_millis: 98 exec_start_elapsed_seconds: 277 [CONTEXT service_id=218 ]
+01-02 14:22:53.692 I/NetworkScheduler.Stats( 8920): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 277 [CONTEXT service_id=218 ]
+01-02 14:22:53.713 I/NetworkScheduler.Stats( 8920): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 79 uptime_millis: 79 exec_start_elapsed_seconds: 277 [CONTEXT service_id=218 ]
+01-02 14:22:56.910 I/NetworkScheduler.Stats( 8920): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 281 [CONTEXT service_id=218 ]
+01-02 14:22:56.949 I/NetworkScheduler.Stats( 8920): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 68 uptime_millis: 68 exec_start_elapsed_seconds: 281 [CONTEXT service_id=218 ]
+01-02 14:22:57.118 I/AndroidRuntime(10555): Using default boot image
+01-02 14:22:57.118 I/AndroidRuntime(10555): Leaving lock profiling enabled
+01-02 14:22:59.096 I/AppsFilter( 3028): interaction: PackageSetting{927cde8 fr.echoid.app/10193} -> PackageSetting{9fbec48 com.google.android.contacts/10154} BLOCKED
+01-02 14:22:59.204 I/AndroidRuntime(10580): Using default boot image
+01-02 14:22:59.204 I/AndroidRuntime(10580): Leaving lock profiling enabled
+01-02 14:23:01.549 I/ActivityManager( 3028): Force stopping fr.echoid.app appid=10193 user=0: from pid 10615
+01-02 14:23:01.581 I/ActivityManager( 3028): Killing 9995:fr.echoid.app/u0a193 (adj 700): stop fr.echoid.app due to from pid 10615
+01-02 14:23:01.778 W/ActivityTaskManager( 3028): Force removing ActivityRecord{457becb u0 fr.echoid.app/.Ecran t10 f}}: app died, no saved state
+01-02 14:23:01.867 I/WindowManager( 3028): WIN DEATH: Window{bef4682 u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:23:01.867 W/InputManager-JNI( 3028): Input channel object 'bef4682 fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 14:23:02.424 W/UsageStatsService( 3028): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 118846913)
+01-02 14:23:02.873 I/WindowManager( 3028):   Force removing ActivityRecord{457becb u0 fr.echoid.app/.Ecran t10 f} isExiting}
+01-02 14:23:02.873 W/WindowManager( 3028): removeAppToken: Attempted to remove non-existing token: Token{71575c1 ActivityRecord{457becb u0 fr.echoid.app/.Ecran t10 f} isExiting}}
+01-02 14:23:02.876 I/ActivityManager( 3028): Killing 10265:com.android.chrome:privileged_process0/u0a150 (adj 0): stop com.android.chrome due to set debug app
+01-02 14:23:02.889 I/ActivityManager( 3028): Killing 10188:com.android.chrome/u0a150 (adj 200): stop com.android.chrome due to set debug app
+01-02 14:23:03.364 I/NetworkScheduler.Stats( 8920): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 287 [CONTEXT service_id=218 ]
+01-02 14:23:03.367 W/TapAndPay( 8920): 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-02 14:23:03.375 I/NetworkScheduler.Stats( 8920): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 250 uptime_millis: 250 exec_start_elapsed_seconds: 287 [CONTEXT service_id=218 ]
+01-02 14:23:03.432 I/ActivityTaskManager( 3028): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 14:23:03.564 I/ActivityManager( 3028): Start proc 10644:fr.echoid.app/u0a193 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:23:03.598 I/fr.echoid.app(10644): Late-enabling -Xcheck:jni
+01-02 14:23:03.631 I/fr.echoid.app(10644): Using CollectorTypeCC GC.
+01-02 14:23:03.632 W/fr.echoid.app(10644): Unexpected CPU variant for x86: x86_64.
+01-02 14:23:03.632 W/fr.echoid.app(10644): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+01-02 14:23:03.729 W/ziparchive(10644): Unable to open '/data/app/~~4rU-IyOsyZu9G-bFx9k9sA==/fr.echoid.app-UaMx0Ll2w-phHxK3l2_jEQ==/base.dm': No such file or directory
+01-02 14:23:03.729 W/ziparchive(10644): Unable to open '/data/app/~~4rU-IyOsyZu9G-bFx9k9sA==/fr.echoid.app-UaMx0Ll2w-phHxK3l2_jEQ==/base.dm': No such file or directory
+01-02 14:23:04.311 W/ziparchive( 3028): Unable to open '/data/app/~~4rU-IyOsyZu9G-bFx9k9sA==/fr.echoid.app-UaMx0Ll2w-phHxK3l2_jEQ==/base.dm': No such file or directory
+01-02 14:23:04.312 I/ActivityTaskManager( 3028): Displayed fr.echoid.app/.Ecran for user 0: +895ms
+01-02 14:23:04.346 W/InputManager-JNI( 3028): Input channel object 'a68ea9e Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 14:23:04.372 I/ImeTracker( 3028): fr.echoid.app:254a518a: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-02 14:23:04.372 I/ImeTracker( 3028): fr.echoid.app:254a518a: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-02 14:23:04.385 I/GoogleInputMethodService( 3916): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=0 fieldName=null extras=null}, false)
+01-02 14:23:06.516 E/ActivityTaskManager( 3028): setVisibility=false while transition is not collecting or finishing ActivityRecord{db743dd u0 fr.echoid.app/.Ecran t11} caller=com.android.server.wm.ActivityRecord.setVisibility:5287 com.android.server.wm.ActivityRecord.makeInvisible:6077 com.android.server.wm.EnsureActivitiesVisibleHelper.setActivityVisibilityState:226 com.android.server.wm.EnsureActivitiesVisibleHelper.process:144 com.android.server.wm.TaskFragment.updateActivityVisibilities:1157 com.android.server.wm.Task.lambda$ensureActivitiesVisible$20:4878 com.android.server.wm.Task.$r8$lambda$glAS06h6u0gde7lZWW7SuxTbP1w:0 com.android.server.wm.Task$$ExternalSyntheticLambda16.accept:0 
+01-02 14:23:09.124 I/AppsFilter( 3028): interaction: PackageSetting{b1e3821 fr.echoid.app/10193} -> PackageSetting{b7e2446 com.google.android.contacts/10154} BLOCKED
