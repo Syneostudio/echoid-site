@@ -270,3 +270,23 @@
 01-02 13:04:33.721 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 1051332]
 01-02 13:04:33.723 W/WakeLock( 3227): GCM_CONN_ALARM release without a matched acquire! [CONTEXT service_id=259 ]
 01-02 13:04:33.725 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 1051336]
+01-02 13:04:37.054 E/SurfaceFlinger(  533): Out of order buffers detected for RequestedLayerState{fr.echoid.app/fr.echoid.app.Ecran#227 parentId=226} producedId=1 frameNumber=458 -> producedId=1 frameNumber=8
+01-02 13:04:37.135 E/SurfaceFlinger(  533): Out of order buffers detected for RequestedLayerState{fr.echoid.app/fr.echoid.app.Ecran#227 parentId=226} producedId=1 frameNumber=458 -> producedId=1 frameNumber=9
+01-02 13:04:39.432 W/WakeLock( 3227): GCM_HB_ALARM release without a matched acquire! [CONTEXT service_id=259 ]
+01-02 13:04:39.432 W/WakeLock( 3227): GCM_HB_ALARM counter does not exist
+01-02 13:04:39.433 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 747044]
+01-02 13:04:39.474 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 747085]
+01-02 13:04:39.483 W/WakeLock( 3227): GCM_CONN_ALARM release without a matched acquire! [CONTEXT service_id=259 ]
+01-02 13:04:39.483 W/WakeLock( 3227): GCM_CONN_ALARM counter does not exist
+01-02 13:04:39.489 W/WakeLock( 3227): GCM_READ counter does not exist
+01-02 13:04:39.490 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 747101]
+01-02 13:04:40.717 E/SurfaceFlinger(  533): Out of order buffers detected for RequestedLayerState{fr.echoid.app/fr.echoid.app.Ecran#227 parentId=226} producedId=1 frameNumber=458 -> producedId=1 frameNumber=10
+01-02 13:04:40.886 E/SurfaceFlinger(  533): Out of order buffers detected for RequestedLayerState{fr.echoid.app/fr.echoid.app.Ecran#227 parentId=226} producedId=1 frameNumber=458 -> producedId=1 frameNumber=11
+01-02 13:04:42.154 E/SurfaceFlinger(  533): Out of order buffers detected for RequestedLayerState{fr.echoid.app/fr.echoid.app.Ecran#227 parentId=226} producedId=1 frameNumber=458 -> producedId=1 frameNumber=12
+01-02 13:04:43.321 E/SurfaceFlinger(  533): Out of order buffers detected for RequestedLayerState{fr.echoid.app/fr.echoid.app.Ecran#227 parentId=226} producedId=1 frameNumber=458 -> producedId=1 frameNumber=13
+01-02 13:04:46.435 E/SurfaceFlinger(  533): Out of order buffers detected for RequestedLayerState{fr.echoid.app/fr.echoid.app.Ecran#227 parentId=226} producedId=1 frameNumber=458 -> producedId=1 frameNumber=14
+01-02 13:04:48.283 E/SurfaceFlinger(  533): Out of order buffers detected for RequestedLayerState{fr.echoid.app/fr.echoid.app.Ecran#227 parentId=226} producedId=1 frameNumber=458 -> producedId=1 frameNumber=15
+01-02 13:04:48.350 E/SurfaceFlinger(  533): Out of order buffers detected for RequestedLayerState{fr.echoid.app/fr.echoid.app.Ecran#227 parentId=226} producedId=1 frameNumber=458 -> producedId=1 frameNumber=16
+01-02 13:04:50.083 E/SurfaceFlinger(  533): Out of order buffers detected for RequestedLayerState{fr.echoid.app/fr.echoid.app.Ecran#227 parentId=226} producedId=1 frameNumber=458 -> producedId=1 frameNumber=17
+01-02 13:04:53.500 E/SurfaceFlinger(  533): Out of order buffers detected for RequestedLayerState{fr.echoid.app/fr.echoid.app.Ecran#227 parentId=226} producedId=1 frameNumber=458 -> producedId=1 frameNumber=18
+01-02 13:04:55.284 E/SurfaceFlinger(  533): Out of order buffers detected for RequestedLayerState{fr.echoid.app/fr.echoid.app.Ecran#227 parentId=226} producedId=1 frameNumber=458 -> producedId=1 frameNumber=19
