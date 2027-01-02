@@ -3,3 +3,6 @@
 
   77 s  — la lumière se perd
   93 s  oui   la page s’ouvre
+ 150 s  RATÉ  la lumière se perd : la page ne répond plus
+
+ 150 s  2 réussis, 1 ratés
