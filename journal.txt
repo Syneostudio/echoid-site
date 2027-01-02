@@ -25,3 +25,18 @@
 01-02 14:20:30.017 I/LPGcmTaskChimeraService( 1416): Scheduling sync task. [CONTEXT service_id=167 ]
 01-02 14:20:30.181 I/AlarmManager( 1176): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 90382]
 01-02 14:20:30.857 I/NetworkScheduler.Stats( 1176): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 77 [CONTEXT service_id=218 ]
+01-02 14:20:31.969 E/WakeLock( 1176): GCM_HB_ALARM release without a matched acquire!
+01-02 14:20:31.976 W/WakeLock( 1176): GCM_HB_ALARM counter does not exist
+01-02 14:20:32.062 E/WakeLock( 1176): GCM_HB_ALARM release without a matched acquire!
+01-02 14:20:32.062 W/WakeLock( 1176): GCM_HB_ALARM counter does not exist
+01-02 14:20:32.747 I/NetworkScheduler.Stats( 1176): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 3369 uptime_millis: 3369 exec_start_elapsed_seconds: 77 [CONTEXT service_id=218 ]
+01-02 14:20:33.669 I/SubscribedFeeds( 1416): Setting ComponentInfo{com.google.android.gms/com.google.android.gms.subscribedfeeds.GcmReceiverService} to 1 [CONTEXT service_id=250 ]
+01-02 14:20:36.026 I/AndroidRuntime( 4373): Using default boot image
+01-02 14:20:36.026 I/AndroidRuntime( 4373): Leaving lock profiling enabled
+01-02 14:20:38.305 I/AndroidRuntime( 4646): VM exiting with result code 0, cleanup skipped.
+01-02 14:20:43.483 W/BroadcastQueue( 4437): Target SDK mismatch: receiver ActivityInfo{2bc3a07 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4437, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 14:20:51.738 E/WakeLock( 5108): GCM_HB_ALARM release without a matched acquire!
+01-02 14:20:51.738 W/WakeLock( 5108): GCM_HB_ALARM counter does not exist
+01-02 14:20:51.756 I/AlarmManager( 5108): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 109146]
+01-02 14:20:51.781 E/WakeLock( 5108): GCM_HB_ALARM release without a matched acquire!
+01-02 14:20:51.781 W/WakeLock( 5108): GCM_HB_ALARM counter does not exist
