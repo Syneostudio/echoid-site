@@ -269,3 +269,22 @@
 01-02 14:53:15.872 I/AndroidRuntime( 9408): Leaving lock profiling enabled
 01-02 14:53:18.383 I/AndroidRuntime( 9426): Using default boot image
 01-02 14:53:18.383 I/AndroidRuntime( 9426): Leaving lock profiling enabled
+01-02 14:53:20.867 I/AndroidRuntime( 9445): Using default boot image
+01-02 14:53:20.867 I/AndroidRuntime( 9445): Leaving lock profiling enabled
+01-02 14:53:26.418 I/NetworkScheduler.Stats( 8736): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 153 [CONTEXT service_id=218 ]
+01-02 14:53:26.430 I/NetworkScheduler.Stats( 8736): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 25 uptime_millis: 25 exec_start_elapsed_seconds: 153 [CONTEXT service_id=218 ]
+01-02 14:53:27.147 I/AndroidRuntime( 9512): Using default boot image
+01-02 14:53:27.147 I/AndroidRuntime( 9512): Leaving lock profiling enabled
+01-02 14:53:29.152 I/AndroidRuntime( 9593): Using default boot image
+01-02 14:53:29.153 I/AndroidRuntime( 9593): Leaving lock profiling enabled
+01-02 14:53:31.148 I/AndroidRuntime( 9632): Using default boot image
+01-02 14:53:31.148 I/AndroidRuntime( 9632): Leaving lock profiling enabled
+01-02 14:53:33.625 I/AndroidRuntime( 9692): Using default boot image
+01-02 14:53:33.625 I/AndroidRuntime( 9692): Leaving lock profiling enabled
+01-02 14:53:36.153 I/AndroidRuntime( 9791): Using default boot image
+01-02 14:53:36.153 I/AndroidRuntime( 9791): Leaving lock profiling enabled
+01-02 14:53:38.307 I/A       ( 4399): SmartDictation: MDD Task: MDD.MAINTENANCE.PERIODIC.GCM.TASK done. Logging Dictation Formatting status.
+01-02 14:53:38.649 I/AndroidRuntime( 9963): Using default boot image
+01-02 14:53:38.649 I/AndroidRuntime( 9963): Leaving lock profiling enabled
+01-02 14:53:41.286 I/AndroidRuntime(10000): Using default boot image
+01-02 14:53:41.286 I/AndroidRuntime(10000): Leaving lock profiling enabled
