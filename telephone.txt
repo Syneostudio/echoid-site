@@ -136,3 +136,8 @@ INFO         | Created VkInstance:0x55f7f1208000 for application:'' engine:''.
 INFO         | Destroyed VkInstance:0x55f7f1208000 for application:'' engine:''.
 INFO         | Created VkInstance:0x55f7f1208000 for application:'Chromium' engine:''.
 INFO         | Created VkDevice:0x55f7da11f000 for application:'Chromium' instance:0x55f7f1208000. ASTC emulation:on CPU decoding:off. Protected memory:off
+INFO         | Created VkInstance:0x55f7d42ac000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x55f7d42ac000 for application:'' engine:''.
+INFO         | Destroyed VkDevice:0x55f7da11f000
+INFO         | Destroyed VkInstance:0x55f7f1208000 for application:'Chromium' engine:''.
+ERROR        | bad color buffer handle 550
