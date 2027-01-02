@@ -127,3 +127,6 @@ INFO         | Increasing screen off timeout, logcat buffer size to 2M.
 INFO         | Changing language, country or locale...
 INFO         | Changing locale to fr-FR
 INFO         | Restarting framework.
+INFO         | Created VkInstance:0x55f7e86e2000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x55f7e86e2000 for application:'' engine:''.
+ERROR        | bad color buffer handle 293
