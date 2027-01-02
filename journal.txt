@@ -240,3 +240,48 @@
 01-02 13:14:45.910 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 2298 uptime_millis: 2298 exec_start_elapsed_seconds: 79 [CONTEXT service_id=218 ]
 01-02 13:14:45.917 I/GCoreUlr( 3779): GCM registration ID changed: Intent { act=com.google.android.gms.gcm.REGISTERED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/com.google.android.location.reporting.service.GcmRegistrationReceiver (has extras) }
 01-02 13:14:45.961 I/Authzen ( 4114): [AuthZenEventHandler] Handling event: com.google.android.gms.gcm.REGISTERED
+01-02 13:14:47.885 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 84 [CONTEXT service_id=218 ]
+01-02 13:14:47.911 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 75 uptime_millis: 75 exec_start_elapsed_seconds: 84 [CONTEXT service_id=218 ]
+01-02 13:14:48.351 I/RecoverableKeyStoreGms( 4114): [RecoverableKeyStoreGmsInitOperation] com.google.android.gms.auth.folsom.service.GcmReceiverService is already enabled. Ignore.
+01-02 13:14:49.306 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{9c1a087 com.google.android.youtube/10139} BLOCKED
+01-02 13:14:49.307 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{4c469e4 com.google.android.apps.messaging/10131} BLOCKED
+01-02 13:14:49.307 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{3a5f780 com.google.android.apps.maps/10154} BLOCKED
+01-02 13:14:50.096 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 85 [CONTEXT service_id=218 ]
+01-02 13:14:50.128 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 102 uptime_millis: 102 exec_start_elapsed_seconds: 85 [CONTEXT service_id=218 ]
+01-02 13:14:50.398 I/AlarmManager( 3779): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 109329]
+01-02 13:14:51.564 I/AlarmManager( 3779): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 617888]
+01-02 13:14:51.859 I/AlarmManager( 3779): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 618222]
+01-02 13:14:52.023 I/AlarmManager( 3779): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 618386]
+01-02 13:14:52.884 I/AlarmManager( 3779): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 119247]
+01-02 13:14:53.166 I/RecoverableKeyStoreGms( 4114): [RecoverableKeyStoreGmsInitOperation] com.google.android.gms.auth.folsom.service.GcmReceiverService is already enabled. Ignore.
+01-02 13:14:56.580 I/BugleNetwork( 6544): NewLightTickleFcmHandler: Handling firebase new token
+01-02 13:14:56.583 I/BugleNetwork( 6544): NewLightTickleFcmHandler: Successfully handled firebase new token.
+01-02 13:14:56.583 I/BugleNetwork( 6544): NewLightTickleFcmHandler: Handling firebase new token
+01-02 13:14:56.584 I/BugleNetwork( 6544): NewLightTickleFcmHandler: Successfully handled firebase new token.
+01-02 13:14:56.863 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 92 [CONTEXT service_id=218 ]
+01-02 13:14:56.868 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 383 uptime_millis: 383 exec_start_elapsed_seconds: 92 [CONTEXT service_id=218 ]
+01-02 13:14:57.046 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 93 [CONTEXT service_id=218 ]
+01-02 13:14:57.400 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 463 uptime_millis: 463 exec_start_elapsed_seconds: 93 [CONTEXT service_id=218 ]
+01-02 13:14:57.724 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 93 [CONTEXT service_id=218 ]
+01-02 13:14:57.925 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 334 uptime_millis: 334 exec_start_elapsed_seconds: 93 [CONTEXT service_id=218 ]
+01-02 13:14:57.991 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 94 [CONTEXT service_id=218 ]
+01-02 13:14:58.089 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 115 uptime_millis: 115 exec_start_elapsed_seconds: 94 [CONTEXT service_id=218 ]
+01-02 13:14:58.397 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 94 [CONTEXT service_id=218 ]
+01-02 13:14:58.806 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 472 uptime_millis: 472 exec_start_elapsed_seconds: 94 [CONTEXT service_id=218 ]
+01-02 13:14:58.888 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 95 [CONTEXT service_id=218 ]
+01-02 13:14:58.902 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 30 uptime_millis: 30 exec_start_elapsed_seconds: 95 [CONTEXT service_id=218 ]
+01-02 13:14:59.999 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{8919198 com.google.android.apps.messaging/10131} BLOCKED
+01-02 13:15:00.000 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{3e77df1 com.google.android.contacts/10153} BLOCKED
+01-02 13:15:01.723 W/fr.echoid.app( 6870): Accessing hidden method Landroid/view/MotionEvent;->getEventTimeNano()J (unsupported, reflection, allowed)
+01-02 13:15:01.933 I/GoogleInputMethodService( 3930): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=0 fieldName=null extras=null}, false)
+01-02 13:15:02.879 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 99 [CONTEXT service_id=218 ]
+01-02 13:15:02.881 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 7 uptime_millis: 7 exec_start_elapsed_seconds: 99 [CONTEXT service_id=218 ]
+01-02 13:15:02.881 I/AndroidRuntime( 7328): Using default boot image
+01-02 13:15:02.881 I/AndroidRuntime( 7328): Leaving lock profiling enabled
+01-02 13:15:04.998 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 101 [CONTEXT service_id=218 ]
+01-02 13:15:05.002 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{b7b736 com.google.android.gm/10141} BLOCKED
+01-02 13:15:05.002 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{1cfa637 com.google.android.contacts/10153} BLOCKED
+01-02 13:15:05.031 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 50 uptime_millis: 50 exec_start_elapsed_seconds: 101 [CONTEXT service_id=218 ]
+01-02 13:15:06.259 I/ImeTracker( 3048): fr.echoid.app:db9bbd87: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-02 13:15:06.259 I/ImeTracker( 3048): fr.echoid.app:db9bbd87: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-02 13:15:06.271 I/GoogleInputMethodService( 3930): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=0 fieldName=null extras=null}, false)
