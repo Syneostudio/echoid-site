@@ -128,3 +128,5 @@ INFO         | Changing language, country or locale...
 INFO         | Changing locale to fr-FR
 INFO         | Restarting framework.
 ERROR        | bad color buffer handle 113
+INFO         | Created VkInstance:0x55a498792000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x55a498792000 for application:'' engine:''.
