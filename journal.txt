@@ -424,3 +424,14 @@
 01-02 14:56:35.154 I/artd    ( 7040): GetBestInfo: odex next to the dex file (/data/app/~~QzfrNAeoKHZ_pHIRrmxNAg==/fr.echoid.app-Fa_I56RNPxJnTuIyBtCmUA==/oat/x86_64/base.odex) is kOatUpToDate with filter 'verify' executable 'false'
 01-02 14:56:35.356 I/AndroidRuntime( 8104): Using default boot image
 01-02 14:56:35.356 I/AndroidRuntime( 8104): Leaving lock profiling enabled
+01-02 14:56:38.787 I/AndroidRuntime( 8161): Using default boot image
+01-02 14:56:38.787 I/AndroidRuntime( 8161): Leaving lock profiling enabled
+01-02 14:56:42.534 I/AndroidRuntime( 8198): Using default boot image
+01-02 14:56:42.534 I/AndroidRuntime( 8198): Leaving lock profiling enabled
+01-02 14:56:45.626 I/AndroidRuntime( 8215): Using default boot image
+01-02 14:56:45.626 I/AndroidRuntime( 8215): Leaving lock profiling enabled
+01-02 14:56:48.810 I/AndroidRuntime( 8232): Using default boot image
+01-02 14:56:48.810 I/AndroidRuntime( 8232): Leaving lock profiling enabled
+01-02 14:56:56.259 I/AndroidRuntime( 8260): Using default boot image
+01-02 14:56:56.259 I/AndroidRuntime( 8260): Leaving lock profiling enabled
+01-02 14:56:58.720 I/artd    ( 7040): GetBestInfo: odex next to the dex file (/data/app/~~QzfrNAeoKHZ_pHIRrmxNAg==/fr.echoid.app-Fa_I56RNPxJnTuIyBtCmUA==/oat/x86_64/base.odex) is kOatUpToDate with filter 'verify' executable 'false'
