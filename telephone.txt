@@ -131,3 +131,9 @@ ERROR        | Failed to find ColorBuffer: 164
 ERROR        | Failed to bind to texture: invalid color buffer.
 ERROR        | Failed to find ColorBuffer: 142
 ERROR        | Failed to bind to texture: invalid color buffer.
+ERROR        | Failed to find ColorBuffer: 345
+ERROR        | Failed to bind to texture: invalid color buffer.
+ERROR        | Failed to find ColorBuffer: 365
+ERROR        | Failed to bind to texture: invalid color buffer.
+INFO         | Created VkInstance:0x56373818a000 for application:'Chromium' engine:''.
+INFO         | Created VkDevice:0x56373e908000 for application:'Chromium' instance:0x56373818a000. ASTC emulation:on CPU decoding:off. Protected memory:off
