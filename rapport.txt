@@ -14,3 +14,4 @@
  207 s        (il faut toucher « retour »)
  216 s        [21_03] ECHOID | Votre lien personnel | Ce lien ne marche plus. Demandez-en un autre. | Le reprendre dans Chrome | Entrer
  233 s        touché : null
+ 243 s        [21_04] ECHOID | Votre lien personnel | Ce lien ne marche plus. Demandez-en un autre. | Le reprendre dans Chrome | Entrer
