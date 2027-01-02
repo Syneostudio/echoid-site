@@ -475,3 +475,37 @@
 01-02 14:23:07.252 W/PackageConfigPersister( 2556): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
 01-02 14:23:08.007 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 274 [CONTEXT service_id=218 ]
 01-02 14:23:08.091 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 85 uptime_millis: 85 exec_start_elapsed_seconds: 274 [CONTEXT service_id=218 ]
+01-02 14:23:12.492 I/ActivityTaskManager( 2556): START u0 {act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=echoid://alertes/... flg=0x14000000 xflg=0x4 pkg=fr.echoid.app cmp=fr.echoid.app/.Accord (has extras)} with LAUNCH_SINGLE_TOP from uid 10160 (sr=217678264) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+01-02 14:23:12.649 I/AndroidRuntime( 9073): Using default boot image
+01-02 14:23:12.649 I/AndroidRuntime( 9073): Leaving lock profiling enabled
+01-02 14:23:16.444 I/GrantPermissionsViewModel( 3084): Logged buttons presented and clicked permissionGroupName=android.permission-group.NOTIFICATIONS uid=10217 selectedPrecision=0 package=fr.echoid.app presentedButtons=17 clickedButton=1 isPermissionRationaleShown=false sessionId=3386372173281532175 targetSdk=36
+01-02 14:23:16.447 I/GrantPermissionsViewModel( 3084): Permission grant result requestId=3386372173281532175 callingUid=10217 callingPackage=fr.echoid.app permission=android.permission.POST_NOTIFICATIONS isImplicit=false result=4 isPermissionRationaleShown=falseisPackageRestrictedByEnhancedConfirmation=false
+01-02 14:23:16.571 I/ImeTracker( 2556): fr.echoid.app:8c89c4ae: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 14:23:16.571 I/ImeTracker( 8870): fr.echoid.app:8c89c4ae: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 14:23:16.585 I/GoogleInputMethodService( 3261): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 14:23:16.586 W/PackageConfigPersister( 2556): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 14:23:17.930 I/ActivityManager( 2556): Killing 8870:fr.echoid.app/u0a217 (adj 0): permissions revoked
+01-02 14:23:17.945 W/UsageStatsService( 2556): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 54726261)
+01-02 14:23:17.964 I/WindowManager( 2556): WIN DEATH: Window{cfede46 u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:23:19.604 I/WindowManager( 2556):   Force removing ActivityRecord{203766399 u0 fr.echoid.app/.Ecran t12}
+01-02 14:23:19.605 I/ActivityManager( 2556): Killing 8964:com.android.chrome:privileged_process0/u0a160 (adj 0): stop com.android.chrome due to set debug app
+01-02 14:23:19.607 I/ActivityManager( 2556): Killing 8925:com.android.chrome/u0a160 (adj 0): stop com.android.chrome due to set debug app
+01-02 14:23:19.610 I/AndroidRuntime( 9104): VM exiting with result code 0, cleanup skipped.
+01-02 14:23:19.616 I/AndroidRuntime( 9006): VM exiting with result code 0, cleanup skipped.
+01-02 14:23:19.960 I/ActivityTaskManager( 2556): Add Task{cbec1ac #12 type=standard A=10217:fr.echoid.app} to hidden list because adding Task{a3fd584 #13 type=standard A=10217:fr.echoid.app}
+01-02 14:23:19.961 I/ActivityTaskManager( 2556): START u0 {flg=0x10000000 xflg=0x5 cmp=fr.echoid.app/.Ecran (has extras)} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 14:23:19.991 I/ActivityManager( 2556): Start proc 9173:fr.echoid.app/u0a217 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:23:20.022 I/fr.echoid.app( 9173): Late-enabling -Xcheck:jni
+01-02 14:23:20.054 I/fr.echoid.app( 9173): Using CollectorTypeCMC GC.
+01-02 14:23:20.054 W/fr.echoid.app( 9173): Unexpected CPU variant for x86: x86_64.
+01-02 14:23:20.054 W/fr.echoid.app( 9173): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+01-02 14:23:20.224 I/fr.echoid.app( 9173): AssetManager2(0x721fc6876618) locale list changing from [] to [fr-FR]
+01-02 14:23:20.260 I/fr.echoid.app( 9173): AssetManager2(0x721fc687b438) locale list changing from [] to [fr-FR]
+01-02 14:23:21.676 I/ActivityTaskManager( 2556): Displayed fr.echoid.app/.Ecran for user 0: +1s716ms
+01-02 14:23:22.157 I/fr.echoid.app( 9173): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+01-02 14:23:22.700 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 289 [CONTEXT service_id=218 ]
+01-02 14:23:22.764 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 96 uptime_millis: 96 exec_start_elapsed_seconds: 289 [CONTEXT service_id=218 ]
+01-02 14:23:22.834 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 289 [CONTEXT service_id=218 ]
+01-02 14:23:22.844 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 40 uptime_millis: 40 exec_start_elapsed_seconds: 289 [CONTEXT service_id=218 ]
+01-02 14:23:29.569 I/ActivityTaskManager( 2556): START u0 {act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=echoid://alertes/... flg=0x14000000 xflg=0x4 pkg=fr.echoid.app cmp=fr.echoid.app/.Accord (has extras)} with LAUNCH_SINGLE_TOP from uid 10160 (sr=8748928) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+01-02 14:23:29.624 I/ActivityTaskManager( 2556): START u0 {act=android.settings.APP_NOTIFICATION_SETTINGS xflg=0x4 cmp=com.android.settings/.Settings$AppNotificationSettingsActivity (has extras)} with LAUNCH_MULTIPLE from uid 10217 (sr=23775634) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
