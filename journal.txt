@@ -419,3 +419,10 @@
 01-02 15:02:58.687 I/ActivityTaskManager( 3913): Displayed fr.echoid.app/.Ecran: +2s342ms
 01-02 15:02:58.760 I/GoogleInputMethodService( 4731): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
 01-02 15:03:00.532 W/InputManager-JNI( 3913): Input channel object 'b6485de Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 15:03:02.737 I/GoogleInputMethodService( 4731): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 15:03:16.971 I/AndroidRuntime(12483): Using default boot image
+01-02 15:03:16.971 I/AndroidRuntime(12483): Leaving lock profiling enabled
+01-02 15:03:19.823 I/NetworkScheduler.Stats(10183): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 316 [CONTEXT service_id=218 ]
+01-02 15:03:19.829 I/NetworkScheduler.Stats(10183): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 16 uptime_millis: 16 exec_start_elapsed_seconds: 316 [CONTEXT service_id=218 ]
+01-02 15:03:20.393 I/AndroidRuntime(12535): Using default boot image
+01-02 15:03:20.394 I/AndroidRuntime(12535): Leaving lock profiling enabled

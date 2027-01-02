@@ -30,3 +30,4 @@
  286 s  oui   la 1.1 prend la place de la 1.0, comme le ferait le patron : Télécharger quand même >  > Installer > Télécharger > Télécharger quand même > Ouvrir > Paramètres > source > Mettre à jour
  286 s        touchés : Télécharger quand même >  > Installer > Télécharger > Télécharger quand même > Ouvrir > Paramètres > source > Mettre à jour
  293 s        [22_installee] ECHOID | Application installée. | OK | Ouvrir
+ 319 s        [23_ouverte] ECHOID
