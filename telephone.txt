@@ -127,3 +127,7 @@ INFO         | Increasing screen off timeout, logcat buffer size to 2M.
 INFO         | Changing language, country or locale...
 INFO         | Changing locale to fr-FR
 INFO         | Restarting framework.
+INFO         | Created VkInstance:0x5581a57d8000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x5581a57d8000 for application:'' engine:''.
+ERROR        | Failed to find ColorBuffer: 200
+ERROR        | Failed to bind to texture: invalid color buffer.

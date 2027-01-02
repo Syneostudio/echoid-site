@@ -85,3 +85,91 @@
 01-02 14:52:38.479 I/PasspointManager( 2351): No app ops listener found for fr.echoid.app
 01-02 14:52:39.433 I/Telecom ( 2351): CarModeTracker: Package fr.echoid.app is not tracked.: SSH.oR@ANc🔒
 01-02 14:52:39.641 I/ConditionProviders( 2351): Disallowing condition provider fr.echoid.app (userSet: true)
+01-02 14:52:41.021 W/GetAppInfoRunnableTask( 3305): Failed to find package fr.echoid.app
+01-02 14:52:41.149 E/FontLog ( 2866): Failed to load meta-data for fr.echoid.app [CONTEXT service_id=132 ]
+01-02 14:52:41.149 E/FontLog ( 2866): android.content.pm.PackageManager$NameNotFoundException: fr.echoid.app
+01-02 14:52:41.152 W/GCM     ( 2866): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 14:52:41.160 E/UsbProfileGroupSettingsManager( 2351): handlePackageUpdate could not find package 0/fr.echoid.app
+01-02 14:52:41.160 E/UsbProfileGroupSettingsManager( 2351): android.content.pm.PackageManager$NameNotFoundException: fr.echoid.app
+01-02 14:52:41.238 I/Blockstore( 3305): android.content.pm.PackageManager$NameNotFoundException: fr.echoid.app
+01-02 14:52:41.242 W/aupu    ( 3305): Couldn't find application info for package fr.echoid.app
+01-02 14:52:41.254 E/MidiService( 2351): handlePackageUpdate could not find package fr.echoid.app
+01-02 14:52:41.254 E/MidiService( 2351): android.content.pm.PackageManager$NameNotFoundException: fr.echoid.app
+01-02 14:52:41.326 I/AiAiEcho( 3221): AppFetcherImplV2 updateApps package:[fr.echoid.app], userId:[0], reason:[package is added.].
+01-02 14:52:41.651 E/WorkSourceUtil( 3305): Could not find package: fr.echoid.app
+01-02 14:52:41.665 E/Vision  ( 3305): Failed to find package fr.echoid.app
+01-02 14:52:42.101 I/AiAiEcho( 3221): AppFetcherImplV2 onPackageRemoved fr.echoid.app.
+01-02 14:52:42.168 I/AlarmManager( 2866): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 635794]
+01-02 14:52:42.174 I/AlarmManager( 2866): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 635800]
+01-02 14:52:42.454 I/AlarmManager( 2866): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 636080]
+01-02 14:52:42.501 E/Icing   ( 3305): Package fr.echoid.app not found
+01-02 14:52:43.438 I/SafetyLabelChangedBroadcastReceiver( 2924): received broadcast packageName: fr.echoid.app, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+01-02 14:52:43.454 W/LightPackageInfoLiveData( 2924): Package "fr.echoid.app" not found for user UserHandle{0}
+01-02 14:52:43.463 W/LightPackageInfoLiveData( 2924): Package "fr.echoid.app" not found for user UserHandle{0}
+01-02 14:52:44.645 I/ArtService( 2351): Adjusting the compiler filter for 'fr.echoid.app' from 'speed-profile' to 'verify' because there is no valid profile
+01-02 14:52:44.650 I/artd    ( 4389): GetBestInfo: /data/app/~~QzfrNAeoKHZ_pHIRrmxNAg==/fr.echoid.app-Fa_I56RNPxJnTuIyBtCmUA==/base.apk has no usable artifacts
+01-02 14:52:44.709 I/artd    ( 4389): Running dex2oat: /apex/com.android.art/bin/art_exec --drop-capabilities --set-task-profile=Dex2OatBootComplete --set-priority=background --keep-fds=7:8:9:10 -- /apex/com.android.art/bin/dex2oat64 --zip-fd=7 --zip-location=/data/app/~~QzfrNAeoKHZ_pHIRrmxNAg==/fr.echoid.app-Fa_I56RNPxJnTuIyBtCmUA==/base.apk --oat-fd=8 --oat-location=/data/app/~~QzfrNAeoKHZ_pHIRrmxNAg==/fr.echoid.app-Fa_I56RNPxJnTuIyBtCmUA==/oat/x86_64/base.odex --output-vdex-fd=9 --swap-fd=10 --class-loader-context=PCL[] --classpath-dir=/data/app/~~QzfrNAeoKHZ_pHIRrmxNAg==/fr.echoid.app-Fa_I56RNPxJnTuIyBtCmUA== --instruction-set=x86_64 --instruction-set-features=default --instruction-set-variant=x86_64 --compiler-filter=verify --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:36 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m --comments=app-name:fr.echoid.app,app-version-name:1.0,app-version-code:1,art-version:360527520
+01-02 14:52:44.709 I/artd    ( 4389): Opened FDs: 7:/data/app/~~QzfrNAeoKHZ_pHIRrmxNAg==/fr.echoid.app-Fa_I56RNPxJnTuIyBtCmUA==/base.apk 8:/data/app/~~QzfrNAeoKHZ_pHIRrmxNAg==/fr.echoid.app-Fa_I56RNPxJnTuIyBtCmUA==/oat/x86_64/base.odex.flNXof.tmp 9:/data/app/~~QzfrNAeoKHZ_pHIRrmxNAg==/fr.echoid.app-Fa_I56RNPxJnTuIyBtCmUA==/oat/x86_64/base.vdex.25F4Lp.tmp 10:/data/app/~~QzfrNAeoKHZ_pHIRrmxNAg==/fr.echoid.app-Fa_I56RNPxJnTuIyBtCmUA==/oat/x86_64/base.odex.swap.DMr2Wu.tmp 
+01-02 14:52:45.298 I/Blockstore( 3305): [PackageIntentOperation] Deleted restore credential for package fr.echoid.app is successful: true [CONTEXT service_id=258 ]
+01-02 14:52:45.329 I/Blockstore( 3305): [DataStoreImpl] Clearing all the Blockstore Data for package fr.echoid.app [CONTEXT service_id=258 ]
+01-02 14:52:45.330 I/Blockstore( 3305): [DataStoreImpl] Removing Blockstore data for packages [fr.echoid.app] [CONTEXT service_id=258 ]
+01-02 14:52:45.369 W/dex2oat64( 4871): /apex/com.android.art/bin/dex2oat64 --zip-fd=7 --zip-location=/data/app/~~QzfrNAeoKHZ_pHIRrmxNAg==/fr.echoid.app-Fa_I56RNPxJnTuIyBtCmUA==/base.apk --oat-fd=8 --oat-location=/data/app/~~QzfrNAeoKHZ_pHIRrmxNAg==/fr.echoid.app-Fa_I56RNPxJnTuIyBtCmUA==/oat/x86_64/base.odex --output-vdex-fd=9 --swap-fd=10 --class-loader-context=PCL[] --classpath-dir=/data/app/~~QzfrNAeoKHZ_pHIRrmxNAg==/fr.echoid.app-Fa_I56RNPxJnTuIyBtCmUA== --instruction-set=x86_64 --instruction-set-features=default --instruction-set-variant=x86_64 --compiler-filter=verify --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:36 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m --comments=app-name:fr.echoid.app,app-version-name:1.0,app-version-code:1,art-version:360527520
+01-02 14:52:45.445 I/dex2oat64( 4871): /apex/com.android.art/bin/dex2oat64 --output-vdex-fd=9 --class-loader-context=PCL[] --classpath-dir=/data/app/~~QzfrNAeoKHZ_pHIRrmxNAg==/fr.echoid.app-Fa_I56RNPxJnTuIyBtCmUA== --compiler-filter=verify --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --comments=app-name:fr.echoid.app,app-version-name:1.0,app-version-code:1,art-version:360527520
+01-02 14:52:45.924 I/ArtService( 2351): Dexopt result: [packageName = fr.echoid.app] DexContainerFileDexoptResult{dexContainerFile=/data/app/~~QzfrNAeoKHZ_pHIRrmxNAg==/fr.echoid.app-Fa_I56RNPxJnTuIyBtCmUA==/base.apk, primaryAbi=true, abi=x86_64, actualCompilerFilter=verify, status=PERFORMED, dex2oatWallTimeMillis=1162, dex2oatCpuTimeMillis=70, sizeBytes=65244, sizeBeforeBytes=0, extendedStatusFlags=[]}
+01-02 14:52:46.218 W/SQLiteLog( 3305): (28) double-quoted string literal: "fr.echoid.app"
+01-02 14:52:46.252 I/PackageManager( 2351): installation completed for package:fr.echoid.app. Final code path: /data/app/~~QzfrNAeoKHZ_pHIRrmxNAg==/fr.echoid.app-Fa_I56RNPxJnTuIyBtCmUA==
+01-02 14:52:46.252 I/AppsFilter( 2351): interaction: PackageSetting{ac78619 com.android.microdroid.empty_payload/10203} -> PackageSetting{bc6055 fr.echoid.app/10217} BLOCKED
+01-02 14:52:46.419 I/AiAiEcho( 3221): AppFetcherImplV2 updateApps package:[fr.echoid.app], userId:[0], reason:[package is added.].
+01-02 14:52:46.549 I/ActivityTaskManager( 2351): START u0 {act=android.intent.action.VIEW dat=echoid://ouvrir/... flg=0x10000000 xflg=0x4 pkg=fr.echoid.app cmp=fr.echoid.app/.Ecran (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 14:52:46.658 I/Icing   ( 3305): doRemovePackageData fr.echoid.app
+01-02 14:52:46.693 I/ActivityManager( 2351): Start proc 4934:fr.echoid.app/u0a217 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:52:46.703 I/fr.echoid.app( 4934): Using CollectorTypeCMC GC.
+01-02 14:52:46.703 W/fr.echoid.app( 4934): Unexpected CPU variant for x86: x86_64.
+01-02 14:52:46.703 W/fr.echoid.app( 4934): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+01-02 14:52:46.707 E/fr.echoid.app( 4934): Not starting debugger since process cannot load the jdwp agent.
+01-02 14:52:46.783 I/fr.echoid.app( 4934): AssetManager2(0x763d52e37778) locale list changing from [] to [fr-FR]
+01-02 14:52:47.043 I/SdkSandboxManager( 2351): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10217, mPackageName='fr.echoid.app, mAppProcessToken='null'}
+01-02 14:52:47.067 I/AppsFilter( 2351): interaction: PackageSetting{891002f com.android.microdroid.empty_payload/10203} -> PackageSetting{725963c fr.echoid.app/10217} BLOCKED
+01-02 14:52:47.069 I/fr.echoid.app( 4934): AssetManager2(0x763d52e29cb8) locale list changing from [] to [fr-FR]
+01-02 14:52:47.102 I/SatelliteAppTracker( 2720): onPackageAdded : fr.echoid.app
+01-02 14:52:47.278 W/VvmPkgInstalledRcvr( 2720): carrierVvmPkgAdded: carrier vvm packages doesn't contain fr.echoid.app
+01-02 14:52:47.387 I/AppsFilter( 2351): interaction: PackageSetting{891002f com.android.microdroid.empty_payload/10203} -> PackageSetting{725963c fr.echoid.app/10217} BLOCKED
+01-02 14:52:47.390 I/fr.echoid.app( 4934): AssetManager2(0x763d52e2edf8) locale list changing from [] to [fr-FR]
+01-02 14:52:47.457 I/AiAiEcho( 3221): AppIndexer Package:[fr.echoid.app] UserProfile:[0] Enabled:[true].
+01-02 14:52:47.457 I/AiAiEcho( 3221): AppFetcherImplV2 updateApps package:[fr.echoid.app], userId:[0], reason:[package is updated.].
+01-02 14:52:47.656 I/SatelliteAppTracker( 2720): onPackageModified : fr.echoid.app
+01-02 14:52:47.661 I/AppWidgetServiceImpl( 2351): Updating package stopped masked state for uid 10217 package fr.echoid.app isStopped false
+01-02 14:52:47.885 I/fr.echoid.app( 4934): AssetManager2(0x763d52e31ff8) locale list changing from [] to [fr-FR]
+01-02 14:52:47.885 I/fr.echoid.app( 4934): AssetManager2(0x763d52e31cd8) locale list changing from [] to [fr-FR]
+01-02 14:52:47.885 I/fr.echoid.app( 4934): AssetManager2(0x763d52e38718) locale list changing from [] to [fr-FR]
+01-02 14:52:47.886 I/fr.echoid.app( 4934): AssetManager2(0x763d52e34258) locale list changing from [] to [fr-FR]
+01-02 14:52:47.887 I/fr.echoid.app( 4934): AssetManager2(0x763d52e37db8) locale list changing from [] to [fr-FR]
+01-02 14:52:47.927 W/GCM     ( 2866): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 14:52:47.927 I/FontLog ( 2866): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 14:52:47.986 W/fr.echoid.app( 4934): Failed to find entry 'classes.dex': Entry not found
+01-02 14:52:48.029 I/SafetyLabelChangedBroadcastReceiver( 2924): received broadcast packageName: fr.echoid.app, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+01-02 14:52:48.067 I/Blockstore( 3305): [DataStoreImpl] Clearing Blockstore Data for package fr.echoid.app [CONTEXT service_id=258 ]
+01-02 14:52:48.378 I/cr_VariationsUtils( 4934): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed_new"
+01-02 14:52:48.378 I/cr_VariationsUtils( 4934): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed"
+01-02 14:52:48.921 I/AlarmManager( 2866): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 120547]
+01-02 14:52:49.069 I/fr.echoid.app( 4934): AssetManager2(0x763d52e364b8) locale list changing from [] to [fr-FR]
+01-02 14:52:49.074 I/fr.echoid.app( 4934): AssetManager2(0x763d52e36af8) locale list changing from [] to [fr-FR]
+01-02 14:52:51.353 I/GCM-GMS ( 3305): Scheduling task to register GMS
+01-02 14:52:51.403 I/ActivityTaskManager( 2351): Displayed fr.echoid.app/.Ecran for user 0: +4s990ms
+01-02 14:52:51.762 I/ImeTracker( 2351): fr.echoid.app:3c500dc5: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 14:52:51.779 I/ImeTracker( 4934): fr.echoid.app:3c500dc5: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 14:52:51.826 I/GoogleInputMethodService( 3088): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 14:52:51.860 W/PackageConfigPersister( 2351): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 14:52:52.449 I/AndroidRuntime( 5157): Using default boot image
+01-02 14:52:52.497 I/AndroidRuntime( 5157): Leaving lock profiling enabled
+01-02 14:52:52.825 W/fr.echoid.app( 4934): Long monitor contention with owner ThreadPoolSingl (5040) at java.util.Map android.media.MediaCodecList.getGlobalSettings()(MediaCodecList.java:69) waiters=0 in void android.media.MediaCodecList.initCodecList() for 1.054s
+01-02 14:52:57.638 I/AndroidRuntime( 5262): Using default boot image
+01-02 14:52:57.638 I/AndroidRuntime( 5262): Leaving lock profiling enabled
+01-02 14:52:58.512 I/Launcher.IconCache( 2724): Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:52:58.910 I/GCM-GMS ( 3305): Scheduling task to register GMS
+01-02 14:52:58.911 I/AlarmManager( 2866): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 138537]
+01-02 14:53:00.112 I/Icing   ( 3305): MaintenanceDriver: Registering all GCM Tasks.
+01-02 14:53:00.381 I/NewModuleOp( 3305): Enable component: com.google.android.gms.languageprofile.GcmReceiverService [CONTEXT service_id=167 ]
+01-02 14:53:00.382 I/NewModuleOp( 3305): Enable component: com.google.android.gms.languageprofile.GcmTaskService [CONTEXT service_id=167 ]
+01-02 14:53:00.384 I/NewModuleOp( 3305): Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+01-02 14:53:00.387 I/LPGcmTaskChimeraService( 3305): Scheduling sync task. [CONTEXT service_id=167 ]
