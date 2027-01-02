@@ -131,3 +131,19 @@
 01-02 14:44:56.516 I/GCM-GMS ( 4245): Got GMS direct boot token.
 01-02 14:44:56.529 I/NetworkScheduler.Stats( 3872): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 1816 uptime_millis: 1816 exec_start_elapsed_seconds: 122 [CONTEXT service_id=218 ]
 01-02 14:44:56.788 W/InputManager-JNI( 3131): Input channel object 'c0aefed Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 14:45:02.530 I/NetworkScheduler.Stats( 3872): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 129 [CONTEXT service_id=218 ]
+01-02 14:45:02.540 I/NetworkScheduler.Stats( 3872): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 134 uptime_millis: 134 exec_start_elapsed_seconds: 129 [CONTEXT service_id=218 ]
+01-02 14:45:02.740 E/ActivityTaskManager( 3131): setVisibility=false while transition is not collecting or finishing ActivityRecord{9677fdf u0 fr.echoid.app/.Ecran t7} caller=com.android.server.wm.ActivityRecord.setVisibility:5287 com.android.server.wm.ActivityRecord.makeInvisible:6077 com.android.server.wm.EnsureActivitiesVisibleHelper.setActivityVisibilityState:226 com.android.server.wm.EnsureActivitiesVisibleHelper.process:144 com.android.server.wm.TaskFragment.updateActivityVisibilities:1157 com.android.server.wm.Task.lambda$ensureActivitiesVisible$20:4878 com.android.server.wm.Task.$r8$lambda$glAS06h6u0gde7lZWW7SuxTbP1w:0 com.android.server.wm.Task$$ExternalSyntheticLambda16.accept:0 
+01-02 14:45:08.864 I/NetworkScheduler.Stats( 3872): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 136 [CONTEXT service_id=218 ]
+01-02 14:45:08.867 I/NetworkScheduler.Stats( 3872): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 36 uptime_millis: 36 exec_start_elapsed_seconds: 136 [CONTEXT service_id=218 ]
+01-02 14:45:16.600 I/ActivityManager( 3131): Killing 7881:com.android.chrome:privileged_process0/u0a150 (adj 0): stop com.android.chrome due to from pid 8181
+01-02 14:45:16.618 I/ActivityManager( 3131): Killing 7825:com.android.chrome/u0a150 (adj 102): stop com.android.chrome due to from pid 8181
+01-02 14:45:17.060 I/Icing   ( 4245): MaintenanceDriver: Registering all GCM Tasks.
+01-02 14:45:17.301 I/AlarmManager( 3872): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 174846]
+01-02 14:45:17.525 I/NewModuleOp( 4245): Enable component: com.google.android.gms.languageprofile.GcmReceiverService [CONTEXT service_id=167 ]
+01-02 14:45:17.534 I/NewModuleOp( 4245): Enable component: com.google.android.gms.languageprofile.GcmTaskService [CONTEXT service_id=167 ]
+01-02 14:45:17.536 I/NewModuleOp( 4245): Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+01-02 14:45:17.536 I/LPGcmTaskChimeraService( 4245): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 14:45:17.950 I/NetworkScheduler.Stats( 3872): Task com.google.android.gms/com.google.android.gms.droidguard.DroidGuardGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 145 [CONTEXT service_id=218 ]
+01-02 14:45:18.858 I/NetworkScheduler.Stats( 3872): Task com.google.android.gms/com.google.android.gms.droidguard.DroidGuardGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 346 uptime_millis: 346 exec_start_elapsed_seconds: 145 [CONTEXT service_id=218 ]
+01-02 14:45:19.294 I/ActivityTaskManager( 3131): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=fr.echoid.app/.Ecran} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=2
