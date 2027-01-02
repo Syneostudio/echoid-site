@@ -575,3 +575,39 @@
 01-02 13:51:43.261 W/InputManager-JNI( 3326): Input channel object 'b1ae59e Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
 01-02 13:51:43.980 W/InputManager-JNI( 3326): Input channel object '7d44513 fr.echoid.app/fr.echoid.app.Accueil (client)' was disposed without first being removed with the input manager!
 01-02 13:51:48.850 I/AlarmManager( 7754): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 736268]
+01-02 13:52:08.214 I/AlarmManager( 7754): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 755633]
+01-02 13:52:08.218 I/AlarmManager( 7754): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 315636]
+01-02 13:52:08.236 W/GCM     ( 7754): Invalid request, no callback for what: 3
+01-02 13:52:08.418 I/AlarmManager( 7754): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 755836]
+01-02 13:52:09.064 I/NetworkScheduler.Stats( 7754): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:10 exec_start_elapsed_seconds: 196 [CONTEXT service_id=218 ]
+01-02 13:52:09.070 W/TapAndPay( 7754): 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-02 13:52:09.428 I/NetworkScheduler.Stats( 7754): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:10 result: 3 elapsed_millis: 531 uptime_millis: 531 exec_start_elapsed_seconds: 196 [CONTEXT service_id=218 ]
+01-02 13:52:11.824 I/ActivityManager( 3326): Killing 8659:fr.echoid.app/u0a193 (adj 900): kill background
+01-02 13:52:11.826 W/UsageStatsService( 3326): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 37646103)
+01-02 13:52:11.896 I/WindowManager( 3326): WIN DEATH: Window{4d065f5 u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:52:11.896 W/InputManager-JNI( 3326): Input channel object '4d065f5 fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 13:52:13.528 I/AlarmManager( 7754): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 760946]
+01-02 13:52:13.532 I/AlarmManager( 7754): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 320950]
+01-02 13:52:13.539 I/ActivityManager( 3326): Start proc 10063:fr.echoid.app/u0a193 for broadcast {fr.echoid.app/fr.echoid.app.Reception}
+01-02 13:52:13.561 I/fr.echoid.app(10063): Late-enabling -Xcheck:jni
+01-02 13:52:13.572 I/fr.echoid.app(10063): Using CollectorTypeCC GC.
+01-02 13:52:13.573 W/fr.echoid.app(10063): Unexpected CPU variant for x86: x86_64.
+01-02 13:52:13.573 W/fr.echoid.app(10063): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+01-02 13:52:13.603 W/ziparchive(10063): Unable to open '/data/app/~~ADrB9nP1xEAzD3iMFnSC6Q==/fr.echoid.app-PDTfjXwxrndHmqIbleQtIQ==/base.dm': No such file or directory
+01-02 13:52:13.603 W/ziparchive(10063): Unable to open '/data/app/~~ADrB9nP1xEAzD3iMFnSC6Q==/fr.echoid.app-PDTfjXwxrndHmqIbleQtIQ==/base.dm': No such file or directory
+01-02 13:52:13.631 W/GCM     ( 7754): Invalid request, no callback for what: 3
+01-02 13:52:14.064 I/NetworkScheduler.Stats( 7754): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 201 [CONTEXT service_id=218 ]
+01-02 13:52:14.066 I/NetworkScheduler.Stats( 7754): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 68 uptime_millis: 68 exec_start_elapsed_seconds: 201 [CONTEXT service_id=218 ]
+01-02 13:52:14.850 I/NetworkScheduler.Stats( 7754): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 201 [CONTEXT service_id=218 ]
+01-02 13:52:14.882 I/NetworkScheduler.Stats( 7754): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 297 uptime_millis: 297 exec_start_elapsed_seconds: 201 [CONTEXT service_id=218 ]
+01-02 13:52:15.509 E/StackScroll( 3527): Heads up view disappearing 0|fr.echoid.app|1|message-104|10193 for ANIMATION_TYPE_ADD
+01-02 13:52:16.891 I/AndroidRuntime(10177): Using default boot image
+01-02 13:52:16.891 I/AndroidRuntime(10177): Leaving lock profiling enabled
+01-02 13:52:19.268 I/ActivityTaskManager( 3326): START u0 {act=fr.echoid.app.ALERTE.message-104 flg=0x10000000 cmp=fr.echoid.app/.Accueil (has extras)} with LAUNCH_SINGLE_TOP from uid 10193 (realCallingUid=10168) (BAL_ALLOW_PENDING_INTENT) result code=2
+01-02 13:52:20.800 W/ziparchive( 3326): Unable to open '/data/app/~~ADrB9nP1xEAzD3iMFnSC6Q==/fr.echoid.app-PDTfjXwxrndHmqIbleQtIQ==/base.dm': No such file or directory
+01-02 13:52:20.802 I/ActivityTaskManager( 3326): Displayed fr.echoid.app/.Ecran for user 0: +1s534ms
+01-02 13:52:21.042 I/ImeTracker( 3326): fr.echoid.app:91087e0e: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-02 13:52:21.042 I/ImeTracker( 3326): fr.echoid.app:91087e0e: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-02 13:52:21.096 I/GoogleInputMethodService( 4213): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=0 fieldName=null extras=null}, false)
+01-02 13:52:21.560 W/InputManager-JNI( 3326): Input channel object '6934bc5 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:52:24.324 E/ActivityTaskManager( 3326): setVisibility=false while transition is not collecting or finishing ActivityRecord{b7a26b1 u0 fr.echoid.app/.Ecran t10} caller=com.android.server.wm.ActivityRecord.setVisibility:5287 com.android.server.wm.ActivityRecord.makeInvisible:6077 com.android.server.wm.EnsureActivitiesVisibleHelper.setActivityVisibilityState:226 com.android.server.wm.EnsureActivitiesVisibleHelper.process:144 com.android.server.wm.TaskFragment.updateActivityVisibilities:1157 com.android.server.wm.Task.lambda$ensureActivitiesVisible$20:4878 com.android.server.wm.Task.$r8$lambda$glAS06h6u0gde7lZWW7SuxTbP1w:0 com.android.server.wm.Task$$ExternalSyntheticLambda16.accept:0 
