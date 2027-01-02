@@ -10,3 +10,4 @@
  272 s        6 : {"prete":true,"noir":[4168,4168],"chargee":4220,"cadre":0,"lumiere":541}
 
  272 s  1 réussis, 0 ratés
+fini
