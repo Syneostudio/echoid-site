@@ -38,3 +38,8 @@
  467 s        touchés : Ouvrir > source >  >  >  >  >  >  >  >  >  >  > 
  468 s  oui   la vraie application, prise sur le site, s’installe : Success
  476 s        [22_installee] Silencieux | Effacer toutes les notifications silencieuses | Chrome | • | Il y a 4 minutes | Réduire | ECHOID.apk | Téléchargement terminé • 48,49 Ko | Système Android | Il y a 6 minutes | Développer | 2 | AT Translated Set 2 keyboard configuré | Disposition du clavier définie sur Français. Appuyez pour la modifier. | Console série activée | Les performances sont affectées. Pour désactiver la console série, vérifiez 
+ 524 s        [23_ouverte] Silencieux | Effacer toutes les notifications silencieuses | Chrome | • | Il y a 5 minutes | Réduire | ECHOID.apk | Téléchargement terminé • 48,49 Ko | Système Android | Il y a 7 minutes | Développer | 2 | AT Translated Set 2 keyboard configuré | Disposition du clavier définie sur Français. Appuyez pour la modifier. | Console série activée | Les performances sont affectées. Pour désactiver la console série, vérifiez 
+ 526 s  RATÉ  Chrome montre ECHOID en plein écran, sans sa barre : ["com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity","pas de barre"]
+ 528 s  RATÉ  … avec le lien gardé par Chrome (un faux, ici : ECHOID le refuse)
+
+ 528 s  4 réussis, 3 ratés
