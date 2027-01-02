@@ -486,3 +486,13 @@
 01-02 14:35:27.169 I/AndroidRuntime(11316): Using default boot image
 01-02 14:35:27.169 I/AndroidRuntime(11316): Leaving lock profiling enabled
 01-02 14:35:27.613 W/ProcessStats( 3125): Tracking association SourceState{f31cc4f fr.echoid.app/10193 BTop #12208} whose proc state 2 is better than process ProcessState{18db039 com.google.android.gms/10128 pkg=com.google.android.gms} proc state 14 (36 skipped)
+01-02 14:35:29.707 I/AndroidRuntime(11345): Using default boot image
+01-02 14:35:29.707 I/AndroidRuntime(11345): Leaving lock profiling enabled
+01-02 14:35:30.617 I/NetworkScheduler.Stats( 8258): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 426 [CONTEXT service_id=218 ]
+01-02 14:35:30.619 I/NetworkScheduler.Stats( 8258): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 6 uptime_millis: 6 exec_start_elapsed_seconds: 426 [CONTEXT service_id=218 ]
+01-02 14:35:32.278 I/AndroidRuntime(11380): Using default boot image
+01-02 14:35:32.278 I/AndroidRuntime(11380): Leaving lock profiling enabled
+01-02 14:35:34.821 I/AndroidRuntime(11399): Using default boot image
+01-02 14:35:34.821 I/AndroidRuntime(11399): Leaving lock profiling enabled
+01-02 14:35:37.434 I/AndroidRuntime(11418): Using default boot image
+01-02 14:35:37.434 I/AndroidRuntime(11418): Leaving lock profiling enabled
