@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<!-- LE VERROU : seuls nos programmes et celui de l'appel ont le droit de tourner ici. Un texte piégé, venu d'un appel, resterait un texte.
+     L'empreinte est celle du petit programme écrit dans cette page : s'il change, elle change (publier.mjs et outils/s_piege.mjs le vérifient). -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-k/mLarLFLcnYLaFeqxCmYHqxDIxDprhXQrqZh6kfU+c=' blob: https://cdn.jsdelivr.net/npm/@elevenlabs/client@1.44.1/ https://cdn.jsdelivr.net/npm/@alexanderolsen/libsamplerate-js@2.1.2/; connect-src 'self' https://eaolazrrztrycostqpha.supabase.co https://api.elevenlabs.io wss://api.elevenlabs.io https://livekit.rtc.elevenlabs.io wss://livekit.rtc.elevenlabs.io; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; media-src 'self' blob:; font-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<title>ECHOID</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-visual">
+<meta name="theme-color" content="#000000">
+<meta name="robots" content="noindex">
+<link rel="icon" href="images/signe-seul.svg" type="image/svg+xml">
+<link rel="manifest" href="application.webmanifest">
+<!-- iPhone, iPad : l'icône posée sur l'écran d'accueil rouvre l'adresse entière, avec le lien personnel (sa fiche ne donne pas d'adresse de départ) -->
+<script>if (/iPhone|iPad/.test(navigator.userAgent) || (/Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) document.querySelector('[rel=manifest]').href = 'iphone.webmanifest'</script>
+<link rel="apple-touch-icon" href="images/icone-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preload" href="polices/Inter-ECHOID.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="application.css">
+</head>
+<body>
+<div id="aube" aria-hidden="true"></div>
+<canvas id="lumiere" aria-hidden="true"></canvas>
+<!-- ce que les autres vues dessineront pour la première fois : la carte graphique l'apprend pendant le chargement, et rien ne se fige ensuite -->
+<div id="avance" aria-hidden="true"><i class="mot filet tenue"></i><i class="mot filet tenue tenu"></i><i class="mot filet lueur"></i><i class="mot filet reglette"><i></i></i><b class="mot heure">12<i>h</i>45</b><span><i class="mot filet tenue"></i><i class="mot filet lueur"></i><i class="mot filet" style="background:linear-gradient(90deg, rgb(152 190 255 / 0.1), rgb(152 190 255 / 0.14), rgb(152 190 255 / 0.2), rgb(152 190 255 / 0.28), rgb(152 190 255 / 0.36), rgb(152 190 255 / 0.4), rgb(152 190 255 / 0.36), rgb(152 190 255 / 0.28), rgb(152 190 255 / 0.2), rgb(152 190 255 / 0.14), rgb(152 190 255 / 0.1))"></i><b class="mot heure">12<i>h</i>45</b></span></div>
+<p id="panne" role="alert"></p>
+<main id="ecran">
+  <div id="mots"></div>
+  <div id="touches"></div>
+  <div id="page" hidden></div>
+  <form id="dire" autocomplete="off"><input id="phrase" type="text" maxlength="300" enterkeyhint="send" aria-label="Écrire à ECHOID" spellcheck="false"></form>
+  <form id="qui" hidden autocomplete="off"><input id="qui-nom" type="text" maxlength="80" placeholder="Son nom" aria-label="Son nom" enterkeyhint="next" spellcheck="false"><input id="qui-tel" type="text" inputmode="tel" maxlength="20" placeholder="Son numéro, si vous l’avez" aria-label="Son numéro, si vous l’avez" enterkeyhint="done"><button type="submit" tabindex="-1" class="cache">Noter</button></form>
+  <textarea id="reponse" hidden rows="1" maxlength="500" placeholder="Votre réponse" aria-label="Votre réponse" enterkeyhint="send" autocomplete="off" spellcheck="false"></textarea>
+</main>
+<div id="marges" aria-hidden="true"></div>
+<p id="dit" class="cache" role="status" aria-live="polite"></p>
+<dialog id="lecture" aria-labelledby="lecture-titre"><h2 id="lecture-titre"></h2><div id="tours"></div><button type="button" data-ferme>Fermer</button></dialog>
+<dialog id="cle" aria-labelledby="cle-titre"><form method="dialog"><h2 id="cle-titre">La phrase secrète de votre salon</h2><p id="cle-refus"></p><input id="cle-phrase" type="password" autocomplete="current-password" aria-label="Votre phrase secrète"><button value="oui">Entrer</button></form></dialog>
+<script type="module" src="application.js"></script>
+</body>
+</html>
