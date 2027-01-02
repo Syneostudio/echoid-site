@@ -7,3 +7,7 @@
  135 s        [20_la_page] Vue Web | Accueil | La connexion est sécurisée | syneostudio.github.io/echoid-site/app/android/ | Changer d'onglet ou fermer les onglets | Plus d'options
  139 s  oui   « Installer »
  146 s        [21_01] Vue Web | Accueil | La connexion est sécurisée | syneostudio.github.io/echoid-site/app/android/ | Changer d'onglet ou fermer les onglets | Plus d'options | Fichier potentiellement corrompu | Voulez-vous quand même télécharger ECHOID.apk ? | Annuler | Télécharger quand même
+ 150 s        touché : Télécharger quand même
+ 157 s        [21_02] ECHOID pour Android | ECHOID | La même application, et votre téléphone vous prévient tout de suite, même quand il dort. | Installer | 1 | Télécharger quand même  | s’il le demande | 2 | Ouvrir  | en haut de l’écran | 3 | ECHOID.apk  | si une liste s’ouvre | 4 | Paramètres | 5 | Autoriser depuis cette source | 6 | Installer  | ou Mettre à jour | Elle est déjà installée | Accueil | La connexion est sécurisée | syneostu
+ 161 s        touché : Ouvrir
+ 169 s        [21_03] ECHOID pour Android | ECHOID | La même application, et votre téléphone vous prévient tout de suite, même quand il dort. | Installer | 1 | Télécharger quand même  | s’il le demande | 2 | Ouvrir  | en haut de l’écran | 3 | ECHOID.apk  | si une liste s’ouvre | 4 | Paramètres | 5 | Autoriser depuis cette source | 6 | Installer  | ou Mettre à jour | Elle est déjà installée | Accueil | La connexion est sécurisée | syneostu

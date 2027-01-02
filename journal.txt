@@ -207,3 +207,42 @@
 01-02 14:31:32.242 I/AlarmManager( 9891): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 675797]
 01-02 14:31:32.901 I/AndroidRuntime(10188): Using default boot image
 01-02 14:31:32.901 I/AndroidRuntime(10188): Leaving lock profiling enabled
+01-02 14:31:33.653 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 147 [CONTEXT service_id=218 ]
+01-02 14:31:33.654 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 108 uptime_millis: 108 exec_start_elapsed_seconds: 147 [CONTEXT service_id=218 ]
+01-02 14:31:33.837 I/AlarmManager( 9891): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 677392]
+01-02 14:31:33.839 I/AlarmManager( 9891): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 677395]
+01-02 14:31:35.039 I/MediaProvider( 5047): Open with lower FS for /storage/emulated/0/Download/.pending-1799505084-ECHOID.apk. Uid: 10126
+01-02 14:31:35.141 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 148 [CONTEXT service_id=218 ]
+01-02 14:31:35.213 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 103 uptime_millis: 103 exec_start_elapsed_seconds: 148 [CONTEXT service_id=218 ]
+01-02 14:31:38.598 I/RecoverableKeyStoreGms(10062): [RecoverableKeyStoreGmsInitOperation] com.google.android.gms.auth.folsom.service.GcmReceiverService is already enabled. Ignore.
+01-02 14:31:38.933 I/AlarmManager( 9891): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 162488]
+01-02 14:31:39.479 I/AndroidRuntime(10386): Using default boot image
+01-02 14:31:39.479 I/AndroidRuntime(10386): Leaving lock profiling enabled
+01-02 14:31:40.499 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 154 [CONTEXT service_id=218 ]
+01-02 14:31:40.504 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 18 uptime_millis: 18 exec_start_elapsed_seconds: 154 [CONTEXT service_id=218 ]
+01-02 14:31:40.931 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 154 [CONTEXT service_id=218 ]
+01-02 14:31:40.968 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 62 uptime_millis: 62 exec_start_elapsed_seconds: 154 [CONTEXT service_id=218 ]
+01-02 14:31:40.997 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 154 [CONTEXT service_id=218 ]
+01-02 14:31:41.004 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 18 uptime_millis: 18 exec_start_elapsed_seconds: 154 [CONTEXT service_id=218 ]
+01-02 14:31:41.150 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 154 [CONTEXT service_id=218 ]
+01-02 14:31:41.152 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 19 uptime_millis: 19 exec_start_elapsed_seconds: 154 [CONTEXT service_id=218 ]
+01-02 14:31:41.193 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 154 [CONTEXT service_id=218 ]
+01-02 14:31:41.200 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 18 uptime_millis: 18 exec_start_elapsed_seconds: 154 [CONTEXT service_id=218 ]
+01-02 14:31:41.232 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 154 [CONTEXT service_id=218 ]
+01-02 14:31:41.234 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 18 uptime_millis: 18 exec_start_elapsed_seconds: 154 [CONTEXT service_id=218 ]
+01-02 14:31:41.260 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 154 [CONTEXT service_id=218 ]
+01-02 14:31:41.263 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 8 uptime_millis: 8 exec_start_elapsed_seconds: 154 [CONTEXT service_id=218 ]
+01-02 14:31:41.281 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 154 [CONTEXT service_id=218 ]
+01-02 14:31:41.286 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 13 uptime_millis: 13 exec_start_elapsed_seconds: 154 [CONTEXT service_id=218 ]
+01-02 14:31:41.576 I/AndroidRuntime(10502): Using default boot image
+01-02 14:31:41.576 I/AndroidRuntime(10502): Leaving lock profiling enabled
+01-02 14:31:43.613 I/AndroidRuntime(10522): Using default boot image
+01-02 14:31:43.613 I/AndroidRuntime(10522): Leaving lock profiling enabled
+01-02 14:31:45.769 I/MediaProvider( 5047): Open with lower FS for /storage/emulated/0/Download/ECHOID.apk. Uid: 10126
+01-02 14:31:46.518 I/MediaProvider( 5047): Open with lower FS for /storage/emulated/0/Download/ECHOID.apk. Uid: 10079
+01-02 14:31:51.193 I/AndroidRuntime(10575): Using default boot image
+01-02 14:31:51.193 I/AndroidRuntime(10575): Leaving lock profiling enabled
+01-02 14:31:51.800 W/PhenotypeConfigurationU( 9891): Update for unknown DeviceConfig package com.google.android.gms.gcm [CONTEXT service_id=204 ]
+01-02 14:31:51.800 W/PhenotypeConfigurationU( 9891): bwix: No package exists for config package: com.google.android.gms.gcm
+01-02 14:31:54.080 I/AndroidRuntime(10603): Using default boot image
+01-02 14:31:54.080 I/AndroidRuntime(10603): Leaving lock profiling enabled
