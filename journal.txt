@@ -211,3 +211,16 @@
 01-02 13:50:09.658 I/AlarmManager( 8403): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 662128]
 01-02 13:50:09.683 W/GCM     ( 8403): Invalid request, no callback for what: 3
 01-02 13:50:09.683 W/NotifBindPipeline( 3583): Row is not set so pipeline will not run. notif = 0|fr.echoid.app|1|message-101|10145
+01-02 13:50:12.594 I/AndroidRuntime( 9098): Using default boot image
+01-02 13:50:12.594 I/AndroidRuntime( 9098): Leaving lock profiling enabled
+01-02 13:50:13.222 I/LPGcmTaskChimeraService( 8499): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 13:50:13.483 I/PTCommittedOperation( 8403): Receive new configuration for com.google.android.gms.gcm
+01-02 13:50:13.487 W/PhenotypeConfigurationU( 8403): Update for unknown DeviceConfig package com.google.android.gms.gcm [CONTEXT service_id=204 ]
+01-02 13:50:13.487 W/PhenotypeConfigurationU( 8403): bqxl: No package exists for config package: com.google.android.gms.gcm
+01-02 13:50:13.629 I/NetworkScheduler.Stats( 8403): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 106 [CONTEXT service_id=218 ]
+01-02 13:50:13.647 I/NetworkScheduler.Stats( 8403): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 24 uptime_millis: 24 exec_start_elapsed_seconds: 106 [CONTEXT service_id=218 ]
+01-02 13:50:13.733 I/NetworkScheduler.Stats( 8403): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 106 [CONTEXT service_id=218 ]
+01-02 13:50:13.751 I/NetworkScheduler.Stats( 8403): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 14 uptime_millis: 14 exec_start_elapsed_seconds: 106 [CONTEXT service_id=218 ]
+01-02 13:50:14.634 I/ActivityTaskManager( 3412): START u0 {act=fr.echoid.app.ALERTE.message-101 flg=0x10000000 cmp=fr.echoid.app/.Accueil (has extras)} from uid 10145
+01-02 13:50:15.100 W/InputManager-JNI( 3412): Input channel object '5736a55 fr.echoid.app/fr.echoid.app.Accueil (client)' was disposed without first being removed with the input manager!
+01-02 13:50:21.630 W/InputManager-JNI( 3412): Input channel object '95af1cd fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
