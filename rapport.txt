@@ -48,3 +48,6 @@
  231 s        pile : Task{8b29796 #10 type=standard A=10193:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tr < Hist  #1: u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity t10} < Hist  #0: u0 fr.echoid.app/.Ecran t10} < Hist  #0: u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7} < Task{8b29796 #10 type=standard A=10193:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tr
 
  231 s  — Chrome montre : la touche retour
+ 243 s  oui   le doigt ouvre « Mon salon »
+ 247 s  oui   … puis un réglage
+ 249 s  oui   « retour » ferme le réglage : com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity
