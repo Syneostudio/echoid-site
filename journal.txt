@@ -439,3 +439,24 @@
 01-02 13:54:43.905 I/AndroidRuntime(13247): Leaving lock profiling enabled
 01-02 13:54:44.224 I/GoogleInputMethodService( 5126): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
 01-02 13:54:46.453 I/GoogleInputMethodService( 5126): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 13:55:56.528 I/ActivityManager( 4256): Killing 13008:fr.echoid.app/u0a175 (adj 700): permissions revoked
+01-02 13:55:56.538 I/WindowManager( 4256): WIN DEATH: Window{8a264a3 u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:55:56.538 W/InputManager-JNI( 4256): Input channel object '8a264a3 fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 13:55:56.544 W/UsageStatsService( 4256): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 38601998)
+01-02 13:55:58.093 I/WindowManager( 4256):   Force removing ActivityRecord{f0502c5 u0 fr.echoid.app/.Ecran} t12}
+01-02 13:55:58.415 I/ActivityTaskManager( 4256): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} from uid 2000
+01-02 13:55:58.542 I/NetworkScheduler.Stats( 9309): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 416 [CONTEXT service_id=218 ]
+01-02 13:55:58.570 W/TapAndPay( 9309): 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-02 13:55:58.581 I/ActivityManager( 4256): Start proc 13403:fr.echoid.app/u0a175 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:55:58.619 I/fr.echoid.app(13403): Late-enabling -Xcheck:jni
+01-02 13:55:58.652 I/fr.echoid.app(13403): Using CollectorTypeCC GC.
+01-02 13:55:58.653 W/fr.echoid.app(13403): Unexpected CPU variant for x86: x86_64.
+01-02 13:55:58.653 W/fr.echoid.app(13403): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 13:55:58.687 I/NetworkScheduler.Stats( 9309): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 199 uptime_millis: 199 exec_start_elapsed_seconds: 416 [CONTEXT service_id=218 ]
+01-02 13:55:58.733 W/ziparchive(13403): Unable to open '/data/app/~~PYdYxJDazW_YkQ9n4BnqBA==/fr.echoid.app-ZrK6TqqqDREf8zOVYwJpyQ==/base.dm': No such file or directory
+01-02 13:55:58.733 W/ziparchive(13403): Unable to open '/data/app/~~PYdYxJDazW_YkQ9n4BnqBA==/fr.echoid.app-ZrK6TqqqDREf8zOVYwJpyQ==/base.dm': No such file or directory
+01-02 13:55:58.793 I/AndroidRuntime(13380): VM exiting with result code 0, cleanup skipped.
+01-02 13:55:59.314 W/ziparchive( 4256): Unable to open '/data/app/~~PYdYxJDazW_YkQ9n4BnqBA==/fr.echoid.app-ZrK6TqqqDREf8zOVYwJpyQ==/base.dm': No such file or directory
+01-02 13:55:59.348 I/ActivityTaskManager( 4256): Displayed fr.echoid.app/.Ecran: +888ms
+01-02 13:55:59.372 I/GoogleInputMethodService( 5126): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 13:55:59.843 W/InputManager-JNI( 4256): Input channel object '3a0318c Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
