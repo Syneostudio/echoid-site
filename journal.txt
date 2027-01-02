@@ -202,3 +202,47 @@
 01-02 15:01:42.120 W/NetworkScheduler( 8346): Immediate task was not started com.google.android.gms/.languageprofile.GcmTaskService{u=0 tag="languageprofile.SyncOneoffWipeoutTask" trigger=window{start=0s,end=1s,earliest=0s,latest=0s} requirements=[NET_ANY] attributes=[PERSISTED] scheduled=0s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=PENDING retries=0 client_lib=GMS_TASK_SCHEDULER-225014000}. Rescheduling immediate tasks can cause excessive battery drain.
 01-02 15:01:43.057 I/AndroidRuntime( 8676): Using default boot image
 01-02 15:01:43.057 I/AndroidRuntime( 8676): Leaving lock profiling enabled
+01-02 15:01:45.072 I/MediaProvider( 4339): Open with lower FS for /storage/emulated/0/Download/.pending-1799506905-ECHOID.apk. Uid: 10121
+01-02 15:01:45.126 I/NetworkScheduler.Stats( 8346): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 105 [CONTEXT service_id=218 ]
+01-02 15:01:45.231 I/NetworkScheduler.Stats( 8346): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 72 uptime_millis: 72 exec_start_elapsed_seconds: 105 [CONTEXT service_id=218 ]
+01-02 15:01:45.350 I/NetworkScheduler.Stats( 8346): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 105 [CONTEXT service_id=218 ]
+01-02 15:01:45.353 I/NetworkScheduler.Stats( 8346): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 105 [CONTEXT service_id=218 ]
+01-02 15:01:45.368 I/NetworkScheduler.Stats( 8346): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 30 uptime_millis: 30 exec_start_elapsed_seconds: 105 [CONTEXT service_id=218 ]
+01-02 15:01:45.419 I/NetworkScheduler.Stats( 8346): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 40 uptime_millis: 40 exec_start_elapsed_seconds: 105 [CONTEXT service_id=218 ]
+01-02 15:01:45.433 I/NetworkScheduler.Stats( 8346): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 106 [CONTEXT service_id=218 ]
+01-02 15:01:45.434 I/NetworkScheduler.Stats( 8346): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 10 uptime_millis: 10 exec_start_elapsed_seconds: 106 [CONTEXT service_id=218 ]
+01-02 15:01:45.492 I/NetworkScheduler.Stats( 8346): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 106 [CONTEXT service_id=218 ]
+01-02 15:01:45.549 I/NetworkScheduler.Stats( 8346): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 70 uptime_millis: 70 exec_start_elapsed_seconds: 106 [CONTEXT service_id=218 ]
+01-02 15:01:49.156 I/NetworkScheduler.Stats( 8346): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 109 [CONTEXT service_id=218 ]
+01-02 15:01:49.189 I/NetworkScheduler.Stats( 8346): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 53 uptime_millis: 53 exec_start_elapsed_seconds: 109 [CONTEXT service_id=218 ]
+01-02 15:01:49.404 I/AndroidRuntime( 8830): Using default boot image
+01-02 15:01:49.404 I/AndroidRuntime( 8830): Leaving lock profiling enabled
+01-02 15:01:49.671 I/NetworkScheduler.Stats( 8346): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 110 [CONTEXT service_id=218 ]
+01-02 15:01:49.722 I/NetworkScheduler.Stats( 8346): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 95 uptime_millis: 95 exec_start_elapsed_seconds: 110 [CONTEXT service_id=218 ]
+01-02 15:01:49.770 I/NetworkScheduler.Stats( 8346): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 110 [CONTEXT service_id=218 ]
+01-02 15:01:49.788 I/NetworkScheduler.Stats( 8346): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 25 uptime_millis: 25 exec_start_elapsed_seconds: 110 [CONTEXT service_id=218 ]
+01-02 15:01:49.824 I/NetworkScheduler.Stats( 8346): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 110 [CONTEXT service_id=218 ]
+01-02 15:01:49.832 I/NetworkScheduler.Stats( 8346): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 11 uptime_millis: 11 exec_start_elapsed_seconds: 110 [CONTEXT service_id=218 ]
+01-02 15:01:51.370 I/PTCommittedOperation( 8346): Receive new configuration for com.google.android.gms.gcm
+01-02 15:01:51.374 W/PhenotypeConfigurationU( 8346): Update for unknown DeviceConfig package com.google.android.gms.gcm [CONTEXT service_id=204 ]
+01-02 15:01:51.374 W/PhenotypeConfigurationU( 8346): bqxl: No package exists for config package: com.google.android.gms.gcm
+01-02 15:01:51.713 I/AndroidRuntime( 8925): Using default boot image
+01-02 15:01:51.713 I/AndroidRuntime( 8925): Leaving lock profiling enabled
+01-02 15:01:51.793 I/NetworkScheduler.Stats( 8346): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 112 [CONTEXT service_id=218 ]
+01-02 15:01:51.932 I/NetworkScheduler.Stats( 8346): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 211 uptime_millis: 211 exec_start_elapsed_seconds: 112 [CONTEXT service_id=218 ]
+01-02 15:01:52.860 I/LPGcmTaskChimeraService( 8463): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 15:01:53.720 I/AndroidRuntime( 8961): Using default boot image
+01-02 15:01:53.721 I/AndroidRuntime( 8961): Leaving lock profiling enabled
+01-02 15:01:56.194 I/AndroidRuntime( 8982): Using default boot image
+01-02 15:01:56.194 I/AndroidRuntime( 8982): Leaving lock profiling enabled
+01-02 15:01:58.266 W/PhenotypeConfigurationU( 8346): Update for unknown DeviceConfig package com.google.android.gms.gcm [CONTEXT service_id=204 ]
+01-02 15:01:58.266 W/PhenotypeConfigurationU( 8346): bqxl: No package exists for config package: com.google.android.gms.gcm
+01-02 15:01:58.712 I/AndroidRuntime( 9026): Using default boot image
+01-02 15:01:58.712 I/AndroidRuntime( 9026): Leaving lock profiling enabled
+01-02 15:01:58.911 I/NetworkScheduler.Stats( 8346): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 119 [CONTEXT service_id=218 ]
+01-02 15:01:58.929 I/NetworkScheduler.Stats( 8346): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 67 uptime_millis: 67 exec_start_elapsed_seconds: 119 [CONTEXT service_id=218 ]
+01-02 15:02:00.375 I/PTCommittedOperation( 8346): Receive new configuration for com.google.android.gms.gcm
+01-02 15:02:01.250 I/AndroidRuntime( 9073): Using default boot image
+01-02 15:02:01.250 I/AndroidRuntime( 9073): Leaving lock profiling enabled
+01-02 15:02:03.716 I/AndroidRuntime( 9095): Using default boot image
+01-02 15:02:03.716 I/AndroidRuntime( 9095): Leaving lock profiling enabled
