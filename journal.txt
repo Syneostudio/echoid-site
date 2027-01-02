@@ -159,3 +159,42 @@
 01-02 13:45:23.735 I/AndroidRuntime( 8978): VM exiting with result code 0, cleanup skipped.
 01-02 13:45:23.880 I/GCM-GMS ( 5337): Registering GMS for direct boot.
 01-02 13:45:23.896 I/NetworkScheduler.Stats( 4777): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 124 [CONTEXT service_id=218 ]
+01-02 13:45:24.645 I/AndroidRuntime( 9026): VM exiting with result code 0, cleanup skipped.
+01-02 13:45:25.562 I/GCM-GMS ( 5337): Got GMS direct boot token.
+01-02 13:45:25.608 I/NetworkScheduler.Stats( 4777): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 1836 uptime_millis: 1836 exec_start_elapsed_seconds: 124 [CONTEXT service_id=218 ]
+01-02 13:45:25.671 I/AndroidRuntime( 9095): VM exiting with result code 0, cleanup skipped.
+01-02 13:45:26.048 I/AndroidRuntime( 9128): VM exiting with result code 0, cleanup skipped.
+01-02 13:45:26.726 I/AndroidRuntime( 9171): VM exiting with result code 0, cleanup skipped.
+01-02 13:45:26.987 I/AndroidRuntime( 9224): VM exiting with result code 0, cleanup skipped.
+01-02 13:45:27.130 I/AndroidRuntime( 9265): VM exiting with result code 0, cleanup skipped.
+01-02 13:45:27.431 I/AndroidRuntime( 9284): VM exiting with result code 0, cleanup skipped.
+01-02 13:45:28.129 I/AndroidRuntime( 9309): VM exiting with result code 0, cleanup skipped.
+01-02 13:45:28.733 I/AndroidRuntime( 9329): VM exiting with result code 0, cleanup skipped.
+01-02 13:45:29.269 I/AndroidRuntime( 9348): VM exiting with result code 0, cleanup skipped.
+01-02 13:45:29.814 I/AndroidRuntime( 9367): VM exiting with result code 0, cleanup skipped.
+01-02 13:45:30.066 I/AndroidRuntime( 9387): VM exiting with result code 0, cleanup skipped.
+01-02 13:45:30.239 I/AndroidRuntime( 9408): VM exiting with result code 0, cleanup skipped.
+01-02 13:45:34.840 I/AppsFilter( 4087): interaction: PackageSetting{2c9730f fr.echoid.app/10174} -> PackageSetting{2727d4c com.google.android.settings.intelligence/10107} BLOCKED
+01-02 13:45:38.821 I/AndroidRuntime( 9636): VM exiting with result code 0, cleanup skipped.
+01-02 13:45:38.878 I/AndroidRuntime( 9654): VM exiting with result code 0, cleanup skipped.
+01-02 13:45:39.841 I/AndroidRuntime( 9677): VM exiting with result code 0, cleanup skipped.
+01-02 13:45:39.894 I/AndroidRuntime( 9695): VM exiting with result code 0, cleanup skipped.
+01-02 13:45:41.055 I/AndroidRuntime( 9722): VM exiting with result code 0, cleanup skipped.
+01-02 13:45:41.113 I/AndroidRuntime( 9741): VM exiting with result code 0, cleanup skipped.
+01-02 13:45:41.245 I/AndroidRuntime( 9760): VM exiting with result code 0, cleanup skipped.
+01-02 13:45:41.359 I/AndroidRuntime( 9778): VM exiting with result code 0, cleanup skipped.
+01-02 13:45:43.461 W/PhenotypeConfigurationU( 4777): Update for unknown DeviceConfig package com.google.android.gms.gcm [CONTEXT service_id=204 ]
+01-02 13:45:43.461 W/PhenotypeConfigurationU( 4777): bwix: No package exists for config package: com.google.android.gms.gcm
+01-02 13:45:43.514 I/NetworkScheduler.Stats( 4777): Task com.google.android.gms/com.google.android.gms.droidguard.DroidGuardGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 144 [CONTEXT service_id=218 ]
+01-02 13:45:43.535 I/NetworkScheduler.Stats( 4777): Task com.google.android.gms/com.google.android.gms.droidguard.DroidGuardGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 27 uptime_millis: 27 exec_start_elapsed_seconds: 144 [CONTEXT service_id=218 ]
+01-02 13:45:43.548 I/NewModuleOp( 5337): Enable component: com.google.android.gms.languageprofile.GcmReceiverService [CONTEXT service_id=167 ]
+01-02 13:45:43.550 I/NewModuleOp( 5337): Enable component: com.google.android.gms.languageprofile.GcmTaskService [CONTEXT service_id=167 ]
+01-02 13:45:43.552 I/NewModuleOp( 5337): Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+01-02 13:45:43.552 I/LPGcmTaskChimeraService( 5337): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 13:45:43.580 I/Icing   ( 5337): MaintenanceDriver: Registering all GCM Tasks.
+01-02 13:45:43.664 I/AppsFilter( 4087): interaction: PackageSetting{2c9730f fr.echoid.app/10174} -> PackageSetting{5daa0f2 com.google.android.apps.messaging/10111} BLOCKED
+01-02 13:45:44.095 I/NetworkScheduler.Stats( 4777): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 145 [CONTEXT service_id=218 ]
+01-02 13:45:44.569 I/NetworkScheduler.Stats( 4777): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 2 elapsed_millis: 276 uptime_millis: 276 exec_start_elapsed_seconds: 145 [CONTEXT service_id=218 ]
+01-02 13:45:45.555 W/ActivityManager( 4087): Scheduling restart of crashed service com.google.android.gms/.gcm.nts.SchedulerService in 50946ms for start-requested
+01-02 13:45:45.555 W/ActivityManager( 4087): Scheduling restart of crashed service com.google.android.gms/.gcm.GcmService in 60946ms for start-requested
+01-02 13:45:45.745 E/GCM     ( 9980): Compat called without init
