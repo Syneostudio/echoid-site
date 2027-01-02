@@ -222,3 +222,32 @@
 01-02 14:46:17.629 I/AppsFilter( 3131): interaction: PackageSetting{ef06973 fr.echoid.app/10192} -> PackageSetting{d531e20 com.google.android.settings.intelligence/10118} BLOCKED
 01-02 14:46:18.140 I/AppsFilter( 3131): interaction: PackageSetting{ef06973 fr.echoid.app/10192} -> PackageSetting{6b2e4f3 com.google.android.settings.intelligence/10118} BLOCKED
 01-02 14:46:18.531 E/ActivityTaskManager( 3131): setVisibility=false while transition is not collecting or finishing ActivityRecord{9677fdf u0 fr.echoid.app/.Ecran t7} caller=com.android.server.wm.ActivityRecord.setVisibility:5287 com.android.server.wm.ActivityRecord.makeInvisible:6077 com.android.server.wm.EnsureActivitiesVisibleHelper.setActivityVisibilityState:226 com.android.server.wm.EnsureActivitiesVisibleHelper.process:144 com.android.server.wm.TaskFragment.updateActivityVisibilities:1157 com.android.server.wm.Task.lambda$ensureActivitiesVisible$20:4878 com.android.server.wm.Task.$r8$lambda$glAS06h6u0gde7lZWW7SuxTbP1w:0 com.android.server.wm.Task$$ExternalSyntheticLambda16.accept:0 
+01-02 14:46:35.040 W/ActivityManager( 3131): Scheduling restart of crashed service com.google.android.gms/.gcm.GcmService in 280590ms for start-requested
+01-02 14:46:35.040 W/ActivityManager( 3131): Scheduling restart of crashed service com.google.android.gms/.gcm.nts.SchedulerService in 320590ms for start-requested
+01-02 14:46:35.175 I/ActivityManager( 3131): Killing 9287:com.android.chrome:privileged_process0/u0a150 (adj 200): stop com.android.chrome due to from pid 9716
+01-02 14:46:35.180 I/ActivityManager( 3131): Killing 9180:com.android.chrome/u0a150 (adj 200): stop com.android.chrome due to from pid 9716
+01-02 14:46:35.611 I/ActivityManager( 3131): Killing 8670:fr.echoid.app/u0a192 (adj 700): kill background
+01-02 14:46:35.628 W/UsageStatsService( 3131): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 173223766)
+01-02 14:46:35.684 I/WindowManager( 3131): WIN DEATH: Window{c9dce03 u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:46:35.684 W/InputManager-JNI( 3131): Input channel object 'c9dce03 fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 14:46:38.167 I/ActivityTaskManager( 3131): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=fr.echoid.app/.Ecran} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=2
+01-02 14:46:38.259 I/fr.echoid.app( 9892): Late-enabling -Xcheck:jni
+01-02 14:46:38.264 I/ActivityManager( 3131): Start proc 9892:fr.echoid.app/u0a192 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:46:38.317 I/fr.echoid.app( 9892): Using CollectorTypeCC GC.
+01-02 14:46:38.317 W/fr.echoid.app( 9892): Unexpected CPU variant for x86: x86_64.
+01-02 14:46:38.317 W/fr.echoid.app( 9892): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+01-02 14:46:38.631 W/ziparchive( 9892): Unable to open '/data/app/~~Tcj4nCaOwI6N-aFXGzWrpw==/fr.echoid.app-bdbYitpQNkkh5sa_jKppyA==/base.dm': No such file or directory
+01-02 14:46:38.631 W/ziparchive( 9892): Unable to open '/data/app/~~Tcj4nCaOwI6N-aFXGzWrpw==/fr.echoid.app-bdbYitpQNkkh5sa_jKppyA==/base.dm': No such file or directory
+01-02 14:46:39.415 W/ziparchive( 3131): Unable to open '/data/app/~~Tcj4nCaOwI6N-aFXGzWrpw==/fr.echoid.app-bdbYitpQNkkh5sa_jKppyA==/base.dm': No such file or directory
+01-02 14:46:39.425 I/ImeTracker( 3131): fr.echoid.app:f7954e41: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-02 14:46:39.425 I/ImeTracker( 3131): fr.echoid.app:f7954e41: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-02 14:46:39.427 I/ActivityTaskManager( 3131): Displayed fr.echoid.app/.Ecran for user 0: +1s273ms
+01-02 14:46:39.485 I/GoogleInputMethodService( 4019): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=0 fieldName=null extras=null}, false)
+01-02 14:46:40.040 W/InputManager-JNI( 3131): Input channel object '8de42b5 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 14:46:41.513 I/AlarmManager( 9724): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 238848]
+01-02 14:46:43.191 I/AlarmManager( 9724): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 760673]
+01-02 14:46:43.338 I/AlarmManager( 9724): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 760883]
+01-02 14:46:43.544 I/AlarmManager( 9724): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 760988]
+01-02 14:46:44.582 I/NetworkScheduler.Stats( 9724): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 231 [CONTEXT service_id=218 ]
+01-02 14:46:45.006 I/NetworkScheduler.Stats( 9724): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 1006 uptime_millis: 1006 exec_start_elapsed_seconds: 231 [CONTEXT service_id=218 ]
+01-02 14:46:45.828 E/ActivityTaskManager( 3131): setVisibility=false while transition is not collecting or finishing ActivityRecord{9677fdf u0 fr.echoid.app/.Ecran t7} caller=com.android.server.wm.ActivityRecord.setVisibility:5287 com.android.server.wm.ActivityRecord.makeInvisible:6077 com.android.server.wm.EnsureActivitiesVisibleHelper.setActivityVisibilityState:226 com.android.server.wm.EnsureActivitiesVisibleHelper.process:144 com.android.server.wm.TaskFragment.updateActivityVisibilities:1157 com.android.server.wm.Task.lambda$ensureActivitiesVisible$20:4878 com.android.server.wm.Task.$r8$lambda$glAS06h6u0gde7lZWW7SuxTbP1w:0 com.android.server.wm.Task$$ExternalSyntheticLambda16.accept:0 
