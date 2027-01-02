@@ -350,3 +350,16 @@
 01-02 14:34:48.729 I/AndroidRuntime( 7914): NOTE: attach of thread 'binder:7914_3' failed
 01-02 14:34:50.556 I/AndroidRuntime( 7930): Using default boot image
 01-02 14:34:50.556 I/AndroidRuntime( 7930): Leaving lock profiling enabled
+01-02 14:34:58.842 I/AndroidRuntime( 7954): Using default boot image
+01-02 14:34:58.843 I/AndroidRuntime( 7954): Leaving lock profiling enabled
+01-02 14:35:01.909 I/artd    ( 6873): GetBestInfo: odex next to the dex file (/data/app/~~YXBnbRlUJiu_QjqqVxNZfg==/fr.echoid.app-U-XBXyeOmbYHYsFTWMqdEA==/oat/x86_64/base.odex) is kOatUpToDate with filter 'verify' executable 'false'
+01-02 14:35:02.142 I/AndroidRuntime( 7975): Using default boot image
+01-02 14:35:02.142 I/AndroidRuntime( 7975): Leaving lock profiling enabled
+01-02 14:35:04.928 I/AndroidRuntime( 7992): Using default boot image
+01-02 14:35:04.928 I/AndroidRuntime( 7992): Leaving lock profiling enabled
+01-02 14:35:07.994 I/AndroidRuntime( 8009): Using default boot image
+01-02 14:35:07.994 I/AndroidRuntime( 8009): Leaving lock profiling enabled
+01-02 14:35:11.177 I/AndroidRuntime( 8025): Using default boot image
+01-02 14:35:11.178 I/AndroidRuntime( 8025): Leaving lock profiling enabled
+01-02 14:35:14.440 I/AndroidRuntime( 8042): Using default boot image
+01-02 14:35:14.445 I/AndroidRuntime( 8042): Leaving lock profiling enabled
