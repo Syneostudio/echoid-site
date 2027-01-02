@@ -203,3 +203,126 @@
 01-02 14:53:42.023 I/GCM-GMS ( 3305): Scheduling task to register GMS
 01-02 14:53:42.491 I/AndroidRuntime( 6203): Using default boot image
 01-02 14:53:42.491 I/AndroidRuntime( 6203): Leaving lock profiling enabled
+01-02 14:53:44.640 E/AndroidRuntime( 6203): FATAL EXCEPTION: UiAutomation
+01-02 14:53:44.640 E/AndroidRuntime( 6203): PID: 6203
+01-02 14:53:44.640 E/AndroidRuntime( 6203): java.lang.RuntimeException: Bad file descriptor
+01-02 14:53:44.640 E/AndroidRuntime( 6203): 	at android.os.BinderProxy.transactNative(Native Method)
+01-02 14:53:44.640 E/AndroidRuntime( 6203): 	at android.os.BinderProxy.transact(BinderProxy.java:592)
+01-02 14:53:44.640 E/AndroidRuntime( 6203): 	at android.accessibilityservice.IAccessibilityServiceConnection$Stub$Proxy.findAccessibilityNodeInfoByAccessibilityId(IAccessibilityServiceConnection.java:1233)
+01-02 14:53:44.640 E/AndroidRuntime( 6203): 	at android.view.accessibility.AccessibilityInteractionClient.findAccessibilityNodeInfoByAccessibilityId(AccessibilityInteractionClient.java:671)
+01-02 14:53:44.640 E/AndroidRuntime( 6203): 	at android.view.accessibility.AccessibilityNodeInfo.refresh(AccessibilityNodeInfo.java:1345)
+01-02 14:53:44.640 E/AndroidRuntime( 6203): 	at android.view.accessibility.AccessibilityCache$AccessibilityNodeRefresher.refreshNode(AccessibilityCache.java:933)
+01-02 14:53:44.640 E/AndroidRuntime( 6203): 	at android.view.accessibility.AccessibilityCache.onAccessibilityEvent(AccessibilityCache.java:309)
+01-02 14:53:44.640 E/AndroidRuntime( 6203): 	at android.view.accessibility.AccessibilityInteractionClient.onAccessibilityEvent(AccessibilityInteractionClient.java:1173)
+01-02 14:53:44.640 E/AndroidRuntime( 6203): 	at android.accessibilityservice.AccessibilityService$IAccessibilityServiceClientWrapper.lambda$onAccessibilityEvent$2(AccessibilityService.java:2993)
+01-02 14:53:44.640 E/AndroidRuntime( 6203): 	at android.accessibilityservice.AccessibilityService$IAccessibilityServiceClientWrapper.$r8$lambda$BK9U4O9uTvtOrxe1k6nU74w4nWg(Unknown Source:0)
+01-02 14:53:44.640 E/AndroidRuntime( 6203): 	at android.accessibilityservice.AccessibilityService$IAccessibilityServiceClientWrapper$$ExternalSyntheticLambda8.run(D8$$SyntheticClass:0)
+01-02 14:53:44.640 E/AndroidRuntime( 6203): 	at android.os.Handler.handleCallback(Handler.java:995)
+01-02 14:53:44.640 E/AndroidRuntime( 6203): 	at android.os.Handler.dispatchMessage(Handler.java:103)
+01-02 14:53:44.640 E/AndroidRuntime( 6203): 	at android.os.Looper.loopOnce(Looper.java:248)
+01-02 14:53:44.640 E/AndroidRuntime( 6203): 	at android.os.Looper.loop(Looper.java:338)
+01-02 14:53:44.640 E/AndroidRuntime( 6203): 	at android.os.HandlerThread.run(HandlerThread.java:85)
+01-02 14:53:44.641 E/AndroidRuntime( 6203): Couldn't report crash. Here's the crash:
+01-02 14:53:44.641 E/AndroidRuntime( 6203): java.lang.RuntimeException: Bad file descriptor
+01-02 14:53:44.641 E/AndroidRuntime( 6203): 	at android.os.BinderProxy.transactNative(Native Method)
+01-02 14:53:44.641 E/AndroidRuntime( 6203): 	at android.os.BinderProxy.transact(BinderProxy.java:592)
+01-02 14:53:44.641 E/AndroidRuntime( 6203): 	at android.accessibilityservice.IAccessibilityServiceConnection$Stub$Proxy.findAccessibilityNodeInfoByAccessibilityId(IAccessibilityServiceConnection.java:1233)
+01-02 14:53:44.641 E/AndroidRuntime( 6203): 	at android.view.accessibility.AccessibilityInteractionClient.findAccessibilityNodeInfoByAccessibilityId(AccessibilityInteractionClient.java:671)
+01-02 14:53:44.641 E/AndroidRuntime( 6203): 	at android.view.accessibility.AccessibilityNodeInfo.refresh(AccessibilityNodeInfo.java:1345)
+01-02 14:53:44.641 E/AndroidRuntime( 6203): 	at android.view.accessibility.AccessibilityCache$AccessibilityNodeRefresher.refreshNode(AccessibilityCache.java:933)
+01-02 14:53:44.641 E/AndroidRuntime( 6203): 	at android.view.accessibility.AccessibilityCache.onAccessibilityEvent(AccessibilityCache.java:309)
+01-02 14:53:44.641 E/AndroidRuntime( 6203): 	at android.view.accessibility.AccessibilityInteractionClient.onAccessibilityEvent(AccessibilityInteractionClient.java:1173)
+01-02 14:53:44.641 E/AndroidRuntime( 6203): 	at android.accessibilityservice.AccessibilityService$IAccessibilityServiceClientWrapper.lambda$onAccessibilityEvent$2(AccessibilityService.java:2993)
+01-02 14:53:44.641 E/AndroidRuntime( 6203): 	at android.accessibilityservice.AccessibilityService$IAccessibilityServiceClientWrapper.$r8$lambda$BK9U4O9uTvtOrxe1k6nU74w4nWg(Unknown Source:0)
+01-02 14:53:44.641 E/AndroidRuntime( 6203): 	at android.accessibilityservice.AccessibilityService$IAccessibilityServiceClientWrapper$$ExternalSyntheticLambda8.run(D8$$SyntheticClass:0)
+01-02 14:53:44.641 E/AndroidRuntime( 6203): 	at android.os.Handler.handleCallback(Handler.java:995)
+01-02 14:53:44.641 E/AndroidRuntime( 6203): 	at android.os.Handler.dispatchMessage(Handler.java:103)
+01-02 14:53:44.641 E/AndroidRuntime( 6203): 	at android.os.Looper.loopOnce(Looper.java:248)
+01-02 14:53:44.641 E/AndroidRuntime( 6203): 	at android.os.Looper.loop(Looper.java:338)
+01-02 14:53:44.641 E/AndroidRuntime( 6203): 	at android.os.HandlerThread.run(HandlerThread.java:85)
+01-02 14:53:44.641 E/AndroidRuntime( 6203): Error reporting crash. Here's the error:
+01-02 14:53:44.641 E/AndroidRuntime( 6203): java.lang.RuntimeException: Bad file descriptor
+01-02 14:53:44.641 E/AndroidRuntime( 6203): 	at android.os.BinderProxy.transactNative(Native Method)
+01-02 14:53:44.641 E/AndroidRuntime( 6203): 	at android.os.BinderProxy.transact(BinderProxy.java:592)
+01-02 14:53:44.641 E/AndroidRuntime( 6203): 	at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:6016)
+01-02 14:53:44.641 E/AndroidRuntime( 6203): 	at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:170)
+01-02 14:53:44.641 E/AndroidRuntime( 6203): 	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1071)
+01-02 14:53:44.641 E/AndroidRuntime( 6203): 	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1066)
+01-02 14:53:44.641 E/AndroidRuntime( 6203): 	at java.lang.Thread.dispatchUncaughtException(Thread.java:2442)
+01-02 14:53:45.206 I/AlarmManager( 2866): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 198833]
+01-02 14:53:45.347 I/AndroidRuntime( 6256): Using default boot image
+01-02 14:53:45.347 I/AndroidRuntime( 6256): Leaving lock profiling enabled
+01-02 14:53:45.419 I/GCM-GMS ( 3305): Scheduling task to register GMS
+01-02 14:53:45.683 I/GCM-GMS ( 3305): Registering GMS 745476177629
+01-02 14:53:46.273 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 169 [CONTEXT service_id=218 ]
+01-02 14:53:46.420 I/GCM-GMS ( 3305): Got GMS registration
+01-02 14:53:46.588 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 990 uptime_millis: 990 exec_start_elapsed_seconds: 169 [CONTEXT service_id=218 ]
+01-02 14:53:46.590 I/Authzen ( 3305): [AuthZenEventHandler] Handling event: com.google.android.gms.gcm.REGISTERED
+01-02 14:53:46.687 I/GCoreUlr( 2866): GCM registration ID changed: Intent { act=com.google.android.gms.gcm.REGISTERED flg=0x10 xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/com.google.android.location.reporting.service.GcmRegistrationReceiver (has extras) }
+01-02 14:53:48.077 I/AndroidRuntime( 6430): Using default boot image
+01-02 14:53:48.077 I/AndroidRuntime( 6430): Leaving lock profiling enabled
+01-02 14:53:48.964 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 171 [CONTEXT service_id=218 ]
+01-02 14:53:49.064 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 3 elapsed_millis: 863 uptime_millis: 863 exec_start_elapsed_seconds: 171 [CONTEXT service_id=218 ]
+01-02 14:53:50.216 I/RecoverableKeyStoreGms( 3305): [RecoverableKeyStoreGmsInitOperation] Enabling com.google.android.gms.auth.folsom.service.GcmReceiverService.
+01-02 14:53:50.542 I/MediaProvider( 3223): Open with lower FS for /storage/emulated/0/Download/.pending-1799506430-ECHOID.apk. Uid: 10161
+01-02 14:53:50.552 I/MediaProvider( 3223): Open with lower FS for /storage/emulated/0/Download/.pending-1799506430-ECHOID.apk. Uid: 10161
+01-02 14:53:53.161 I/NewModuleOp( 3305): Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+01-02 14:53:53.173 I/LPGcmTaskChimeraService( 3305): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 14:53:54.945 I/AndroidRuntime( 6561): Using default boot image
+01-02 14:53:54.945 I/AndroidRuntime( 6561): Leaving lock profiling enabled
+01-02 14:53:55.709 W/NetworkScheduler( 2866): Immediate task was not started com.google.android.gms/.pay.gcmtask.PayGcmTaskService{u=0 tag="accountfreshener.oneoff" trigger=window{start=0s,end=1s,earliest=0s,latest=0s} requirements=[NET_ANY,PREFERRED_CHARGING] attributes=[] scheduled=0s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=PENDING retries=0 client_lib=GMS_TASK_SCHEDULER-252635000}. Rescheduling immediate tasks can cause excessive battery drain.
+01-02 14:53:55.716 W/NetworkScheduler( 2866): Immediate task was not started com.google.android.gms/.pay.gcmtask.PayGcmTaskService{u=0 tag="issuerlocationsoneoff.sync" trigger=window{start=0s,end=1s,earliest=0s,latest=0s} requirements=[NET_UNMETERED,PREFERRED_NET_UNMETERED,PREFERRED_CHARGING] attributes=[] scheduled=0s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=PENDING retries=0 client_lib=GMS_TASK_SCHEDULER-252635000}. Rescheduling immediate tasks can cause excessive battery drain.
+01-02 14:53:55.735 W/NetworkScheduler( 2866): Immediate task was not started com.google.android.gms/.pay.gcmtask.PayGcmTaskService{u=0 tag="hceserviceinitoneoff.sync" trigger=window{start=0s,end=1s,earliest=0s,latest=0s} requirements=[NET_ANY,PREFERRED_CHARGING] attributes=[PERSISTED] scheduled=0s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=PENDING retries=0 client_lib=GMS_TASK_SCHEDULER-252635000}. Rescheduling immediate tasks can cause excessive battery drain.
+01-02 14:53:55.774 W/NetworkScheduler( 2866): Immediate task was not started com.google.android.gms/.pay.gcmtask.PayGcmTaskService{u=0 tag="passnotification.reschedule.oneoff" trigger=window{start=0s,end=1s,earliest=0s,latest=0s} requirements=[NET_ANY,PREFERRED_CHARGING] attributes=[] scheduled=0s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=PENDING retries=0 client_lib=GMS_TASK_SCHEDULER-252635000}. Rescheduling immediate tasks can cause excessive battery drain.
+01-02 14:53:57.542 I/artd    ( 6620): GetBestInfo: odex next to the dex file (/data/app/~~QzfrNAeoKHZ_pHIRrmxNAg==/fr.echoid.app-Fa_I56RNPxJnTuIyBtCmUA==/oat/x86_64/base.odex) is kOatUpToDate with filter 'verify' executable 'false'
+01-02 14:53:57.543 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 180 [CONTEXT service_id=218 ]
+01-02 14:53:57.669 I/FuseDaemon( 3223): Successfully deleted rows in leveldb for owner_id:  and ownerPackageIdentifier: fr.echoid.app::0
+01-02 14:53:57.699 I/AndroidRuntime( 6634): Using default boot image
+01-02 14:53:57.699 I/AndroidRuntime( 6634): Leaving lock profiling enabled
+01-02 14:53:57.790 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 251 uptime_millis: 251 exec_start_elapsed_seconds: 180 [CONTEXT service_id=218 ]
+01-02 14:53:58.562 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 181 [CONTEXT service_id=218 ]
+01-02 14:53:58.595 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 280 uptime_millis: 280 exec_start_elapsed_seconds: 181 [CONTEXT service_id=218 ]
+01-02 14:53:59.009 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 182 [CONTEXT service_id=218 ]
+01-02 14:53:59.011 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 134 uptime_millis: 134 exec_start_elapsed_seconds: 182 [CONTEXT service_id=218 ]
+01-02 14:53:59.319 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 182 [CONTEXT service_id=218 ]
+01-02 14:53:59.321 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 208 uptime_millis: 208 exec_start_elapsed_seconds: 182 [CONTEXT service_id=218 ]
+01-02 14:53:59.491 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+01-02 14:53:59.507 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 73 uptime_millis: 73 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+01-02 14:53:59.715 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+01-02 14:53:59.746 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 84 uptime_millis: 84 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+01-02 14:53:59.932 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+01-02 14:53:59.938 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 68 uptime_millis: 68 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+01-02 14:54:00.071 I/AndroidRuntime( 6686): Using default boot image
+01-02 14:54:00.071 I/AndroidRuntime( 6686): Leaving lock profiling enabled
+01-02 14:54:00.322 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+01-02 14:54:00.574 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 288 uptime_millis: 288 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+01-02 14:54:01.063 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 184 [CONTEXT service_id=218 ]
+01-02 14:54:01.113 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 54 uptime_millis: 54 exec_start_elapsed_seconds: 184 [CONTEXT service_id=218 ]
+01-02 14:54:02.384 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 184 [CONTEXT service_id=218 ]
+01-02 14:54:02.502 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 47 uptime_millis: 47 exec_start_elapsed_seconds: 184 [CONTEXT service_id=218 ]
+01-02 14:54:03.653 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 187 [CONTEXT service_id=218 ]
+01-02 14:54:03.766 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 149 uptime_millis: 149 exec_start_elapsed_seconds: 187 [CONTEXT service_id=218 ]
+01-02 14:54:03.858 I/GCM-GMS ( 3305): Registering GMS 745476177629
+01-02 14:54:03.859 I/GCM-GMS ( 3305): Got GMS registration
+01-02 14:54:03.912 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 187 [CONTEXT service_id=218 ]
+01-02 14:54:03.995 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 57 uptime_millis: 57 exec_start_elapsed_seconds: 187 [CONTEXT service_id=218 ]
+01-02 14:54:04.189 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 187 [CONTEXT service_id=218 ]
+01-02 14:54:04.192 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 70 uptime_millis: 70 exec_start_elapsed_seconds: 187 [CONTEXT service_id=218 ]
+01-02 14:54:04.466 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 188 [CONTEXT service_id=218 ]
+01-02 14:54:04.468 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 18 uptime_millis: 18 exec_start_elapsed_seconds: 188 [CONTEXT service_id=218 ]
+01-02 14:54:05.118 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 188 [CONTEXT service_id=218 ]
+01-02 14:54:05.125 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 42 uptime_millis: 42 exec_start_elapsed_seconds: 188 [CONTEXT service_id=218 ]
+01-02 14:54:05.203 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 188 [CONTEXT service_id=218 ]
+01-02 14:54:05.230 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 81 uptime_millis: 81 exec_start_elapsed_seconds: 188 [CONTEXT service_id=218 ]
+01-02 14:54:05.326 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 188 [CONTEXT service_id=218 ]
+01-02 14:54:05.332 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 28 uptime_millis: 28 exec_start_elapsed_seconds: 188 [CONTEXT service_id=218 ]
+01-02 14:54:05.384 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 189 [CONTEXT service_id=218 ]
+01-02 14:54:05.477 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 98 uptime_millis: 98 exec_start_elapsed_seconds: 189 [CONTEXT service_id=218 ]
+01-02 14:54:05.543 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 189 [CONTEXT service_id=218 ]
+01-02 14:54:05.594 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 86 uptime_millis: 86 exec_start_elapsed_seconds: 189 [CONTEXT service_id=218 ]
+01-02 14:54:05.669 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 189 [CONTEXT service_id=218 ]
+01-02 14:54:05.680 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 36 uptime_millis: 36 exec_start_elapsed_seconds: 189 [CONTEXT service_id=218 ]
+01-02 14:54:05.710 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 189 [CONTEXT service_id=218 ]
+01-02 14:54:05.710 I/GCM-GMS ( 3305): Registering GMS for direct boot.
+01-02 14:54:05.887 I/GCM-GMS ( 3305): Got GMS direct boot token.
+01-02 14:54:05.930 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 222 uptime_millis: 222 exec_start_elapsed_seconds: 189 [CONTEXT service_id=218 ]
