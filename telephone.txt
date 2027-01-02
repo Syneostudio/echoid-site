@@ -128,3 +128,7 @@ INFO         | Restarting framework.
 ERROR        | bad color buffer handle 56
 INFO         | Created VkInstance:0x5651b6492800 for application:'Chromium' engine:''.
 INFO         | Created VkDevice:0x56519c613000 for application:'Chromium' instance:0x5651b6492800. ASTC emulation:on CPU decoding:off. Protected memory:off
+INFO         | Destroyed VkDevice:0x56519c613000
+INFO         | Destroyed VkInstance:0x5651b6492800 for application:'Chromium' engine:''.
+INFO         | Created VkInstance:0x5651b245f000 for application:'Chromium' engine:''.
+INFO         | Created VkDevice:0x56518e19f000 for application:'Chromium' instance:0x5651b245f000. ASTC emulation:on CPU decoding:off. Protected memory:off
