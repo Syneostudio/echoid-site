@@ -487,3 +487,19 @@
 01-02 13:53:52.199 W/PackageConfigPersister( 2635): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
 01-02 13:54:05.443 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 334 [CONTEXT service_id=218 ]
 01-02 13:54:05.447 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 4 uptime_millis: 4 exec_start_elapsed_seconds: 334 [CONTEXT service_id=218 ]
+01-02 13:55:02.377 I/ActivityManager( 2635): Killing 9402:fr.echoid.app/u0a217 (adj 900): permissions revoked
+01-02 13:55:02.380 W/UsageStatsService( 2635): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 252341839)
+01-02 13:55:02.386 I/WindowManager( 2635): WIN DEATH: Window{557127d u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:55:03.925 I/WindowManager( 2635):   Force removing ActivityRecord{194057513 u0 fr.echoid.app/.Ecran t12}
+01-02 13:55:04.610 I/ActivityTaskManager( 2635): Add Task{7eeb0ae #12 type=standard A=10217:fr.echoid.app} to hidden list because adding Task{e28d3e9 #13 type=standard A=10217:fr.echoid.app}
+01-02 13:55:04.610 I/ActivityTaskManager( 2635): START u0 {flg=0x10000000 xflg=0x5 cmp=fr.echoid.app/.Ecran (has extras)} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 13:55:04.621 I/ActivityManager( 2635): Start proc 10001:fr.echoid.app/u0a217 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:55:04.635 I/fr.echoid.app(10001): Late-enabling -Xcheck:jni
+01-02 13:55:04.666 I/fr.echoid.app(10001): Using CollectorTypeCMC GC.
+01-02 13:55:04.667 W/fr.echoid.app(10001): Unexpected CPU variant for x86: x86_64.
+01-02 13:55:04.667 W/fr.echoid.app(10001): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+01-02 13:55:04.788 I/fr.echoid.app(10001): AssetManager2(0x75d0590e56f8) locale list changing from [] to [fr-FR]
+01-02 13:55:05.028 I/fr.echoid.app(10001): AssetManager2(0x75d0590e9258) locale list changing from [] to [fr-FR]
+01-02 13:55:05.797 I/ActivityTaskManager( 2635): Displayed fr.echoid.app/.Ecran for user 0: +1s195ms
+01-02 13:55:06.091 I/fr.echoid.app(10001): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+01-02 13:55:13.149 I/ActivityTaskManager( 2635): START u0 {act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=echoid://alertes/... flg=0x14000000 xflg=0x4 pkg=fr.echoid.app cmp=fr.echoid.app/.Accueil (has extras)} with LAUNCH_SINGLE_TOP from uid 10161 (sr=248276428) (BAL_ALLOW_VISIBLE_WINDOW) result code=3

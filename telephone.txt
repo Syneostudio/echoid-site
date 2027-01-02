@@ -179,3 +179,9 @@ INFO         | Destroyed VkInstance:0x55d19d0f7800 for application:'' engine:''.
 INFO         | Created VkInstance:0x55d19d0f7800 for application:'Chromium' engine:''.
 INFO         | Created VkDevice:0x55d17d834000 for application:'Chromium' instance:0x55d19d0f7800. ASTC emulation:on CPU decoding:off. Protected memory:off
 ERROR        | bad color buffer handle 946
+INFO         | Destroyed VkDevice:0x55d17d834000
+INFO         | Destroyed VkInstance:0x55d19d0f7800 for application:'Chromium' engine:''.
+INFO         | Created VkInstance:0x55d19944c800 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x55d19944c800 for application:'' engine:''.
+INFO         | Created VkInstance:0x55d19944c800 for application:'Chromium' engine:''.
+INFO         | Created VkDevice:0x55d1852c4000 for application:'Chromium' instance:0x55d19944c800. ASTC emulation:on CPU decoding:off. Protected memory:off
