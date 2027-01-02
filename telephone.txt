@@ -159,3 +159,10 @@ INFO         | Created VkInstance:0x55d17c7a8000 for application:'' engine:''.
 INFO         | Destroyed VkInstance:0x55d17c7a8000 for application:'' engine:''.
 INFO         | Created VkInstance:0x55d17c7a8000 for application:'Chromium' engine:''.
 INFO         | Created VkDevice:0x55d192753000 for application:'Chromium' instance:0x55d17c7a8000. ASTC emulation:on CPU decoding:off. Protected memory:off
+WARNING      | Process=null is exitting. Skip processing seqno=748 on thread=0x8b7ab6c0.
+INFO         | Destroyed VkDevice:0x55d192753000
+INFO         | Destroyed VkInstance:0x55d17c7a8000 for application:'Chromium' engine:''.
+INFO         | Created VkInstance:0x55d199a9d800 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x55d199a9d800 for application:'' engine:''.
+INFO         | Created VkInstance:0x55d199a9d800 for application:'Chromium' engine:''.
+INFO         | Created VkDevice:0x55d184834000 for application:'Chromium' instance:0x55d199a9d800. ASTC emulation:on CPU decoding:off. Protected memory:off

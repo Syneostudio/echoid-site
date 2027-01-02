@@ -413,3 +413,5 @@
 01-02 13:52:13.338 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 222 [CONTEXT service_id=218 ]
 01-02 13:52:13.343 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 7 uptime_millis: 7 exec_start_elapsed_seconds: 222 [CONTEXT service_id=218 ]
 01-02 13:52:24.026 I/NotificationListener( 2993): Handling notification state refresh for fr.echoid.app#0
+01-02 13:52:40.898 I/AppsFilter( 2635): interaction: PackageSetting{81fb0cf fr.echoid.app/10217} -> PackageSetting{a025960 com.google.android.apps.photos/10160} BLOCKED
+01-02 13:52:42.367 I/AppsFilter( 2635): interaction: PackageSetting{81fb0cf fr.echoid.app/10217} -> PackageSetting{65ebd27 com.google.android.apps.photos/10160} BLOCKED
