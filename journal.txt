@@ -352,3 +352,4 @@
 01-02 13:16:16.714 I/LPGcmTaskChimeraService( 3499): Scheduling sync task. [CONTEXT service_id=167 ]
 01-02 13:16:34.714 I/NetworkScheduler.Stats( 3005): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 171 [CONTEXT service_id=218 ]
 01-02 13:16:34.716 I/NetworkScheduler.Stats( 3005): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 6 uptime_millis: 6 exec_start_elapsed_seconds: 171 [CONTEXT service_id=218 ]
+01-02 13:16:59.723 I/AppsFilter( 2473): interaction: PackageSetting{a643436 fr.echoid.app/10217} -> PackageSetting{e1686d2 com.google.android.settings.intelligence/10136} BLOCKED

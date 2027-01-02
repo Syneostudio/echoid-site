@@ -20,3 +20,4 @@
  150 s        pile : Task{18f75d #9 type=standard A=10217:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tran < Hist  #1: u0 com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabActivity t9} < Hist  #0: u0 fr.echoid.app/.Ecran t9} < Hist  #1: u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5} < Task{18f75d #9 type=standard A=10217:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tran
 
  166 s  — Chrome montre : vos alertes
+ 193 s        (pas encore : )
