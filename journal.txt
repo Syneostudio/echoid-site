@@ -472,3 +472,5 @@
 01-02 13:35:15.113 I/AndroidRuntime(13548): Using default boot image
 01-02 13:35:15.113 I/AndroidRuntime(13548): Leaving lock profiling enabled
 01-02 13:35:17.797 I/GoogleInputMethodService( 5194): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 13:36:07.053 I/NetworkScheduler.Stats(10311): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 401 [CONTEXT service_id=218 ]
+01-02 13:36:07.056 I/NetworkScheduler.Stats(10311): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 7 uptime_millis: 7 exec_start_elapsed_seconds: 401 [CONTEXT service_id=218 ]
