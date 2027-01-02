@@ -4,3 +4,13 @@
   77 s  — Chrome montre : il refuse d’abord, puis il choisit
   82 s  oui   il refuse
  104 s  oui   les choix restent là
+ 107 s  oui   il choisit : le téléphone redemande
+ 109 s  oui   … et il sera prévenu : com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity
+ 109 s  RATÉ  … et la page n’a pas bougé : 7,salon,null
+
+ 109 s  — enquête : deux « retour », à 1.5 s
+ 118 s        au départ : Chrome 0 sur 1, page 0 1 agenda null false
+ 122 s        au salon : Chrome 0 sur 1, page 0 1 salon null true
+ 124 s        dans le réglage : Chrome 1 sur 2, page 1 2 salon {"fiche":true} true
+ 126 s        après un « retour » : Chrome 0 sur 2, page 0 2 salon null true
+ 126 s        la page : 118 pointerdown menu (0, agenda) | 121 pointerup menu (0, agenda) | 126 click menu (0, agenda) | 1690 pointerdown menu-salon (0, agenda) | 1694 pointerup menu-salon (0, agenda) | 1700 click menu-salon (0, agenda) | 4059 pointerdown SMALL (0, salon) | 4059 pointerup SMALL (0, salon) | 4068 click SMALL (0, salon) | 4084 pushState {"fiche":true} (0, salon) | 6761 popstate null (0, salon) | 7062 … puis (0, salon)
