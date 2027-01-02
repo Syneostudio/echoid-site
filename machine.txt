@@ -16,3 +16,9 @@ runner      3155  260 28.4 6597352 4661000 ?     Sl   14:50   2:43 /usr/local/li
 runner      2750  2.8  0.8 274424544 133836 ?    Sl   14:50   0:03 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker sp
 root         402  1.6  0.0   5572  4708 ?        Ss   14:41   0:10 /usr/lib/linux-tools/7.0.0-1024-azure/hv_kvp_daemon -n
 runner      2731  1.1  0.6 274350572 99404 ?     Sl   14:50   0:01 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener 
+14:52:19
+Mem:           15983        5433        2545          55        8404       10549
+runner      3155  292 28.6 6571704 4682168 ?     Sl   14:50   4:06 /usr/local/lib/android/sdk/emulator/qemu/linux-x86_64/qemu-syst
+runner      2750  2.4  0.8 274424524 133788 ?    Sl   14:50   0:03 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker sp
+runner      3253  1.6  0.1 1133796 28100 ?       Sl   14:50   0:01 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
+root         402  1.5  0.0   5572  4708 ?        Ss   14:41   0:10 /usr/lib/linux-tools/7.0.0-1024-azure/hv_kvp_daemon -n
