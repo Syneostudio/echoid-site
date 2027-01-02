@@ -238,3 +238,35 @@
 01-02 13:04:04.734 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 1022344]
 01-02 13:04:04.793 I/NetworkScheduler.Stats( 3227): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 182 [CONTEXT service_id=218 ]
 01-02 13:04:04.800 I/NetworkScheduler.Stats( 3227): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 127 uptime_millis: 127 exec_start_elapsed_seconds: 182 [CONTEXT service_id=218 ]
+01-02 13:04:14.425 W/ActivityTaskManager( 2726): Activity top resumed state loss timeout for ActivityRecord{183605014 u0 fr.echoid.app/.Ecran t6}
+01-02 13:04:17.324 I/InputDispatcher( 2726): ecd3853 fr.echoid.app/fr.echoid.app.Ecran spent 3369ms processing FocusEvent(hasFocus=false)
+01-02 13:04:19.030 I/ActivityTaskManager( 2726): START u0 {flg=0x10000000 xflg=0x5 cmp=fr.echoid.app/.Ecran} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=2
+01-02 13:04:21.265 I/ImeTracker( 2726): fr.echoid.app:881fa41f: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 13:04:21.331 I/GoogleInputMethodService( 3559): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 13:04:21.368 W/PackageConfigPersister( 2726): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 13:04:23.921 I/ImeTracker( 5019): fr.echoid.app:881fa41f: onFailed at PHASE_CLIENT_HANDLE_SET_IME_VISIBILITY
+01-02 13:04:23.926 I/ActivityTaskManager( 2726): Activity reported stop, but no longer stopping: ActivityRecord{183605014 u0 fr.echoid.app/.Ecran t6} RESUMED
+01-02 13:04:24.353 E/SurfaceFlinger(  533): Out of order buffers detected for RequestedLayerState{fr.echoid.app/fr.echoid.app.Ecran#227 parentId=226} producedId=1 frameNumber=458 -> producedId=1 frameNumber=2
+01-02 13:04:24.548 I/AppsFilter( 2726): interaction: PackageSetting{b26df11 fr.echoid.app/10216} -> PackageSetting{12e9b3a com.google.android.settings.intelligence/10135} BLOCKED
+01-02 13:04:28.119 E/SurfaceFlinger(  533): Out of order buffers detected for RequestedLayerState{fr.echoid.app/fr.echoid.app.Ecran#227 parentId=226} producedId=1 frameNumber=458 -> producedId=1 frameNumber=3
+01-02 13:04:28.187 I/ImeTracker( 2726): fr.echoid.app:ad8dc564: onRequestHide at ORIGIN_SERVER reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR fromUser false
+01-02 13:04:28.216 E/SurfaceFlinger(  533): Out of order buffers detected for RequestedLayerState{fr.echoid.app/fr.echoid.app.Ecran#227 parentId=226} producedId=1 frameNumber=458 -> producedId=1 frameNumber=4
+01-02 13:04:28.247 I/GoogleInputMethodService( 3559): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 13:04:28.248 I/ImeTracker( 5019): fr.echoid.app:ad8dc564: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 13:04:28.266 W/PackageConfigPersister( 2726): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 13:04:30.117 W/WakeLock( 3227): GCM_HB_ALARM release without a matched acquire! [CONTEXT service_id=259 ]
+01-02 13:04:30.119 W/WakeLock( 3227): GCM_HB_ALARM counter does not exist
+01-02 13:04:30.125 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 737736]
+01-02 13:04:30.306 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 737916]
+01-02 13:04:30.323 W/WakeLock( 3227): GCM_CONN_ALARM release without a matched acquire! [CONTEXT service_id=259 ]
+01-02 13:04:30.341 W/WakeLock( 3227): GCM_CONN_ALARM counter does not exist
+01-02 13:04:30.773 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 738384]
+01-02 13:04:32.038 E/SurfaceFlinger(  533): Out of order buffers detected for RequestedLayerState{fr.echoid.app/fr.echoid.app.Ecran#227 parentId=226} producedId=1 frameNumber=458 -> producedId=1 frameNumber=5
+01-02 13:04:32.069 E/SurfaceFlinger(  533): Out of order buffers detected for RequestedLayerState{fr.echoid.app/fr.echoid.app.Ecran#227 parentId=226} producedId=1 frameNumber=458 -> producedId=1 frameNumber=6
+01-02 13:04:33.433 E/SurfaceFlinger(  533): Out of order buffers detected for RequestedLayerState{fr.echoid.app/fr.echoid.app.Ecran#227 parentId=226} producedId=1 frameNumber=458 -> producedId=1 frameNumber=7
+01-02 13:04:33.603 W/WakeLock( 3227): GCM_HB_ALARM release without a matched acquire! [CONTEXT service_id=259 ]
+01-02 13:04:33.603 W/WakeLock( 3227): GCM_HB_ALARM counter does not exist
+01-02 13:04:33.697 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 1051308]
+01-02 13:04:33.721 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 1051332]
+01-02 13:04:33.723 W/WakeLock( 3227): GCM_CONN_ALARM release without a matched acquire! [CONTEXT service_id=259 ]
+01-02 13:04:33.725 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 1051336]
