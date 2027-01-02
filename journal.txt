@@ -36,3 +36,47 @@
 01-02 14:52:17.888 I/PasspointManager( 4333): No app ops listener found for fr.echoid.app
 01-02 14:52:18.110 I/GameManagerService( 4333): Disabling downscale for fr.echoid.app
 01-02 14:52:18.128 I/Telecom ( 4333): CarModeTracker: Package fr.echoid.app is not tracked.: SSH.oR@ACs
+01-02 14:52:24.190 W/ziparchive( 4333): Unable to open '/data/app/~~lQBRDzPShrA1IGDJzqID5A==/fr.echoid.app-TUCr9gIR0YSWyJ9SEC-fjg==/base.dm': No such file or directory
+01-02 14:52:24.193 I/PackageDexOptimizer( 4333): Running dexopt (dexoptNeeded=1) on: /data/app/~~lQBRDzPShrA1IGDJzqID5A==/fr.echoid.app-TUCr9gIR0YSWyJ9SEC-fjg==/base.apk pkg=fr.echoid.app isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/~~lQBRDzPShrA1IGDJzqID5A==/fr.echoid.app-TUCr9gIR0YSWyJ9SEC-fjg==/oat classLoaderContext=PCL[]{}
+01-02 14:52:24.256 W/dex2oat64( 6019): /apex/com.android.art/bin/dex2oat64 --zip-fd=8 --zip-location=base.apk --oat-fd=9 --oat-location=/data/app/~~lQBRDzPShrA1IGDJzqID5A==/fr.echoid.app-TUCr9gIR0YSWyJ9SEC-fjg==/oat/x86_64/base.odex --input-vdex-fd=-1 --output-vdex-fd=10 --swap-fd=11 --classpath-dir=/data/app/~~lQBRDzPShrA1IGDJzqID5A==/fr.echoid.app-TUCr9gIR0YSWyJ9SEC-fjg== --class-loader-context=PCL[]{} --compact-dex-level=none --instruction-set=x86_64 --instruction-set-features=default --instruction-set-variant=x86_64 --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:36 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m
+01-02 14:52:24.256 I/dex2oat64( 6019): /apex/com.android.art/bin/dex2oat64 --input-vdex-fd=-1 --output-vdex-fd=10 --classpath-dir=/data/app/~~lQBRDzPShrA1IGDJzqID5A==/fr.echoid.app-TUCr9gIR0YSWyJ9SEC-fjg== --class-loader-context=PCL[]{} --compact-dex-level=none --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info
+01-02 14:52:24.322 W/BroadcastQueue( 4333): Target SDK mismatch: receiver ActivityInfo{2449a1d com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4333, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 14:52:25.331 I/ActivityTaskManager( 4333): START u0 {act=android.intent.action.VIEW dat=echoid://ouvrir/... flg=0x10000000 pkg=fr.echoid.app cmp=fr.echoid.app/.Ecran (has extras)} from uid 2000
+01-02 14:52:25.442 I/SdkSandboxManager( 4333): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10175, mPackageName='fr.echoid.app'}
+01-02 14:52:25.525 I/fr.echoid.app( 6161): Using CollectorTypeCC GC.
+01-02 14:52:25.526 W/fr.echoid.app( 6161): Unexpected CPU variant for x86: x86_64.
+01-02 14:52:25.526 W/fr.echoid.app( 6161): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 14:52:25.564 I/ActivityManager( 4333): Start proc 6161:fr.echoid.app/u0a175 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:52:25.942 E/fr.echoid.app( 6161): Failed to open APK '/data/resource-cache/com.android.systemui-neutral-xo00.frro': Invalid file
+01-02 14:52:25.942 E/fr.echoid.app( 6161): Failed to open APK '/data/resource-cache/com.android.systemui-accent-zf9D.frro': Invalid file
+01-02 14:52:25.944 W/fr.echoid.app( 6161): Entry not found
+01-02 14:52:26.004 I/cr_VariationsUtils( 6161): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed_new"
+01-02 14:52:26.004 I/cr_VariationsUtils( 6161): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed"
+01-02 14:52:27.215 I/ActivityTaskManager( 4333): Displayed fr.echoid.app/.Ecran: +1s915ms
+01-02 14:52:27.470 I/AndroidRuntime( 6448): Using default boot image
+01-02 14:52:27.470 I/AndroidRuntime( 6448): Leaving lock profiling enabled
+01-02 14:52:27.481 I/GoogleInputMethodService( 5312): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 14:52:27.595 W/BackupTransportManager( 4333): Package fr.echoid.app enabled setting: 0
+01-02 14:52:29.296 W/InputManager-JNI( 4333): Input channel object 'bc77508 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 14:52:29.475 I/Launcher.IconCache( 4742): Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:52:31.257 I/AlarmManager( 5053): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 98141]
+01-02 14:52:31.810 I/AccessibilityNodeInfoDumper( 6448): Null child 0/1, parent: android.view.accessibility.AccessibilityNodeInfo@8382; boundsInParent: Rect(0, 0 - 413, 916); boundsInScreen: Rect(0, 0 - 1084, 2402); packageName: fr.echoid.app; className: android.webkit.WebView; text: ECHOID; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: true; focused: true; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: true; actions: [AccessibilityAction: ACTION_SHOW_ON_SCREEN - null, AccessibilityAction: ACTION_CONTEXT_CLICK - null, AccessibilityAction: ACTION_NEXT_HTML_ELEMENT - null, AccessibilityAction: ACTION_PREVIOUS_HTML_ELEMENT - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_CLEAR_FOCUS - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null]; isTextSelectable: false
+01-02 14:52:32.305 E/WakeLock( 5053): GCM_HB_ALARM release without a matched acquire!
+01-02 14:52:32.305 W/WakeLock( 5053): GCM_HB_ALARM counter does not exist
+01-02 14:52:33.101 E/WakeLock( 5053): GCM_HB_ALARM release without a matched acquire!
+01-02 14:52:33.101 W/WakeLock( 5053): GCM_HB_ALARM counter does not exist
+01-02 14:52:34.122 W/GCM     ( 5053): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 14:52:34.123 I/FontLog ( 5053): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 14:52:34.198 W/GCM     ( 5053): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 14:52:34.382 W/ECHOID  ( 6161): The resource https://syneostudio.github.io/echoid-site/app/lumiere/ailes.webp was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. (https://syneostudio.github.io/echoid-site/app/?venu=:0)
+01-02 14:52:34.382 W/ECHOID  ( 6161): The resource https://syneostudio.github.io/echoid-site/app/lumiere/arche.webp was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. (https://syneostudio.github.io/echoid-site/app/?venu=:0)
+01-02 14:52:34.738 I/BlockstoreStorage( 5152): Clearing Blockstore Data for package fr.echoid.app [CONTEXT service_id=258 ]
+01-02 14:52:34.796 I/AndroidRuntime( 7082): Using default boot image
+01-02 14:52:34.796 I/AndroidRuntime( 7082): Leaving lock profiling enabled
+01-02 14:52:40.193 I/AndroidRuntime( 7298): Using default boot image
+01-02 14:52:40.193 I/AndroidRuntime( 7298): Leaving lock profiling enabled
+01-02 14:52:40.752 I/GCM-GMS ( 5152): Scheduling task to register GMS
+01-02 14:52:42.301 I/AlarmManager( 5053): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 117272]
+01-02 14:52:44.381 I/AndroidRuntime( 7419): Using default boot image
+01-02 14:52:44.381 I/AndroidRuntime( 7419): Leaving lock profiling enabled
+01-02 14:52:44.463 I/fr.echoid.app( 6161): Background concurrent copying GC freed 42048(2245KB) AllocSpace objects, 7(332KB) LOS objects, 49% free, 2495KB/4991KB, paused 33us,11us total 171.546ms
