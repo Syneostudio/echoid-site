@@ -50,3 +50,8 @@
  287 s  oui   … et, « OK » touché, le mot de Chrome ne revient pas
 
  287 s  — Chrome montre : la touche retour
+ 299 s  oui   le doigt ouvre « Mon salon »
+ 304 s  oui   … puis un réglage
+ 305 s  oui   « retour » ferme le réglage : com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity
+ 307 s  oui   … puis ramène à l’agenda : com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity
+ 310 s  oui   … puis quitte ECHOID : com.google.android.apps.nexuslauncher/.NexusLauncherActivity
