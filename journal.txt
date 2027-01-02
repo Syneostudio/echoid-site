@@ -752,3 +752,30 @@
 01-02 13:56:19.204 I/ImeTracker( 3326): fr.echoid.app:f83d7a83: onCancelled at PHASE_SERVER_SHOULD_HIDE
 01-02 13:56:19.283 I/GoogleInputMethodService( 4213): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=0 fieldName=null extras=null}, false)
 01-02 13:56:19.792 W/InputManager-JNI( 3326): Input channel object '87540a2 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:56:23.380 I/AndroidRuntime(12653): Using default boot image
+01-02 13:56:23.380 I/AndroidRuntime(12653): Leaving lock profiling enabled
+01-02 13:56:24.360 E/WakeLock( 7754): GCM_HB_ALARM release without a matched acquire!
+01-02 13:56:24.360 W/WakeLock( 7754): GCM_HB_ALARM counter does not exist
+01-02 13:56:24.394 I/AlarmManager( 7754): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 471373]
+01-02 13:56:24.395 E/WakeLock( 7754): GCM_CONN_ALARM release without a matched acquire!
+01-02 13:56:25.924 I/AlarmManager( 7754): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 461588]
+01-02 13:56:26.438 I/NetworkScheduler.Stats( 7754): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 453 [CONTEXT service_id=218 ]
+01-02 13:56:26.457 I/NetworkScheduler.Stats( 7754): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 53 uptime_millis: 53 exec_start_elapsed_seconds: 453 [CONTEXT service_id=218 ]
+01-02 13:56:27.422 E/ActivityTaskManager( 3326): setVisibility=false while transition is not collecting or finishing ActivityRecord{9e28e31 u0 fr.echoid.app/.Ecran t17} caller=com.android.server.wm.ActivityRecord.setVisibility:5287 com.android.server.wm.ActivityRecord.makeInvisible:6077 com.android.server.wm.EnsureActivitiesVisibleHelper.setActivityVisibilityState:226 com.android.server.wm.EnsureActivitiesVisibleHelper.process:144 com.android.server.wm.TaskFragment.updateActivityVisibilities:1157 com.android.server.wm.Task.lambda$ensureActivitiesVisible$20:4878 com.android.server.wm.Task.$r8$lambda$glAS06h6u0gde7lZWW7SuxTbP1w:0 com.android.server.wm.Task$$ExternalSyntheticLambda16.accept:0 
+01-02 13:56:31.738 I/AlarmManager( 7754): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 1019156]
+01-02 13:56:31.745 I/AlarmManager( 7754): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 1019163]
+01-02 13:56:31.748 E/WakeLock( 7754): GCM_CONN_ALARM release without a matched acquire!
+01-02 13:56:31.749 I/AlarmManager( 7754): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 1019168]
+01-02 13:56:34.795 I/ActivityTaskManager( 3326): Add Task{7afa916 #17 type=standard A=10193:fr.echoid.app} to hidden list because adding Task{ea72109 #18 type=standard A=10193:fr.echoid.app}
+01-02 13:56:34.800 I/ActivityTaskManager( 3326): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 13:56:34.826 I/Launcher.IconCache( 3788): Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:56:35.923 I/ActivityTaskManager( 3326): Displayed fr.echoid.app/.Ecran for user 0: +1s143ms
+01-02 13:56:35.984 I/ImeTracker( 3326): fr.echoid.app:9e11cf72: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-02 13:56:35.984 I/ImeTracker( 3326): fr.echoid.app:9e11cf72: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-02 13:56:35.989 I/GoogleInputMethodService( 4213): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=0 fieldName=null extras=null}, false)
+01-02 13:56:36.062 W/InputManager-JNI( 3326): Input channel object '4d0a105 fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 13:56:36.076 I/WindowManager( 3326): setOnBackInvokedCallback(): No window state for package:fr.echoid.app
+01-02 13:56:36.655 W/InputManager-JNI( 3326): Input channel object 'd61f3c Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:56:37.044 I/NetworkScheduler.Stats( 7754): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 464 [CONTEXT service_id=218 ]
+01-02 13:56:37.117 I/NetworkScheduler.Stats( 7754): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 167 uptime_millis: 167 exec_start_elapsed_seconds: 464 [CONTEXT service_id=218 ]
+01-02 13:56:38.187 E/ActivityTaskManager( 3326): setVisibility=false while transition is not collecting or finishing ActivityRecord{d3bf210 u0 fr.echoid.app/.Ecran t18} caller=com.android.server.wm.ActivityRecord.setVisibility:5287 com.android.server.wm.ActivityRecord.makeInvisible:6077 com.android.server.wm.EnsureActivitiesVisibleHelper.setActivityVisibilityState:226 com.android.server.wm.EnsureActivitiesVisibleHelper.process:144 com.android.server.wm.TaskFragment.updateActivityVisibilities:1157 com.android.server.wm.Task.lambda$ensureActivitiesVisible$20:4878 com.android.server.wm.Task.$r8$lambda$glAS06h6u0gde7lZWW7SuxTbP1w:0 com.android.server.wm.Task$$ExternalSyntheticLambda16.accept:0 

@@ -80,3 +80,7 @@
  443 s  oui   l’application prévient, et l’ancien navigateur ne sonne plus : [["Un téléphone, avec l’application","tout"]]
 
  443 s  — Chrome montre : sans internet
+ 455 s  oui   elle le dit
+ 456 s  oui   ECHOID s’ouvre dès qu’il revient
+
+ 461 s  — Chrome montre : la vraie lumière
