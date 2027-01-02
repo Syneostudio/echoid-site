@@ -191,3 +191,30 @@
 01-02 14:30:46.856 I/AndroidRuntime( 7776): Leaving lock profiling enabled
 01-02 14:30:49.255 I/AndroidRuntime( 7973): Using default boot image
 01-02 14:30:49.255 I/AndroidRuntime( 7973): Leaving lock profiling enabled
+01-02 14:30:52.230 I/MediaProvider( 4116): Open with lower FS for /storage/emulated/0/Download/.pending-1799505052-ECHOID.apk. Uid: 10150
+01-02 14:30:52.474 I/NetworkScheduler.Stats( 3857): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 148 [CONTEXT service_id=218 ]
+01-02 14:30:52.564 I/NetworkScheduler.Stats( 3857): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 125 uptime_millis: 125 exec_start_elapsed_seconds: 148 [CONTEXT service_id=218 ]
+01-02 14:30:54.060 I/JobSchedulerImpl( 4019): JobSchedulerImpl.schedule():91 Schedule task: mdd_periodical_task_MDD.MAINTENANCE.PERIODIC.GCM.TASK (id=-1115903610). Success.
+01-02 14:30:57.019 I/AndroidRuntime( 8156): Using default boot image
+01-02 14:30:57.019 I/AndroidRuntime( 8156): Leaving lock profiling enabled
+01-02 14:30:59.426 W/ActivityManager( 3125): Scheduling restart of crashed service com.google.android.gms/.gcm.GcmService in 21000ms for start-requested
+01-02 14:30:59.428 W/ActivityManager( 3125): Scheduling restart of crashed service com.google.android.gms/.gcm.nts.SchedulerService in 260998ms for start-requested
+01-02 14:30:59.540 I/AndroidRuntime( 8259): Using default boot image
+01-02 14:30:59.540 I/AndroidRuntime( 8259): Leaving lock profiling enabled
+01-02 14:31:00.325 I/AlarmManager( 8258): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 162806]
+01-02 14:31:01.114 I/AlarmManager( 8258): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 687355]
+01-02 14:31:01.173 I/AlarmManager( 8258): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 687413]
+01-02 14:31:01.194 I/AlarmManager( 8258): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 687435]
+01-02 14:31:01.833 I/AndroidRuntime( 8547): Using default boot image
+01-02 14:31:01.833 I/AndroidRuntime( 8547): Leaving lock profiling enabled
+01-02 14:31:02.568 I/NetworkScheduler.Stats( 8258): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 158 [CONTEXT service_id=218 ]
+01-02 14:31:02.611 I/NetworkScheduler.Stats( 8258): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 175 uptime_millis: 175 exec_start_elapsed_seconds: 158 [CONTEXT service_id=218 ]
+01-02 14:31:02.677 I/NetworkScheduler.Stats( 8258): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 158 [CONTEXT service_id=218 ]
+01-02 14:31:02.697 I/NetworkScheduler.Stats( 8258): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 22 uptime_millis: 22 exec_start_elapsed_seconds: 158 [CONTEXT service_id=218 ]
+01-02 14:31:03.918 I/MediaProvider( 4116): Open with lower FS for /storage/emulated/0/Download/.pending-1799505052-ECHOID.apk. Uid: 10150
+01-02 14:31:04.083 I/NetworkScheduler.Stats( 8258): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 160 [CONTEXT service_id=218 ]
+01-02 14:31:04.102 I/NetworkScheduler.Stats( 8258): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 41 uptime_millis: 41 exec_start_elapsed_seconds: 160 [CONTEXT service_id=218 ]
+01-02 14:31:08.290 I/AndroidRuntime( 8635): Using default boot image
+01-02 14:31:08.290 I/AndroidRuntime( 8635): Leaving lock profiling enabled
+01-02 14:31:10.463 I/AndroidRuntime( 8664): Using default boot image
+01-02 14:31:10.463 I/AndroidRuntime( 8664): Leaving lock profiling enabled
