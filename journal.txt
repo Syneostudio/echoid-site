@@ -68,3 +68,57 @@
 01-02 14:30:26.439 I/cr_VariationsUtils( 6543): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed"
 01-02 14:30:28.127 I/ActivityTaskManager( 4124): Displayed fr.echoid.app/.Ecran: +1s994ms
 01-02 14:30:28.331 I/GoogleInputMethodService( 4961): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 14:30:28.871 I/AndroidRuntime( 6747): Using default boot image
+01-02 14:30:28.871 I/AndroidRuntime( 6747): Leaving lock profiling enabled
+01-02 14:30:29.111 W/InputManager-JNI( 4124): Input channel object 'ce05b01 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 14:30:29.289 I/AiAiEcho( 5027): EchoSearch: AppFetcherImpl is initialized with [19] apps [time=58, reason=fr.echoid.app is added]
+01-02 14:30:30.787 I/AlarmManager( 4816): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 89062]
+01-02 14:30:31.406 E/WakeLock( 4816): GCM_HB_ALARM release without a matched acquire!
+01-02 14:30:31.406 W/WakeLock( 4816): GCM_HB_ALARM counter does not exist
+01-02 14:30:31.475 E/WakeLock( 4816): GCM_HB_ALARM release without a matched acquire!
+01-02 14:30:31.475 W/WakeLock( 4816): GCM_HB_ALARM counter does not exist
+01-02 14:30:31.772 I/GCM-GMS ( 5258): Scheduling task to register GMS
+01-02 14:30:31.776 I/BlockstoreStorage( 5258): Clearing Blockstore Data for package fr.echoid.app [CONTEXT service_id=258 ]
+01-02 14:30:32.062 W/GCM     ( 4816): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 14:30:32.063 W/GCM     ( 4816): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 14:30:32.064 I/FontLog ( 4816): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 14:30:32.442 E/UninstallPackageIntentO( 5258): Package still installed fr.echoid.app
+01-02 14:30:32.453 I/BlockstoreStorage( 5258): Clearing all the Blockstore Data for package fr.echoid.app [CONTEXT service_id=258 ]
+01-02 14:30:33.071 W/SQLiteLog( 5258): (28) double-quoted string literal: "fr.echoid.app"
+01-02 14:30:33.721 I/AndroidRuntime( 7039): Using default boot image
+01-02 14:30:33.721 I/AndroidRuntime( 7039): Leaving lock profiling enabled
+01-02 14:30:35.106 I/BlockstoreStorage( 5258): Clearing Blockstore Data for package fr.echoid.app [CONTEXT service_id=258 ]
+01-02 14:30:35.563 W/ECHOID  ( 6543): The resource https://syneostudio.github.io/echoid-site/app/lumiere/ailes.webp was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. (https://syneostudio.github.io/echoid-site/app/?venu=:0)
+01-02 14:30:35.563 W/ECHOID  ( 6543): The resource https://syneostudio.github.io/echoid-site/app/lumiere/arche.webp was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. (https://syneostudio.github.io/echoid-site/app/?venu=:0)
+01-02 14:30:35.572 W/GCM     ( 4816): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 14:30:35.576 W/GCM     ( 4816): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 14:30:35.577 I/FontLog ( 4816): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 14:30:36.995 I/GCM-GMS ( 5258): Registering GMS for direct boot.
+01-02 14:30:38.082 I/AndroidRuntime( 7371): Using default boot image
+01-02 14:30:38.082 I/AndroidRuntime( 7371): Leaving lock profiling enabled
+01-02 14:30:38.223 W/BroadcastQueue( 4124): Target SDK mismatch: receiver ActivityInfo{61cda9b com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4124, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 14:30:38.223 W/BroadcastQueue( 4124): Target SDK mismatch: receiver ActivityInfo{7a38b76 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4124, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 14:30:38.270 W/GCM-GMS ( 5258): Failed to get direct boot token: java.io.IOException: AUTHENTICATION_FAILED
+01-02 14:30:40.219 I/NetworkScheduler.Stats( 4816): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:7 exec_start_elapsed_seconds: 87 [CONTEXT service_id=218 ]
+01-02 14:30:40.496 I/NetworkScheduler.Stats( 4816): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:7 result: 3 elapsed_millis: 3832 uptime_millis: 3832 exec_start_elapsed_seconds: 87 [CONTEXT service_id=218 ]
+01-02 14:30:40.786 I/Icing   ( 5258): doRemovePackageData fr.echoid.app
+01-02 14:30:41.815 E/WakeLock( 4816): GCM_HB_ALARM release without a matched acquire!
+01-02 14:30:41.815 W/WakeLock( 4816): GCM_HB_ALARM counter does not exist
+01-02 14:30:41.819 E/WakeLock( 4816): GCM_HB_ALARM release without a matched acquire!
+01-02 14:30:41.819 W/WakeLock( 4816): GCM_HB_ALARM counter does not exist
+01-02 14:30:41.822 I/AlarmManager( 4816): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 105377]
+01-02 14:30:42.057 I/NetworkScheduler.Stats( 4816): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 95 [CONTEXT service_id=218 ]
+01-02 14:30:42.511 I/AndroidRuntime( 7529): Using default boot image
+01-02 14:30:42.511 I/AndroidRuntime( 7529): Leaving lock profiling enabled
+01-02 14:30:43.689 I/NetworkScheduler.Stats( 4816): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 1683 uptime_millis: 1683 exec_start_elapsed_seconds: 95 [CONTEXT service_id=218 ]
+01-02 14:30:44.424 I/NetworkScheduler.Stats( 4816): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 97 [CONTEXT service_id=218 ]
+01-02 14:30:44.437 I/GCM-GMS ( 5258): Registering GMS 745476177629
+01-02 14:30:44.775 W/GCM-GMS ( 5258): Failed to get registration: java.io.IOException: AUTHENTICATION_FAILED
+01-02 14:30:44.781 I/NetworkScheduler.Stats( 4816): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 3 elapsed_millis: 782 uptime_millis: 782 exec_start_elapsed_seconds: 97 [CONTEXT service_id=218 ]
+01-02 14:30:45.043 I/fr.echoid.app( 6543): Background concurrent copying GC freed 45969(2389KB) AllocSpace objects, 7(332KB) LOS objects, 49% free, 2528KB/5057KB, paused 61us,9us total 111.453ms
+01-02 14:30:45.498 I/NetworkScheduler.Stats( 4816): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 98 [CONTEXT service_id=218 ]
+01-02 14:30:45.594 I/NetworkScheduler.Stats( 4816): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 538 uptime_millis: 538 exec_start_elapsed_seconds: 98 [CONTEXT service_id=218 ]
+01-02 14:30:47.294 I/AndroidRuntime( 7700): Using default boot image
+01-02 14:30:47.294 I/AndroidRuntime( 7700): Leaving lock profiling enabled
+01-02 14:30:50.150 I/GCM-GMS ( 5258): Registering GMS for direct boot.
+01-02 14:30:50.181 I/NetworkScheduler.Stats( 4816): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 103 [CONTEXT service_id=218 ]
