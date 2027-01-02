@@ -22,3 +22,8 @@
  229 s  oui   la 1.1 prend la place de la 1.0, comme le ferait le patron : Ouvrir > ECHOID.apk > Paramètres > source > Mettre à jour
  229 s        touchés : Ouvrir > ECHOID.apk > Paramètres > source > Mettre à jour
  236 s        [22_installee] ECHOID | Application installée. | OK | Ouvrir
+ 259 s        [23_ouverte] Vue Web
+ 265 s  oui   Chrome montre ECHOID en plein écran, sans sa barre : ["com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity","pas de barre"]
+ 268 s  oui   … avec le lien gardé par Chrome (un faux, ici : ECHOID le refuse)
+
+ 268 s  6 réussis, 0 ratés

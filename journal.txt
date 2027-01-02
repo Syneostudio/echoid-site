@@ -372,3 +372,11 @@
 01-02 15:00:59.339 I/ImeTracker( 7826): fr.echoid.app:af5e0841: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
 01-02 15:00:59.356 I/GoogleInputMethodService( 3240): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
 01-02 15:00:59.367 W/PackageConfigPersister( 2470): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 15:01:12.663 I/AndroidRuntime( 8167): Using default boot image
+01-02 15:01:12.663 I/AndroidRuntime( 8167): Leaving lock profiling enabled
+01-02 15:01:18.302 I/AndroidRuntime( 8274): Using default boot image
+01-02 15:01:18.302 I/AndroidRuntime( 8274): Leaving lock profiling enabled
+01-02 15:01:21.036 I/AndroidRuntime( 8348): Using default boot image
+01-02 15:01:21.036 I/AndroidRuntime( 8348): Leaving lock profiling enabled
+01-02 15:01:22.047 I/NetworkScheduler.Stats( 2968): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 263 [CONTEXT service_id=218 ]
+01-02 15:01:22.055 I/NetworkScheduler.Stats( 2968): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 19 uptime_millis: 19 exec_start_elapsed_seconds: 263 [CONTEXT service_id=218 ]
