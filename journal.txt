@@ -202,3 +202,29 @@
 01-02 13:54:20.612 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 25 uptime_millis: 25 exec_start_elapsed_seconds: 143 [CONTEXT service_id=218 ]
 01-02 13:54:20.674 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 143 [CONTEXT service_id=218 ]
 01-02 13:54:20.689 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 22 uptime_millis: 22 exec_start_elapsed_seconds: 143 [CONTEXT service_id=218 ]
+01-02 13:54:23.967 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+01-02 13:54:23.987 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 38 uptime_millis: 38 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+01-02 13:54:24.130 I/MlBenchmarkInstaller( 9609): COMMITTED Extra package name: com.google.android.gms.gcm [CONTEXT service_id=340 ]
+01-02 13:54:24.477 I/LPGcmTaskChimeraService( 9609): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 13:54:24.894 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 147 [CONTEXT service_id=218 ]
+01-02 13:54:25.138 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 318 uptime_millis: 318 exec_start_elapsed_seconds: 147 [CONTEXT service_id=218 ]
+01-02 13:54:25.247 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 157930]
+01-02 13:54:25.353 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 148 [CONTEXT service_id=218 ]
+01-02 13:54:25.381 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 49 uptime_millis: 49 exec_start_elapsed_seconds: 148 [CONTEXT service_id=218 ]
+01-02 13:54:25.417 I/AndroidRuntime(10072): VM exiting with result code 0, cleanup skipped.
+01-02 13:54:25.484 I/AndroidRuntime(10093): VM exiting with result code 0, cleanup skipped.
+01-02 13:54:25.547 I/AndroidRuntime(10111): VM exiting with result code 0, cleanup skipped.
+01-02 13:54:25.604 I/AndroidRuntime(10129): VM exiting with result code 0, cleanup skipped.
+01-02 13:54:28.613 I/PTCommittedOperation( 9526): Receive new configuration for com.google.android.gms.gcm
+01-02 13:54:28.647 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 151 [CONTEXT service_id=218 ]
+01-02 13:54:28.650 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 17 uptime_millis: 17 exec_start_elapsed_seconds: 151 [CONTEXT service_id=218 ]
+01-02 13:54:38.737 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 161 [CONTEXT service_id=218 ]
+01-02 13:54:38.789 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 78 uptime_millis: 78 exec_start_elapsed_seconds: 161 [CONTEXT service_id=218 ]
+01-02 13:54:38.794 I/AndroidRuntime(10278): VM exiting with result code 0, cleanup skipped.
+01-02 13:54:38.873 I/AndroidRuntime(10298): VM exiting with result code 0, cleanup skipped.
+01-02 13:54:38.957 I/AndroidRuntime(10318): VM exiting with result code 0, cleanup skipped.
+01-02 13:54:40.483 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 163 [CONTEXT service_id=218 ]
+01-02 13:54:40.509 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 163 uptime_millis: 163 exec_start_elapsed_seconds: 163 [CONTEXT service_id=218 ]
+01-02 13:54:40.553 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 163 [CONTEXT service_id=218 ]
+01-02 13:54:40.570 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 25 uptime_millis: 25 exec_start_elapsed_seconds: 163 [CONTEXT service_id=218 ]
+01-02 13:54:43.590 I/A       ( 5600): NGA Sync: MDD Task: MDD.MAINTENANCE.PERIODIC.GCM.TASK done.

@@ -2,3 +2,4 @@
   79 s  oui   elle s’installe : Success
 
   79 s  — Sans Chrome : l’icône
+ 169 s  RATÉ  Sans Chrome : l’icône : la page ne répond pas
