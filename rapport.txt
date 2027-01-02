@@ -2,3 +2,6 @@
  100 s  oui   elle s’installe : Success
 
  100 s  — enquête : la touche retour
+ 192 s  RATÉ  enquête : la touche retour : la page ne répond pas
+
+ 192 s  1 réussis, 1 ratés
