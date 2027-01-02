@@ -68,3 +68,6 @@
  326 s  oui   il refuse
  333 s  oui   les choix restent là
  336 s  oui   il choisit : le téléphone redemande
+ 406 s  RATÉ  Chrome montre : il refuse d’abord, puis il choisit : la page ne répond plus
+
+ 406 s  — Chrome montre : bloquées dans les réglages
