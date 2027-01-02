@@ -457,3 +457,32 @@
 01-02 14:35:05.126 I/NetworkScheduler.Stats( 8258): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 16 uptime_millis: 16 exec_start_elapsed_seconds: 401 [CONTEXT service_id=218 ]
 01-02 14:35:05.132 I/AndroidRuntime(10947): Using default boot image
 01-02 14:35:05.132 I/AndroidRuntime(10947): Leaving lock profiling enabled
+01-02 14:35:07.796 I/AndroidRuntime(10993): Using default boot image
+01-02 14:35:07.796 I/AndroidRuntime(10993): Leaving lock profiling enabled
+01-02 14:35:10.399 I/AndroidRuntime(11018): Using default boot image
+01-02 14:35:10.399 I/AndroidRuntime(11018): Leaving lock profiling enabled
+01-02 14:35:12.934 I/AndroidRuntime(11045): Using default boot image
+01-02 14:35:12.934 I/AndroidRuntime(11045): Leaving lock profiling enabled
+01-02 14:35:15.466 I/AndroidRuntime(11072): Using default boot image
+01-02 14:35:15.466 I/AndroidRuntime(11072): Leaving lock profiling enabled
+01-02 14:35:17.466 I/ActivityTaskManager( 3125): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=fr.echoid.app/.Ecran} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 14:35:17.474 I/ActivityManager( 3125): Start proc 11105:fr.echoid.app/u0a193 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:35:17.530 I/fr.echoid.app(11105): Using CollectorTypeCC GC.
+01-02 14:35:17.531 W/fr.echoid.app(11105): Unexpected CPU variant for x86: x86_64.
+01-02 14:35:17.531 W/fr.echoid.app(11105): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+01-02 14:35:17.535 E/fr.echoid.app(11105): Not starting debugger since process cannot load the jdwp agent.
+01-02 14:35:17.573 I/fr.echoid.app(11105): Failed to add image file: Failed to find OatDexFile for DexFile /data/app/~~ia8Irrd7ZIIvDvDfS-YZHw==/fr.echoid.app-nYA_9RXCMmiuj_NEIbcEyQ==/base.apk (canonical path /data/app/~~ia8Irrd7ZIIvDvDfS-YZHw==/fr.echoid.app-nYA_9RXCMmiuj_NEIbcEyQ==/base.apk) in OatFile /data/app/~~tHYfV29sHAEHMVbOhLCeIg==/fr.echoid.app-f9BC8ZZTLz11UZPn2aDpGA==/oat/x86_64/base.odex
+01-02 14:35:17.599 W/fr.echoid.app(11105): Entry not found
+01-02 14:35:17.685 I/cr_VariationsUtils(11105): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed_new"
+01-02 14:35:17.685 I/cr_VariationsUtils(11105): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed"
+01-02 14:35:18.704 I/ActivityTaskManager( 3125): Displayed fr.echoid.app/.Ecran for user 0: +1s243ms
+01-02 14:35:19.002 I/AndroidRuntime(11207): Using default boot image
+01-02 14:35:19.002 I/AndroidRuntime(11207): Leaving lock profiling enabled
+01-02 14:35:19.539 W/InputManager-JNI( 3125): Input channel object 'bf4e944 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 14:35:22.056 I/AndroidRuntime(11262): Using default boot image
+01-02 14:35:22.056 I/AndroidRuntime(11262): Leaving lock profiling enabled
+01-02 14:35:24.605 I/AndroidRuntime(11289): Using default boot image
+01-02 14:35:24.605 I/AndroidRuntime(11289): Leaving lock profiling enabled
+01-02 14:35:27.169 I/AndroidRuntime(11316): Using default boot image
+01-02 14:35:27.169 I/AndroidRuntime(11316): Leaving lock profiling enabled
+01-02 14:35:27.613 W/ProcessStats( 3125): Tracking association SourceState{f31cc4f fr.echoid.app/10193 BTop #12208} whose proc state 2 is better than process ProcessState{18db039 com.google.android.gms/10128 pkg=com.google.android.gms} proc state 14 (36 skipped)
