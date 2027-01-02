@@ -40,3 +40,14 @@
  270 s  — Sans Chrome : une alerte, l’application derrière
  272 s        (Essai 103 : acceptée par Google, essai 1, 0 s)
  272 s  oui   elle sonne : 407 ms
+ 282 s  oui   touchée, elle ouvre l’application
+ 282 s  oui   … sur ce message : Mercredi 23 2 Jour Semaine Mois À rappeler 06 39 98 00 49 Client 16 Un message d’essai. Appeler C’est fait Lui noter un rendez-vous Fermer
+
+ 282 s  — Sans Chrome : deux alertes, touchées ensemble, l’application derrière
+ 284 s        (Essai 104 : acceptée par Google, essai 1, 0 s)
+ 284 s        (Essai 105 : acceptée par Google, essai 1, 0 s)
+ 285 s  oui   les deux sonnent
+ 296 s  oui   touchées ensemble, elles ouvrent l’agenda : agenda, 2 Jour Semaine Mois Mercredi 23 À rappeler 06 39 98 00 49 Client 16 Un message d’essai. Appeler C’est fait Lui noter un 
+ 296 s        restent : 2
+
+ 296 s  — Sans Chrome : le téléphone dort

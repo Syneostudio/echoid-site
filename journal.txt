@@ -388,3 +388,33 @@
 01-02 13:56:29.012 E/StackScroll( 4464): Heads up view disappearing 0|fr.echoid.app|1|message-103|10174 for ANIMATION_TYPE_ADD
 01-02 13:56:30.761 I/AndroidRuntime(11658): Using default boot image
 01-02 13:56:30.761 I/AndroidRuntime(11658): Leaving lock profiling enabled
+01-02 13:56:32.946 I/ActivityTaskManager( 4276): START u0 {act=fr.echoid.app.ALERTE.message-103 flg=0x10000000 cmp=fr.echoid.app/.Accueil (has extras)} from uid 10174
+01-02 13:56:32.982 I/ActivityTaskManager( 4276): START u0 {act=fr.echoid.app.ALERTE.message-103 flg=0x10400000 cmp=fr.echoid.app/.Secours (has extras)} from uid 10174
+01-02 13:56:32.984 W/ActivityTaskManager( 4276): Duplicate finish request for r=ActivityRecord{6703438 u0 fr.echoid.app/.Accueil} t9 f}}
+01-02 13:56:33.175 W/ziparchive( 4276): Unable to open '/data/app/~~XjEVIerWKy0mEtf0StE4bQ==/fr.echoid.app-YljzHTrhom4GVWIjF4YrTg==/base.dm': No such file or directory
+01-02 13:56:33.175 I/ActivityTaskManager( 4276): Displayed fr.echoid.app/.Secours: +214ms
+01-02 13:56:34.857 W/InputManager-JNI( 4276): Input channel object '2bb3176 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:56:37.365 I/InputDispatcher( 4276): aaf93b2 fr.echoid.app/fr.echoid.app.Secours (server) spent 2232ms processing FocusEvent(hasFocus=true)
+01-02 13:56:37.533 I/GoogleInputMethodService( 5260): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 13:56:39.613 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 842296]
+01-02 13:56:39.652 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 402334]
+01-02 13:56:39.889 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 842572]
+01-02 13:56:39.919 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 402334]
+01-02 13:56:39.920 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 842603]
+01-02 13:56:40.119 W/GCM     ( 9526): Invalid request, no callback for what: 3
+01-02 13:56:40.120 W/GCM     ( 9526): Invalid request, no callback for what: 3
+01-02 13:56:40.120 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 402334]
+01-02 13:56:40.349 E/NotificationService( 4276): Muting recently noisy 0|fr.echoid.app|1|message-105|10174
+01-02 13:56:42.119 E/StackScroll( 4464): Heads up view disappearing 0|fr.echoid.app|1|message-105|10174 for ANIMATION_TYPE_ADD
+01-02 13:56:42.311 E/StackScroll( 4464): Heads up view disappearing 0|fr.echoid.app|1|message-104|10174 for ANIMATION_TYPE_ADD
+01-02 13:56:43.865 I/AndroidRuntime(11747): Using default boot image
+01-02 13:56:43.865 I/AndroidRuntime(11747): Leaving lock profiling enabled
+01-02 13:56:46.127 I/ActivityTaskManager( 4276): START u0 {act=fr.echoid.app.ALERTE.message-105 flg=0x10000000 cmp=fr.echoid.app/.Accueil (has extras)} from uid 10174
+01-02 13:56:46.173 I/ActivityTaskManager( 4276): START u0 {act=fr.echoid.app.ALERTE.message-105 flg=0x10400000 cmp=fr.echoid.app/.Secours (has extras)} from uid 10174
+01-02 13:56:46.175 W/ActivityTaskManager( 4276): Duplicate finish request for r=ActivityRecord{dca6278 u0 fr.echoid.app/.Accueil} t9 f}}
+01-02 13:56:46.622 W/ziparchive( 4276): Unable to open '/data/app/~~XjEVIerWKy0mEtf0StE4bQ==/fr.echoid.app-YljzHTrhom4GVWIjF4YrTg==/base.dm': No such file or directory
+01-02 13:56:46.624 I/ActivityTaskManager( 4276): Displayed fr.echoid.app/.Secours: +486ms
+01-02 13:56:48.333 W/InputManager-JNI( 4276): Input channel object 'b0aa9b6 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:56:50.490 I/InputDispatcher( 4276): aaf93b2 fr.echoid.app/fr.echoid.app.Secours (server) spent 2563ms processing FocusEvent(hasFocus=true)
+01-02 13:56:50.693 I/GoogleInputMethodService( 5260): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 13:56:52.338 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 855021]
