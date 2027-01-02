@@ -1,0 +1,6 @@
+01-02 14:43:03.061 I/        (    0): AVX version of gcm_enc/dec engaged.
+01-02 14:43:14.861 W/PackageParsing(  534): Ignoring duplicate uses-permissions/uses-permissions-sdk-m: com.google.android.c2dm.permission.RECEIVE in package: com.google.android.gm at: Binary XML file line #309
+01-02 14:43:25.757 I/AndroidRuntime( 1003): VM exiting with result code 0, cleanup skipped.
+01-02 14:43:37.807 I/AndroidRuntime( 3046): Using default boot image
+01-02 14:43:37.807 I/AndroidRuntime( 3046): Leaving lock profiling enabled
+01-02 14:43:39.915 I/AndroidRuntime( 3329): VM exiting with result code 0, cleanup skipped.
