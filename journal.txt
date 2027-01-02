@@ -3,3 +3,14 @@
 01-02 13:38:14.760 I/AndroidRuntime(  299): Leaving lock profiling enabled
 01-02 13:38:19.924 W/PackageParsing(  500): Ignoring duplicate uses-permissions/uses-permissions-sdk-m: com.google.android.c2dm.permission.RECEIVE in package: com.google.android.gm at: Binary XML file line #337
 01-02 13:38:36.890 I/AndroidRuntime(  929): VM exiting with result code 0, cleanup skipped.
+01-02 13:39:13.929 I/AlarmManager( 1106): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 76018]
+01-02 13:39:14.037 I/GCM-GMS ( 1349): Scheduling task to register GMS
+01-02 13:39:14.201 I/SyncIntentOperation( 1349): Setting component enabled: com.google.android.gms.chromesync.sync.GcmBroadcastReceiver [CONTEXT service_id=80 ]
+01-02 13:39:15.306 E/WakeLock( 1106): GCM_HB_ALARM release without a matched acquire!
+01-02 13:39:15.306 W/WakeLock( 1106): GCM_HB_ALARM counter does not exist
+01-02 13:39:15.610 E/WakeLock( 1106): GCM_HB_ALARM release without a matched acquire!
+01-02 13:39:15.610 W/WakeLock( 1106): GCM_HB_ALARM counter does not exist
+01-02 13:39:15.613 I/AlarmManager( 1106): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 86696]
+01-02 13:39:18.603 E/constellation( 1349): [event_manager] Couldn't get GCM token
+01-02 13:39:18.852 I/NetworkScheduler.Stats( 1106): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 79 [CONTEXT service_id=218 ]
+01-02 13:39:20.571 I/NetworkScheduler.Stats( 1106): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 2293 uptime_millis: 2293 exec_start_elapsed_seconds: 79 [CONTEXT service_id=218 ]
