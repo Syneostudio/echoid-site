@@ -415,3 +415,16 @@
 01-02 13:52:24.026 I/NotificationListener( 2993): Handling notification state refresh for fr.echoid.app#0
 01-02 13:52:40.898 I/AppsFilter( 2635): interaction: PackageSetting{81fb0cf fr.echoid.app/10217} -> PackageSetting{a025960 com.google.android.apps.photos/10160} BLOCKED
 01-02 13:52:42.367 I/AppsFilter( 2635): interaction: PackageSetting{81fb0cf fr.echoid.app/10217} -> PackageSetting{65ebd27 com.google.android.apps.photos/10160} BLOCKED
+01-02 13:53:13.847 I/ActivityTaskManager( 2635): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 cmp=fr.echoid.app/.Ecran} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 13:53:14.454 I/ActivityTaskManager( 2635): Displayed fr.echoid.app/.Ecran for user 0: +609ms
+01-02 13:53:14.633 I/ImeTracker( 2635): fr.echoid.app:cd88ddf0: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 13:53:14.650 I/GoogleInputMethodService( 3375): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 13:53:14.658 I/ImeTracker( 8107): fr.echoid.app:cd88ddf0: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 13:53:14.686 W/PackageConfigPersister( 2635): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 13:53:20.913 I/NotificationListener( 2993): Handling notification state refresh for fr.echoid.app#0
+01-02 13:53:21.880 I/AndroidRuntime( 8861): VM exiting with result code 0, cleanup skipped.
+01-02 13:53:23.508 I/ActivityTaskManager( 2635): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 cmp=fr.echoid.app/.Ecran} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=2
+01-02 13:53:24.051 I/ImeTracker( 2635): fr.echoid.app:1c2616f1: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 13:53:24.069 I/GoogleInputMethodService( 3375): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 13:53:24.079 W/PackageConfigPersister( 2635): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 13:53:24.101 I/ImeTracker( 8107): fr.echoid.app:1c2616f1: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
