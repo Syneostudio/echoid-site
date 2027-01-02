@@ -262,3 +262,25 @@
 01-02 14:30:38.052 I/NetworkScheduler.Stats( 8441): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 123 uptime_millis: 123 exec_start_elapsed_seconds: 102 [CONTEXT service_id=218 ]
 01-02 14:30:38.145 I/AndroidRuntime( 8966): Using default boot image
 01-02 14:30:38.145 I/AndroidRuntime( 8966): Leaving lock profiling enabled
+01-02 14:30:39.269 I/LPGcmTaskChimeraService( 8523): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 14:30:40.351 I/AndroidRuntime( 9007): Using default boot image
+01-02 14:30:40.351 I/AndroidRuntime( 9007): Leaving lock profiling enabled
+01-02 14:30:42.316 I/AndroidRuntime( 9029): Using default boot image
+01-02 14:30:42.316 I/AndroidRuntime( 9029): Leaving lock profiling enabled
+01-02 14:30:44.899 W/PhenotypeConfigurationU( 8441): Update for unknown DeviceConfig package com.google.android.gms.gcm [CONTEXT service_id=204 ]
+01-02 14:30:44.899 W/PhenotypeConfigurationU( 8441): bqxl: No package exists for config package: com.google.android.gms.gcm
+01-02 14:30:45.179 I/PTCommittedOperation( 8441): Receive new configuration for com.google.android.gms.gcm
+01-02 14:30:45.300 I/NetworkScheduler.Stats( 8441): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 109 [CONTEXT service_id=218 ]
+01-02 14:30:45.352 I/NetworkScheduler.Stats( 8441): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 64 uptime_millis: 64 exec_start_elapsed_seconds: 109 [CONTEXT service_id=218 ]
+01-02 14:30:47.080 I/AndroidRuntime( 9101): Using default boot image
+01-02 14:30:47.080 I/AndroidRuntime( 9101): Leaving lock profiling enabled
+01-02 14:30:49.074 I/AndroidRuntime( 9131): Using default boot image
+01-02 14:30:49.074 I/AndroidRuntime( 9131): Leaving lock profiling enabled
+01-02 14:30:50.160 I/AccessibilityNodeInfoDumper( 9131): Null child 0/2, parent: android.view.accessibility.AccessibilityNodeInfo@1bb5c; boundsInParent: Rect(0, 147 - 413, 935); boundsInScreen: Rect(0, 210 - 1084, 2276); packageName: com.android.chrome; className: android.webkit.WebView; text: ECHOID pour Android; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: true; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: true; importantForAccessibility: false; visible: true; actions: [AccessibilityAction: ACTION_NEXT_HTML_ELEMENT - null, AccessibilityAction: ACTION_PREVIOUS_HTML_ELEMENT - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null, AccessibilityAction: ACTION_CONTEXT_CLICK - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_CLEAR_FOCUS - null, AccessibilityAction: ACTION_CLEAR_ACCESSIBILITY_FOCUS - null]
+01-02 14:30:50.161 I/AccessibilityNodeInfoDumper( 9131): Null child 1/2, parent: android.view.accessibility.AccessibilityNodeInfo@1bb5c; boundsInParent: Rect(0, 147 - 413, 935); boundsInScreen: Rect(0, 210 - 1084, 2276); packageName: com.android.chrome; className: android.webkit.WebView; text: ECHOID pour Android; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: true; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: true; importantForAccessibility: false; visible: true; actions: [AccessibilityAction: ACTION_NEXT_HTML_ELEMENT - null, AccessibilityAction: ACTION_PREVIOUS_HTML_ELEMENT - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null, AccessibilityAction: ACTION_CONTEXT_CLICK - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_CLEAR_FOCUS - null, AccessibilityAction: ACTION_CLEAR_ACCESSIBILITY_FOCUS - null]
+01-02 14:30:55.284 I/AndroidRuntime( 9161): Using default boot image
+01-02 14:30:55.284 I/AndroidRuntime( 9161): Leaving lock profiling enabled
+01-02 14:30:57.433 I/AndroidRuntime( 9187): Using default boot image
+01-02 14:30:57.433 I/AndroidRuntime( 9187): Leaving lock profiling enabled
+01-02 14:30:59.399 I/AndroidRuntime( 9205): Using default boot image
+01-02 14:30:59.399 I/AndroidRuntime( 9205): Leaving lock profiling enabled
