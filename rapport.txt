@@ -50,3 +50,10 @@
 
  292 s  — Chrome montre : Chrome se met à jour, puis notre programme s’arrête
  294 s        pile : Hist  #0: u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7}
+ 304 s  oui   l’icône rouvre ECHOID du premier coup : com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity
+ 306 s  oui   notre programme arrêté, la page reste : com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity
+ 306 s        (Essai 105 : acceptée par Google, essai 1, 0 s)
+ 306 s  oui   … et une alerte sonne quand même : 300 ms
+ 310 s  oui   « retour » quitte ECHOID, sans le rouvrir : com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+
+ 310 s  — Chrome montre : les permettre
