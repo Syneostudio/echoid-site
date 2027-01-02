@@ -2,3 +2,4 @@
   77 s  oui   elle s’installe : Success
 
   77 s  — la lumière se perd
+  93 s  oui   la page s’ouvre
