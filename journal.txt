@@ -22,3 +22,91 @@
 01-02 13:29:49.821 I/WM-WorkerWrapper( 3114): Worker result SUCCESS for Work [ id=c18eeb31-1b9c-41e5-ad06-899a564b3782, tags={ com.google.android.libraries.inputmethod.mdd.MDDTaskScheduler$Worker,mdd_periodical_task_MDD.MAINTENANCE.PERIODIC.GCM.TASK } ]
 01-02 13:29:53.585 I/AlarmManager( 2833): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 92300]
 01-02 13:29:53.876 I/SyncIntentOperation( 3279): Setting component enabled: com.google.android.gms.chromesync.sync.GcmBroadcastReceiver [CONTEXT service_id=80 ]
+01-02 13:29:59.818 W/WakeLock( 2833): GCM_HB_ALARM release without a matched acquire!
+01-02 13:29:59.933 W/WakeLock( 2833): GCM_HB_ALARM counter does not exist
+01-02 13:30:01.385 E/constellation( 3279): [event_manager] Couldn't get GCM token
+01-02 13:30:04.342 W/WakeLock( 2833): GCM_HB_ALARM release without a matched acquire!
+01-02 13:30:04.344 W/WakeLock( 2833): GCM_HB_ALARM counter does not exist
+01-02 13:30:04.347 I/AlarmManager( 2833): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 113062]
+01-02 13:30:07.670 W/ylu     ( 3225): 	at gcmx.c(PG:33)
+01-02 13:30:07.670 W/ylu     ( 3225): 	at gcmx.M(PG:23)
+01-02 13:30:07.670 W/ylu     ( 3225): 	at gcmx.O(PG:12)
+01-02 13:30:08.501 I/PackageManager( 2340): installation completed for package:fr.echoid.app. Final code path: /data/app/~~Xroxa5zi9w0MOG6-TI6g9Q==/fr.echoid.app-xjDSqYrRgHZ-40MsMFQDvA==
+01-02 13:30:08.501 I/AppsFilter( 2340): interaction: PackageSetting{e9bd6d9 com.android.microdroid.empty_payload/10206} -> PackageSetting{7fa7091 fr.echoid.app/10216} BLOCKED
+01-02 13:30:08.654 I/AppsFilter( 2340): interaction: PackageSetting{7fa7091 fr.echoid.app/10216} -> PackageSetting{2e0cb7f com.google.android.documentsui/10103} BLOCKED
+01-02 13:30:09.037 I/ActivityManager( 2340): Force stopping fr.echoid.app appid=10216 user=0: from pid 4385
+01-02 13:30:09.044 I/AppsFilter( 2340): interaction: PackageSetting{9108a35 com.android.microdroid.empty_payload/10206} -> PackageSetting{252eca fr.echoid.app/10216} BLOCKED
+01-02 13:30:09.048 I/SatelliteAppTracker( 2722): onPackageAdded : fr.echoid.app
+01-02 13:30:09.083 I/SafetyLabelChangedBroadcastReceiver( 2901): received broadcast packageName: fr.echoid.app, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+01-02 13:30:09.090 W/VvmPkgInstalledRcvr( 2722): carrierVvmPkgAdded: carrier vvm packages doesn't contain fr.echoid.app
+01-02 13:30:09.252 I/ActivityManager( 2340): Force stopping fr.echoid.app appid=10216 user=-1: deletePackageX
+01-02 13:30:09.283 I/AppsFilter( 2340): interaction: PackageSetting{51f6460 com.android.microdroid.empty_payload/10206} -> PackageSetting{655cc38 fr.echoid.app/10216} BLOCKED
+01-02 13:30:09.317 I/AiAiEcho( 3202): AppFetcherImplV2 updateApps package:[fr.echoid.app], userId:[0], reason:[package is added.].
+01-02 13:30:09.331 I/SdkSandboxManager( 2340): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10216, mPackageName='fr.echoid.app, mAppProcessToken='null'}
+01-02 13:30:09.332 I/AppWidgetServiceImpl( 2340): Updating package stopped masked state for uid 10216 package fr.echoid.app isStopped true
+01-02 13:30:10.070 W/PermissionService( 2340): getPermissionFlags: Unknown package fr.echoid.app
+01-02 13:30:10.070 W/PermissionService( 2340): updatePermissionFlags: Unknown package fr.echoid.app
+01-02 13:30:10.070 W/PermissionService( 2340): getPermissionFlags: Unknown package fr.echoid.app
+01-02 13:30:10.070 W/PermissionService( 2340): updatePermissionFlags: Unknown package fr.echoid.app
+01-02 13:30:10.143 W/ziparchive( 2340): Unable to open '/data/app/~~Xroxa5zi9w0MOG6-TI6g9Q==/fr.echoid.app-xjDSqYrRgHZ-40MsMFQDvA==/base.apk': No such file or directory
+01-02 13:30:10.146 E/system_server( 2340): Failed to open APK '/data/app/~~Xroxa5zi9w0MOG6-TI6g9Q==/fr.echoid.app-xjDSqYrRgHZ-40MsMFQDvA==/base.apk': I/O error
+01-02 13:30:10.169 W/ResourcesManager( 2340): failed to preload asset path '/data/app/~~Xroxa5zi9w0MOG6-TI6g9Q==/fr.echoid.app-xjDSqYrRgHZ-40MsMFQDvA==/base.apk'
+01-02 13:30:10.169 W/ResourcesManager( 2340): java.io.IOException: Failed to load asset path /data/app/~~Xroxa5zi9w0MOG6-TI6g9Q==/fr.echoid.app-xjDSqYrRgHZ-40MsMFQDvA==/base.apk
+01-02 13:30:10.184 W/ziparchive( 2340): Unable to open '/data/app/~~Xroxa5zi9w0MOG6-TI6g9Q==/fr.echoid.app-xjDSqYrRgHZ-40MsMFQDvA==/base.apk': No such file or directory
+01-02 13:30:10.184 E/system_server( 2340): Failed to open APK '/data/app/~~Xroxa5zi9w0MOG6-TI6g9Q==/fr.echoid.app-xjDSqYrRgHZ-40MsMFQDvA==/base.apk': I/O error
+01-02 13:30:10.184 E/ResourcesManager( 2340): failed to add asset path '/data/app/~~Xroxa5zi9w0MOG6-TI6g9Q==/fr.echoid.app-xjDSqYrRgHZ-40MsMFQDvA==/base.apk'
+01-02 13:30:10.184 E/ResourcesManager( 2340): java.io.IOException: Failed to load asset path /data/app/~~Xroxa5zi9w0MOG6-TI6g9Q==/fr.echoid.app-xjDSqYrRgHZ-40MsMFQDvA==/base.apk
+01-02 13:30:10.218 E/UsbProfileGroupSettingsManager( 2340): handlePackageUpdate could not find package 0/fr.echoid.app
+01-02 13:30:10.218 E/UsbProfileGroupSettingsManager( 2340): android.content.pm.PackageManager$NameNotFoundException: fr.echoid.app
+01-02 13:30:10.359 E/BackupTransportManager( 2340): [UserID:0] Trying to register transports from package not found fr.echoid.app
+01-02 13:30:10.414 E/NotificationPrefHelper( 2340): could not restore fr.echoid.app
+01-02 13:30:10.414 E/NotificationPrefHelper( 2340): android.content.pm.PackageManager$NameNotFoundException: fr.echoid.app
+01-02 13:30:10.689 I/ActivityManager( 2340): Force stopping fr.echoid.app appid=10216 user=0: pkg removed
+01-02 13:30:11.111 I/GCM     ( 3279): Checking if the GCM ID is available and maybe schedule a task to register GMS if not.
+01-02 13:30:11.204 W/hucc    ( 3279): 	at ggcm.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+01-02 13:30:11.212 I/GCM-GMS ( 3279): Scheduling task to register GMS
+01-02 13:30:11.330 I/PackageManager( 2340): installation completed for package:fr.echoid.app. Final code path: /data/app/~~Hjx4yBDXLvvQy5s8tpu4qg==/fr.echoid.app-yWVwQLUXI7RwB0Xb8OYmxw==
+01-02 13:30:11.334 I/AppsFilter( 2340): interaction: PackageSetting{9108a35 com.android.microdroid.empty_payload/10206} -> PackageSetting{27e6da4 fr.echoid.app/10217} BLOCKED
+01-02 13:30:11.863 I/AppsFilter( 2340): interaction: PackageSetting{9108a35 com.android.microdroid.empty_payload/10206} -> PackageSetting{9b49e5d fr.echoid.app/10217} BLOCKED
+01-02 13:30:11.864 I/ActivityTaskManager( 2340): START u0 {flg=0x10000000 xflg=0x5 cmp=fr.echoid.app/.Ecran (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 13:30:11.966 I/AppWidgetServiceImpl( 2340): removeHostsAndProvidersForPackageLocked() pkg=fr.echoid.app userId=0
+01-02 13:30:11.967 I/ActivityManager( 2340): Start proc 4468:fr.echoid.app/u0a217 for top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:30:12.075 I/ConditionProviders( 2340): Disallowing condition provider fr.echoid.app (userSet: true)
+01-02 13:30:12.805 I/fr.echoid.app( 4468): Late-enabling -Xcheck:jni
+01-02 13:30:12.872 I/fr.echoid.app( 4468): Using CollectorTypeCMC GC.
+01-02 13:30:12.873 W/fr.echoid.app( 4468): Unexpected CPU variant for x86: x86_64.
+01-02 13:30:12.873 W/fr.echoid.app( 4468): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+01-02 13:30:12.880 I/AppsFilter( 2340): interaction: PackageSetting{9b49e5d fr.echoid.app/10217} -> PackageSetting{848da62 com.google.android.dialer/10137} BLOCKED
+01-02 13:30:13.198 I/fr.echoid.app( 4468): AssetManager2(0x76ae4ada1eb8) locale list changing from [] to [fr-FR]
+01-02 13:30:13.479 I/Telecom ( 2340): CarModeTracker: Package fr.echoid.app is not tracked.: SSH.oR@ALo🔒
+01-02 13:30:13.741 I/fr.echoid.app( 4468): AssetManager2(0x76ae4ada7f98) locale list changing from [] to [fr-FR]
+01-02 13:30:13.742 I/fr.echoid.app( 4468): AssetManager2(0x76ae4ada2818) locale list changing from [] to [fr-FR]
+01-02 13:30:13.792 I/RollbackManager( 2340): broadcast=ACTION_PACKAGE_FULLY_REMOVED pkg=fr.echoid.app
+01-02 13:30:14.194 I/fr.echoid.app( 4468): AssetManager2(0x76ae4ada7638) locale list changing from [] to [fr-FR]
+01-02 13:30:14.210 I/fr.echoid.app( 4468): AssetManager2(0x76ae4ada5d38) locale list changing from [] to [fr-FR]
+01-02 13:30:14.213 I/fr.echoid.app( 4468): AssetManager2(0x76ae4adabaf8) locale list changing from [] to [fr-FR]
+01-02 13:30:14.253 I/fr.echoid.app( 4468): AssetManager2(0x76ae4adaa838) locale list changing from [] to [fr-FR]
+01-02 13:30:14.438 W/fr.echoid.app( 4468): Failed to find entry 'classes.dex': Entry not found
+01-02 13:30:15.331 I/cr_VariationsUtils( 4468): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed_new"
+01-02 13:30:15.331 I/cr_VariationsUtils( 4468): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed"
+01-02 13:30:15.347 I/AiAiEcho( 3202): AppFetcherImplV2 updateApps package:[fr.echoid.app], userId:[0], reason:[package is added.].
+01-02 13:30:15.359 E/AppHibernationService( 2340): Package fr.echoid.app is not installed for user 0
+01-02 13:30:15.359 E/AppHibernationService( 2340): Package fr.echoid.app is not installed for any user
+01-02 13:30:15.397 E/AppHibernationService( 2340): Package fr.echoid.app is not installed for user 0
+01-02 13:30:15.397 E/AppHibernationService( 2340): Package fr.echoid.app is not installed for any user
+01-02 13:30:15.567 I/fr.echoid.app( 4468): AssetManager2(0x76ae4ad9e678) locale list changing from [] to [fr-FR]
+01-02 13:30:15.570 I/SatelliteAppTracker( 2722): onPackageRemoved : fr.echoid.app
+01-02 13:30:15.574 I/fr.echoid.app( 4468): AssetManager2(0x76ae4ada9898) locale list changing from [] to [fr-FR]
+01-02 13:30:15.577 I/SatelliteAppTracker( 2722): onPackageAdded : fr.echoid.app
+01-02 13:30:15.609 I/AppWidgetServiceImpl( 2340): Updating package stopped masked state for uid 10217 package fr.echoid.app isStopped false
+01-02 13:30:15.613 I/SdkSandboxManager( 2340): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10217, mPackageName='fr.echoid.app, mAppProcessToken='null'}
+01-02 13:30:15.736 I/BLASTSyncEngine( 2340): Unfinished container: Task{7791121 #7 type=standard A=10217:fr.echoid.app}
+01-02 13:30:15.736 I/BLASTSyncEngine( 2340):   ActivityRecord{13480840 u0 fr.echoid.app/.Ecran t7} is relaunching
+01-02 13:30:15.736 I/BLASTSyncEngine( 2340):   Window{a48dd4 u0 Splash Screen fr.echoid.app} READY_TO_SHOW
+01-02 13:30:15.736 I/BLASTSyncEngine( 2340): Unfinished container: ActivityRecord{13480840 u0 fr.echoid.app/.Ecran t7}
+01-02 13:30:15.736 I/BLASTSyncEngine( 2340):   ActivityRecord{13480840 u0 fr.echoid.app/.Ecran t7} is relaunching
+01-02 13:30:15.736 I/BLASTSyncEngine( 2340):   Window{a48dd4 u0 Splash Screen fr.echoid.app} READY_TO_SHOW
+01-02 13:30:15.856 W/VvmPkgInstalledRcvr( 2722): carrierVvmPkgAdded: carrier vvm packages doesn't contain fr.echoid.app
+01-02 13:30:16.250 I/AppsFilter( 2340): interaction: PackageSetting{44d8250 com.android.microdroid.empty_payload/10206} -> PackageSetting{c950c49 fr.echoid.app/10217} BLOCKED
+01-02 13:30:16.509 I/Blockstore( 3279): [DataStoreImpl] Clearing Blockstore Data for package fr.echoid.app [CONTEXT service_id=258 ]
+01-02 13:30:16.593 I/AiAiEcho( 3202): AppFetcherImplV2 onPackageRemoved fr.echoid.app.
