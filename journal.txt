@@ -393,3 +393,4 @@
 01-02 13:53:06.859 I/ActivityTaskManager( 4256): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} from uid 2000
 01-02 13:53:07.161 W/ziparchive( 4256): Unable to open '/data/app/~~PYdYxJDazW_YkQ9n4BnqBA==/fr.echoid.app-ZrK6TqqqDREf8zOVYwJpyQ==/base.dm': No such file or directory
 01-02 13:53:07.275 I/GoogleInputMethodService( 5126): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 13:53:22.358 W/InputManager-JNI( 4256): Input channel object 'dcdf6fb fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
