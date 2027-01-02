@@ -64,3 +64,18 @@ runner      2885  352 31.7 6967548 5191224 ?     Sl   13:01  13:51 /usr/local/li
 runner      2992  4.0  0.2 1067472 38912 ?       Sl   13:01   0:09 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
 root        2406  2.0  0.7 1439924 116912 ?      Sl   12:58   0:07 /tmp/provjobd1032620110
 runner      2480  1.0  0.8 274360760 138160 ?    Sl   13:00   0:03 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker sp
+[   10.386943] loop0: detected capacity change from 0 to 8
+[   10.399593] block nvme0n1: No UUID available providing old NGUID
+[   10.578744] NET: Registered PF_QIPCRTR protocol family
+[   10.645601] audit: type=1400 audit(1798894724.865:190): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/usr/lib/snapd/snap-confine" pid=1265 comm="apparmor_parser"
+[   11.073367] audit: type=1400 audit(1798894725.293:191): apparmor="STATUS" operation="profile_load" profile="unconfined" name="docker-default" pid=1454 comm="apparmor_parser"
+[   11.294069] Initializing XFRM netlink socket
+[   11.313044] bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
+[   11.340282] systemd-fstab-generator[1660]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   14.976365] systemd-fstab-generator[1911]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   15.296112] systemd-fstab-generator[1981]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   15.583321] systemd-fstab-generator[2062]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   16.469587] systemd-fstab-generator[2361]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   16.728092] Adding 3145724k swap on /swapfile.  Priority:-1 extents:22 across:153100288k SS
+[   48.891928] hv_balloon: Max. dynamic memory size: 16384 MB
+[  148.481031] kvm: kvm [2885]: vcpu0, guest rIP: 0xffffffff8dc09cbd Unhandled WRMSR(0xc0010007) = 0xffff
