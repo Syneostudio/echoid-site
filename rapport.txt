@@ -53,3 +53,5 @@
  296 s  — Sans Chrome : le téléphone dort
  317 s        (Essai 106 : acceptée par Google, essai 1, 0 s)
  317 s  oui   endormi (IDLE), elle sonne : 301 ms
+
+ 321 s  — Sans Chrome : le téléphone dort, et l’application est fermée

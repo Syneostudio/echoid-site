@@ -423,3 +423,8 @@
 01-02 13:57:12.394 W/GCM     ( 9526): Invalid request, no callback for what: 3
 01-02 13:57:12.694 W/BroadcastQueue( 4276): Background execution not allowed: receiving Intent { act=android.intent.action.ACTION_POWER_CONNECTED flg=0x4000010 (has extras) } to com.google.android.gms/.gcm.nts.SchedulerReceiver
 01-02 13:57:12.777 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 875460]
+01-02 13:57:19.070 I/ActivityManager( 4276): Killing 11147:fr.echoid.app/u0a174 (adj 700): kill background
+01-02 13:57:19.082 W/UsageStatsService( 4276): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Secours event : 23 instanceId : 56344451)
+01-02 13:57:19.096 I/WindowManager( 4276): WIN DEATH: Window{aaf93b2 u0 fr.echoid.app/fr.echoid.app.Secours}
+01-02 13:57:19.096 W/InputManager-JNI( 4276): Input channel object 'aaf93b2 fr.echoid.app/fr.echoid.app.Secours (client)' was disposed without first being removed with the input manager!
+01-02 13:57:21.680 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 884363]
