@@ -105,3 +105,16 @@
 01-02 14:53:03.240 I/NetworkScheduler.Stats( 5053): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 121 [CONTEXT service_id=218 ]
 01-02 14:53:03.241 W/GCM-GMS ( 5152): Failed to get registration: java.io.IOException: AUTHENTICATION_FAILED
 01-02 14:53:03.899 I/NetworkScheduler.Stats( 5053): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 3 elapsed_millis: 878 uptime_millis: 878 exec_start_elapsed_seconds: 121 [CONTEXT service_id=218 ]
+01-02 14:53:16.160 I/AndroidRuntime( 8404): Using default boot image
+01-02 14:53:16.160 I/AndroidRuntime( 8404): Leaving lock profiling enabled
+01-02 14:53:18.589 I/AndroidRuntime( 8606): Using default boot image
+01-02 14:53:18.589 I/AndroidRuntime( 8606): Leaving lock profiling enabled
+01-02 14:53:19.551 I/RecoverableKeyStoreGms( 5152): [RecoverableKeyStoreGmsInitOperation] Enabling com.google.android.gms.auth.folsom.service.GcmReceiverService.
+01-02 14:53:19.645 I/GCM-GMS ( 5152): Scheduling task to register GMS
+01-02 14:53:20.942 I/AndroidRuntime( 8799): Using default boot image
+01-02 14:53:20.942 I/AndroidRuntime( 8799): Leaving lock profiling enabled
+01-02 14:53:23.573 I/MediaProvider( 5431): Open with lower FS for /storage/emulated/0/Download/.pending-1799506403-ECHOID.apk. Uid: 10125
+01-02 14:53:27.217 I/RecoverableKeyStoreGms( 5152): [RecoverableKeyStoreGmsInitOperation] com.google.android.gms.auth.folsom.service.GcmReceiverService is already enabled. Ignore.
+01-02 14:53:27.545 I/GCM-GMS ( 5152): Scheduling task to register GMS
+01-02 14:53:27.716 I/AndroidRuntime( 9008): Using default boot image
+01-02 14:53:27.716 I/AndroidRuntime( 9008): Leaving lock profiling enabled
