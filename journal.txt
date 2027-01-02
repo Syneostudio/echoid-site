@@ -438,3 +438,48 @@
 01-02 14:37:24.236 I/artd    ( 8107): GetBestInfo: odex next to the dex file (/data/app/~~YXBnbRlUJiu_QjqqVxNZfg==/fr.echoid.app-U-XBXyeOmbYHYsFTWMqdEA==/oat/x86_64/base.odex) is kOatUpToDate with filter 'verify' executable 'false'
 01-02 14:37:24.537 I/AndroidRuntime( 8772): Using default boot image
 01-02 14:37:24.540 I/AndroidRuntime( 8772): Leaving lock profiling enabled
+01-02 14:37:27.424 I/AndroidRuntime( 8789): Using default boot image
+01-02 14:37:27.424 I/AndroidRuntime( 8789): Leaving lock profiling enabled
+01-02 14:37:30.555 I/AndroidRuntime( 8807): Using default boot image
+01-02 14:37:30.555 I/AndroidRuntime( 8807): Leaving lock profiling enabled
+01-02 14:37:33.728 I/AndroidRuntime( 8824): Using default boot image
+01-02 14:37:33.728 I/AndroidRuntime( 8824): Leaving lock profiling enabled
+01-02 14:37:36.785 I/AndroidRuntime( 8842): Using default boot image
+01-02 14:37:36.785 I/AndroidRuntime( 8842): Leaving lock profiling enabled
+01-02 14:37:39.747 I/PackageManager( 2593): Update package fr.echoid.app code path from /data/app/~~YXBnbRlUJiu_QjqqVxNZfg==/fr.echoid.app-U-XBXyeOmbYHYsFTWMqdEA== to /data/app/vmdl1734094958.tmp; Retain data and using new
+01-02 14:37:39.788 I/ArtService( 2593): Adjusting the compiler filter for 'fr.echoid.app' from 'speed-profile' to 'verify' because there is no valid profile
+01-02 14:37:39.857 I/artd    ( 8107): GetBestInfo: /data/app/~~TkQfWVPD9glSh9ZKuXKAyQ==/fr.echoid.app-kNuPmnKuNFXRhFBf9anMgA==/base.apk has no usable artifacts
+01-02 14:37:39.873 I/artd    ( 8107): Running dex2oat: /apex/com.android.art/bin/art_exec --drop-capabilities --set-task-profile=Dex2OatBootComplete --set-priority=background --keep-fds=7:8:9:10 -- /apex/com.android.art/bin/dex2oat64 --zip-fd=7 --zip-location=/data/app/~~TkQfWVPD9glSh9ZKuXKAyQ==/fr.echoid.app-kNuPmnKuNFXRhFBf9anMgA==/base.apk --oat-fd=8 --oat-location=/data/app/~~TkQfWVPD9glSh9ZKuXKAyQ==/fr.echoid.app-kNuPmnKuNFXRhFBf9anMgA==/oat/x86_64/base.odex --output-vdex-fd=9 --swap-fd=10 --class-loader-context=PCL[] --classpath-dir=/data/app/~~TkQfWVPD9glSh9ZKuXKAyQ==/fr.echoid.app-kNuPmnKuNFXRhFBf9anMgA== --instruction-set=x86_64 --instruction-set-features=default --instruction-set-variant=x86_64 --compiler-filter=verify --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:36 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m --comments=app-name:fr.echoid.app,app-version-name:1.1,app-version-code:2,art-version:360527520
+01-02 14:37:39.873 I/artd    ( 8107): Opened FDs: 7:/data/app/~~TkQfWVPD9glSh9ZKuXKAyQ==/fr.echoid.app-kNuPmnKuNFXRhFBf9anMgA==/base.apk 8:/data/app/~~TkQfWVPD9glSh9ZKuXKAyQ==/fr.echoid.app-kNuPmnKuNFXRhFBf9anMgA==/oat/x86_64/base.odex.NvC07k.tmp 9:/data/app/~~TkQfWVPD9glSh9ZKuXKAyQ==/fr.echoid.app-kNuPmnKuNFXRhFBf9anMgA==/oat/x86_64/base.vdex.GYTDMo.tmp 10:/data/app/~~TkQfWVPD9glSh9ZKuXKAyQ==/fr.echoid.app-kNuPmnKuNFXRhFBf9anMgA==/oat/x86_64/base.odex.swap.2tKofD.tmp 
+01-02 14:37:40.259 W/dex2oat64( 8868): /apex/com.android.art/bin/dex2oat64 --zip-fd=7 --zip-location=/data/app/~~TkQfWVPD9glSh9ZKuXKAyQ==/fr.echoid.app-kNuPmnKuNFXRhFBf9anMgA==/base.apk --oat-fd=8 --oat-location=/data/app/~~TkQfWVPD9glSh9ZKuXKAyQ==/fr.echoid.app-kNuPmnKuNFXRhFBf9anMgA==/oat/x86_64/base.odex --output-vdex-fd=9 --swap-fd=10 --class-loader-context=PCL[] --classpath-dir=/data/app/~~TkQfWVPD9glSh9ZKuXKAyQ==/fr.echoid.app-kNuPmnKuNFXRhFBf9anMgA== --instruction-set=x86_64 --instruction-set-features=default --instruction-set-variant=x86_64 --compiler-filter=verify --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:36 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m --comments=app-name:fr.echoid.app,app-version-name:1.1,app-version-code:2,art-version:360527520
+01-02 14:37:40.270 I/dex2oat64( 8868): /apex/com.android.art/bin/dex2oat64 --output-vdex-fd=9 --class-loader-context=PCL[] --classpath-dir=/data/app/~~TkQfWVPD9glSh9ZKuXKAyQ==/fr.echoid.app-kNuPmnKuNFXRhFBf9anMgA== --compiler-filter=verify --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --comments=app-name:fr.echoid.app,app-version-name:1.1,app-version-code:2,art-version:360527520
+01-02 14:37:40.507 I/ArtService( 2593): Dexopt result: [packageName = fr.echoid.app] DexContainerFileDexoptResult{dexContainerFile=/data/app/~~TkQfWVPD9glSh9ZKuXKAyQ==/fr.echoid.app-kNuPmnKuNFXRhFBf9anMgA==/base.apk, primaryAbi=true, abi=x86_64, actualCompilerFilter=verify, status=PERFORMED, dex2oatWallTimeMillis=569, dex2oatCpuTimeMillis=80, sizeBytes=91076, sizeBeforeBytes=0, extendedStatusFlags=[]}
+01-02 14:37:40.511 I/AppsFilter( 2593): interaction: PackageSetting{589810a com.android.microdroid.empty_payload/10194} -> PackageSetting{4304343 fr.echoid.app/10217} BLOCKED
+01-02 14:37:40.511 I/AppsFilter( 2593): interaction: PackageSetting{589810a com.android.microdroid.empty_payload/10194} -> PackageSetting{7bc315c fr.echoid.app/10217} BLOCKED
+01-02 14:37:40.514 I/ActivityManager( 2593): Force stopping fr.echoid.app appid=10217 user=-1: installPackageLI
+01-02 14:37:40.515 I/ActivityManager( 2593): Killing 5258:fr.echoid.app/u0a217 (adj 0): stop fr.echoid.app due to installPackageLI
+01-02 14:37:40.555 W/InputDispatcher( 2593): channel 'dbe0f5 fr.echoid.app/fr.echoid.app.Ecran' ~ Consumer closed input channel or an error occurred.  events=0x9
+01-02 14:37:40.555 E/InputDispatcher( 2593): channel 'dbe0f5 fr.echoid.app/fr.echoid.app.Ecran' ~ Channel is unrecoverably broken and will be disposed!
+01-02 14:37:40.557 I/ImeTracker( 2593): fr.echoid.app:314f2e99: onRequestHide at ORIGIN_SERVER reason HIDE_REMOVE_CLIENT fromUser false
+01-02 14:37:40.557 I/ImeTracker( 2593): fr.echoid.app:314f2e99: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-02 14:37:40.583 I/WindowManager( 2593): WINDOW DIED Window{dbe0f5 u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:37:40.589 W/ActivityTaskManager( 2593): Force removing ActivityRecord{192182164 u0 fr.echoid.app/.Ecran t7 f}}: app died, no saved state
+01-02 14:37:40.597 I/PackageManager( 2593): installation completed for package:fr.echoid.app. Final code path: /data/app/~~TkQfWVPD9glSh9ZKuXKAyQ==/fr.echoid.app-kNuPmnKuNFXRhFBf9anMgA==
+01-02 14:37:40.598 I/AppsFilter( 2593): interaction: PackageSetting{5c7e588 com.android.microdroid.empty_payload/10194} -> PackageSetting{4e07187 fr.echoid.app/10217} BLOCKED
+01-02 14:37:40.663 I/ActivityManager( 2593): Force stopping fr.echoid.app appid=10217 user=0: pkg removed
+01-02 14:37:40.807 I/SatelliteAppTracker( 2956): onPackageUpdateFinished : fr.echoid.app
+01-02 14:37:40.807 I/SatelliteAppTracker( 2956): onPackageModified : fr.echoid.app
+01-02 14:37:40.815 I/Telecom ( 2593): CarModeTracker: Package fr.echoid.app is not tracked.: SSH.oR@AQk🔒
+01-02 14:37:40.822 I/SdkSandboxManager( 2593): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10217, mPackageName='fr.echoid.app, mAppProcessToken='null'}
+01-02 14:37:40.862 I/SdkSandboxManager( 2593): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10217, mPackageName='fr.echoid.app, mAppProcessToken='null'}
+01-02 14:37:40.874 W/PackageConfigPersister( 2593): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 14:37:40.877 I/AiAiEcho( 3391): AppIndexer Package:[fr.echoid.app] UserProfile:[0] Enabled:[true].
+01-02 14:37:40.877 I/AiAiEcho( 3391): AppFetcherImplV2 updateApps package:[fr.echoid.app], userId:[0], reason:[package is updated.].
+01-02 14:37:40.881 W/AlarmManager( 2593): Package fr.echoid.app, uid 10217 lost permission to set exact alarms!
+01-02 14:37:40.906 W/VvmPkgInstalledRcvr( 2956): carrierVvmPkgAdded: carrier vvm packages doesn't contain fr.echoid.app
+01-02 14:37:40.912 I/SafetyLabelChangedBroadcastReceiver( 3199): received broadcast packageName: fr.echoid.app, current user: UserHandle{0}, packageChangeEvent: UPDATE, intent user: UserHandle{0}
+01-02 14:37:41.691 I/ProximityAuth( 3132): [RecentAppsMediator] Package added: (user=UserHandle{0}) fr.echoid.app
+01-02 14:37:41.739 I/FontLog ( 3132): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 14:37:41.806 W/SQLiteLog( 3514): (28) double-quoted string literal: "fr.echoid.app"
+01-02 14:37:46.179 I/AndroidRuntime( 8953): Using default boot image
+01-02 14:37:46.179 I/AndroidRuntime( 8953): Leaving lock profiling enabled
