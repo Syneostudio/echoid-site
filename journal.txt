@@ -618,3 +618,162 @@
 01-02 13:36:01.924 I/NetworkScheduler.Stats( 7854): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 448 [CONTEXT service_id=218 ]
 01-02 13:36:01.926 I/NetworkScheduler.Stats( 7854): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 12 uptime_millis: 12 exec_start_elapsed_seconds: 448 [CONTEXT service_id=218 ]
 01-02 13:36:13.511 I/AlarmManager( 7854): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 1020517]
+01-02 13:36:34.704 I/ActivityManager( 3028): Killing 8815:fr.echoid.app/u0a193 (adj 700): kill background
+01-02 13:36:34.707 W/UsageStatsService( 3028): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Ecran event : 23 instanceId : 86686402)
+01-02 13:36:34.715 I/WindowManager( 3028): WIN DEATH: Window{eaca0fa u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:36:34.716 W/InputManager-JNI( 3028): Input channel object 'eaca0fa fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 13:36:36.519 I/ActivityTaskManager( 3028): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=2
+01-02 13:36:36.525 I/ActivityManager( 3028): Start proc 9626:fr.echoid.app/u0a193 for top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:36:36.558 I/fr.echoid.app( 9626): Late-enabling -Xcheck:jni
+01-02 13:36:36.568 I/fr.echoid.app( 9626): Using CollectorTypeCC GC.
+01-02 13:36:36.569 W/fr.echoid.app( 9626): Unexpected CPU variant for x86: x86_64.
+01-02 13:36:36.569 W/fr.echoid.app( 9626): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+01-02 13:36:36.607 W/ziparchive( 9626): Unable to open '/data/app/~~mERIqjvJznWrYTUAWNbrVw==/fr.echoid.app-YcryKaJF5mahZ8d2hXgFmg==/base.dm': No such file or directory
+01-02 13:36:36.607 W/ziparchive( 9626): Unable to open '/data/app/~~mERIqjvJznWrYTUAWNbrVw==/fr.echoid.app-YcryKaJF5mahZ8d2hXgFmg==/base.dm': No such file or directory
+01-02 13:36:36.636 W/fr.echoid.app( 9626): Entry not found
+01-02 13:36:36.643 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{65289be com.android.cts.priv.ctsshim/10182} BLOCKED
+01-02 13:36:36.643 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{c2957ce com.google.android.youtube/10139} BLOCKED
+01-02 13:36:36.643 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{876e9ce com.android.internal.display.cutout.emulation.corner/10032} BLOCKED
+01-02 13:36:36.643 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{93280ef com.android.internal.display.cutout.emulation.double/10048} BLOCKED
+01-02 13:36:36.643 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{e10ba1f com.google.android.onetimeinitializer/10125} BLOCKED
+01-02 13:36:36.643 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{8cee16c com.google.android.ext.shared/10101} BLOCKED
+01-02 13:36:36.643 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{31bd4da com.android.internal.systemui.navbar.gestural_wide_back/10005} BLOCKED
+01-02 13:36:36.643 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{e4d1335 com.android.virtualmachine.res/10173} BLOCKED
+01-02 13:36:36.643 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{2a983ca com.google.android.federatedcompute/10186} BLOCKED
+01-02 13:36:36.643 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{873be01 com.android.managedprovisioning.auto_generated_rro_product__/10030} BLOCKED
+01-02 13:36:36.643 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{2f264a6 com.android.carrierconfig.auto_generated_rro_vendor__/10080} BLOCKED
+01-02 13:36:36.643 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{a439ee7 com.android.systemui.emulation.pixel_3_xl/10034} BLOCKED
+01-02 13:36:36.643 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{6df3a94 com.android.systemui.emulation.pixel_4_xl/10059} BLOCKED
+01-02 13:36:36.643 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{35d393d com.android.systemui.emulation.pixel_fold/10009} BLOCKED
+01-02 13:36:36.643 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{8502532 com.android.simappdialog.auto_generated_rro_product__/10027} BLOCKED
+01-02 13:36:36.643 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{90d93b com.android.htmlviewer/10115} BLOCKED
+01-02 13:36:36.643 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{e7ea858 com.google.android.health.connect.backuprestore/10191} BLOCKED
+01-02 13:36:36.643 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{c692c39 com.android.systemui.auto_generated_rro_product__/10028} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{daf56ef com.google.android.apps.messaging/10131} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{f48adb1 com.google.android.soundpicker/10137} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{1af482c com.google.android.marvin.talkbackoverlay/10077} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{ec41296 com.google.android.configupdater/10130} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{a03288a com.android.internal.emulation.pixel_3a_xl/10044} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{e6e7efb com.android.internal.emulation.pixel_6_pro/10018} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{debb18 com.android.internal.emulation.pixel_7_pro/10002} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{8672971 com.android.internal.emulation.pixel_8_pro/10061} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{f34356 com.android.internal.emulation.pixel_3a/10053} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{9c0fd7 com.android.internal.emulation.pixel_4a/10012} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{69070c4 com.android.internal.emulation.pixel_6a/10021} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{973ebad com.android.internal.emulation.pixel_7a/10033} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{cf83ee2 com.google.android.overlay.googlewebview/10049} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{d29ce17 com.google.android.hotspot2.osulogin/10171} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{461f204 com.android.simappdialog/10111} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{51095a9 com.android.internal.display.cutout.emulation.hole/10073} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{f5f672e com.android.internal.display.cutout.emulation.tall/10068} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{8a322cf com.android.internal.systemui.navbar.threebutton/10065} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{88973ed com.android.camera2/10146} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{6b3e365 com.android.systemui.auto_generated_rro_vendor__/10076} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{a26c222 com.google.android.deskclock/10152} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{a591ceb com.android.internal.systemui.navbar.twobutton/10020} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{9f334b3 com.google.android.gm/10140} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{8450e1 com.android.internal.systemui.navbar.gestural_extra_wide_back/10045} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{8012e06 com.android.systemui.emulation.pixel_3/10015} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{32a9cc7 com.android.systemui.emulation.pixel_4/10038} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{dd392f4 com.android.systemui.emulation.pixel_5/10071} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{6941a1d com.android.systemui.emulation.pixel_6/10074} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{c722492 com.android.systemui.emulation.pixel_7/10069} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{eaa3e63 com.android.systemui.emulation.pixel_8/10070} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{110ea60 com.android.nfc.auto_generated_rro_product__/10024} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{c0e2a70 com.android.printspooler/10103} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{189f7de com.android.emergency.auto_generated_rro_product__/10041} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{4f85dbf com.google.android.connectivity.resources.goldfish.overlay/10078} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{59661e9 com.android.dreams.basic/10104} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{6fd6fd5 com.google.android.networkstack.tethering.emulator/10022} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{5b9b3ea com.android.providers.settings.auto_generated_rro_product__/10001} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{612de6e com.google.android.as.oss/10121} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{155a578 com.android.traceur.auto_generated_rro_product__/10004} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{ce2690f com.google.android.devicelockcontroller/10188} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{9037d9c com.google.android.dialer/10129} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{9ae45b7 com.android.internal.emulation.pixel_3/10046} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{afba124 com.android.internal.emulation.pixel_4/10063} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{e14c48d com.android.internal.emulation.pixel_5/10010} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{4c8d642 com.android.internal.emulation.pixel_6/10040} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{3d78653 com.android.internal.emulation.pixel_7/10067} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{4e3ab90 com.android.internal.emulation.pixel_8/10037} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{96a33a5 com.google.android.captiveportallogin/10114} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{492737a com.android.musicfx/10088} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{be6872b com.google.android.apps.docs/10154} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{d6eb03f com.google.android.apps.maps/10153} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{498d788 com.google.android.modulemetadata/10147} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{1ef6521 com.google.android.markup/10135} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{29eeb9a com.android.providers.settings.auto_generated_rro_vendor__/10079} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{c444d46 com.google.android.rkpdapp/10176} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{832dd5d com.google.android.contacts/10155} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{97d3c1 com.android.server.telecom.auto_generated_rro_product__/10029} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{b702766 com.google.android.overlay.googleconfig/10052} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{9a60aa7 com.android.bips.auto_generated_rro_product__/10035} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{2c46b07 com.google.android.apps.customization.pixel/10145} BLOCKED
+01-02 13:36:36.644 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{4a7e434 com.google.android.tag/10083} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{cc753f2 com.google.android.overlay.permissioncontroller/10000} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{73c325d com.google.android.partnersetup/10124} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{ce7f7d2 com.google.android.apps.wallpaper.nexus/10141} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{ab2b0a3 com.google.android.apps.nexuslauncher/10169} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{f90fa0 com.google.android.nearby.halfsheet/10180} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{9f7a79f com.android.theme.font.notoserifsource/10066} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{28e9759 com.google.android.safetycenter.resources/10177} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{5e37cb5 com.android.internal.display.cutout.emulation.waterfall/10039} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{ad96f4a com.android.internal.systemui.navbar.transparent/10026} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{a9bf1e com.google.android.connectivity.resources/10179} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{4d13fd8 com.android.providers.contacts.auto_generated_rro_product__/10019} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{fb5b3ff com.google.android.feedback/10162} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{36f85cc com.google.android.printservice.recommendation/10110} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{9085015 com.google.android.apps.photos/10143} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{618dfc0 com.google.android.calendar/10142} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{62eaf2a com.google.android.documentsui/10098} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{c538d6d com.android.systemui.emulation.pixel_3a_xl/10023} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{3f89da2 com.android.systemui.emulation.pixel_6_pro/10060} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{e2eaa33 com.android.systemui.emulation.pixel_7_pro/10054} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{82c31f0 com.android.systemui.emulation.pixel_8_pro/10006} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{fbb911b com.google.mainline.telemetry/10151} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{de6f1ee com.android.carrierconfig.auto_generated_rro_product__/10064} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{ef532b8 com.android.providers.partnerbookmarks/10100} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{62ad891 com.android.wallpaper.livepicker/10090} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{62dfd25 com.android.providers.telephony.auto_generated_rro_product__/10062} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{4543efa com.android.phone.auto_generated_rro_vendor__/10081} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{f6093f6 com.google.mainline.adservices/10136} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{f7823f7 com.android.imsserviceentitlement/10117} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{926c264 com.google.android.healthconnect.controller/10190} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{11750c6 com.android.internal.emulation.pixel_2_xl/10017} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{ade887 com.android.internal.emulation.pixel_3_xl/10056} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{64f53b4 com.android.internal.emulation.pixel_4_xl/10047} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{c7fabdd com.android.internal.emulation.pixel_fold/10003} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{2136ccd com.android.bookmarkprovider/10113} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{d768623 com.google.android.overlay.pixelconfigcommon/10011} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{a67f720 com.android.systemui.accessibility.accessibilitymenu.auto_generated_rro_product__/10050} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{e5028d9 com.android.systemui.emulation.pixel_3a/10014} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{569b29e com.android.systemui.emulation.pixel_4a/10007} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{6a1617f com.android.systemui.emulation.pixel_6a/10042} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{5a5654c com.android.systemui.emulation.pixel_7a/10016} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{81a3e91 com.google.android.settings.intelligence/10118} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{c28923 com.google.android.projection.gearhead/10123} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{f9f982 com.google.android.uwb.resources/10189} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{caf3e20 com.android.cts.ctsshim/10183} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{1010893 com.google.android.wifi.resources/10170} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{2bfa0d0 com.google.android.wifi.dialog/10172} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{f7708c9 com.google.android.apps.wallpaper/10160} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{ed22bce com.google.android.odad/10122} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{77c0177 com.android.settings.auto_generated_rro_product__/10025} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{14911e4 com.android.internal.systemui.navbar.gestural/10051} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{8299aef com.google.android.apps.youtube.music/10156} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{ac5f9fc com.android.bluetoothmidiservice/10106} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{5253e13 com.android.storagemanager.auto_generated_rro_product__/10031} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{d5e6885 com.google.android.cellbroadcastreceiver/10174} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{57ffa49 com.android.phone.auto_generated_rro_product__/10058} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{335ff4e android.auto_generated_rro_product__/10072} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{61ba86f com.android.internal.systemui.navbar.gestural_narrow_back/10055} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{e936da com.google.android.inputmethod.latin/10144} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{cc4f205 android.auto_generated_rro_vendor__/10075} BLOCKED
+01-02 13:36:36.645 I/AppsFilter( 3028): interaction: PackageSetting{43f64c9 fr.echoid.app/10193} -> PackageSetting{89ef70b com.google.android.apps.restore/10120} BLOCKED
+01-02 13:36:36.659 W/fr.echoid.app( 9626): Accessing hidden method Landroid/os/Trace;->isTagEnabled(J)Z (unsupported, reflection, allowed)
+01-02 13:36:36.659 W/fr.echoid.app( 9626): Accessing hidden method Landroid/os/Trace;->traceBegin(JLjava/lang/String;)V (unsupported, reflection, allowed)
+01-02 13:36:36.659 W/fr.echoid.app( 9626): Accessing hidden method Landroid/os/Trace;->traceEnd(J)V (unsupported, reflection, allowed)
+01-02 13:36:36.659 W/fr.echoid.app( 9626): Accessing hidden method Landroid/os/Trace;->asyncTraceBegin(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+01-02 13:36:36.659 W/fr.echoid.app( 9626): Accessing hidden method Landroid/os/Trace;->asyncTraceEnd(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+01-02 13:36:36.951 W/ziparchive( 3028): Unable to open '/data/app/~~mERIqjvJznWrYTUAWNbrVw==/fr.echoid.app-YcryKaJF5mahZ8d2hXgFmg==/base.dm': No such file or directory
+01-02 13:36:36.952 I/ActivityTaskManager( 3028): Displayed fr.echoid.app/.Ecran for user 0: +436ms

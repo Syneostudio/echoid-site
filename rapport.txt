@@ -19,3 +19,9 @@
  461 s  RATÉ  Chrome montre : une alerte, ECHOID derrière : Cannot read properties of undefined (reading 'adresse')
 
  461 s  — Chrome montre : le téléphone dort
+ 482 s  RATÉ  Chrome montre : le téléphone dort : Cannot read properties of undefined (reading 'adresse')
+
+ 482 s  — Chrome montre : tout est fermé
+ 485 s  RATÉ  Chrome montre : tout est fermé : Cannot read properties of undefined (reading 'adresse')
+
+ 485 s  — Chrome montre : la touche retour
