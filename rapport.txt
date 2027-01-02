@@ -53,3 +53,12 @@
  249 s  oui   « retour » ferme le réglage : com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity
  296 s  RATÉ  … puis ramène à l’agenda : com.google.android.apps.nexuslauncher/.NexusLauncherActivity
  299 s  oui   … puis quitte ECHOID : com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+ 307 s  oui   l’icône le rouvre
+ 307 s        pile : Task{9d5ffa9 #11 type=standard A=10193:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tr < Hist  #1: u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity t11} < Hist  #0: u0 fr.echoid.app/.Ecran t11} < Hist  #0: u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7} < Task{9d5ffa9 #11 type=standard A=10193:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tr
+
+ 307 s  — Chrome montre : Chrome se met à jour, puis notre programme s’arrête
+ 310 s        pile : Hist  #0: u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7} < Task{9d5ffa9 #11 type=standard A=10193:fr.echoid.app U=0 visible=false visibleRequested=false mode=fullscreen  < Hist  #0: u0 fr.echoid.app/.Ecran t11} < Task{9d5ffa9 #11 type=standard A=10193:fr.echoid.app U=0 visible=false visibleRequested=false mode=fullscreen 
+ 316 s  oui   l’icône rouvre ECHOID du premier coup : com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity
+ 318 s  oui   notre programme arrêté, la page reste : com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity
+ 319 s        (Essai 105 : acceptée par Google, essai 1, 0 s)
+ 319 s  oui   … et une alerte sonne quand même : 304 ms
