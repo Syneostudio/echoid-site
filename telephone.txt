@@ -144,3 +144,5 @@ ERROR        | bad color buffer handle 716
 INFO         | Created VkInstance:0x563c9ac91000 for application:'' engine:''.
 INFO         | Destroyed VkInstance:0x563c9ac91000 for application:'' engine:''.
 ERROR        | bad color buffer handle 842
+INFO         | Created VkInstance:0x563cb3f25000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x563cb3f25000 for application:'' engine:''.

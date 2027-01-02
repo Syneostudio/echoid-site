@@ -62,3 +62,7 @@
  309 s  — Sans Chrome : arriver du navigateur, avec son lien
  321 s        adresse : http://localhost:4180/?exemple&fige
  324 s  oui   elle demande l’accord toute seule
+ 329 s  oui   l’application prévient, et l’ancien navigateur ne sonne plus : [["Un téléphone, avec l’application","tout"]]
+
+ 329 s  — Sans Chrome : la vraie adresse, sans puis avec internet
+ 342 s  oui   elle le dit

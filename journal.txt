@@ -488,3 +488,51 @@
 01-02 13:57:22.508 I/ImeTracker( 7609): fr.echoid.app:14da1df1: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
 01-02 13:57:22.517 I/GoogleInputMethodService( 2923): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
 01-02 13:57:22.522 W/PackageConfigPersister( 2179): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 13:57:27.546 I/ActivityManager( 2179): Force stopping fr.echoid.app appid=10216 user=0: from pid 7762
+01-02 13:57:27.548 I/ActivityManager( 2179): Killing 7609:fr.echoid.app/u0a216 (adj 0): stop fr.echoid.app due to from pid 7762
+01-02 13:57:27.551 W/ActivityTaskManager( 2179): Force removing ActivityRecord{248816003 u0 fr.echoid.app/.Secours t10 f}}: app died, no saved state
+01-02 13:57:27.552 I/AndroidRuntime( 7643): VM exiting with result code 0, cleanup skipped.
+01-02 13:57:27.565 W/InputDispatcher( 2179): channel 'e1a5002 fr.echoid.app/fr.echoid.app.Secours' ~ Consumer closed input channel or an error occurred.  events=0x9
+01-02 13:57:27.565 E/InputDispatcher( 2179): channel 'e1a5002 fr.echoid.app/fr.echoid.app.Secours' ~ Channel is unrecoverably broken and will be disposed!
+01-02 13:57:27.565 I/WindowManager( 2179): WINDOW DIED Window{e1a5002 u0 fr.echoid.app/fr.echoid.app.Secours}
+01-02 13:57:27.567 I/WindowManager( 2179): WIN DEATH: Window{e1a5002 u0 fr.echoid.app/fr.echoid.app.Secours EXITING}
+01-02 13:57:27.572 I/ImeTracker( 2179): fr.echoid.app:da39bac5: onRequestHide at ORIGIN_SERVER reason HIDE_REMOVE_CLIENT fromUser false
+01-02 13:57:27.575 I/ImeTracker( 2179): fr.echoid.app:da39bac5: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-02 13:57:27.582 I/AppsFilter( 2179): interaction: PackageSetting{5758e67 com.android.microdroid.empty_payload/10198} -> PackageSetting{545a323 fr.echoid.app/10216} BLOCKED
+01-02 13:57:27.599 W/ActivityTaskManager( 2179): Unable to send transaction to client proc fr.echoid.app: no app thread
+01-02 13:57:27.605 I/AppWidgetServiceImpl( 2179): Updating package stopped masked state for uid 10216 package fr.echoid.app isStopped true
+01-02 13:57:28.445 W/ActivityTaskManager( 2179): Unable to send transaction to client proc fr.echoid.app: no app thread
+01-02 13:57:28.661 W/WakeLock( 2684): GCM_HB_ALARM release without a matched acquire! [CONTEXT service_id=259 ]
+01-02 13:57:28.663 W/WakeLock( 2684): GCM_HB_ALARM counter does not exist
+01-02 13:57:28.664 I/AlarmManager( 2684): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 342433]
+01-02 13:57:28.664 W/WakeLock( 2684): GCM_CONN_ALARM release without a matched acquire! [CONTEXT service_id=259 ]
+01-02 13:57:28.664 W/WakeLock( 2684): GCM_CONN_ALARM counter does not exist
+01-02 13:57:28.974 W/WindowManager( 2179): Exception thrown during dispatchAppVisibility Window{e1a5002 u0 fr.echoid.app/fr.echoid.app.Secours EXITING}
+01-02 13:57:32.086 I/ActivityTaskManager( 2179): START u0 {flg=0x10000000 xflg=0x4 cmp=fr.echoid.app/.Secours} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 13:57:32.095 I/AppsFilter( 2179): interaction: PackageSetting{5758e67 com.android.microdroid.empty_payload/10198} -> PackageSetting{872fdf6 fr.echoid.app/10216} BLOCKED
+01-02 13:57:32.108 I/AppWidgetServiceImpl( 2179): Updating package stopped masked state for uid 10216 package fr.echoid.app isStopped false
+01-02 13:57:32.134 I/ActivityManager( 2179): Start proc 7803:fr.echoid.app/u0a216 for next-top-activity {fr.echoid.app/fr.echoid.app.Secours}
+01-02 13:57:32.135 I/fr.echoid.app( 7803): Late-enabling -Xcheck:jni
+01-02 13:57:32.154 I/fr.echoid.app( 7803): Using CollectorTypeCMC GC.
+01-02 13:57:32.154 W/fr.echoid.app( 7803): Unexpected CPU variant for x86: x86_64.
+01-02 13:57:32.154 W/fr.echoid.app( 7803): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+01-02 13:57:32.210 I/fr.echoid.app( 7803): AssetManager2(0x78f39df57198) locale list changing from [] to [fr-FR]
+01-02 13:57:32.250 I/fr.echoid.app( 7803): AssetManager2(0x78f39df510b8) locale list changing from [] to [fr-FR]
+01-02 13:57:32.403 I/fr.echoid.app( 7803): AssetManager2(0x78f39df51d38) locale list changing from [] to [fr-FR]
+01-02 13:57:32.425 I/fr.echoid.app( 7803): AssetManager2(0x78f39df54f38) locale list changing from [] to [fr-FR]
+01-02 13:57:32.442 I/fr.echoid.app( 7803): AssetManager2(0x78f39df53958) locale list changing from [] to [fr-FR]
+01-02 13:57:32.453 I/fr.echoid.app( 7803): AssetManager2(0x78f39df52058) locale list changing from [] to [fr-FR]
+01-02 13:57:32.469 W/fr.echoid.app( 7803): Failed to find entry 'classes.dex': Entry not found
+01-02 13:57:32.886 I/fr.echoid.app( 7803): AssetManager2(0x78f39df516f8) locale list changing from [] to [fr-FR]
+01-02 13:57:32.895 I/fr.echoid.app( 7803): AssetManager2(0x78f39df55ed8) locale list changing from [] to [fr-FR]
+01-02 13:57:33.094 I/fr.echoid.app( 7803): AssetManager2(0x78f39df53f98) locale list changing from [] to [fr-FR]
+01-02 13:57:33.095 W/ProcessStats( 2179): Tracking association SourceState{593a8cb fr.echoid.app/10216 BTop #6585} whose proc state 2 is better than process ProcessState{1fbebfc com.google.android.webview:webview_service/10166 pkg=com.google.android.webview} proc state 14 (62 skipped)
+01-02 13:57:33.618 I/ActivityTaskManager( 2179): Displayed fr.echoid.app/.Secours for user 0: +1s537ms
+01-02 13:57:34.406 I/ImeTracker( 2179): fr.echoid.app:a3c7e5f7: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 13:57:34.435 I/ImeTracker( 7803): fr.echoid.app:a3c7e5f7: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 13:57:34.486 I/GoogleInputMethodService( 2923): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 13:57:34.488 W/PackageConfigPersister( 2179): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 13:57:35.169 I/fr.echoid.app( 7803): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+01-02 13:57:40.294 I/AlarmManager( 2684): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2090063]
+01-02 13:57:40.396 I/AlarmManager( 2684): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2090166]
+01-02 13:57:40.399 I/AlarmManager( 2684): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2090168]
