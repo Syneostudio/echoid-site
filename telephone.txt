@@ -130,3 +130,16 @@ INFO         | Restarting framework.
 INFO         | Created VkInstance:0x558d93def800 for application:'' engine:''.
 INFO         | Destroyed VkInstance:0x558d93def800 for application:'' engine:''.
 ERROR        | bad color buffer handle 373
+INFO         | Created VkInstance:0x558d9c599800 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x558d9c599800 for application:'' engine:''.
+INFO         | Created VkInstance:0x558d8bdf8800 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x558d8bdf8800 for application:'' engine:''.
+INFO         | Created VkInstance:0x558d8bdf8800 for application:'Chromium' engine:''.
+INFO         | Created VkDevice:0x558d92fc1000 for application:'Chromium' instance:0x558d8bdf8800. ASTC emulation:on CPU decoding:off. Protected memory:off
+INFO         | Destroyed VkDevice:0x558d92fc1000
+INFO         | Destroyed VkInstance:0x558d8bdf8800 for application:'Chromium' engine:''.
+ERROR        | bad color buffer handle 651
+INFO         | Created VkInstance:0x558da04a2800 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x558da04a2800 for application:'' engine:''.
+INFO         | Created VkInstance:0x558da04a2800 for application:'Chromium' engine:''.
+INFO         | Created VkDevice:0x558d90ff7000 for application:'Chromium' instance:0x558da04a2800. ASTC emulation:on CPU decoding:off. Protected memory:off
