@@ -130,3 +130,12 @@ INFO         | Restarting framework.
 ERROR        | bad color buffer handle 58
 INFO         | Created VkInstance:0x56118e372800 for application:'' engine:''.
 INFO         | Destroyed VkInstance:0x56118e372800 for application:'' engine:''.
+INFO         | Created VkInstance:0x5611b42d8000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x5611b42d8000 for application:'' engine:''.
+ERROR        | bad color buffer handle 304
+INFO         | Created VkInstance:0x56118e4e1000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x56118e4e1000 for application:'' engine:''.
+INFO         | Created VkInstance:0x5611a39f3800 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x5611a39f3800 for application:'' engine:''.
+INFO         | Created VkInstance:0x5611a39f3800 for application:'Chromium' engine:''.
+INFO         | Created VkDevice:0x561198f4a000 for application:'Chromium' instance:0x5611a39f3800. ASTC emulation:on CPU decoding:off. Protected memory:off

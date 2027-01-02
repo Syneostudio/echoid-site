@@ -3,3 +3,6 @@
 
   90 s  — Chrome montre : la 1.0 devient la 1.1
   94 s        Success
+ 117 s  oui   la 1.0 reçoit les alertes
+ 119 s  oui   la 1.1 prend sa place : Success
+ 119 s  oui   … et l’icône posée sur l’écran d’accueil reste bonne :     fr.echoid.app/.Ecran
