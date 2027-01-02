@@ -537,7 +537,7 @@ let minute = ''; const battre = () => { if (!prete || fige || document.hidden) r
 // (en ligne, on entre avec un lien : le même endroit le demande, si l'adresse ne l'a pas)
 if (enLigne) { $('cle-titre').textContent = 'Votre lien personnel'; Object.assign($('cle-phrase'), { type: 'text', autocomplete: 'off', placeholder: 'Collez-le ici', ariaLabel: 'Votre lien personnel' }) }
 demanderLaCleAvec((refus) => new Promise((fini) => { const b = $('cle'); $('cle-refus').textContent = refus || (enLigne ? 'ECHOID s’ouvre avec le lien que vous avez reçu.' : ''); b.returnValue = ''; b.showModal(); b.addEventListener('close', () => { fini(b.returnValue === 'oui' ? $('cle-phrase').value.trim() : ''); $('cle-phrase').value = '' }, { once: true }) }))
-if (appareil) $('cle').querySelector('form').append(Object.assign(document.createElement('button'), { type: 'button', textContent: 'Le reprendre dans Chrome', onclick: () => appareil.dire('reprendre') }))          // (il s'en servait là avant : android/reprise.js)
+if (appareil) $('cle').querySelector('form').append(Object.assign(document.createElement('button'), { type: 'button', textContent: 'Le reprendre dans Chrome', style: 'display: block', onclick: () => appareil.dire('reprendre') }))          // (il s'en servait là avant : android/reprise.js)
 for (const b of document.querySelectorAll('[data-ferme]')) b.onclick = () => b.closest('dialog').close()
 
 // ——— Les alertes : une nouvelle arrive pendant qu'on regarde, ou l'on vient de toucher une notification ———
