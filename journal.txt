@@ -261,3 +261,76 @@
 01-02 13:51:02.368 I/PTCommittedOperation( 9309): Receive new configuration for com.google.android.gms.gcm
 01-02 13:51:02.397 I/NetworkScheduler.Stats( 9309): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 120 [CONTEXT service_id=218 ]
 01-02 13:51:02.400 I/NetworkScheduler.Stats( 9309): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 16 uptime_millis: 16 exec_start_elapsed_seconds: 120 [CONTEXT service_id=218 ]
+01-02 13:51:07.816 I/AndroidRuntime( 9660): VM exiting with result code 0, cleanup skipped.
+01-02 13:51:07.907 I/AndroidRuntime( 9683): VM exiting with result code 0, cleanup skipped.
+01-02 13:51:09.383 W/PhenotypeConfigurationU( 9309): Update for unknown DeviceConfig package com.google.android.gms.gcm [CONTEXT service_id=204 ]
+01-02 13:51:09.383 W/PhenotypeConfigurationU( 9309): bwix: No package exists for config package: com.google.android.gms.gcm
+01-02 13:51:10.559 I/ActivityManager( 4256): Force stopping fr.echoid.app appid=10175 user=-1: installPackageLI
+01-02 13:51:10.560 I/PackageManager( 4256): Update package fr.echoid.app code path from /data/app/~~_0-M-y6bjek6dtRZ0rmfpA==/fr.echoid.app-QwKjd9hI0kEM_mTfrQNsmQ== to /data/app/~~PYdYxJDazW_YkQ9n4BnqBA==/fr.echoid.app-ZrK6TqqqDREf8zOVYwJpyQ==; Retain data and using new
+01-02 13:51:10.560 I/ActivityManager( 4256): Killing 6293:fr.echoid.app/u0a175 (adj 0): stop fr.echoid.app due to installPackageLI
+01-02 13:51:10.579 W/ActivityTaskManager( 4256): Force removing ActivityRecord{55e4536 u0 fr.echoid.app/.Ecran} t7 f}}: app died, no saved state
+01-02 13:51:10.602 W/WindowManager( 4256): Exception thrown during dispatchAppVisibility Window{6a14a52 u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:51:10.603 W/InputManager-JNI( 4256): Input channel object '6a14a52 fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 13:51:10.647 I/ActivityManager( 4256): Force stopping fr.echoid.app appid=10175 user=0: pkg removed
+01-02 13:51:10.721 I/SdkSandboxManager( 4256): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10175, mPackageName='fr.echoid.app'}
+01-02 13:51:10.738 I/SdkSandboxManager( 4256): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10175, mPackageName='fr.echoid.app'}
+01-02 13:51:11.191 I/ProximityAuth( 9309): [RecentAppsMediator] Package added: (user=UserHandle{0}) fr.echoid.app
+01-02 13:51:11.246 I/Telecom ( 4256): CarModeTracker: Package fr.echoid.app is not tracked.: SSH.oR@AQ0
+01-02 13:51:11.301 I/FontLog ( 9309): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 13:51:11.311 W/AlarmManager( 4256): Package fr.echoid.app, uid 10175 lost permission to set exact alarms!
+01-02 13:51:11.316 W/SQLiteLog( 9359): (28) double-quoted string literal: "fr.echoid.app"
+01-02 13:51:11.355 I/ActivityTaskManager( 4256): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} from uid 2000
+01-02 13:51:11.439 I/ActivityManager( 4256): Start proc 9805:fr.echoid.app/u0a175 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:51:11.455 I/fr.echoid.app( 9805): Late-enabling -Xcheck:jni
+01-02 13:51:11.499 I/fr.echoid.app( 9805): Using CollectorTypeCC GC.
+01-02 13:51:11.501 W/fr.echoid.app( 9805): Unexpected CPU variant for x86: x86_64.
+01-02 13:51:11.501 W/fr.echoid.app( 9805): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 13:51:11.607 E/VerityUtils( 4256): Failed to measure fs-verity, errno 1: /data/app/~~PYdYxJDazW_YkQ9n4BnqBA==/fr.echoid.app-ZrK6TqqqDREf8zOVYwJpyQ==/base.apk
+01-02 13:51:11.758 W/ziparchive( 9805): Unable to open '/data/app/~~PYdYxJDazW_YkQ9n4BnqBA==/fr.echoid.app-ZrK6TqqqDREf8zOVYwJpyQ==/base.dm': No such file or directory
+01-02 13:51:11.758 W/ziparchive( 9805): Unable to open '/data/app/~~PYdYxJDazW_YkQ9n4BnqBA==/fr.echoid.app-ZrK6TqqqDREf8zOVYwJpyQ==/base.dm': No such file or directory
+01-02 13:51:11.801 I/LPGcmTaskChimeraService( 9359): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 13:51:12.031 E/VerityUtils( 4256): Failed to measure fs-verity, errno 1: /data/app/~~PYdYxJDazW_YkQ9n4BnqBA==/fr.echoid.app-ZrK6TqqqDREf8zOVYwJpyQ==/base.apk
+01-02 13:51:12.150 I/AndroidRuntime( 9832): VM exiting with result code 0, cleanup skipped.
+01-02 13:51:12.166 W/fr.echoid.app( 9805): Entry not found
+01-02 13:51:12.278 W/fr.echoid.app( 9805): Accessing hidden method Landroid/os/Trace;->isTagEnabled(J)Z (unsupported, reflection, allowed)
+01-02 13:51:12.278 W/fr.echoid.app( 9805): Accessing hidden method Landroid/os/Trace;->traceBegin(JLjava/lang/String;)V (unsupported, reflection, allowed)
+01-02 13:51:12.278 W/fr.echoid.app( 9805): Accessing hidden method Landroid/os/Trace;->traceEnd(J)V (unsupported, reflection, allowed)
+01-02 13:51:12.278 W/fr.echoid.app( 9805): Accessing hidden method Landroid/os/Trace;->asyncTraceBegin(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+01-02 13:51:12.278 W/fr.echoid.app( 9805): Accessing hidden method Landroid/os/Trace;->asyncTraceEnd(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+01-02 13:51:12.569 I/AndroidRuntime( 9863): VM exiting with result code 0, cleanup skipped.
+01-02 13:51:12.682 W/fr.echoid.app( 9805): Accessing hidden method Landroid/media/AudioManager;->getOutputLatency(I)I (unsupported, reflection, allowed)
+01-02 13:51:12.717 I/AndroidRuntime( 9918): VM exiting with result code 0, cleanup skipped.
+01-02 13:51:12.998 W/ziparchive( 4256): Unable to open '/data/app/~~PYdYxJDazW_YkQ9n4BnqBA==/fr.echoid.app-ZrK6TqqqDREf8zOVYwJpyQ==/base.dm': No such file or directory
+01-02 13:51:12.999 I/ActivityTaskManager( 4256): Displayed fr.echoid.app/.Ecran: +1s642ms
+01-02 13:51:13.194 I/GoogleInputMethodService( 5126): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 13:51:13.594 W/InputManager-JNI( 4256): Input channel object 'b496652 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:51:18.806 I/PTCommittedOperation( 9309): Receive new configuration for com.google.android.gms.gcm
+01-02 13:51:18.955 I/MlBenchmarkInstaller( 9359): COMMITTED Extra package name: com.google.android.gms.gcm [CONTEXT service_id=340 ]
+01-02 13:51:19.061 I/NetworkScheduler.Stats( 9309): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 137 [CONTEXT service_id=218 ]
+01-02 13:51:19.087 I/NetworkScheduler.Stats( 9309): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 33 uptime_millis: 33 exec_start_elapsed_seconds: 137 [CONTEXT service_id=218 ]
+01-02 13:51:19.621 I/ActivityManager( 4256): Force stopping fr.echoid.app appid=10175 user=0: clear data
+01-02 13:51:19.623 I/ActivityManager( 4256): Killing 9805:fr.echoid.app/u0a175 (adj 0): stop fr.echoid.app due to clear data
+01-02 13:51:19.626 W/ActivityTaskManager( 4256): Force removing ActivityRecord{b517bfd u0 fr.echoid.app/.Ecran} t8 f}}: app died, no saved state
+01-02 13:51:19.627 W/InputManager-JNI( 4256): Input channel object '9a4ebb2 fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 13:51:19.647 W/UsageStatsService( 4256): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 4444244)
+01-02 13:51:19.758 I/ActivityManager( 4256): Force stopping fr.echoid.app appid=10175 user=-1: clearApplicationUserData
+01-02 13:51:21.068 I/ActivityTaskManager( 4256): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} from uid 2000
+01-02 13:51:21.205 I/Icing   ( 9359): doRemovePackageData fr.echoid.app
+01-02 13:51:21.223 I/fr.echoid.app(10262): Late-enabling -Xcheck:jni
+01-02 13:51:21.253 I/ActivityManager( 4256): Start proc 10262:fr.echoid.app/u0a175 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:51:21.414 I/fr.echoid.app(10262): Using CollectorTypeCC GC.
+01-02 13:51:21.414 W/fr.echoid.app(10262): Unexpected CPU variant for x86: x86_64.
+01-02 13:51:21.414 W/fr.echoid.app(10262): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 13:51:21.612 W/ziparchive(10262): Unable to open '/data/app/~~PYdYxJDazW_YkQ9n4BnqBA==/fr.echoid.app-ZrK6TqqqDREf8zOVYwJpyQ==/base.dm': No such file or directory
+01-02 13:51:21.612 W/ziparchive(10262): Unable to open '/data/app/~~PYdYxJDazW_YkQ9n4BnqBA==/fr.echoid.app-ZrK6TqqqDREf8zOVYwJpyQ==/base.dm': No such file or directory
+01-02 13:51:22.016 I/NetworkScheduler.Stats( 9309): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 139 [CONTEXT service_id=218 ]
+01-02 13:51:22.070 I/NetworkScheduler.Stats( 9309): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 140 [CONTEXT service_id=218 ]
+01-02 13:51:22.070 I/NetworkScheduler.Stats( 9309): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 595 uptime_millis: 595 exec_start_elapsed_seconds: 139 [CONTEXT service_id=218 ]
+01-02 13:51:22.381 I/AndroidRuntime(10311): Using default boot image
+01-02 13:51:22.381 I/AndroidRuntime(10311): Leaving lock profiling enabled
+01-02 13:51:22.526 I/NetworkScheduler.Stats( 9309): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 915 uptime_millis: 915 exec_start_elapsed_seconds: 140 [CONTEXT service_id=218 ]
+01-02 13:51:23.755 W/InputManager-JNI( 4256): Input channel object 'b67087b Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:51:25.044 I/GoogleInputMethodService( 5126): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 13:51:27.867 I/NetworkScheduler.Stats( 9309): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+01-02 13:51:27.890 W/TapAndPay( 9309): 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-02 13:51:27.908 I/NetworkScheduler.Stats( 9309): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 102 uptime_millis: 102 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
