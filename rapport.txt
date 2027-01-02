@@ -16,3 +16,6 @@
   99 s  oui   la page s’ouvre
  105 s        (un Chrome plus ancien ne l’écrit pas en bas)
  105 s  oui   le mot de Chrome, en bas, se ferme avec « OK »
+ 150 s  RATÉ  Chrome montre : la première fois : la page ne répond plus
+
+ 151 s  — Chrome montre : vos alertes
