@@ -4,7 +4,7 @@ const lire = (nom) => { try { return localStorage.getItem(nom) } catch { return 
 const lien = lire('echoid-lien')
 // (on revient ici quand l'application n'est pas installée : rien n'est parti)
 if (!new URLSearchParams(location.search).has('reprendre')) { parti(false); montrer('installer') }
-else if (!/^[A-Za-z0-9_-]{43}$/.test(lien ?? '')) montrer('sans')
+else if (!/^[A-Za-z0-9_-]{43}$/.test(lien ?? '')) { montrer('sans'); addEventListener('storage', (x) => { if (x.key === 'echoid-lien') location.reload() }) }          // (il vient d'arriver dans un autre onglet)
 else {
   const a = await (await navigator.serviceWorker?.getRegistration('../').catch(() => null))?.pushManager.getSubscription().catch(() => null)
   const ancien = a && [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(a.endpoint)))].slice(0, 8).map((o) => o.toString(16).padStart(2, '0')).join('')          // (la même empreinte que dans alertes.js)
