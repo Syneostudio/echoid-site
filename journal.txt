@@ -24,3 +24,43 @@
 01-02 13:49:05.630 E/GCM     ( 1104): Missing checkin config file
 01-02 13:49:05.630 W/GCM     ( 1104): GCM FAILED TO INITIALIZE - missing checkin
 01-02 13:49:07.131 W/BroadcastQueue(  529): Target SDK mismatch: receiver ActivityInfo{125955d com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=529, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:49:08.133 I/GCM-GMS ( 1243): Scheduling task to register GMS
+01-02 13:49:08.148 I/AlarmManager( 1104): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 50619]
+01-02 13:49:08.190 E/GCM     ( 1104): Missing checkin config file
+01-02 13:49:08.203 W/GCM     ( 1104): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:49:08.782 I/Icing   ( 1243): MaintenanceDriver: Registering all GCM Tasks.
+01-02 13:49:08.809 I/NewModuleOp( 1243): Enable component: com.google.android.gms.languageprofile.GcmReceiverService [CONTEXT service_id=167 ]
+01-02 13:49:08.912 I/NewModuleOp( 1243): Enable component: com.google.android.gms.languageprofile.GcmTaskService [CONTEXT service_id=167 ]
+01-02 13:49:08.965 I/NewModuleOp( 1243): Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+01-02 13:49:09.063 I/LPGcmTaskChimeraService( 1243): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 13:49:11.638 E/GCM     ( 1104): Missing checkin config file
+01-02 13:49:11.639 W/GCM     ( 1104): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:49:12.701 I/SubscribedFeeds( 1243): Setting ComponentInfo{com.google.android.gms/com.google.android.gms.subscribedfeeds.GcmReceiverService} to 1 [CONTEXT service_id=250 ]
+01-02 13:49:14.774 I/AndroidRuntime( 3345): Using default boot image
+01-02 13:49:14.774 I/AndroidRuntime( 3345): Leaving lock profiling enabled
+01-02 13:49:16.622 I/AndroidRuntime( 3608): VM exiting with result code 0, cleanup skipped.
+01-02 13:49:26.328 I/GCM-GMS ( 4275): Scheduling task to register GMS
+01-02 13:49:26.576 I/AlarmManager( 3915): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 63831]
+01-02 13:49:27.085 E/GCM     ( 3915): Missing checkin config file
+01-02 13:49:27.086 E/GCM     ( 3915): Missing checkin config file
+01-02 13:49:27.086 E/GCM     ( 3915): Missing checkin config file
+01-02 13:49:27.086 E/GCM     ( 3915): Missing checkin config file
+01-02 13:49:27.092 W/GCM     ( 3915): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:49:27.093 W/GCM     ( 3915): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:49:27.094 W/GCM     ( 3915): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:49:27.095 E/WakeLock( 3915): GCM_HB_ALARM release without a matched acquire!
+01-02 13:49:27.095 W/WakeLock( 3915): GCM_HB_ALARM counter does not exist
+01-02 13:49:27.097 W/GCM     ( 3915): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:49:27.635 I/MediaProvider( 4154): Invalidating LocalCallingIdentity cache for package fr.echoid.app. Reason: package android.intent.action.PACKAGE_ADDED
+01-02 13:49:27.639 I/GsaVoiceInteractionSrv( 4121): O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) }
+01-02 13:49:27.672 E/GCM     ( 3915): Missing checkin config file
+01-02 13:49:27.672 I/ActivityManager( 3412): Force stopping fr.echoid.app appid=10145 user=0: from pid 5249
+01-02 13:49:27.720 W/GCM     ( 3915): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:49:27.720 E/WakeLock( 3915): GCM_HB_ALARM release without a matched acquire!
+01-02 13:49:27.720 W/WakeLock( 3915): GCM_HB_ALARM counter does not exist
+01-02 13:49:27.825 I/ActivityManager( 3412): Force stopping fr.echoid.app appid=10145 user=0: clear data
+01-02 13:49:27.833 I/ActivityManager( 3412): Force stopping fr.echoid.app appid=10145 user=-1: clearApplicationUserData
+01-02 13:49:28.303 I/ActivityTaskManager( 3412): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} from uid 2000
+01-02 13:49:28.341 I/ActivityManager( 3412): Start proc 5329:fr.echoid.app/u0a145 for pre-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:49:28.358 I/fr.echoid.app( 5329): Late-enabling -Xcheck:jni
+01-02 13:49:28.390 W/fr.echoid.app( 5329): Unexpected CPU variant for X86 using defaults: x86_64
