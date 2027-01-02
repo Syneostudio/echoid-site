@@ -479,3 +479,17 @@
 01-02 13:34:13.345 I/ImeTracker( 9313): fr.echoid.app:3fc782e7: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
 01-02 13:34:13.349 I/GoogleInputMethodService( 3114): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
 01-02 13:34:13.353 W/PackageConfigPersister( 2340): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 13:34:14.568 I/NetworkScheduler.Stats( 2833): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 343 [CONTEXT service_id=218 ]
+01-02 13:34:14.614 I/NetworkScheduler.Stats( 2833): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 56 uptime_millis: 56 exec_start_elapsed_seconds: 343 [CONTEXT service_id=218 ]
+01-02 13:34:17.368 I/AndroidRuntime( 9524): Using default boot image
+01-02 13:34:17.369 I/AndroidRuntime( 9524): Leaving lock profiling enabled
+01-02 13:34:22.735 I/AndroidRuntime( 9564): Using default boot image
+01-02 13:34:22.735 I/AndroidRuntime( 9564): Leaving lock profiling enabled
+01-02 13:34:25.367 I/AndroidRuntime( 9584): Using default boot image
+01-02 13:34:25.367 I/AndroidRuntime( 9584): Leaving lock profiling enabled
+01-02 13:34:29.110 I/AndroidRuntime( 9601): Using default boot image
+01-02 13:34:29.113 I/AndroidRuntime( 9601): Leaving lock profiling enabled
+01-02 13:34:31.739 I/AndroidRuntime( 9618): Using default boot image
+01-02 13:34:31.739 I/AndroidRuntime( 9618): Leaving lock profiling enabled
+01-02 13:34:34.444 I/AndroidRuntime( 9634): Using default boot image
+01-02 13:34:34.444 I/AndroidRuntime( 9634): Leaving lock profiling enabled
