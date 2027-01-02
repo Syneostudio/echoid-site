@@ -1,0 +1,15 @@
+01-02 14:51:02.756 I/        (    0): AVX version of gcm_enc/dec engaged.
+01-02 14:51:17.461 W/PackageParsing(  491): Ignoring duplicate uses-permissions/uses-permissions-sdk-m: com.google.android.c2dm.permission.RECEIVE in package: com.google.android.gm at: Binary XML file line #337
+01-02 14:51:30.947 I/AndroidRuntime(  920): VM exiting with result code 0, cleanup skipped.
+01-02 14:51:56.402 I/AlarmManager( 1107): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 57127]
+01-02 14:51:57.101 I/SyncIntentOperation( 1375): Setting component enabled: com.google.android.gms.chromesync.sync.GcmBroadcastReceiver [CONTEXT service_id=80 ]
+01-02 14:51:57.648 I/GCM-GMS ( 1375): Scheduling task to register GMS
+01-02 14:51:57.722 E/WakeLock( 1107): GCM_HB_ALARM release without a matched acquire!
+01-02 14:51:57.734 W/WakeLock( 1107): GCM_HB_ALARM counter does not exist
+01-02 14:51:58.150 E/WakeLock( 1107): GCM_HB_ALARM release without a matched acquire!
+01-02 14:51:58.150 W/WakeLock( 1107): GCM_HB_ALARM counter does not exist
+01-02 14:51:59.370 I/AlarmManager( 1107): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 68136]
+01-02 14:51:59.835 E/constellation( 1375): [event_manager] Couldn't get GCM token
+01-02 14:52:00.667 W/BroadcastQueue(  491): Target SDK mismatch: receiver ActivityInfo{954dba4 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=491, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 14:52:01.114 I/NetworkScheduler.Stats( 1107): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 57 [CONTEXT service_id=218 ]
+01-02 14:52:01.449 I/NetworkScheduler.Stats( 1107): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 2374 uptime_millis: 2374 exec_start_elapsed_seconds: 57 [CONTEXT service_id=218 ]
