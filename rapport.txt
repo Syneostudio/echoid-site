@@ -1,0 +1,5 @@
+  69 s  Android 14 (34), WebView 113.0.5672.136, Google 23.18.18 (190800-535401451), Chrome 113.0.5672.136, dictée googletts.google-speech-apk_20230123.02_p3.506463867
+  69 s  oui   elle s’installe : Success
+
+  69 s  — le vrai chemin, depuis le site
+  74 s  oui   la vraie 1.0 est là, comme sur son téléphone : Success
