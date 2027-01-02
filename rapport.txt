@@ -73,3 +73,4 @@
  418 s        {"ecran":[412,915,2.625],"lumiere":[[1082,2402]]}
 
  418 s  25 réussis, 1 ratés
+fini
