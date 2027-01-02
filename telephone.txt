@@ -125,3 +125,5 @@ INFO         | Increasing screen off timeout, logcat buffer size to 2M.
 INFO         | Changing language, country or locale...
 INFO         | Changing locale to fr-FR
 INFO         | Restarting framework.
+INFO         | Created VkInstance:0x562223601000 for application:'Chromium' engine:''.
+INFO         | Created VkDevice:0x5622254db000 for application:'Chromium' instance:0x562223601000. ASTC emulation:on CPU decoding:off. Protected memory:off
