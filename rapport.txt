@@ -1,0 +1,4 @@
+  72 s  Android 14 (34), WebView 113.0.5672.136, Google 23.18.18 (190800-535401451), Chrome 113.0.5672.136, dictée googletts.google-speech-apk_20230123.02_p3.506463867
+  72 s  oui   elle s’installe : Success
+
+  72 s  — Chrome montre : six ouvertures, sans une image blanche
