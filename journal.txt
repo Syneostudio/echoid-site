@@ -693,3 +693,21 @@
 01-02 13:25:59.302 W/InputManager-JNI( 3112): Input channel object 'cf33904 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
 01-02 13:26:01.050 I/AndroidRuntime(11240): Using default boot image
 01-02 13:26:01.052 I/AndroidRuntime(11240): Leaving lock profiling enabled
+01-02 13:26:23.302 I/ActivityManager( 3112): Force stopping fr.echoid.app appid=10193 user=0: clear data
+01-02 13:26:23.304 I/ActivityManager( 3112): Killing 11059:fr.echoid.app/u0a193 (adj 700): stop fr.echoid.app due to clear data
+01-02 13:26:23.307 W/ActivityTaskManager( 3112): Force removing ActivityRecord{8b97f58 u0 fr.echoid.app/.Ecran t13 f}}: app died, no saved state
+01-02 13:26:23.307 W/InputManager-JNI( 3112): Input channel object '67a8e1e fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 13:26:23.313 I/ActivityManager( 3112): Force stopping fr.echoid.app appid=10193 user=-1: clearApplicationUserData
+01-02 13:26:23.348 W/UsageStatsService( 3112): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 71057814)
+01-02 13:26:24.249 I/ActivityTaskManager( 3112): START u0 {act=android.intent.action.VIEW dat=echoid://ouvrir/... flg=0x10000000 pkg=fr.echoid.app cmp=fr.echoid.app/.Accueil (has extras)} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 13:26:24.258 I/Icing   ( 7776): doRemovePackageData fr.echoid.app
+01-02 13:26:24.313 I/ActivityTaskManager( 3112): Destroy timeout of remove-task, attempt to kill Task{1d838b1 #13 type=standard A=10193:fr.echoid.app}
+01-02 13:26:24.461 I/ActivityManager( 3112): Start proc 11337:fr.echoid.app/u0a193 for top-activity {fr.echoid.app/fr.echoid.app.Accueil}
+01-02 13:26:24.648 I/fr.echoid.app(11337): Late-enabling -Xcheck:jni
+01-02 13:26:24.674 I/fr.echoid.app(11337): Using CollectorTypeCC GC.
+01-02 13:26:24.675 W/fr.echoid.app(11337): Unexpected CPU variant for x86: x86_64.
+01-02 13:26:24.675 W/fr.echoid.app(11337): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+01-02 13:26:24.848 W/ziparchive(11337): Unable to open '/data/app/~~wLZc_qlxv8lwoCEMuIic5w==/fr.echoid.app--qTvV6jkhmgZG3z8yb75_A==/base.dm': No such file or directory
+01-02 13:26:24.848 W/ziparchive(11337): Unable to open '/data/app/~~wLZc_qlxv8lwoCEMuIic5w==/fr.echoid.app--qTvV6jkhmgZG3z8yb75_A==/base.dm': No such file or directory
+01-02 13:26:25.629 I/AndroidRuntime(11364): Using default boot image
+01-02 13:26:25.630 I/AndroidRuntime(11364): Leaving lock profiling enabled
