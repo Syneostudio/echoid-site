@@ -4,3 +4,5 @@
   68 s  — le vrai chemin, depuis le site
   73 s        Chrome a déjà le droit d’installer : REQUEST_INSTALL_PACKAGES: allow
   75 s  oui   la vraie 1.0 est là, comme sur son téléphone : Success
+  89 s        [19_la_1_0] 
+ 103 s        [20_la_page] Vue Web | Accueil | La connexion est sécurisée. Informations sur le site | syneostudio.github.io/echoid-site/app/android/ | 1 onglet ouvert, appuyez pour changer d'onglet | Plus d'options
