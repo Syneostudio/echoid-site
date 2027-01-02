@@ -560,3 +560,34 @@
 01-02 14:59:08.112 W/fr.echoid.app( 9169): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
 01-02 14:59:08.160 E/fr.echoid.app( 9169): Not starting debugger since process cannot load the jdwp agent.
 01-02 14:59:08.182 I/fr.echoid.app( 9169): AssetManager2(0x763d52e37778) locale list changing from [] to [fr-FR]
+01-02 14:59:08.315 I/fr.echoid.app( 9169): AssetManager2(0x763d52e29cb8) locale list changing from [] to [fr-FR]
+01-02 14:59:08.331 I/fr.echoid.app( 9169): AssetManager2(0x763d52e2edf8) locale list changing from [] to [fr-FR]
+01-02 14:59:08.332 I/fr.echoid.app( 9169): AssetManager2(0x763d52e2bbf8) locale list changing from [] to [fr-FR]
+01-02 14:59:08.332 I/fr.echoid.app( 9169): AssetManager2(0x763d52e2a618) locale list changing from [] to [fr-FR]
+01-02 14:59:08.332 I/fr.echoid.app( 9169): AssetManager2(0x763d52e2f758) locale list changing from [] to [fr-FR]
+01-02 14:59:08.342 W/fr.echoid.app( 9169): Failed to find entry 'classes.dex': Entry not found
+01-02 14:59:08.718 I/cr_VariationsUtils( 9169): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed_new"
+01-02 14:59:08.718 I/cr_VariationsUtils( 9169): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed"
+01-02 14:59:08.844 I/fr.echoid.app( 9169): AssetManager2(0x763d52e383f8) locale list changing from [] to [fr-FR]
+01-02 14:59:08.849 I/fr.echoid.app( 9169): AssetManager2(0x763d52e32958) locale list changing from [] to [fr-FR]
+01-02 14:59:08.890 W/ProcessStats( 2351): Tracking association SourceState{3688071 fr.echoid.app/10217 BTop #6233} whose proc state 2 is better than process ProcessState{210922a com.google.android.webview:webview_service/10165 pkg=com.google.android.webview} proc state 15 (5 skipped)
+01-02 14:59:08.906 I/fr.echoid.app( 9169): AssetManager2(0x763d52e2ac58) locale list changing from [] to [fr-FR]
+01-02 14:59:09.385 I/ActivityTaskManager( 2351): Displayed fr.echoid.app/.Ecran for user 0: +1s259ms
+01-02 14:59:09.672 I/AndroidRuntime( 9259): Using default boot image
+01-02 14:59:09.673 I/AndroidRuntime( 9259): Leaving lock profiling enabled
+01-02 14:59:12.792 I/AndroidRuntime( 9313): Using default boot image
+01-02 14:59:12.792 I/AndroidRuntime( 9313): Leaving lock profiling enabled
+01-02 14:59:15.380 I/AndroidRuntime( 9335): Using default boot image
+01-02 14:59:15.380 I/AndroidRuntime( 9335): Leaving lock profiling enabled
+01-02 14:59:17.937 I/AndroidRuntime( 9359): Using default boot image
+01-02 14:59:17.937 I/AndroidRuntime( 9359): Leaving lock profiling enabled
+01-02 14:59:20.487 I/AndroidRuntime( 9383): Using default boot image
+01-02 14:59:20.487 I/AndroidRuntime( 9383): Leaving lock profiling enabled
+01-02 14:59:23.039 I/AndroidRuntime( 9407): Using default boot image
+01-02 14:59:23.039 I/AndroidRuntime( 9407): Leaving lock profiling enabled
+01-02 14:59:25.619 I/AndroidRuntime( 9433): Using default boot image
+01-02 14:59:25.619 I/AndroidRuntime( 9433): Leaving lock profiling enabled
+01-02 14:59:27.490 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 511 [CONTEXT service_id=218 ]
+01-02 14:59:27.493 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 6 uptime_millis: 6 exec_start_elapsed_seconds: 511 [CONTEXT service_id=218 ]
+01-02 14:59:28.166 I/AndroidRuntime( 9452): Using default boot image
+01-02 14:59:28.166 I/AndroidRuntime( 9452): Leaving lock profiling enabled
