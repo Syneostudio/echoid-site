@@ -294,3 +294,20 @@
 01-02 14:53:26.215 I/AndroidRuntime( 8984): Leaving lock profiling enabled
 01-02 14:53:28.233 I/AndroidRuntime( 9004): Using default boot image
 01-02 14:53:28.233 I/AndroidRuntime( 9004): Leaving lock profiling enabled
+01-02 14:53:30.185 I/MediaProvider( 4439): Open with lower FS for /storage/emulated/0/Download/ECHOID.apk. Uid: 10149
+01-02 14:53:30.384 I/MediaProvider( 4439): Open with lower FS for /storage/emulated/0/Download/ECHOID.apk. Uid: 10094
+01-02 14:53:30.390 I/MediaProvider( 4439): Open with lower FS for /storage/emulated/0/Download/ECHOID.apk. Uid: 10094
+01-02 14:53:30.406 I/MediaProvider( 4439): Open with lower FS for /storage/emulated/0/Download/ECHOID.apk. Uid: 10094
+01-02 14:53:30.407 I/MediaProvider( 4439): Open with lower FS for /storage/emulated/0/Download/ECHOID.apk. Uid: 10094
+01-02 14:53:34.503 I/AndroidRuntime( 9064): Using default boot image
+01-02 14:53:34.503 I/AndroidRuntime( 9064): Leaving lock profiling enabled
+01-02 14:53:36.505 I/AndroidRuntime( 9088): Using default boot image
+01-02 14:53:36.505 I/AndroidRuntime( 9088): Leaving lock profiling enabled
+01-02 14:53:38.513 I/AndroidRuntime( 9106): Using default boot image
+01-02 14:53:38.513 I/AndroidRuntime( 9106): Leaving lock profiling enabled
+01-02 14:53:44.669 I/AndroidRuntime( 9165): Using default boot image
+01-02 14:53:44.669 I/AndroidRuntime( 9165): Leaving lock profiling enabled
+01-02 14:53:46.683 I/AndroidRuntime( 9188): Using default boot image
+01-02 14:53:46.683 I/AndroidRuntime( 9188): Leaving lock profiling enabled
+01-02 14:53:48.643 I/AndroidRuntime( 9206): Using default boot image
+01-02 14:53:48.643 I/AndroidRuntime( 9206): Leaving lock profiling enabled
