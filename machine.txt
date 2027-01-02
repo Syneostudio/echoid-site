@@ -28,3 +28,9 @@ runner      2564  330 31.7 7054556 5102328 ?     Sl   13:29   5:49 /usr/local/li
 runner      1842  1.5  2.4 1732400 390192 ?      Ssl  13:27   0:03 /opt/hca/hosted-compute-agent
 root        1876  1.4  0.7 1440272 115284 ?      Sl   13:27   0:03 /tmp/provjobd2534588603
 runner      2159  1.3  0.9 274426396 154664 ?    Sl   13:28   0:02 /home/runner/actions-runner/extracted/bin/Runner.Worker spawncl
+13:31:30
+Mem:           15700        6254         203          55        9632        9445
+runner      2564  337 32.1 7175124 5163552 ?     Sl   13:29   7:08 /usr/local/lib/android/sdk/emulator/qemu/linux-x86_64/qemu-syst
+runner      2664  1.9  0.2 1067772 36564 ?       Sl   13:29   0:02 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
+root        1876  1.5  0.7 1440272 114768 ?      Sl   13:27   0:03 /tmp/provjobd2534588603
+runner      1842  1.4  2.4 1732400 390192 ?      Ssl  13:27   0:03 /opt/hca/hosted-compute-agent

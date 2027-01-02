@@ -75,3 +75,95 @@
 01-02 13:31:08.309 I/AlarmManager( 5083): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 633075]
 01-02 13:31:08.332 I/AiAiEcho( 5283): EchoSearch: AppFetcherImpl is initialized with [19] apps [time=62, reason=fr.echoid.app is added]
 01-02 13:31:08.414 W/fr.echoid.app( 6835): Accessing hidden method Landroid/media/AudioManager;->getOutputLatency(I)I (unsupported, reflection, allowed)
+01-02 13:31:08.855 I/AlarmManager( 5083): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 633621]
+01-02 13:31:09.015 W/ziparchive( 4381): Unable to open '/data/app/~~gv9qA5IFo9rwDIs-V92GZg==/fr.echoid.app-3dnTjWVFrPmPZrSieqK2Ug==/base.dm': No such file or directory
+01-02 13:31:09.016 I/ActivityTaskManager( 4381): Displayed fr.echoid.app/.Ecran: +1s844ms
+01-02 13:31:09.516 I/GoogleInputMethodService( 5194): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 13:31:09.848 W/InputManager-JNI( 4381): Input channel object '3cb2aec Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:31:10.167 I/GCM-GMS ( 5444): Scheduling task to register GMS
+01-02 13:31:10.500 I/AppsFilter( 4381): interaction: PackageSetting{1ce924d fr.echoid.app/10175} -> PackageSetting{a15f102 com.google.android.apps.messaging/10114} BLOCKED
+01-02 13:31:10.892 I/AlarmManager( 5083): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 115659]
+01-02 13:31:11.036 W/BroadcastQueue( 4381): Target SDK mismatch: receiver ActivityInfo{dc28bda com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4381, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:31:11.036 W/BroadcastQueue( 4381): Target SDK mismatch: receiver ActivityInfo{9b72101 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4381, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:31:11.351 I/FontLog ( 5083): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 13:31:11.353 W/GCM     ( 5083): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 13:31:11.357 W/GCM     ( 5083): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 13:31:11.460 I/BlockstoreStorage( 5444): Clearing Blockstore Data for package fr.echoid.app [CONTEXT service_id=258 ]
+01-02 13:31:11.503 W/GCM     ( 5083): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 13:31:11.505 W/GCM     ( 5083): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 13:31:11.534 I/FontLog ( 5083): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 13:31:11.664 I/BlockstoreStorage( 5444): Clearing all the Blockstore Data for package fr.echoid.app [CONTEXT service_id=258 ]
+01-02 13:31:11.890 E/UninstallPackageIntentO( 5444): Package still installed fr.echoid.app
+01-02 13:31:11.975 I/AiAiEcho( 5283): EchoSearch: AppFetcherImpl is initialized with [19] apps [time=14, reason=fr.echoid.app is added]
+01-02 13:31:11.986 I/BlockstoreStorage( 5444): Clearing Blockstore Data for package fr.echoid.app [CONTEXT service_id=258 ]
+01-02 13:31:12.791 W/SQLiteLog( 5444): (28) double-quoted string literal: "fr.echoid.app"
+01-02 13:31:13.573 I/fr.echoid.app( 6835): Compiler allocated 4355KB to compile void android.view.ViewRootImpl.performTraversals()
+01-02 13:31:16.052 I/GCM-GMS ( 5444): Scheduling task to register GMS
+01-02 13:31:16.360 I/Icing   ( 5444): MaintenanceDriver: Registering all GCM Tasks.
+01-02 13:31:17.170 I/NewModuleOp( 5444): Enable component: com.google.android.gms.languageprofile.GcmReceiverService [CONTEXT service_id=167 ]
+01-02 13:31:17.172 I/NewModuleOp( 5444): Enable component: com.google.android.gms.languageprofile.GcmTaskService [CONTEXT service_id=167 ]
+01-02 13:31:17.173 I/NewModuleOp( 5444): Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+01-02 13:31:17.175 I/LPGcmTaskChimeraService( 5444): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 13:31:17.959 I/BugleNetwork( 5443): NewLightTickleFcmHandler: Handling firebase new token
+01-02 13:31:18.142 I/Icing   ( 5444): doRemovePackageData fr.echoid.app
+01-02 13:31:18.146 I/BugleNetwork( 5443): NewLightTickleFcmHandler: Handling firebase new token
+01-02 13:31:19.153 I/GoogleInputMethodService( 5194): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 13:31:19.499 I/BugleNetwork( 5443): NewLightTickleFcmHandler: Successfully handled firebase new token.
+01-02 13:31:19.878 I/AndroidRuntime( 7819): Using default boot image
+01-02 13:31:19.878 I/AndroidRuntime( 7819): Leaving lock profiling enabled
+01-02 13:31:20.294 I/BugleNetwork( 5443): NewLightTickleFcmHandler: Successfully handled firebase new token.
+01-02 13:31:21.255 I/AlarmManager( 5083): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 136021]
+01-02 13:31:21.347 I/RecoverableKeyStoreGms( 5444): [RecoverableKeyStoreGmsInitOperation] com.google.android.gms.auth.folsom.service.GcmReceiverService is already enabled. Ignore.
+01-02 13:31:21.700 W/NetworkScheduler( 5083): Immediate task was not started com.google.android.gms/.pay.gcmtask.PayGcmTaskService{u=0 tag="accountfreshener.oneoff" trigger=window{start=0s,end=1s,earliest=-3s,latest=-2s} requirements=[NET_ANY,PREFERRED_CHARGING] attributes=[] scheduled=-3s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=PENDING retries=0 client_lib=GMS_TASK_SCHEDULER-231818000}. Rescheduling immediate tasks can cause excessive battery drain.
+01-02 13:31:22.074 I/SubscribedFeeds( 5444): Setting ComponentInfo{com.google.android.gms/com.google.android.gms.subscribedfeeds.GcmReceiverService} to 1 [CONTEXT service_id=250 ]
+01-02 13:31:22.251 W/NetworkScheduler( 5083): Immediate task was not started com.google.android.gms/.pay.gcmtask.PayGcmTaskService{u=0 tag="passnotification.reschedule.oneoff" trigger=window{start=0s,end=1s,earliest=-2s,latest=-1s} requirements=[NET_ANY,PREFERRED_CHARGING] attributes=[] scheduled=-2s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=PENDING retries=0 client_lib=GMS_TASK_SCHEDULER-231818000}. Rescheduling immediate tasks can cause excessive battery drain.
+01-02 13:31:22.276 W/NetworkScheduler( 5083): Immediate task was not started com.google.android.gms/.pay.gcmtask.PayGcmTaskService{u=0 tag="hceserviceinitoneoff.sync" trigger=window{start=0s,end=1s,earliest=-2s,latest=-1s} requirements=[NET_ANY,PREFERRED_CHARGING] attributes=[PERSISTED] scheduled=-2s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=PENDING retries=0 client_lib=GMS_TASK_SCHEDULER-231818000}. Rescheduling immediate tasks can cause excessive battery drain.
+01-02 13:31:22.384 I/AppsFilter( 4381): interaction: PackageSetting{1ce924d fr.echoid.app/10175} -> PackageSetting{dee649f com.google.android.youtube/10139} BLOCKED
+01-02 13:31:22.386 I/AppsFilter( 4381): interaction: PackageSetting{1ce924d fr.echoid.app/10175} -> PackageSetting{32379ec com.android.camera2/10142} BLOCKED
+01-02 13:31:22.386 I/AppsFilter( 4381): interaction: PackageSetting{1ce924d fr.echoid.app/10175} -> PackageSetting{dc901b5 com.google.android.apps.docs/10132} BLOCKED
+01-02 13:31:22.387 I/AppsFilter( 4381): interaction: PackageSetting{1ce924d fr.echoid.app/10175} -> PackageSetting{1a92c7d com.google.android.apps.maps/10138} BLOCKED
+01-02 13:31:22.387 I/AppsFilter( 4381): interaction: PackageSetting{1ce924d fr.echoid.app/10175} -> PackageSetting{9f2a252 com.google.android.calendar/10123} BLOCKED
+01-02 13:31:22.387 I/AppsFilter( 4381): interaction: PackageSetting{1ce924d fr.echoid.app/10175} -> PackageSetting{419104a com.android.remoteprovisioner/10150} BLOCKED
+01-02 13:31:22.540 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 115 [CONTEXT service_id=218 ]
+01-02 13:31:22.704 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 1337 uptime_millis: 1337 exec_start_elapsed_seconds: 115 [CONTEXT service_id=218 ]
+01-02 13:31:23.762 I/GoogleInputMethodService( 5194): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 13:31:25.204 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 117 [CONTEXT service_id=218 ]
+01-02 13:31:25.214 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 1550 uptime_millis: 1550 exec_start_elapsed_seconds: 117 [CONTEXT service_id=218 ]
+01-02 13:31:25.419 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 120 [CONTEXT service_id=218 ]
+01-02 13:31:25.528 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 150 uptime_millis: 150 exec_start_elapsed_seconds: 120 [CONTEXT service_id=218 ]
+01-02 13:31:26.558 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 121 [CONTEXT service_id=218 ]
+01-02 13:31:26.872 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 346 uptime_millis: 346 exec_start_elapsed_seconds: 121 [CONTEXT service_id=218 ]
+01-02 13:31:26.938 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 121 [CONTEXT service_id=218 ]
+01-02 13:31:26.979 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 53 uptime_millis: 53 exec_start_elapsed_seconds: 121 [CONTEXT service_id=218 ]
+01-02 13:31:27.384 I/GCM-GMS ( 5444): Registering GMS for direct boot.
+01-02 13:31:27.399 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 122 [CONTEXT service_id=218 ]
+01-02 13:31:27.672 I/AppsFilter( 4381): interaction: PackageSetting{1ce924d fr.echoid.app/10175} -> PackageSetting{66f8c1a com.google.android.gm/10144} BLOCKED
+01-02 13:31:27.999 I/GCM-GMS ( 5444): Got GMS direct boot token.
+01-02 13:31:28.006 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 671 uptime_millis: 671 exec_start_elapsed_seconds: 122 [CONTEXT service_id=218 ]
+01-02 13:31:28.638 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 123 [CONTEXT service_id=218 ]
+01-02 13:31:28.638 I/GCM-GMS ( 5444): Registering GMS 745476177629
+01-02 13:31:29.090 I/GCM-GMS ( 5444): Got GMS registration
+01-02 13:31:29.099 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 505 uptime_millis: 505 exec_start_elapsed_seconds: 123 [CONTEXT service_id=218 ]
+01-02 13:31:29.202 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 123 [CONTEXT service_id=218 ]
+01-02 13:31:29.208 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 21 uptime_millis: 21 exec_start_elapsed_seconds: 123 [CONTEXT service_id=218 ]
+01-02 13:31:29.243 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 123 [CONTEXT service_id=218 ]
+01-02 13:31:29.255 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 29 uptime_millis: 29 exec_start_elapsed_seconds: 123 [CONTEXT service_id=218 ]
+01-02 13:31:29.289 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 124 [CONTEXT service_id=218 ]
+01-02 13:31:29.295 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 15 uptime_millis: 15 exec_start_elapsed_seconds: 124 [CONTEXT service_id=218 ]
+01-02 13:31:29.328 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 124 [CONTEXT service_id=218 ]
+01-02 13:31:29.331 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 10 uptime_millis: 10 exec_start_elapsed_seconds: 124 [CONTEXT service_id=218 ]
+01-02 13:31:29.383 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 124 [CONTEXT service_id=218 ]
+01-02 13:31:29.386 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 8 uptime_millis: 8 exec_start_elapsed_seconds: 124 [CONTEXT service_id=218 ]
+01-02 13:31:29.535 I/PackageManager( 4381): Update package fr.echoid.app code path from /data/app/~~gv9qA5IFo9rwDIs-V92GZg==/fr.echoid.app-3dnTjWVFrPmPZrSieqK2Ug== to /data/app/~~s_5RHvjm6h9c2PCUWc9Kmg==/fr.echoid.app-hfTCGwrVMT8FLkJLSHvaqQ==; Retain data and using new
+01-02 13:31:29.535 I/ActivityManager( 4381): Force stopping fr.echoid.app appid=10175 user=-1: installPackageLI
+01-02 13:31:29.535 I/ActivityManager( 4381): Killing 6835:fr.echoid.app/u0a175 (adj 0): stop fr.echoid.app due to installPackageLI
+01-02 13:31:29.537 I/AndroidRuntime( 6955): VM exiting with result code 0, cleanup skipped.
+01-02 13:31:29.538 W/ActivityTaskManager( 4381): Force removing ActivityRecord{361efbf u0 fr.echoid.app/.Ecran} t7 f}}: app died, no saved state
+01-02 13:31:29.544 W/InputManager-JNI( 4381): Input channel object 'd10bd7e fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 13:31:29.592 I/ActivityManager( 4381): Force stopping fr.echoid.app appid=10175 user=0: pkg removed
+01-02 13:31:29.630 I/Telecom ( 4381): CarModeTracker: Package fr.echoid.app is not tracked.: SSH.oR@AQ8
+01-02 13:31:29.666 I/SdkSandboxManager( 4381): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10175, mPackageName='fr.echoid.app'}
+01-02 13:31:29.676 I/SdkSandboxManager( 4381): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10175, mPackageName='fr.echoid.app'}
+01-02 13:31:29.753 W/SQLiteLog( 5444): (28) double-quoted string literal: "fr.echoid.app"
+01-02 13:31:29.800 W/AlarmManager( 4381): Package fr.echoid.app, uid 10175 lost permission to set exact alarms!
+01-02 13:31:30.028 I/FontLog ( 5083): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
