@@ -4,3 +4,7 @@
   89 s  — le vrai chemin, depuis le site
   96 s  oui   la vraie 1.0 est là, comme sur son téléphone : Success
  134 s        [19_la_1_0] ECHOID | Votre lien personnel | Ce lien ne marche plus. Demandez-en un autre. | Le reprendre dans Chrome | Entrer
+ 149 s        [20_la_page] Vue Web | Accueil | La connexion est sécurisée | syneostudio.github.io/echoid-site/app/android/ | Changer d'onglet ou fermer les onglets | Plus d'options
+ 154 s  oui   « Installer »
+ 161 s        [21_01] Vue Web | Accueil | La connexion est sécurisée | syneostudio.github.io/echoid-site/app/android/ | Changer d'onglet ou fermer les onglets | Plus d'options | Fichier potentiellement corrompu | Voulez-vous quand même télécharger ECHOID.apk ? | Annuler | Télécharger quand même
+ 165 s        touché : Télécharger quand même
