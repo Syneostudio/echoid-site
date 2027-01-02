@@ -1,0 +1,1 @@
+01-02 13:28:34.445 I/        (    0): AVX version of gcm_enc/dec engaged.
