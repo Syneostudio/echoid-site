@@ -67,3 +67,10 @@
  340 s  oui   « retour » quitte ECHOID, sans le rouvrir : com.google.android.apps.nexuslauncher/.NexusLauncherActivity
 
  340 s  — Chrome montre : il refuse d’abord, puis il choisit
+ 345 s  oui   il refuse
+ 353 s  oui   les choix restent là
+ 357 s  oui   il choisit : le téléphone redemande
+ 359 s  oui   … et il sera prévenu : com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity
+ 359 s  oui   … et la page n’a pas bougé : 7,salon,{"fiche":true}
+
+ 359 s  — Chrome montre : bloquées dans les réglages

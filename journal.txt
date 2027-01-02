@@ -724,3 +724,46 @@
 01-02 14:23:55.506 W/fr.echoid.app(11402): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
 01-02 14:23:55.642 W/ziparchive(11402): Unable to open '/data/app/~~4rU-IyOsyZu9G-bFx9k9sA==/fr.echoid.app-UaMx0Ll2w-phHxK3l2_jEQ==/base.dm': No such file or directory
 01-02 14:23:55.643 W/ziparchive(11402): Unable to open '/data/app/~~4rU-IyOsyZu9G-bFx9k9sA==/fr.echoid.app-UaMx0Ll2w-phHxK3l2_jEQ==/base.dm': No such file or directory
+01-02 14:23:56.322 I/AndroidRuntime(11430): Using default boot image
+01-02 14:23:56.322 I/AndroidRuntime(11430): Leaving lock profiling enabled
+01-02 14:23:56.966 W/InputManager-JNI( 3028): Input channel object '86f9005 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 14:23:58.902 I/ImeTracker( 3028): fr.echoid.app:979b299e: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-02 14:23:58.902 I/ImeTracker( 3028): fr.echoid.app:979b299e: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-02 14:23:58.905 I/GoogleInputMethodService( 3916): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=0 fieldName=null extras=null}, false)
+01-02 14:23:59.895 I/NetworkScheduler.Stats( 8920): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 344 [CONTEXT service_id=218 ]
+01-02 14:24:00.014 I/NetworkScheduler.Stats( 8920): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 125 uptime_millis: 125 exec_start_elapsed_seconds: 344 [CONTEXT service_id=218 ]
+01-02 14:24:01.352 E/ActivityTaskManager( 3028): setVisibility=false while transition is not collecting or finishing ActivityRecord{11cb849 u0 fr.echoid.app/.Ecran t14} caller=com.android.server.wm.ActivityRecord.setVisibility:5287 com.android.server.wm.ActivityRecord.makeInvisible:6077 com.android.server.wm.EnsureActivitiesVisibleHelper.setActivityVisibilityState:226 com.android.server.wm.EnsureActivitiesVisibleHelper.process:144 com.android.server.wm.TaskFragment.updateActivityVisibilities:1157 com.android.server.wm.Task.lambda$ensureActivitiesVisible$20:4878 com.android.server.wm.Task.$r8$lambda$glAS06h6u0gde7lZWW7SuxTbP1w:0 com.android.server.wm.Task$$ExternalSyntheticLambda16.accept:0 
+01-02 14:24:05.104 I/NetworkScheduler.Stats( 8920): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 349 [CONTEXT service_id=218 ]
+01-02 14:24:05.106 W/TapAndPay( 8920): 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-02 14:24:05.114 I/NetworkScheduler.Stats( 8920): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 21 uptime_millis: 21 exec_start_elapsed_seconds: 349 [CONTEXT service_id=218 ]
+01-02 14:24:06.965 I/ActivityTaskManager( 3028): START u0 {act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=echoid://alertes/... flg=0x14000000 pkg=fr.echoid.app cmp=fr.echoid.app/.Accord (has extras)} with LAUNCH_SINGLE_TOP from uid 10150 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+01-02 14:24:07.157 I/AndroidRuntime(11637): Using default boot image
+01-02 14:24:07.157 I/AndroidRuntime(11637): Leaving lock profiling enabled
+01-02 14:24:10.998 I/ImeTracker( 3028): fr.echoid.app:195d8dd7: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-02 14:24:11.010 I/ImeTracker( 3028): fr.echoid.app:195d8dd7: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-02 14:24:11.014 I/GoogleInputMethodService( 3916): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=0 fieldName=null extras=null}, false)
+01-02 14:24:12.150 W/InputManager-JNI( 3028): Input channel object '4cc97b fr.echoid.app/fr.echoid.app.Accord (client)' was disposed without first being removed with the input manager!
+01-02 14:24:12.917 I/ActivityManager( 3028): Killing 11402:fr.echoid.app/u0a193 (adj 0): permissions revoked
+01-02 14:24:12.923 W/UsageStatsService( 3028): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 263296623)
+01-02 14:24:12.974 I/WindowManager( 3028): WIN DEATH: Window{38974e5 u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:24:12.975 W/InputManager-JNI( 3028): Input channel object '38974e5 fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 14:24:14.540 I/WindowManager( 3028):   Force removing ActivityRecord{11cb849 u0 fr.echoid.app/.Ecran t14}
+01-02 14:24:14.542 I/ActivityManager( 3028): Killing 11511:com.android.chrome:privileged_process0/u0a150 (adj 0): stop com.android.chrome due to set debug app
+01-02 14:24:14.548 I/ActivityManager( 3028): Killing 11462:com.android.chrome/u0a150 (adj 0): stop com.android.chrome due to set debug app
+01-02 14:24:14.888 I/ActivityTaskManager( 3028): Add Task{ad6e54e #14 type=standard A=10193:fr.echoid.app} to hidden list because adding Task{ed025dd #15 type=standard A=10193:fr.echoid.app}
+01-02 14:24:14.890 I/ActivityTaskManager( 3028): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 14:24:14.924 I/ActivityManager( 3028): Start proc 11737:fr.echoid.app/u0a193 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:24:14.994 I/fr.echoid.app(11737): Late-enabling -Xcheck:jni
+01-02 14:24:15.026 I/fr.echoid.app(11737): Using CollectorTypeCC GC.
+01-02 14:24:15.027 W/fr.echoid.app(11737): Unexpected CPU variant for x86: x86_64.
+01-02 14:24:15.027 W/fr.echoid.app(11737): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+01-02 14:24:15.100 W/ziparchive(11737): Unable to open '/data/app/~~4rU-IyOsyZu9G-bFx9k9sA==/fr.echoid.app-UaMx0Ll2w-phHxK3l2_jEQ==/base.dm': No such file or directory
+01-02 14:24:15.101 W/ziparchive(11737): Unable to open '/data/app/~~4rU-IyOsyZu9G-bFx9k9sA==/fr.echoid.app-UaMx0Ll2w-phHxK3l2_jEQ==/base.dm': No such file or directory
+01-02 14:24:15.737 W/ziparchive( 3028): Unable to open '/data/app/~~4rU-IyOsyZu9G-bFx9k9sA==/fr.echoid.app-UaMx0Ll2w-phHxK3l2_jEQ==/base.dm': No such file or directory
+01-02 14:24:15.741 I/ActivityTaskManager( 3028): Displayed fr.echoid.app/.Ecran for user 0: +851ms
+01-02 14:24:15.743 I/ImeTracker( 3028): fr.echoid.app:7ed555: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-02 14:24:15.744 I/ImeTracker( 3028): fr.echoid.app:7ed555: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-02 14:24:15.756 I/GoogleInputMethodService( 3916): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=0 fieldName=null extras=null}, false)
+01-02 14:24:16.412 W/InputManager-JNI( 3028): Input channel object 'ee6c49e Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 14:24:16.659 I/NetworkScheduler.Stats( 8920): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 360 [CONTEXT service_id=218 ]
+01-02 14:24:16.702 I/NetworkScheduler.Stats( 8920): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 86 uptime_millis: 86 exec_start_elapsed_seconds: 360 [CONTEXT service_id=218 ]
