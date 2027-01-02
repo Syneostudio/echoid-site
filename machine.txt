@@ -28,3 +28,18 @@ runner      2400  245 29.4 7820312 4827020 ?     Sl   13:28   4:19 /usr/local/li
 root        1917  2.2  0.7 1374060 114992 ?      Sl   13:27   0:03 /tmp/provjobd3547951538
 runner      2489  2.2  0.2 1067736 40184 ?       Sl   13:28   0:02 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
 runner      1974  1.2  0.8 274425992 133616 ?    Sl   13:27   0:02 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker sp
+[    8.429315] audit: type=1400 audit(1798896457.782:187): apparmor="DENIED" operation="sendmsg" class="file" profile="systemd-detect-virt" name="/att/systemd-detect-virt/run/systemd/journal/socket" pid=1101 comm="systemd-detect-" requested_mask="w" denied_mask="w" fsuid=0 ouid=0
+[    8.429322] audit: type=1400 audit(1798896457.782:188): apparmor="DENIED" operation="capable" class="cap" profile="systemd-detect-virt" pid=1101 comm="systemd-detect-" capability=38  capname="perfmon"
+[    8.429326] audit: type=1400 audit(1798896457.782:189): apparmor="DENIED" operation="sendmsg" class="file" profile="systemd-detect-virt" name="/att/systemd-detect-virt/run/systemd/notify" pid=1101 comm="systemd-detect-" requested_mask="w" denied_mask="w" fsuid=0 ouid=0
+[    8.564421] block nvme0n1: No UUID available providing old NGUID
+[    8.645719] loop0: detected capacity change from 0 to 8
+[    8.688516] NET: Registered PF_QIPCRTR protocol family
+[    8.830918] audit: type=1400 audit(1798896458.184:190): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/usr/lib/snapd/snap-confine" pid=1243 comm="apparmor_parser"
+[    9.073341] audit: type=1400 audit(1798896458.426:191): apparmor="STATUS" operation="profile_load" profile="unconfined" name="docker-default" pid=1379 comm="apparmor_parser"
+[    9.238527] Initializing XFRM netlink socket
+[    9.251583] bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
+[    9.458885] systemd-fstab-generator[1640]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   15.671847] systemd-fstab-generator[1869]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   15.885497] Adding 3145724k swap on /swapfile.  Priority:-1 extents:7 across:27754492k SS
+[   49.376693] hv_balloon: Max. dynamic memory size: 16384 MB
+[   73.515221] kvm: kvm [2400]: vcpu0, guest rIP: 0xffffffff886c0474 Unhandled WRMSR(0xc0010007) = 0xffff
