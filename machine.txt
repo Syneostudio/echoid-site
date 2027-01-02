@@ -142,3 +142,18 @@ runner      2628  318 34.5 7889948 5653776 ?     Sl   14:50  27:12 /usr/local/li
 runner      2726  3.3  0.2 1133004 42044 ?       Sl   14:50   0:16 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
 root        2119  3.3  0.7 1440180 115516 ?      Sl   14:49   0:20 /tmp/provjobd1436206618
 root         400  2.1  0.0   5572  4712 ?        Ss   14:48   0:13 /usr/lib/linux-tools/7.0.0-1024-azure/hv_kvp_daemon -n
+[   58.788967] pci 8999:00:02.0: 0.000 Gb/s available PCIe bandwidth, limited by Unknown x0 link at 8999:00:02.0 (capable of 63.008 Gb/s with 8.0 GT/s PCIe x8 link)
+[   58.796628] pci_bus 8999:00: busn_res: [bus 00-ff] end is updated to 00
+[   58.796638] pci 8999:00:02.0: BAR 0 [mem 0xfc0000000-0xfc00fffff 64bit pref]: assigned
+[   59.020223] mlx5_core 8999:00:02.0: enabling device (0000 -> 0002)
+[   59.023086] mlx5_core 8999:00:02.0: firmware version: 14.30.5032
+[   59.158471] mlx5_core 8999:00:02.0: Flow counters bulk query buffer size increased, bulk_query_len(8)
+[   59.235069] hv_netvsc 70a8a58f-1392-70a8-a58f-139270a8a58f eth0: VF registering: eth1
+[   59.235112] mlx5_core 8999:00:02.0 eth1: joined to eth0
+[   59.235838] mlx5_core 8999:00:02.0: MLX5E: StrdRq(0) RqSz(1024) StrdSz(256) RxCqeCmprss(0 basic)
+[   59.253221] mlx5_core 8999:00:02.0 enP35225s1: renamed from eth1
+[   59.282033] MACsec IEEE 802.1AE
+[   59.395893] mlx5_core 8999:00:02.0 enP35225s1: Link up
+[   59.422294] hv_netvsc 70a8a58f-1392-70a8-a58f-139270a8a58f eth0: Data path switched to VF: enP35225s1
+[   59.422525] mlx5_core 8999:00:02.0 mlx5_0: Port: 1 Link ACTIVE
+[  135.503097] kvm: kvm [2628]: vcpu0, guest rIP: 0xffffffffaac64d95 Unhandled WRMSR(0xc0010007) = 0xffff
