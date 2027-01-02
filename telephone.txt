@@ -127,3 +127,5 @@ INFO         | Increasing screen off timeout, logcat buffer size to 2M.
 INFO         | Changing language, country or locale...
 INFO         | Changing locale to fr-FR
 INFO         | Restarting framework.
+ERROR        | Failed to find ColorBuffer: 184
+ERROR        | Failed to bind to texture: invalid color buffer.
