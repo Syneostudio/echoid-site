@@ -4,3 +4,239 @@
 01-02 13:14:00.823 I/AndroidRuntime( 2978): Using default boot image
 01-02 13:14:00.823 I/AndroidRuntime( 2978): Leaving lock profiling enabled
 01-02 13:14:02.858 I/AndroidRuntime( 3279): VM exiting with result code 0, cleanup skipped.
+01-02 13:14:29.921 I/SyncIntentOperation( 4114): Setting component enabled: com.google.android.gms.chromesync.sync.GcmBroadcastReceiver [CONTEXT service_id=80 ]
+01-02 13:14:32.004 I/AlarmManager( 3779): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 74008]
+01-02 13:14:32.161 E/WakeLock( 3779): GCM_HB_ALARM release without a matched acquire!
+01-02 13:14:32.166 W/WakeLock( 3779): GCM_HB_ALARM counter does not exist
+01-02 13:14:32.743 I/GCM-GMS ( 4114): Scheduling task to register GMS
+01-02 13:14:32.812 E/WakeLock( 3779): GCM_HB_ALARM release without a matched acquire!
+01-02 13:14:32.812 W/WakeLock( 3779): GCM_HB_ALARM counter does not exist
+01-02 13:14:34.314 E/constellation( 4114): [event_manager] Couldn't get GCM token
+01-02 13:14:34.892 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 68 [CONTEXT service_id=218 ]
+01-02 13:14:35.930 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 3861 uptime_millis: 3861 exec_start_elapsed_seconds: 68 [CONTEXT service_id=218 ]
+01-02 13:14:37.249 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 72 [CONTEXT service_id=218 ]
+01-02 13:14:37.757 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 754 uptime_millis: 754 exec_start_elapsed_seconds: 72 [CONTEXT service_id=218 ]
+01-02 13:14:37.887 E/WakeLock( 3779): GCM_HB_ALARM release without a matched acquire!
+01-02 13:14:37.887 W/WakeLock( 3779): GCM_HB_ALARM counter does not exist
+01-02 13:14:37.910 E/WakeLock( 3779): GCM_HB_ALARM release without a matched acquire!
+01-02 13:14:37.910 W/WakeLock( 3779): GCM_HB_ALARM counter does not exist
+01-02 13:14:37.977 I/AlarmManager( 3779): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 85614]
+01-02 13:14:38.112 I/GCM-GMS ( 4114): Registering GMS 745476177629
+01-02 13:14:38.146 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 74 [CONTEXT service_id=218 ]
+01-02 13:14:38.204 W/GCM-GMS ( 4114): Failed to get registration: java.io.IOException: AUTHENTICATION_FAILED
+01-02 13:14:38.237 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 3 elapsed_millis: 223 uptime_millis: 223 exec_start_elapsed_seconds: 74 [CONTEXT service_id=218 ]
+01-02 13:14:38.640 I/GCM-GMS ( 4114): Registering GMS for direct boot.
+01-02 13:14:38.674 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 74 [CONTEXT service_id=218 ]
+01-02 13:14:38.893 W/GCM-GMS ( 4114): Failed to get direct boot token: java.io.IOException: AUTHENTICATION_FAILED
+01-02 13:14:38.895 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 3 elapsed_millis: 313 uptime_millis: 313 exec_start_elapsed_seconds: 74 [CONTEXT service_id=218 ]
+01-02 13:14:41.246 I/GCM-GMS ( 4114): Scheduling task to register GMS
+01-02 13:14:41.370 I/SdkSandboxManager( 3048): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10192, mPackageName='fr.echoid.app, mAppProcessToken='null'}
+01-02 13:14:41.455 I/RecoverableKeyStoreGms( 4114): [RecoverableKeyStoreGmsInitOperation] Enabling com.google.android.gms.auth.folsom.service.GcmReceiverService.
+01-02 13:14:41.462 I/ActivityManager( 3048): Force stopping fr.echoid.app appid=10192 user=0: from pid 6793
+01-02 13:14:41.484 I/SafetyLabelChangedBroadcastReceiver( 3351): received broadcast packageName: fr.echoid.app, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+01-02 13:14:41.540 E/MidiService( 3048): handlePackageUpdate could not find package fr.echoid.app
+01-02 13:14:41.540 E/MidiService( 3048): android.content.pm.PackageManager$NameNotFoundException: fr.echoid.app
+01-02 13:14:41.545 I/AiAiEcho( 4010): AppFetcherImplV2 updateApps package:[fr.echoid.app], userId:[0], reason:[package is added.].
+01-02 13:14:41.555 I/ActivityManager( 3048): Force stopping fr.echoid.app appid=10192 user=-1: deletePackageX
+01-02 13:14:41.591 E/PermissionManager( 3048): Unknown package: fr.echoid.app
+01-02 13:14:41.591 E/PermissionManager( 3048): Unknown package: fr.echoid.app
+01-02 13:14:41.599 W/WifiService( 3048): Couldn't get PackageInfo for package:fr.echoid.app
+01-02 13:14:41.603 I/PasspointManager( 3048): No app ops listener found for fr.echoid.app
+01-02 13:14:41.800 I/ActivityManager( 3048): Force stopping fr.echoid.app appid=10192 user=0: pkg removed
+01-02 13:14:42.203 W/GCM     ( 3779): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 13:14:42.204 W/GCM     ( 3779): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 13:14:42.204 E/FontLog ( 3779): Failed to load meta-data for fr.echoid.app [CONTEXT service_id=132 ]
+01-02 13:14:42.204 E/FontLog ( 3779): android.content.pm.PackageManager$NameNotFoundException: fr.echoid.app
+01-02 13:14:42.215 W/zjm     ( 4114): Couldn't find application info for package fr.echoid.app
+01-02 13:14:42.215 I/PackageIntentOperation( 4114): android.content.pm.PackageManager$NameNotFoundException: fr.echoid.app
+01-02 13:14:42.281 I/ConditionProviders( 3048): Disallowing condition provider fr.echoid.app (userSet: true)
+01-02 13:14:42.285 I/RollbackManager( 3048): broadcast=ACTION_PACKAGE_FULLY_REMOVED pkg=fr.echoid.app
+01-02 13:14:42.286 W/WifiService( 3048): Couldn't get PackageInfo for package:fr.echoid.app
+01-02 13:14:42.291 I/PasspointManager( 3048): No app ops listener found for fr.echoid.app
+01-02 13:14:42.291 W/WifiService( 3048): Couldn't get PackageInfo for package:fr.echoid.app
+01-02 13:14:42.293 I/Telecom ( 3048): CarModeTracker: Package fr.echoid.app is not tracked.: SSH.oR@AIw🔒
+01-02 13:14:42.294 I/PasspointManager( 3048): No app ops listener found for fr.echoid.app
+01-02 13:14:42.561 I/BlockstoreStorage( 4114): Clearing all the Blockstore Data for package fr.echoid.app [CONTEXT service_id=258 ]
+01-02 13:14:42.602 E/UninstallPackageIntentO( 4114): Package still installed fr.echoid.app
+01-02 13:14:42.609 I/SdkSandboxManager( 3048): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10193, mPackageName='fr.echoid.app, mAppProcessToken='null'}
+01-02 13:14:42.621 I/ActivityTaskManager( 3048): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 13:14:42.633 I/ActivityManager( 3048): Start proc 6870:fr.echoid.app/u0a193 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:14:42.636 I/fr.echoid.app( 6870): Late-enabling -Xcheck:jni
+01-02 13:14:42.653 I/fr.echoid.app( 6870): Using CollectorTypeCC GC.
+01-02 13:14:42.653 W/fr.echoid.app( 6870): Unexpected CPU variant for x86: x86_64.
+01-02 13:14:42.653 W/fr.echoid.app( 6870): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+01-02 13:14:42.715 I/SafetyLabelChangedBroadcastReceiver( 3351): received broadcast packageName: fr.echoid.app, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+01-02 13:14:42.808 I/Icing   ( 4114): doRemovePackageData fr.echoid.app
+01-02 13:14:42.810 W/ziparchive( 6870): Unable to open '/data/app/~~umm9ArMl_KZS9GqONmmGzg==/fr.echoid.app-taQ6WGAqHr8xLZRgyNx8rQ==/base.dm': No such file or directory
+01-02 13:14:42.810 W/ziparchive( 6870): Unable to open '/data/app/~~umm9ArMl_KZS9GqONmmGzg==/fr.echoid.app-taQ6WGAqHr8xLZRgyNx8rQ==/base.dm': No such file or directory
+01-02 13:14:43.127 W/fr.echoid.app( 6870): Entry not found
+01-02 13:14:43.137 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{7c6e8c6 com.android.cts.priv.ctsshim/10189} BLOCKED
+01-02 13:14:43.140 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{9c1a087 com.google.android.youtube/10139} BLOCKED
+01-02 13:14:43.140 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{5c4abb4 com.android.internal.display.cutout.emulation.corner/10029} BLOCKED
+01-02 13:14:43.140 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{24623dd com.android.internal.display.cutout.emulation.double/10051} BLOCKED
+01-02 13:14:43.140 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{b8cb52 com.google.android.onetimeinitializer/10126} BLOCKED
+01-02 13:14:43.140 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{dbe23 com.google.android.ext.shared/10101} BLOCKED
+01-02 13:14:43.140 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{7dacf20 com.android.internal.systemui.navbar.gestural_wide_back/10008} BLOCKED
+01-02 13:14:43.140 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{60620d9 com.android.virtualmachine.res/10188} BLOCKED
+01-02 13:14:43.140 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{f744a9e com.google.android.federatedcompute/10183} BLOCKED
+01-02 13:14:43.140 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{774197f com.android.managedprovisioning.auto_generated_rro_product__/10022} BLOCKED
+01-02 13:14:43.140 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{36dbd4c com.android.carrierconfig.auto_generated_rro_vendor__/10081} BLOCKED
+01-02 13:14:43.140 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{a2ef195 com.android.systemui.emulation.pixel_3_xl/10032} BLOCKED
+01-02 13:14:43.140 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{1d672aa com.android.systemui.emulation.pixel_4_xl/10062} BLOCKED
+01-02 13:14:43.140 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{8bace9b com.android.systemui.emulation.pixel_fold/10007} BLOCKED
+01-02 13:14:43.140 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{95f6238 com.android.simappdialog.auto_generated_rro_product__/10027} BLOCKED
+01-02 13:14:43.141 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{cda1211 com.android.htmlviewer/10115} BLOCKED
+01-02 13:14:43.141 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{4810f76 com.google.android.health.connect.backuprestore/10182} BLOCKED
+01-02 13:14:43.141 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{8edb977 com.android.systemui.auto_generated_rro_product__/10034} BLOCKED
+01-02 13:14:43.141 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{4c469e4 com.google.android.apps.messaging/10131} BLOCKED
+01-02 13:14:43.141 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{a3cbe4d com.google.android.soundpicker/10137} BLOCKED
+01-02 13:14:43.141 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{7fa7613 com.google.android.marvin.talkbackoverlay/10077} BLOCKED
+01-02 13:14:43.146 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{b504050 com.google.android.configupdater/10130} BLOCKED
+01-02 13:14:43.146 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{2a3f249 com.android.internal.emulation.pixel_3a_xl/10044} BLOCKED
+01-02 13:14:43.146 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{116974e com.android.internal.emulation.pixel_6_pro/10021} BLOCKED
+01-02 13:14:43.146 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{d0c606f com.android.internal.emulation.pixel_7_pro/10004} BLOCKED
+01-02 13:14:43.146 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{881117c com.android.internal.emulation.pixel_8_pro/10055} BLOCKED
+01-02 13:14:43.146 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{4306a05 com.android.internal.emulation.pixel_3a/10053} BLOCKED
+01-02 13:14:43.146 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{dc8da5a com.android.internal.emulation.pixel_4a/10009} BLOCKED
+01-02 13:14:43.146 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{ca8948b com.android.internal.emulation.pixel_6a/10020} BLOCKED
+01-02 13:14:43.146 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{f8bc968 com.android.internal.emulation.pixel_7a/10036} BLOCKED
+01-02 13:14:43.146 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{452a181 com.google.android.overlay.googlewebview/10052} BLOCKED
+01-02 13:14:43.146 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{f2a4226 com.google.android.hotspot2.osulogin/10172} BLOCKED
+01-02 13:14:43.146 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{489ee67 com.android.simappdialog/10112} BLOCKED
+01-02 13:14:43.146 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{81414 com.android.internal.display.cutout.emulation.hole/10070} BLOCKED
+01-02 13:14:43.146 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{506d4bd com.android.internal.display.cutout.emulation.tall/10065} BLOCKED
+01-02 13:14:43.146 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{fe85ab2 com.android.internal.systemui.navbar.threebutton/10068} BLOCKED
+01-02 13:14:43.146 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{93d0a03 com.android.camera2/10147} BLOCKED
+01-02 13:14:43.146 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{95c5d80 com.android.systemui.auto_generated_rro_vendor__/10076} BLOCKED
+01-02 13:14:43.146 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{1d0ffb9 com.google.android.deskclock/10152} BLOCKED
+01-02 13:14:43.146 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{5fd6ffe com.android.internal.systemui.navbar.twobutton/10017} BLOCKED
+01-02 13:14:43.146 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{17c435f com.google.android.gm/10141} BLOCKED
+01-02 13:14:43.151 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{78de75 com.android.internal.systemui.navbar.gestural_extra_wide_back/10042} BLOCKED
+01-02 13:14:43.151 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{abc8e0a com.android.systemui.emulation.pixel_3/10026} BLOCKED
+01-02 13:14:43.151 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{b4bb67b com.android.systemui.emulation.pixel_4/10041} BLOCKED
+01-02 13:14:43.151 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{ef85c98 com.android.systemui.emulation.pixel_5/10071} BLOCKED
+01-02 13:14:43.151 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{185ecf1 com.android.systemui.emulation.pixel_6/10074} BLOCKED
+01-02 13:14:43.151 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{79d80d6 com.android.systemui.emulation.pixel_7/10069} BLOCKED
+01-02 13:14:43.151 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{6d53f57 com.android.systemui.emulation.pixel_8/10073} BLOCKED
+01-02 13:14:43.151 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{662aa44 com.android.nfc.auto_generated_rro_product__/10025} BLOCKED
+01-02 13:14:43.151 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{c7b672d com.android.printspooler/10104} BLOCKED
+01-02 13:14:43.151 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{3c8d462 com.android.emergency.auto_generated_rro_product__/10038} BLOCKED
+01-02 13:14:43.151 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{30479f3 com.google.android.connectivity.resources.goldfish.overlay/10080} BLOCKED
+01-02 13:14:43.151 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{b0226b0 com.android.dreams.basic/10103} BLOCKED
+01-02 13:14:43.151 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{3d44929 com.google.android.networkstack.tethering.emulator/10019} BLOCKED
+01-02 13:14:43.151 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{e63d4ae com.android.providers.settings.auto_generated_rro_product__/10001} BLOCKED
+01-02 13:14:43.151 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{7e2c24f com.google.android.as.oss/10121} BLOCKED
+01-02 13:14:43.156 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{cbf4ee5 com.android.traceur.auto_generated_rro_product__/10005} BLOCKED
+01-02 13:14:43.162 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{19c8dba com.google.android.devicelockcontroller/10186} BLOCKED
+01-02 13:14:43.162 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{ab3346b com.google.android.dialer/10128} BLOCKED
+01-02 13:14:43.162 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{e081bc8 com.android.internal.emulation.pixel_3/10046} BLOCKED
+01-02 13:14:43.162 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{69af461 com.android.internal.emulation.pixel_4/10063} BLOCKED
+01-02 13:14:43.162 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{a75cb86 com.android.internal.emulation.pixel_5/10011} BLOCKED
+01-02 13:14:43.162 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{7ceac47 com.android.internal.emulation.pixel_6/10035} BLOCKED
+01-02 13:14:43.162 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{1672c74 com.android.internal.emulation.pixel_7/10064} BLOCKED
+01-02 13:14:43.162 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{e31759d com.android.internal.emulation.pixel_8/10045} BLOCKED
+01-02 13:14:43.162 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{1531a12 com.google.android.captiveportallogin/10113} BLOCKED
+01-02 13:14:43.162 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{e3fc5e3 com.android.musicfx/10088} BLOCKED
+01-02 13:14:43.162 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{49be0 com.google.android.apps.docs/10155} BLOCKED
+01-02 13:14:43.162 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{3a5f780 com.google.android.apps.maps/10154} BLOCKED
+01-02 13:14:43.163 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{8b4ce99 com.google.android.modulemetadata/10146} BLOCKED
+01-02 13:14:43.163 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{f44c55e com.google.android.markup/10135} BLOCKED
+01-02 13:14:43.163 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{91edd3f com.android.providers.settings.auto_generated_rro_vendor__/10079} BLOCKED
+01-02 13:14:43.163 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{747960c com.google.android.rkpdapp/10185} BLOCKED
+01-02 13:14:43.163 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{27abb55 com.google.android.contacts/10153} BLOCKED
+01-02 13:14:43.163 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{c13d96a com.android.server.telecom.auto_generated_rro_product__/10031} BLOCKED
+01-02 13:14:43.163 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{2ae0e5b com.google.android.overlay.googleconfig/10058} BLOCKED
+01-02 13:14:43.163 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{1de06f8 com.android.bips.auto_generated_rro_product__/10033} BLOCKED
+01-02 13:14:43.163 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{d78b7d1 com.google.android.apps.customization.pixel/10145} BLOCKED
+01-02 13:14:43.163 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{10e2236 com.google.android.tag/10083} BLOCKED
+01-02 13:14:43.163 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{d353537 com.google.android.overlay.permissioncontroller/10000} BLOCKED
+01-02 13:14:43.164 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{5689aa4 com.google.android.partnersetup/10124} BLOCKED
+01-02 13:14:43.164 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{b80000d com.google.android.apps.wallpaper.nexus/10144} BLOCKED
+01-02 13:14:43.164 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{c922bc2 com.google.android.apps.nexuslauncher/10169} BLOCKED
+01-02 13:14:43.164 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{d9dedd3 com.google.android.nearby.halfsheet/10179} BLOCKED
+01-02 13:14:43.164 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{ee6bd10 com.android.theme.font.notoserifsource/10066} BLOCKED
+01-02 13:14:43.164 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{399009 com.google.android.safetycenter.resources/10174} BLOCKED
+01-02 13:14:43.166 W/SQLiteLog( 4114): (28) double-quoted string literal: "fr.echoid.app"
+01-02 13:14:43.169 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{9e29a3c com.android.internal.display.cutout.emulation.waterfall/10040} BLOCKED
+01-02 13:14:43.169 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{6e223c5 com.android.internal.systemui.navbar.transparent/10028} BLOCKED
+01-02 13:14:43.169 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{48d711a com.google.android.connectivity.resources/10178} BLOCKED
+01-02 13:14:43.169 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{ccb444b com.android.providers.contacts.auto_generated_rro_product__/10024} BLOCKED
+01-02 13:14:43.183 W/fr.echoid.app( 6870): Accessing hidden method Landroid/os/Trace;->isTagEnabled(J)Z (unsupported, reflection, allowed)
+01-02 13:14:43.183 W/fr.echoid.app( 6870): Accessing hidden method Landroid/os/Trace;->traceBegin(JLjava/lang/String;)V (unsupported, reflection, allowed)
+01-02 13:14:43.183 W/fr.echoid.app( 6870): Accessing hidden method Landroid/os/Trace;->traceEnd(J)V (unsupported, reflection, allowed)
+01-02 13:14:43.183 W/fr.echoid.app( 6870): Accessing hidden method Landroid/os/Trace;->asyncTraceBegin(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+01-02 13:14:43.184 W/fr.echoid.app( 6870): Accessing hidden method Landroid/os/Trace;->asyncTraceEnd(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+01-02 13:14:43.169 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{e5d1e28 com.google.android.feedback/10162} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{2510972 com.google.android.printservice.recommendation/10109} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{d8df1c3 com.google.android.apps.photos/10140} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{50c0e14 com.google.android.calendar/10143} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{4eb8a40 com.google.android.documentsui/10098} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{9e98d79 com.android.systemui.emulation.pixel_3a_xl/10018} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{6224abe com.android.systemui.emulation.pixel_6_pro/10060} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{c53e71f com.android.systemui.emulation.pixel_7_pro/10054} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{11f0a6c com.android.systemui.emulation.pixel_8_pro/10002} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{aec8835 com.google.mainline.telemetry/10151} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{63454ca com.android.carrierconfig.auto_generated_rro_product__/10067} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{459d63b com.android.providers.partnerbookmarks/10100} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{6286158 com.android.wallpaper.livepicker/10090} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{eea72b1 com.android.providers.telephony.auto_generated_rro_product__/10059} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{eaaf396 com.android.phone.auto_generated_rro_vendor__/10078} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{1059b17 com.google.mainline.adservices/10136} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{f6e3b04 com.android.imsserviceentitlement/10117} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{10288ed com.google.android.healthconnect.controller/10181} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{81ab322 com.android.internal.emulation.pixel_2_xl/10016} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{43ed1b3 com.android.internal.emulation.pixel_3_xl/10056} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{6160370 com.android.internal.emulation.pixel_4_xl/10047} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{50bc6e9 com.android.internal.emulation.pixel_fold/10006} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{dd4df6e com.android.bookmarkprovider/10114} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{ccad60f com.google.android.overlay.pixelconfigcommon/10013} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{e2fe69c com.android.systemui.accessibility.accessibilitymenu.auto_generated_rro_product__/10050} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{b50e8a5 com.android.systemui.emulation.pixel_3a/10012} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{cf3847a com.android.systemui.emulation.pixel_4a/10003} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{668c42b com.android.systemui.emulation.pixel_6a/10039} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{aa2d088 com.android.systemui.emulation.pixel_7a/10014} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{40c6a21 com.google.android.settings.intelligence/10118} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{f574e47 com.google.android.projection.gearhead/10123} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{8256e46 com.google.android.uwb.resources/10180} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{3f02674 com.android.cts.ctsshim/10190} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{fad7807 com.google.android.wifi.resources/10171} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{3d86d34 com.google.android.wifi.dialog/10173} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{ea4875d com.google.android.apps.wallpaper/10161} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{c3a28d2 com.google.android.odad/10122} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{19f8da3 com.android.settings.auto_generated_rro_product__/10030} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{d2928a0 com.android.internal.systemui.navbar.gestural/10048} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{a73c59 com.google.android.apps.youtube.music/10156} BLOCKED
+01-02 13:14:43.210 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{16e001e com.android.bluetoothmidiservice/10108} BLOCKED
+01-02 13:14:43.211 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{51360ff com.android.storagemanager.auto_generated_rro_product__/10023} BLOCKED
+01-02 13:14:43.211 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{5082ecc com.google.android.cellbroadcastreceiver/10170} BLOCKED
+01-02 13:14:43.218 I/cr_VariationsUtils( 6870): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed_new"
+01-02 13:14:43.218 I/cr_VariationsUtils( 6870): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed"
+01-02 13:14:43.211 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{864515 com.android.phone.auto_generated_rro_product__/10061} BLOCKED
+01-02 13:14:43.228 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{a4bf4f6 android.auto_generated_rro_product__/10072} BLOCKED
+01-02 13:14:43.228 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{33e70f7 com.android.internal.systemui.navbar.gestural_narrow_back/10049} BLOCKED
+01-02 13:14:43.228 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{e0b8b64 com.google.android.inputmethod.latin/10142} BLOCKED
+01-02 13:14:43.228 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{2bb01cd android.auto_generated_rro_vendor__/10075} BLOCKED
+01-02 13:14:43.228 I/AppsFilter( 3048): interaction: PackageSetting{b53ea1 fr.echoid.app/10193} -> PackageSetting{5ba6a82 com.google.android.apps.restore/10119} BLOCKED
+01-02 13:14:43.373 I/AiAiEcho( 4010): AppFetcherImpl onPackageChanged fr.echoid.app.
+01-02 13:14:43.376 I/AiAiEcho( 4010): AppIndexer Package:[fr.echoid.app] UserProfile:[0] Enabled:[true].
+01-02 13:14:43.376 I/AiAiEcho( 4010): AppFetcherImplV2 updateApps package:[fr.echoid.app], userId:[0], reason:[package is updated.].
+01-02 13:14:43.552 I/AiAiEcho( 4010): AppFetcherImplV2 onPackageRemoved fr.echoid.app.
+01-02 13:14:43.644 I/AiAiEcho( 4010): AppFetcherImplV2 updateApps package:[fr.echoid.app], userId:[0], reason:[package is added.].
+01-02 13:14:43.700 I/AiAiEcho( 4010): AppFetcherImpl onPackageChanged fr.echoid.app.
+01-02 13:14:43.702 I/AiAiEcho( 4010): AppIndexer Package:[fr.echoid.app] UserProfile:[0] Enabled:[true].
+01-02 13:14:43.702 I/AiAiEcho( 4010): AppFetcherImplV2 updateApps package:[fr.echoid.app], userId:[0], reason:[package is updated.].
+01-02 13:14:43.886 W/GCM     ( 3779): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 13:14:43.886 W/GCM     ( 3779): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 13:14:43.886 I/FontLog ( 3779): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 13:14:43.906 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 79 [CONTEXT service_id=218 ]
+01-02 13:14:43.930 I/GCM-GMS ( 4114): Registering GMS 745476177629
+01-02 13:14:44.465 W/ziparchive( 3048): Unable to open '/data/app/~~umm9ArMl_KZS9GqONmmGzg==/fr.echoid.app-taQ6WGAqHr8xLZRgyNx8rQ==/base.dm': No such file or directory
+01-02 13:14:44.468 I/ActivityTaskManager( 3048): Displayed fr.echoid.app/.Ecran for user 0: +1s899ms
+01-02 13:14:44.585 I/ImeTracker( 3048): fr.echoid.app:399a5102: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-02 13:14:44.585 I/ImeTracker( 3048): fr.echoid.app:399a5102: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-02 13:14:44.603 I/GoogleInputMethodService( 3930): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=0 fieldName=null extras=null}, false)
+01-02 13:14:45.087 W/InputManager-JNI( 3048): Input channel object '99c9f8f Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:14:45.891 I/GCM-GMS ( 4114): Got GMS registration
+01-02 13:14:45.910 I/NetworkScheduler.Stats( 3779): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 2298 uptime_millis: 2298 exec_start_elapsed_seconds: 79 [CONTEXT service_id=218 ]
+01-02 13:14:45.917 I/GCoreUlr( 3779): GCM registration ID changed: Intent { act=com.google.android.gms.gcm.REGISTERED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/com.google.android.location.reporting.service.GcmRegistrationReceiver (has extras) }
+01-02 13:14:45.961 I/Authzen ( 4114): [AuthZenEventHandler] Handling event: com.google.android.gms.gcm.REGISTERED
