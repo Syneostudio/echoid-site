@@ -29,3 +29,14 @@
 
  233 s  — Sans Chrome : lui parler
  244 s  RATÉ  elle écrit ce qu’on lui dit : [{"souci":"no-speech"},{"fin":true}]
+ 269 s        (le son : StatusCode.DEADLINE_EXCEEDED Deadline Exceeded)
+
+ 269 s  — Sans Chrome : une alerte, l’application ouverte
+ 269 s        (Essai 102 : acceptée par Google, essai 1, 0 s)
+ 270 s  oui   elle arrive dans la page : 505 ms
+ 270 s  oui   … sans notification en plus
+ 270 s        connected=mtalk.google.com/142.251.167.188,port=5228 | streamId=4/2,connects=1,failedLogins=0,lastConnectionDurationS=0 | connectTime=02:12/00:00 | connectionsLimit: 5
+
+ 270 s  — Sans Chrome : une alerte, l’application derrière
+ 272 s        (Essai 103 : acceptée par Google, essai 1, 0 s)
+ 272 s  oui   elle sonne : 407 ms

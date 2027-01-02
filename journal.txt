@@ -371,3 +371,20 @@
 01-02 13:56:01.114 I/AndroidRuntime(11478): VM exiting with result code 0, cleanup skipped.
 01-02 13:56:02.516 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 245 [CONTEXT service_id=218 ]
 01-02 13:56:02.605 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 255 uptime_millis: 255 exec_start_elapsed_seconds: 245 [CONTEXT service_id=218 ]
+01-02 13:56:12.312 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.droidguard.DroidGuardGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 254 [CONTEXT service_id=218 ]
+01-02 13:56:12.318 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.droidguard.DroidGuardGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 12 uptime_millis: 12 exec_start_elapsed_seconds: 254 [CONTEXT service_id=218 ]
+01-02 13:56:17.622 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 260 [CONTEXT service_id=218 ]
+01-02 13:56:17.630 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 13 uptime_millis: 13 exec_start_elapsed_seconds: 260 [CONTEXT service_id=218 ]
+01-02 13:56:24.151 I/ActivityTaskManager( 4276): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Secours (has extras)} from uid 2000
+01-02 13:56:24.315 I/GoogleInputMethodService( 5260): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 13:56:24.516 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 827199]
+01-02 13:56:24.525 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 387203]
+01-02 13:56:24.532 W/GCM     ( 9526): Invalid request, no callback for what: 3
+01-02 13:56:26.221 I/fr.echoid.app(11147): Compiler allocated 4355KB to compile void android.view.ViewRootImpl.performTraversals()
+01-02 13:56:27.159 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 829842]
+01-02 13:56:27.162 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 389844]
+01-02 13:56:27.172 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 829855]
+01-02 13:56:27.177 W/GCM     ( 9526): Invalid request, no callback for what: 3
+01-02 13:56:29.012 E/StackScroll( 4464): Heads up view disappearing 0|fr.echoid.app|1|message-103|10174 for ANIMATION_TYPE_ADD
+01-02 13:56:30.761 I/AndroidRuntime(11658): Using default boot image
+01-02 13:56:30.761 I/AndroidRuntime(11658): Leaving lock profiling enabled
