@@ -241,3 +241,13 @@
 01-02 14:05:12.405 I/ActivityTaskManager( 4300): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} from uid 2000
 01-02 14:05:13.046 W/ziparchive( 4300): Unable to open '/data/app/~~6pqWnFMNxJTzervOa-eR0A==/fr.echoid.app-yz4qFVuRUWO8Bh_kRGafNA==/base.dm': No such file or directory
 01-02 14:05:13.180 I/GoogleInputMethodService( 5109): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 14:05:28.602 W/InputManager-JNI( 4300): Input channel object 'bdeac30 fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 14:05:30.660 I/ActivityTaskManager( 4300): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} from uid 2000
+01-02 14:05:31.113 W/ziparchive( 4300): Unable to open '/data/app/~~6pqWnFMNxJTzervOa-eR0A==/fr.echoid.app-yz4qFVuRUWO8Bh_kRGafNA==/base.dm': No such file or directory
+01-02 14:05:31.133 I/GoogleInputMethodService( 5109): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 14:05:31.135 I/ActivityTaskManager( 4300): Displayed fr.echoid.app/.Ecran: +452ms
+01-02 14:05:31.223 W/InputManager-JNI( 4300): Input channel object 'faf113 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 14:05:33.437 I/A       ( 5505): NGA Sync: MDD Task: MDD.MAINTENANCE.PERIODIC.GCM.TASK done.
+01-02 14:05:39.304 I/NetworkScheduler.Stats( 9059): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 200 [CONTEXT service_id=218 ]
+01-02 14:05:39.312 W/TapAndPay( 9059): 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-02 14:05:39.330 I/NetworkScheduler.Stats( 9059): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 32 uptime_millis: 32 exec_start_elapsed_seconds: 200 [CONTEXT service_id=218 ]
