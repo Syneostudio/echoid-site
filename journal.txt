@@ -232,3 +232,23 @@
 01-02 14:34:40.737 I/GoogleInputMethodService( 3276): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
 01-02 14:34:40.742 I/ImeTracker( 7295): fr.echoid.app:150f1f48: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
 01-02 14:34:40.760 W/PackageConfigPersister( 2563): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 14:34:47.504 I/NetworkScheduler.Stats( 3062): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 168 [CONTEXT service_id=218 ]
+01-02 14:34:47.509 I/NetworkScheduler.Stats( 3062): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 13 uptime_millis: 13 exec_start_elapsed_seconds: 168 [CONTEXT service_id=218 ]
+01-02 14:34:53.958 I/ActivityManager( 2563): Killing 7747:com.android.chrome:privileged_process0/u0a161 (adj 0): stop com.android.chrome due to from pid 7959
+01-02 14:34:53.959 I/ActivityManager( 2563): Killing 7689:com.android.chrome/u0a161 (adj 0): stop com.android.chrome due to from pid 7959
+01-02 14:34:53.969 I/AndroidRuntime( 7775): VM exiting with result code 0, cleanup skipped.
+01-02 14:34:54.687 I/ActivityManager( 2563): Killing 7295:fr.echoid.app/u0a216 (adj 700): kill background
+01-02 14:34:54.707 W/UsageStatsService( 2563): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 118830286)
+01-02 14:34:54.713 I/WindowManager( 2563): WIN DEATH: Window{9a49b7a u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:34:57.146 I/ActivityTaskManager( 2563): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 cmp=fr.echoid.app/.Ecran} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=2
+01-02 14:34:57.156 I/ActivityManager( 2563): Start proc 8000:fr.echoid.app/u0a216 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:34:57.175 I/fr.echoid.app( 8000): Late-enabling -Xcheck:jni
+01-02 14:34:57.203 I/fr.echoid.app( 8000): Using CollectorTypeCMC GC.
+01-02 14:34:57.203 W/fr.echoid.app( 8000): Unexpected CPU variant for x86: x86_64.
+01-02 14:34:57.203 W/fr.echoid.app( 8000): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+01-02 14:34:57.345 I/fr.echoid.app( 8000): AssetManager2(0x7b226d61abb8) locale list changing from [] to [fr-FR]
+01-02 14:34:57.366 I/fr.echoid.app( 8000): AssetManager2(0x7b226d6192b8) locale list changing from [] to [fr-FR]
+01-02 14:34:57.925 I/ActivityTaskManager( 2563): Displayed fr.echoid.app/.Ecran for user 0: +770ms
+01-02 14:34:59.061 I/NetworkScheduler.Stats( 3062): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 179 [CONTEXT service_id=218 ]
+01-02 14:34:59.094 I/NetworkScheduler.Stats( 3062): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 46 uptime_millis: 46 exec_start_elapsed_seconds: 179 [CONTEXT service_id=218 ]
+01-02 14:34:59.531 I/fr.echoid.app( 8000): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
