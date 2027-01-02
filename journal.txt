@@ -336,3 +336,8 @@
 01-02 14:21:20.530 I/AlarmManager( 3033): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 767051]
 01-02 14:21:20.532 I/AlarmManager( 3033): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 287053]
 01-02 14:21:20.768 I/NotificationListener( 2885): received notification posted event - fr.echoid.app#UserHandle{0},category=-1
+01-02 14:21:23.561 I/AndroidRuntime( 7416): Using default boot image
+01-02 14:21:23.561 I/AndroidRuntime( 7416): Leaving lock profiling enabled
+01-02 14:21:25.796 I/ActivityTaskManager( 2556): START u0 {act=fr.echoid.app.ALERTE.message-102 flg=0x10000000 xflg=0x4 cmp=fr.echoid.app/.Accueil (has extras)} with LAUNCH_SINGLE_TOP from uid 10217 (realCallingUid=10184) (BAL_ALLOW_NON_APP_VISIBLE_WINDOW [realCaller]) result code=0
+01-02 14:21:25.864 I/NotificationListener( 2885): received notification removed event - fr.echoid.app#UserHandle{0},category=-1
+01-02 14:21:26.080 I/ActivityTaskManager( 2556): Displayed fr.echoid.app/.Accueil for user 0: +263ms
