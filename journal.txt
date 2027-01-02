@@ -262,3 +262,20 @@
 01-02 15:02:21.406 I/AndroidRuntime( 9230): Leaving lock profiling enabled
 01-02 15:02:23.867 I/AndroidRuntime( 9269): Using default boot image
 01-02 15:02:23.867 I/AndroidRuntime( 9269): Leaving lock profiling enabled
+01-02 15:02:26.329 I/AndroidRuntime( 9288): Using default boot image
+01-02 15:02:26.329 I/AndroidRuntime( 9288): Leaving lock profiling enabled
+01-02 15:02:28.828 I/AndroidRuntime( 9354): Using default boot image
+01-02 15:02:28.828 I/AndroidRuntime( 9354): Leaving lock profiling enabled
+01-02 15:02:35.044 I/AndroidRuntime( 9604): Using default boot image
+01-02 15:02:35.044 I/AndroidRuntime( 9604): Leaving lock profiling enabled
+01-02 15:02:37.086 I/A       ( 4525): SmartDictation: MDD Task: MDD.MAINTENANCE.PERIODIC.GCM.TASK done. Logging Dictation Formatting status.
+01-02 15:02:37.244 I/AndroidRuntime( 9689): Using default boot image
+01-02 15:02:37.244 I/AndroidRuntime( 9689): Leaving lock profiling enabled
+01-02 15:02:39.310 I/AndroidRuntime( 9788): Using default boot image
+01-02 15:02:39.310 I/AndroidRuntime( 9788): Leaving lock profiling enabled
+01-02 15:02:41.903 I/AndroidRuntime( 9807): Using default boot image
+01-02 15:02:41.903 I/AndroidRuntime( 9807): Leaving lock profiling enabled
+01-02 15:02:44.471 I/AndroidRuntime( 9826): Using default boot image
+01-02 15:02:44.471 I/AndroidRuntime( 9826): Leaving lock profiling enabled
+01-02 15:02:47.077 I/AndroidRuntime( 9845): Using default boot image
+01-02 15:02:47.077 I/AndroidRuntime( 9845): Leaving lock profiling enabled
