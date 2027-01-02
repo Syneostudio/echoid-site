@@ -4,3 +4,9 @@ runner      2412  136 17.2 6931212 2816016 ?     Sl   13:48   0:27 /usr/local/li
 runner      1987  3.0  0.8 274360376 136832 ?    Sl   13:47   0:02 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker sp
 root           1  2.8  0.1  25508 16752 ?        Ss   13:47   0:02 /sbin/init
 root        1953  2.7  0.7 1439668 115476 ?      Sl   13:47   0:02 /tmp/provjobd1845307979
+13:49:07
+Mem:           15983        5444        2905          54        8031       10538
+runner      2412  253 28.5 7438992 4667828 ?     Sl   13:48   1:45 /usr/local/lib/android/sdk/emulator/qemu/linux-x86_64/qemu-syst
+root        1953  2.5  0.7 1439668 117100 ?      Sl   13:47   0:02 /tmp/provjobd1845307979
+runner      1987  2.4  0.8 274442320 137360 ?    Sl   13:47   0:02 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker sp
+root           1  2.2  0.1  25508 16752 ?        Ss   13:47   0:02 /sbin/init
