@@ -40,3 +40,7 @@
  193 s  — Chrome montre : le téléphone dort
  214 s        (Essai 103 : acceptée par Google, essai 1, 0 s)
  214 s  oui   endormi (IDLE), elle sonne : 35 ms
+
+ 216 s  — Chrome montre : tout est fermé
+ 220 s        (Essai 104 : acceptée par Google, essai 1, 0 s)
+ 221 s  oui   elle sonne : 1224 ms
