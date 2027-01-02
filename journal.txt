@@ -471,3 +471,56 @@
 01-02 13:57:51.230 I/AndroidRuntime(12280): Leaving lock profiling enabled
 01-02 13:57:53.805 I/GoogleInputMethodService( 5260): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
 01-02 13:57:56.454 I/fr.echoid.app(12136): Compiler allocated 4355KB to compile void android.view.ViewRootImpl.performTraversals()
+01-02 13:57:58.878 I/ActivityManager( 4276): Force stopping fr.echoid.app appid=10174 user=0: from pid 12328
+01-02 13:57:58.880 I/ActivityManager( 4276): Killing 12136:fr.echoid.app/u0a174 (adj 0): stop fr.echoid.app due to from pid 12328
+01-02 13:57:58.890 W/ActivityTaskManager( 4276): Force removing ActivityRecord{ab5d8cd u0 fr.echoid.app/.Secours} t10 f}}: app died, no saved state
+01-02 13:57:58.900 W/WindowManager( 4276): Exception thrown during dispatchAppVisibility Window{9daefee u0 fr.echoid.app/fr.echoid.app.Secours}
+01-02 13:57:58.901 W/InputManager-JNI( 4276): Input channel object '9daefee fr.echoid.app/fr.echoid.app.Secours (client)' was disposed without first being removed with the input manager!
+01-02 13:57:59.556 E/WakeLock( 9526): GCM_HB_ALARM release without a matched acquire!
+01-02 13:57:59.556 W/WakeLock( 9526): GCM_HB_ALARM counter does not exist
+01-02 13:57:59.557 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 363870]
+01-02 13:57:59.558 E/WakeLock( 9526): GCM_CONN_ALARM release without a matched acquire!
+01-02 13:57:59.558 W/WakeLock( 9526): GCM_CONN_ALARM counter does not exist
+01-02 13:57:59.605 W/BroadcastQueue( 4276): Target SDK mismatch: receiver ActivityInfo{f3c7529 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4276, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:58:03.082 I/ActivityTaskManager( 4276): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Secours} from uid 2000
+01-02 13:58:03.114 I/ActivityManager( 4276): Start proc 12382:fr.echoid.app/u0a174 for next-top-activity {fr.echoid.app/fr.echoid.app.Secours}
+01-02 13:58:03.118 I/fr.echoid.app(12382): Late-enabling -Xcheck:jni
+01-02 13:58:03.163 I/fr.echoid.app(12382): Using CollectorTypeCC GC.
+01-02 13:58:03.164 W/fr.echoid.app(12382): Unexpected CPU variant for x86: x86_64.
+01-02 13:58:03.164 W/fr.echoid.app(12382): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 13:58:03.230 W/ziparchive(12382): Unable to open '/data/app/~~XjEVIerWKy0mEtf0StE4bQ==/fr.echoid.app-YljzHTrhom4GVWIjF4YrTg==/base.dm': No such file or directory
+01-02 13:58:03.232 W/ziparchive(12382): Unable to open '/data/app/~~XjEVIerWKy0mEtf0StE4bQ==/fr.echoid.app-YljzHTrhom4GVWIjF4YrTg==/base.dm': No such file or directory
+01-02 13:58:03.458 W/fr.echoid.app(12382): Entry not found
+01-02 13:58:03.593 W/fr.echoid.app(12382): Accessing hidden method Landroid/os/Trace;->isTagEnabled(J)Z (unsupported, reflection, allowed)
+01-02 13:58:03.598 W/fr.echoid.app(12382): Accessing hidden method Landroid/os/Trace;->traceBegin(JLjava/lang/String;)V (unsupported, reflection, allowed)
+01-02 13:58:03.598 W/fr.echoid.app(12382): Accessing hidden method Landroid/os/Trace;->traceEnd(J)V (unsupported, reflection, allowed)
+01-02 13:58:03.598 W/fr.echoid.app(12382): Accessing hidden method Landroid/os/Trace;->asyncTraceBegin(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+01-02 13:58:03.598 W/fr.echoid.app(12382): Accessing hidden method Landroid/os/Trace;->asyncTraceEnd(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+01-02 13:58:03.932 W/fr.echoid.app(12382): Accessing hidden method Landroid/media/AudioManager;->getOutputLatency(I)I (unsupported, reflection, allowed)
+01-02 13:58:04.331 W/ziparchive( 4276): Unable to open '/data/app/~~XjEVIerWKy0mEtf0StE4bQ==/fr.echoid.app-YljzHTrhom4GVWIjF4YrTg==/base.dm': No such file or directory
+01-02 13:58:04.336 I/ActivityTaskManager( 4276): Displayed fr.echoid.app/.Secours: +1s249ms
+01-02 13:58:04.451 I/GoogleInputMethodService( 5260): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 13:58:04.613 E/WakeLock( 9526): GCM_HB_ALARM release without a matched acquire!
+01-02 13:58:04.613 W/WakeLock( 9526): GCM_HB_ALARM counter does not exist
+01-02 13:58:04.618 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 377301]
+01-02 13:58:04.619 E/WakeLock( 9526): GCM_CONN_ALARM release without a matched acquire!
+01-02 13:58:05.147 W/InputManager-JNI( 4276): Input channel object 'c2bac88 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:58:09.300 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 371 [CONTEXT service_id=218 ]
+01-02 13:58:09.302 W/TapAndPay( 9526): 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-02 13:58:09.303 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 7 uptime_millis: 7 exec_start_elapsed_seconds: 371 [CONTEXT service_id=218 ]
+01-02 13:58:10.823 W/BroadcastQueue( 4276): Target SDK mismatch: receiver ActivityInfo{b424be6 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4276, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:58:10.982 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2083665]
+01-02 13:58:11.048 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2083731]
+01-02 13:58:11.052 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2083735]
+01-02 13:58:15.534 W/BroadcastQueue( 4276): Target SDK mismatch: receiver ActivityInfo{9bda2e1 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4276, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:58:15.540 W/BroadcastQueue( 4276): Target SDK mismatch: receiver ActivityInfo{5928cf4 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4276, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:58:16.084 E/WakeLock( 9526): GCM_HB_ALARM release without a matched acquire!
+01-02 13:58:16.085 W/WakeLock( 9526): GCM_HB_ALARM counter does not exist
+01-02 13:58:16.086 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 938769]
+01-02 13:58:16.145 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 938828]
+01-02 13:58:16.146 E/WakeLock( 9526): GCM_CONN_ALARM release without a matched acquire!
+01-02 13:58:16.146 W/WakeLock( 9526): GCM_CONN_ALARM counter does not exist
+01-02 13:58:16.153 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 938836]
+01-02 13:58:16.901 I/fr.echoid.app(12382): Compiler allocated 4355KB to compile void android.view.ViewRootImpl.performTraversals()
+01-02 13:58:17.198 W/ECHOID  (12382): The resource https://syneostudio.github.io/echoid-site/app/lumiere/ailes.webp was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. (https://syneostudio.github.io/echoid-site/app/:0)
+01-02 13:58:17.198 W/ECHOID  (12382): The resource https://syneostudio.github.io/echoid-site/app/lumiere/arche.webp was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. (https://syneostudio.github.io/echoid-site/app/:0)
