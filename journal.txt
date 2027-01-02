@@ -362,3 +362,4 @@
 01-02 14:13:29.176 I/NetworkScheduler.Stats( 9903): Task com.google.android.gms/com.google.android.gms.droidguard.DroidGuardGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 4 uptime_millis: 4 exec_start_elapsed_seconds: 222 [CONTEXT service_id=218 ]
 01-02 14:13:29.185 I/NetworkScheduler.Stats( 9903): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 222 [CONTEXT service_id=218 ]
 01-02 14:13:29.190 I/NetworkScheduler.Stats( 9903): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 6 uptime_millis: 6 exec_start_elapsed_seconds: 222 [CONTEXT service_id=218 ]
+01-02 14:13:50.329 I/AlarmManager( 9903): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 803213]
