@@ -16,3 +16,9 @@ runner      2605  264 28.7 6510612 4709844 ?     Sl   14:42   2:46 /usr/local/li
 root        2129  2.0  0.7 1439924 115820 ?      Sl   14:41   0:02 /tmp/provjobd421649573
 runner      2181  2.0  0.9 274442392 147840 ?    Sl   14:41   0:02 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker sp
 root           1  1.5  0.1  25672 16920 ?        Ss   14:41   0:02 /sbin/init
+14:44:14
+Mem:           15982        5560        2750          53        8069       10421
+runner      2605  291 29.3 6555692 4795532 ?     Sl   14:42   4:04 /usr/local/lib/android/sdk/emulator/qemu/linux-x86_64/qemu-syst
+runner      2699  2.7  0.2 1065684 34140 ?       Sl   14:42   0:02 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
+root        2129  1.9  0.7 1439924 115948 ?      Sl   14:41   0:02 /tmp/provjobd421649573
+runner      2181  1.8  0.9 274442396 148160 ?    Sl   14:41   0:02 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker sp
