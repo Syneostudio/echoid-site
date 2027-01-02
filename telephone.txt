@@ -163,3 +163,6 @@ INFO         | Created VkInstance:0x55f7e5c16000 for application:'' engine:''.
 INFO         | Destroyed VkInstance:0x55f7e5c16000 for application:'' engine:''.
 INFO         | Created VkInstance:0x55f7e5c16000 for application:'Chromium' engine:''.
 INFO         | Created VkDevice:0x55f7dad25000 for application:'Chromium' instance:0x55f7e5c16000. ASTC emulation:on CPU decoding:off. Protected memory:off
+INFO         | Destroyed VkDevice:0x55f7dad25000
+INFO         | Destroyed VkInstance:0x55f7e5c16000 for application:'Chromium' engine:''.
+ERROR        | bad color buffer handle 941
