@@ -21,3 +21,4 @@
  141 s  oui   même illisible, elle sonne, et l’application était fermée : 717 ms
 
  141 s  — Sans Chrome : le clavier et la touche retour
+ 164 s  oui   le champ reste au-dessus du clavier : [332.19049072265625,429.73809814453125,915]

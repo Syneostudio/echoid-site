@@ -40,3 +40,9 @@ runner      2631  322 30.6 6752744 5011752 ?     Sl   13:51   8:01 /usr/local/li
 runner      2731  7.4  0.2 1067736 35316 ?       Sl   13:51   0:11 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
 root        2122  2.2  0.7 1439924 116656 ?      Sl   13:49   0:06 /tmp/provjobd2358141427
 root         400  2.0  0.0   5572  4712 ?        Ss   13:49   0:05 /usr/lib/linux-tools/7.0.0-1024-azure/hv_kvp_daemon -n
+13:54:50
+Mem:           15983        5893        1849          55        8640       10089
+runner      2631  329 31.2 6860188 5119796 ?     Sl   13:51   9:24 /usr/local/lib/android/sdk/emulator/qemu/linux-x86_64/qemu-syst
+runner      3296  100  0.0  10100  4276 ?        R    13:54   0:00 ps aux --sort=-%cpu
+runner      2731  7.0  0.2 1067472 38056 ?       Sl   13:51   0:12 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
+root        3286  5.0  0.0  23496 15644 ?        R    13:54   0:00 /usr/bin/python3 -u bin/WALinuxAgent-2.16.0.2-py3.12.egg -colle
