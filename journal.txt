@@ -646,3 +646,6 @@
 01-02 13:24:38.839 I/AndroidRuntime(10619): Using default boot image
 01-02 13:24:38.839 I/AndroidRuntime(10619): Leaving lock profiling enabled
 01-02 13:24:52.211 W/InputManager-JNI( 3112): Input channel object '1e57ff9 fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 13:25:19.262 I/NetworkScheduler.Stats( 7634): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 271 [CONTEXT service_id=218 ]
+01-02 13:25:19.264 W/TapAndPay( 7634): 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-02 13:25:19.266 I/NetworkScheduler.Stats( 7634): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 8 uptime_millis: 8 exec_start_elapsed_seconds: 271 [CONTEXT service_id=218 ]
