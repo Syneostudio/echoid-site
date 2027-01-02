@@ -13,3 +13,4 @@
 
  152 s  — Chrome montre : la première fois
  160 s  oui   le téléphone demande l’accord
+ 186 s  oui   la page s’ouvre

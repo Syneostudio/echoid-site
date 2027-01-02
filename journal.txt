@@ -520,3 +520,17 @@
 01-02 14:20:58.168 I/NetworkScheduler.Stats( 3740): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 335 uptime_millis: 335 exec_start_elapsed_seconds: 161 [CONTEXT service_id=218 ]
 01-02 14:20:58.351 I/FontLog ( 3740): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
 01-02 14:21:02.290 E/ActivityTaskManager( 3028): setVisibility=false while transition is not collecting or finishing ActivityRecord{457becb u0 fr.echoid.app/.Ecran t10} caller=com.android.server.wm.ActivityRecord.setVisibility:5287 com.android.server.wm.ActivityRecord.makeInvisible:6077 com.android.server.wm.EnsureActivitiesVisibleHelper.setActivityVisibilityState:226 com.android.server.wm.EnsureActivitiesVisibleHelper.process:144 com.android.server.wm.TaskFragment.updateActivityVisibilities:1157 com.android.server.wm.Task.lambda$ensureActivitiesVisible$20:4878 com.android.server.wm.Task.$r8$lambda$glAS06h6u0gde7lZWW7SuxTbP1w:0 com.android.server.wm.Task$$ExternalSyntheticLambda16.accept:0 
+01-02 14:21:16.163 I/Icing   ( 4158): doRemovePackageData fr.echoid.app
+01-02 14:21:20.400 I/NetworkScheduler.Stats( 3740): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 184 [CONTEXT service_id=218 ]
+01-02 14:21:20.403 I/NetworkScheduler.Stats( 3740): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 189 uptime_millis: 189 exec_start_elapsed_seconds: 184 [CONTEXT service_id=218 ]
+01-02 14:21:20.480 I/AppsFilter( 3028): interaction: PackageSetting{927cde8 fr.echoid.app/10193} -> PackageSetting{974d429 com.google.android.contacts/10154} BLOCKED
+01-02 14:21:22.655 W/ActivityManager( 3028): Scheduling restart of crashed service com.google.android.gms/.gcm.GcmService in 130975ms for start-requested
+01-02 14:21:22.657 W/ActivityManager( 3028): Scheduling restart of crashed service com.google.android.gms/.gcm.nts.SchedulerService in 260973ms for start-requested
+01-02 14:21:23.069 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 194101]
+01-02 14:21:23.556 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 717767]
+01-02 14:21:23.615 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 717826]
+01-02 14:21:23.620 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 717831]
+01-02 14:21:23.992 I/NetworkScheduler.Stats( 8920): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 188 [CONTEXT service_id=218 ]
+01-02 14:21:23.997 I/NetworkScheduler.Stats( 8920): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 108 uptime_millis: 108 exec_start_elapsed_seconds: 188 [CONTEXT service_id=218 ]
+01-02 14:21:24.425 I/AndroidRuntime( 9128): Using default boot image
+01-02 14:21:24.425 I/AndroidRuntime( 9128): Leaving lock profiling enabled
