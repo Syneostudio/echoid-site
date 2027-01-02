@@ -204,3 +204,16 @@
 01-02 13:30:00.923 I/PTCommittedOperation( 7666): Receive new configuration for com.google.android.gms.gcm
 01-02 13:30:01.024 I/NetworkScheduler.Stats( 7666): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 78 [CONTEXT service_id=218 ]
 01-02 13:30:01.059 I/NetworkScheduler.Stats( 7666): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 39 uptime_millis: 39 exec_start_elapsed_seconds: 78 [CONTEXT service_id=218 ]
+01-02 13:30:06.349 I/AlarmManager( 7666): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 643733]
+01-02 13:30:06.358 W/ChimeraUtils( 7666): Module com.google.android.gms.gcm has empty metadata display_name_string_id
+01-02 13:30:06.364 I/AlarmManager( 7666): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 643748]
+01-02 13:30:06.370 W/GCM     ( 7666): Invalid request, no callback for what: 3
+01-02 13:30:06.373 W/NotifBindPipeline( 3674): Row is not set so pipeline will not run. notif = 0|fr.echoid.app|1|message-101|10145
+01-02 13:30:09.327 I/AndroidRuntime( 8981): Using default boot image
+01-02 13:30:09.327 I/AndroidRuntime( 8981): Leaving lock profiling enabled
+01-02 13:30:11.260 I/ActivityTaskManager( 3516): START u0 {act=fr.echoid.app.ALERTE.message-101 flg=0x10000000 cmp=fr.echoid.app/.Accueil (has extras)} from uid 10145
+01-02 13:30:11.399 I/ActivityTaskManager( 3516): Displayed fr.echoid.app/.Accueil: +134ms
+01-02 13:30:12.485 W/InputManager-JNI( 3516): Input channel object '4c33d31 fr.echoid.app/fr.echoid.app.Accueil (client)' was disposed without first being removed with the input manager!
+01-02 13:30:14.888 I/NetworkScheduler.Stats( 7666): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 92 [CONTEXT service_id=218 ]
+01-02 13:30:14.889 I/NetworkScheduler.Stats( 7666): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 4 uptime_millis: 4 exec_start_elapsed_seconds: 92 [CONTEXT service_id=218 ]
+01-02 13:30:18.169 W/InputManager-JNI( 3516): Input channel object 'a5d40aa fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!

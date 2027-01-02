@@ -3,3 +3,11 @@
 
   73 s  — Chrome montre la page simple
   83 s  oui   elle vient de l’application, avec l’adresse de Google : {"venu":"android-app://fr.echoid.app/","accord":"granted","adresse":"https://fcm.googleapis.com/fcm/send/dM3Q","cle":87,"secret":22,"pour":87,"tablette":false}
+  85 s        (Essai 101 : acceptée par Google, essai 1, 0 s)
+  86 s  oui   ECHOID derrière, elle sonne : 317 ms
+  95 s  oui   touchée, la même page revient, avec l’alerte, sans se recharger : {"venu":"android-app://fr.echoid.app/","marque":1,"accord":"granted","adresse":"https://fcm.googleapis.com/fcm/send/dM3Q","cle":87,"secret":22,"pour":87,"tablette":false,"alerte":{"rendez_vous":0,"journal":4}}
+  95 s        mResumedActivity: ActivityRecord{98e5b4e u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity t10}
+  ResumedActivity: ActivityRecord{98e5b4e u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity t10}
+  99 s  oui   « retour » quitte ECHOID
+
+  99 s  5 réussis, 0 ratés
