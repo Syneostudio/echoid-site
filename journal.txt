@@ -143,3 +143,64 @@
 01-02 13:29:43.173 I/BugleNetwork( 5476): NewLightTickleFcmHandler: Successfully handled firebase new token.
 01-02 13:29:43.173 I/BugleNetwork( 5476): NewLightTickleFcmHandler: Successfully handled firebase new token.
 01-02 13:29:43.730 I/AndroidRuntime( 8033): VM exiting with result code 0, cleanup skipped.
+01-02 13:29:46.776 I/NetworkScheduler.Stats( 7666): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 64 [CONTEXT service_id=218 ]
+01-02 13:29:46.810 I/NetworkScheduler.Stats( 7666): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 42 uptime_millis: 42 exec_start_elapsed_seconds: 64 [CONTEXT service_id=218 ]
+01-02 13:29:46.975 I/NetworkScheduler.Stats( 7666): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 64 [CONTEXT service_id=218 ]
+01-02 13:29:46.987 I/NetworkScheduler.Stats( 7666): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 26 uptime_millis: 26 exec_start_elapsed_seconds: 64 [CONTEXT service_id=218 ]
+01-02 13:29:47.162 W/PhenotypeConfigurationU( 7666): Update for unknown DeviceConfig package com.google.android.gms.gcm [CONTEXT service_id=204 ]
+01-02 13:29:47.162 W/PhenotypeConfigurationU( 7666): bqxl: No package exists for config package: com.google.android.gms.gcm
+01-02 13:29:49.390 I/PTCommittedOperation( 7666): Receive new configuration for com.google.android.gms.gcm
+01-02 13:29:49.491 I/NetworkScheduler.Stats( 7666): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 66 [CONTEXT service_id=218 ]
+01-02 13:29:49.597 I/NetworkScheduler.Stats( 7666): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 77 uptime_millis: 77 exec_start_elapsed_seconds: 66 [CONTEXT service_id=218 ]
+01-02 13:29:49.654 I/NetworkScheduler.Stats( 7666): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 67 [CONTEXT service_id=218 ]
+01-02 13:29:49.721 I/NetworkScheduler.Stats( 7666): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 87 uptime_millis: 87 exec_start_elapsed_seconds: 67 [CONTEXT service_id=218 ]
+01-02 13:29:49.732 I/NetworkScheduler.Stats( 7666): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 67 [CONTEXT service_id=218 ]
+01-02 13:29:49.733 I/NetworkScheduler.Stats( 7666): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 4 uptime_millis: 4 exec_start_elapsed_seconds: 67 [CONTEXT service_id=218 ]
+01-02 13:29:50.334 I/LPGcmTaskChimeraService( 7645): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 13:29:51.140 W/PhenotypeConfigurationU( 7666): Update for unknown DeviceConfig package com.google.android.gms.gcm [CONTEXT service_id=204 ]
+01-02 13:29:51.140 W/PhenotypeConfigurationU( 7666): bqxl: No package exists for config package: com.google.android.gms.gcm
+01-02 13:29:51.392 I/NetworkScheduler.Stats( 7666): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 68 [CONTEXT service_id=218 ]
+01-02 13:29:51.442 I/NetworkScheduler.Stats( 7666): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 79 uptime_millis: 79 exec_start_elapsed_seconds: 68 [CONTEXT service_id=218 ]
+01-02 13:29:52.102 I/PTCommittedOperation( 7666): Receive new configuration for com.google.android.gms.gcm
+01-02 13:29:53.560 I/PTCommittedOperation( 7666): Receive new configuration for com.google.android.gms.gcm
+01-02 13:29:53.567 W/PhenotypeConfigurationU( 7666): Update for unknown DeviceConfig package com.google.android.gms.gcm [CONTEXT service_id=204 ]
+01-02 13:29:53.567 W/PhenotypeConfigurationU( 7666): bqxl: No package exists for config package: com.google.android.gms.gcm
+01-02 13:29:53.614 I/NetworkScheduler.Stats( 7666): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 70 [CONTEXT service_id=218 ]
+01-02 13:29:53.635 I/NetworkScheduler.Stats( 7666): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 24 uptime_millis: 24 exec_start_elapsed_seconds: 70 [CONTEXT service_id=218 ]
+01-02 13:29:54.419 W/BroadcastQueue( 3516): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+01-02 13:29:54.419 W/BroadcastQueue( 3516): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+01-02 13:29:54.419 W/BroadcastQueue( 3516): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+01-02 13:29:54.419 W/BroadcastQueue( 3516): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+01-02 13:29:54.419 W/BroadcastQueue( 3516): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+01-02 13:29:54.422 I/MediaProvider( 4267): Invalidating LocalCallingIdentity cache for package fr.echoid.app. Reason: package android.intent.action.PACKAGE_ADDED
+01-02 13:29:54.425 I/GsaVoiceInteractionSrv( 4234): O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) }
+01-02 13:29:54.455 W/GCM     ( 7666): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 13:29:54.456 W/GCM     ( 7666): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 13:29:54.457 I/FontLog ( 7666): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 13:29:54.475 I/ActivityManager( 3516): Force stopping fr.echoid.app appid=10145 user=0: from pid 8438
+01-02 13:29:54.531 I/ActivityManager( 3516): Force stopping fr.echoid.app appid=10145 user=0: clear data
+01-02 13:29:54.566 E/VerityUtils( 3516): Failed to measure fs-verity, errno 1: /data/app/~~_Q1YrUSetwMSiF_NS3vFJg==/fr.echoid.app-lBYjj96nhvoUmLol78oIFQ==/base.apk
+01-02 13:29:54.567 I/ActivityManager( 3516): Force stopping fr.echoid.app appid=10145 user=-1: clearApplicationUserData
+01-02 13:29:54.663 I/ActivityTaskManager( 3516): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} from uid 2000
+01-02 13:29:54.677 I/ActivityManager( 3516): Start proc 8512:fr.echoid.app/u0a145 for pre-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:29:54.695 I/fr.echoid.app( 8512): Late-enabling -Xcheck:jni
+01-02 13:29:54.737 W/fr.echoid.app( 8512): Unexpected CPU variant for X86 using defaults: x86_64
+01-02 13:29:54.777 I/Icing   ( 7645): doRemovePackageData fr.echoid.app
+01-02 13:29:54.837 I/MediaProvider( 4267): Begin Intent { act=android.intent.action.PACKAGE_DATA_CLEARED dat=package:fr.echoid.app flg=0x1000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+01-02 13:29:54.851 I/MediaProvider( 4267): End Intent { act=android.intent.action.PACKAGE_DATA_CLEARED dat=package:fr.echoid.app flg=0x1000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+01-02 13:29:55.112 I/ActivityTaskManager( 3516): Displayed fr.echoid.app/.Ecran: +447ms
+01-02 13:29:55.601 W/InputManager-JNI( 3516): Input channel object '1ef69ad Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:29:56.313 I/PTCommittedOperation( 7666): Receive new configuration for com.google.android.gms.gcm
+01-02 13:29:56.315 W/PhenotypeConfigurationU( 7666): Update for unknown DeviceConfig package com.google.android.gms.gcm [CONTEXT service_id=204 ]
+01-02 13:29:56.315 W/PhenotypeConfigurationU( 7666): bqxl: No package exists for config package: com.google.android.gms.gcm
+01-02 13:29:56.681 I/NetworkScheduler.Stats( 7666): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 74 [CONTEXT service_id=218 ]
+01-02 13:29:56.695 I/NetworkScheduler.Stats( 7666): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 30 uptime_millis: 30 exec_start_elapsed_seconds: 74 [CONTEXT service_id=218 ]
+01-02 13:29:58.602 I/AndroidRuntime( 8730): Using default boot image
+01-02 13:29:58.603 I/AndroidRuntime( 8730): Leaving lock profiling enabled
+01-02 13:29:59.989 I/NetworkScheduler.Stats( 7666): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 77 [CONTEXT service_id=218 ]
+01-02 13:30:00.024 I/NetworkScheduler.Stats( 7666): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 57 uptime_millis: 57 exec_start_elapsed_seconds: 77 [CONTEXT service_id=218 ]
+01-02 13:30:00.922 W/PhenotypeConfigurationU( 7666): Update for unknown DeviceConfig package com.google.android.gms.gcm [CONTEXT service_id=204 ]
+01-02 13:30:00.922 W/PhenotypeConfigurationU( 7666): bqxl: No package exists for config package: com.google.android.gms.gcm
+01-02 13:30:00.923 I/PTCommittedOperation( 7666): Receive new configuration for com.google.android.gms.gcm
+01-02 13:30:01.024 I/NetworkScheduler.Stats( 7666): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 78 [CONTEXT service_id=218 ]
+01-02 13:30:01.059 I/NetworkScheduler.Stats( 7666): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 39 uptime_millis: 39 exec_start_elapsed_seconds: 78 [CONTEXT service_id=218 ]
