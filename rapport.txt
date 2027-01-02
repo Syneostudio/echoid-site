@@ -21,3 +21,8 @@
  243 s        [21_07] Chrome | Pour votre sécurité, l'installation d'applis inconnues provenant de cette source n'est pas autorisée sur ce téléphone actuellement. Vous pouvez modifier cette option dans les paramètres. | Annuler | Paramètres
  248 s        touché : Paramètres
  255 s        [21_08] Installation d'applis inconnues | Parcourir vers le haut | Chrome | 109.0.5414.123 | Autoriser depuis cette source | Votre téléphone et vos données personnelles sont plus vulnérables aux attaques d'applis inconnues. En installant des applis depuis cette source, vous reconnaissez être responsable de tout dommage causé à votre téléphone ou de toute perte de données pouvant découler de leur utilisation.
+ 259 s        touché : Autoriser depuis cette source
+ 265 s        [21_08b] ECHOID | Voulez-vous mettre à jour cette appli ? | Annuler | Mettre à jour
+ 267 s        (il revient tout seul)
+ 274 s        [21_09] ECHOID | Voulez-vous mettre à jour cette appli ? | Annuler | Mettre à jour
+ 278 s        touché : Mettre à jour

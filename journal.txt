@@ -363,3 +363,15 @@
 01-02 15:02:15.993 I/NetworkScheduler.Stats(10183): Task com.google.android.gms/com.google.android.gms.droidguard.DroidGuardGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 9 uptime_millis: 9 exec_start_elapsed_seconds: 253 [CONTEXT service_id=218 ]
 01-02 15:02:16.273 I/AndroidRuntime(11779): Using default boot image
 01-02 15:02:16.273 I/AndroidRuntime(11779): Leaving lock profiling enabled
+01-02 15:02:18.314 I/AndroidRuntime(11813): Using default boot image
+01-02 15:02:18.314 I/AndroidRuntime(11813): Leaving lock profiling enabled
+01-02 15:02:23.815 I/AndroidRuntime(11846): Using default boot image
+01-02 15:02:23.819 I/AndroidRuntime(11846): Leaving lock profiling enabled
+01-02 15:02:26.024 I/AndroidRuntime(11882): Using default boot image
+01-02 15:02:26.024 I/AndroidRuntime(11882): Leaving lock profiling enabled
+01-02 15:02:32.535 I/AndroidRuntime(11908): Using default boot image
+01-02 15:02:32.535 I/AndroidRuntime(11908): Leaving lock profiling enabled
+01-02 15:02:34.645 I/AndroidRuntime(11929): Using default boot image
+01-02 15:02:34.645 I/AndroidRuntime(11929): Leaving lock profiling enabled
+01-02 15:02:36.632 I/AndroidRuntime(11947): Using default boot image
+01-02 15:02:36.632 I/AndroidRuntime(11947): Leaving lock profiling enabled
