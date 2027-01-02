@@ -416,3 +416,16 @@
 01-02 13:33:22.567 I/NetworkScheduler.Stats( 2833): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 39 uptime_millis: 39 exec_start_elapsed_seconds: 291 [CONTEXT service_id=218 ]
 01-02 13:33:23.913 I/AppsFilter( 2340): interaction: PackageSetting{b50f2a3 fr.echoid.app/10217} -> PackageSetting{17deddb com.google.android.apps.photos/10163} BLOCKED
 01-02 13:33:25.455 I/AppsFilter( 2340): interaction: PackageSetting{b50f2a3 fr.echoid.app/10217} -> PackageSetting{d6cad5b com.google.android.apps.photos/10163} BLOCKED
+01-02 13:33:42.073 I/NotificationListener( 2727): Handling notification state refresh for fr.echoid.app#0
+01-02 13:33:42.869 I/AndroidRuntime( 8794): VM exiting with result code 0, cleanup skipped.
+01-02 13:33:44.510 I/ActivityTaskManager( 2340): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 cmp=fr.echoid.app/.Ecran} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=2
+01-02 13:33:45.428 I/ImeTracker( 2340): fr.echoid.app:da14d54a: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 13:33:45.430 I/ImeTracker( 8218): fr.echoid.app:da14d54a: onFailed at PHASE_CLIENT_HANDLE_SET_IME_VISIBILITY
+01-02 13:33:45.433 I/GoogleInputMethodService( 3114): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 13:33:45.444 W/PackageConfigPersister( 2340): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 13:33:46.374 I/NetworkScheduler.Stats( 2833): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 315 [CONTEXT service_id=218 ]
+01-02 13:33:46.466 I/NetworkScheduler.Stats( 2833): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 155 uptime_millis: 155 exec_start_elapsed_seconds: 315 [CONTEXT service_id=218 ]
+01-02 13:33:46.514 I/NetworkScheduler.Stats( 2833): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 315 [CONTEXT service_id=218 ]
+01-02 13:33:46.532 I/NetworkScheduler.Stats( 2833): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 32 uptime_millis: 32 exec_start_elapsed_seconds: 315 [CONTEXT service_id=218 ]
+01-02 13:33:51.164 I/AndroidRuntime( 9115): Using default boot image
+01-02 13:33:51.164 I/AndroidRuntime( 9115): Leaving lock profiling enabled
