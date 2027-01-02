@@ -434,3 +434,7 @@
 01-02 14:12:50.021 I/ActivityTaskManager( 2493): START u0 {act=fr.echoid.app.ALERTE.message-102 flg=0x10000000 xflg=0x4 cmp=fr.echoid.app/.Accueil (has extras)} with LAUNCH_SINGLE_TOP from uid 10217 (realCallingUid=10182) (BAL_ALLOW_NON_APP_VISIBLE_WINDOW [realCaller]) result code=0
 01-02 14:12:50.076 I/NotificationListener( 2874): received notification removed event - fr.echoid.app#UserHandle{0},category=-1
 01-02 14:12:50.366 I/ActivityTaskManager( 2493): Displayed fr.echoid.app/.Accueil for user 0: +349ms
+01-02 14:13:03.575 I/AppsFilter( 2493): interaction: PackageSetting{447d339 fr.echoid.app/10217} -> PackageSetting{f58fc5b com.google.android.settings.intelligence/10135} BLOCKED
+01-02 14:13:16.236 I/AlarmManager( 3011): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 812014]
+01-02 14:13:16.241 I/AlarmManager( 3011): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 332019]
+01-02 14:13:16.252 I/AlarmManager( 3011): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 812030]
