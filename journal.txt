@@ -14,3 +14,17 @@
 01-02 14:57:42.848 I/AndroidRuntime( 2711): VM exiting with result code 0, cleanup skipped.
 01-02 14:57:56.105 I/GCM-GMS ( 3300): Scheduling task to register GMS
 01-02 14:57:56.155 I/fkev    ( 3300): Unable to retrieve flag snapshot for com.google.android.gms.gcm, using defaults.
+01-02 14:57:58.041 I/fkev    ( 2968): Shared storage file not found for com.google.android.gms.gcm
+01-02 14:57:58.041 I/fkev    ( 2968): Unable to retrieve flag snapshot for com.google.android.gms.gcm, using defaults.
+01-02 14:58:00.505 I/AlarmManager( 2968): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 71261]
+01-02 14:58:00.507 W/WakeLock( 2968): GCM_HB_ALARM release without a matched acquire!
+01-02 14:58:00.507 W/WakeLock( 2968): GCM_HB_ALARM counter does not exist
+01-02 14:58:02.176 I/SyncIntentOperation( 3300): Setting component enabled: com.google.android.gms.chromesync.sync.GcmBroadcastReceiver [CONTEXT service_id=80 ]
+01-02 14:58:11.804 I/GCM     ( 3300): Checking if the GCM ID is available and maybe schedule a task to register GMS if not.
+01-02 14:58:11.804 I/GCM-GMS ( 3300): Scheduling task to register GMS
+01-02 14:58:12.032 E/constellation( 3300): [event_manager] Couldn't get GCM token
+01-02 14:58:12.735 W/WakeLock( 2968): GCM_HB_ALARM release without a matched acquire!
+01-02 14:58:12.756 W/WakeLock( 2968): GCM_HB_ALARM counter does not exist
+01-02 14:58:12.891 I/AlarmManager( 2968): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 92647]
+01-02 14:58:14.722 W/hucc    ( 3300): 	at ggcm.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+01-02 14:58:15.943 I/ActivityManager( 2470): Start proc 4583:com.android.nfc/1027 for broadcast {com.android.nfc/com.android.nfc.NfcMigrationBootCompleteReceiver}
