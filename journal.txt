@@ -28,3 +28,58 @@
 01-02 14:32:43.187 I/AndroidRuntime( 4124): Using default boot image
 01-02 14:32:43.188 I/AndroidRuntime( 4124): Leaving lock profiling enabled
 01-02 14:32:45.243 I/AndroidRuntime( 4398): VM exiting with result code 0, cleanup skipped.
+01-02 14:32:57.593 I/SdkSandboxManager( 4190): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10174, mPackageName='fr.echoid.app'}
+01-02 14:32:57.651 W/BackupTransportManager( 4190): Package fr.echoid.app enabled setting: 0
+01-02 14:32:57.655 I/ActivityManager( 4190): Force stopping fr.echoid.app appid=10174 user=0: from pid 6454
+01-02 14:32:57.894 I/ActivityManager( 4190): Killing 6483:com.android.chrome/u0a125 (adj 0): stop com.android.chrome due to set debug app
+01-02 14:32:57.997 I/ActivityTaskManager( 4190): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} from uid 2000
+01-02 14:32:58.106 I/ActivityManager( 4190): Start proc 6583:fr.echoid.app/u0a174 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:32:58.146 I/fr.echoid.app( 6583): Late-enabling -Xcheck:jni
+01-02 14:32:58.222 I/fr.echoid.app( 6583): Using CollectorTypeCC GC.
+01-02 14:32:58.222 W/fr.echoid.app( 6583): Unexpected CPU variant for x86: x86_64.
+01-02 14:32:58.222 W/fr.echoid.app( 6583): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 14:32:58.586 W/ziparchive( 6583): Unable to open '/data/app/~~EMajiAenQLLK-Nqz0uPToA==/fr.echoid.app-Q1BVSdejd531W2jsoAhoPQ==/base.dm': No such file or directory
+01-02 14:32:58.586 W/ziparchive( 6583): Unable to open '/data/app/~~EMajiAenQLLK-Nqz0uPToA==/fr.echoid.app-Q1BVSdejd531W2jsoAhoPQ==/base.dm': No such file or directory
+01-02 14:32:58.802 I/GCM-GMS ( 5052): Scheduling task to register GMS
+01-02 14:32:59.027 I/AlarmManager( 4882): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 72622]
+01-02 14:32:59.354 W/ziparchive( 4190): Unable to open '/data/app/~~EMajiAenQLLK-Nqz0uPToA==/fr.echoid.app-Q1BVSdejd531W2jsoAhoPQ==/base.dm': No such file or directory
+01-02 14:32:59.367 I/ActivityTaskManager( 4190): Displayed fr.echoid.app/.Ecran: +1s357ms
+01-02 14:32:59.390 I/GoogleInputMethodService( 4957): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 14:32:59.748 I/AiAiEcho( 5046): EchoSearch: AppFetcherImpl is initialized with [19] apps [time=56, reason=fr.echoid.app is added]
+01-02 14:32:59.992 E/WakeLock( 4882): GCM_HB_ALARM release without a matched acquire!
+01-02 14:32:59.992 W/WakeLock( 4882): GCM_HB_ALARM counter does not exist
+01-02 14:33:00.015 E/WakeLock( 4882): GCM_HB_ALARM release without a matched acquire!
+01-02 14:33:00.019 W/WakeLock( 4882): GCM_HB_ALARM counter does not exist
+01-02 14:33:00.040 W/ECHOID  ( 6583): Inscription : google : AUTHENTICATION_FAILED
+01-02 14:33:00.061 I/BlockstoreStorage( 5052): Clearing Blockstore Data for package fr.echoid.app [CONTEXT service_id=258 ]
+01-02 14:33:00.106 W/InputManager-JNI( 4190): Input channel object '7b2d991 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 14:33:00.407 W/GCM     ( 4882): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 14:33:00.408 W/GCM     ( 4882): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 14:33:00.410 I/FontLog ( 4882): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 14:33:00.991 W/BroadcastQueue( 4190): Target SDK mismatch: receiver ActivityInfo{57bcfcc com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4190, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 14:33:00.993 W/BroadcastQueue( 4190): Target SDK mismatch: receiver ActivityInfo{ac3e31b com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4190, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 14:33:00.993 W/BroadcastQueue( 4190): Target SDK mismatch: receiver ActivityInfo{27a8df6 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4190, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 14:33:00.993 W/BroadcastQueue( 4190): Target SDK mismatch: receiver ActivityInfo{9092ecd com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4190, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 14:33:00.996 W/BroadcastQueue( 4190): Target SDK mismatch: receiver ActivityInfo{2f9cad0 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4190, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 14:33:01.006 W/BroadcastQueue( 4190): Target SDK mismatch: receiver ActivityInfo{5c210da com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4190, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 14:33:01.006 W/BroadcastQueue( 4190): Target SDK mismatch: receiver ActivityInfo{80c2a01 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4190, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 14:33:04.663 I/NetworkScheduler.Stats( 4882): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 72 [CONTEXT service_id=218 ]
+01-02 14:33:05.327 E/WakeLock( 4882): GCM_HB_ALARM release without a matched acquire!
+01-02 14:33:05.352 W/WakeLock( 4882): GCM_HB_ALARM counter does not exist
+01-02 14:33:05.617 I/NetworkScheduler.Stats( 4882): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 907 uptime_millis: 907 exec_start_elapsed_seconds: 72 [CONTEXT service_id=218 ]
+01-02 14:33:05.940 E/WakeLock( 4882): GCM_HB_ALARM release without a matched acquire!
+01-02 14:33:05.940 W/WakeLock( 4882): GCM_HB_ALARM counter does not exist
+01-02 14:33:05.940 I/AlarmManager( 4882): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 84862]
+01-02 14:33:08.071 I/GCM-GMS ( 5052): Registering GMS 745476177629
+01-02 14:33:08.491 I/NetworkScheduler.Stats( 4882): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 75 [CONTEXT service_id=218 ]
+01-02 14:33:08.743 W/GCM-GMS ( 5052): Failed to get registration: java.io.IOException: AUTHENTICATION_FAILED
+01-02 14:33:08.782 I/NetworkScheduler.Stats( 4882): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 3 elapsed_millis: 1685 uptime_millis: 1685 exec_start_elapsed_seconds: 75 [CONTEXT service_id=218 ]
+01-02 14:33:09.684 I/NetworkScheduler.Stats( 4882): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 77 [CONTEXT service_id=218 ]
+01-02 14:33:09.860 I/NetworkScheduler.Stats( 4882): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 696 uptime_millis: 696 exec_start_elapsed_seconds: 77 [CONTEXT service_id=218 ]
+01-02 14:33:11.832 I/ActivityManager( 4190): Killing 6872:com.android.chrome:privileged_process0/u0a125 (adj 0): stop com.android.chrome due to from pid 7405
+01-02 14:33:11.856 I/ActivityManager( 4190): Killing 6759:com.android.chrome/u0a125 (adj 101): stop com.android.chrome due to from pid 7405
+01-02 14:33:11.902 I/AndroidRuntime( 6982): VM exiting with result code 0, cleanup skipped.
+01-02 14:33:12.595 I/ActivityManager( 4190): Killing 6583:fr.echoid.app/u0a174 (adj 700): kill background
+01-02 14:33:12.648 I/WindowManager( 4190): WIN DEATH: Window{69918e2 u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:33:12.648 W/InputManager-JNI( 4190): Input channel object '69918e2 fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 14:33:12.786 W/UsageStatsService( 4190): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 158676544)
