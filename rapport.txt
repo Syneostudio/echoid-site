@@ -27,3 +27,4 @@
  268 s  oui   … avec le lien gardé par Chrome (un faux, ici : ECHOID le refuse)
 
  268 s  6 réussis, 0 ratés
+fini
