@@ -7,7 +7,7 @@ import { feuille } from './agenda.js'
 import { joli } from './elements.js'
 import { oreille } from './espace/oreille.js'
 import { reprendre, seReconnaitre, surveiller } from './alertes.js'
-import { ancienneIcone, appareil } from './appareil.js'
+import { ancienneIcone, appareil, relais } from './appareil.js'
 import { direCorrection, direFait, enAttente, lireMessage } from './journal.js'
 import { creerMonde } from './lumiere/monde.js'
 import { creerMots } from './mots.js'
@@ -546,7 +546,7 @@ async function ouvrirLAlerte({ rendez_vous, journal }) {
   const r = tout.agenda.find((y) => y.id === Number(rendez_vous)), m = tout.messages.find((y) => y.id === Number(journal)); if (r) agir.fait({ rendez_vous: r.id }); else if (m) agir.message(m); else return revenir(); garder(dernierId(tout))
 }
 const entendreLAlerte = (dit) => { if (!prete) return; if (dit?.ouvrir) ouvrirLAlerte(dit.ouvrir); else if (dit?.alerte && !document.hidden && !e.tenu) rafraichir() }
-navigator.serviceWorker?.addEventListener('message', ({ data }) => entendreLAlerte(data)); appareil?.ecouter(entendreLAlerte)
+navigator.serviceWorker?.addEventListener('message', ({ data }) => entendreLAlerte(data)); relais?.ecouter(entendreLAlerte)
 
 // ——— En route : l'horizon se tire, l'arche s'allume, puis les mots, dans l'ordre où on les lit ———
 const ouvrir = () => { monde.cacher(); monde.naitre(); mots.vider(); peindre({ attente: 520, retard: 30, sens: [0, 12], force: true }) }
@@ -571,6 +571,7 @@ function demarrer() {
   // (ce que l'adresse demande une seule fois s'en efface aussitôt)
   const demande = (...noms) => { const d = Object.fromEntries(Q); for (const c of noms) Q.delete(c); history.replaceState(history.state, '', `./${`${Q}` && `?${Q}`.replace(/=(?=&|$)/g, '')}`); return d }, tard = (ms) => (fige || CALME.matches ? 0 : ms)
   if (Q.has('alerte')) { const d = demande('alerte', 'id', 'rendez_vous', 'journal'); setTimeout(() => ouvrirLAlerte(d), tard(1500)) }
+  if (relais?.alerte) setTimeout(() => ouvrirLAlerte(relais.alerte), tard(1500))          // (touchée sur le téléphone, et c'est l'application qui a ouvert la page)
   // (il arrive du navigateur : l'écran s'ouvre d'abord, puis le téléphone pose sa question)
   if (Q.has('venu')) { const d = demande('venu', 'alertes', 'ancien'); setTimeout(() => reprendre(d).then((r) => { if (r) { recevoir(r); dire(d.alertes === 'tout' ? 'ECHOID vous préviendra ici pour tout.' : 'ECHOID vous préviendra ici pour l’essentiel.') } }, (x) => dire(x.message, null, true)), tard(3800)) }
   if (ancienneIcone()) setTimeout(() => dire('Ici, c’est l’ancienne icône. Enlevez-la, et gardez l’autre.', null, true), tard(3600))

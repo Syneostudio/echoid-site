@@ -1,6 +1,8 @@
 // Les demandes de l'application à l'agenda, à travers la porte (PARLER/index.ts). Ici, il n'y a aucune clé.
 //   - en ligne, le patron entre avec son lien personnel : la fin de l'adresse, après le « # ». Elle ne quitte ce navigateur que pour la porte ;
 //   - sur l'ordinateur d'ECHOID, avec la phrase secrète, que ce navigateur garde déjà pour la page « Parler à ECHOID ».
+import { relais } from './appareil.js'
+
 const ADRESSE = 'https://eaolazrrztrycostqpha.supabase.co/functions/v1/parler', PHRASE = 'echoid-phrase', LIEN = 'echoid-lien'
 export const enLigne = location.hostname !== 'localhost', iphone = /iPhone|iPad/.test(navigator.userAgent) || (/Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)
 
@@ -19,8 +21,8 @@ const PANNES = {
 const lire = (nom) => { try { return localStorage.getItem(nom) ?? '' } catch { return '' } }, garder = (nom, v) => { try { localStorage.setItem(nom, v) } catch { /* rien n'est gardé */ } }
 const lienDans = (texte) => texte.match(/(?:^|#)([A-Za-z0-9_-]{43})$/)?.[1]
 
-// Ce avec quoi on entre, dans l'ordre où on l'essaie : le lien de l'adresse, le lien gardé, la phrase gardée.
-const venu = lienDans(location.hash), cles = [...new Set([venu, lire(LIEN)])].filter(Boolean).map((lien) => ({ lien }))
+// Ce avec quoi on entre, dans l'ordre où on l'essaie : le lien de l'adresse, le lien gardé (ici, ou par l'application du téléphone), la phrase gardée.
+const venu = lienDans(location.hash), cles = [...new Set([venu, lire(LIEN), relais?.lien])].filter(Boolean).map((lien) => ({ lien }))
 if (!enLigne && lire(PHRASE)) cles.push({ phrase: lire(PHRASE) })
 // Le lien s'efface de la barre d'adresse. Sauf sur un iPhone : l'icône posée sur l'écran d'accueil a sa mémoire à elle, et c'est l'adresse qui lui donne le lien.
 if (venu && !iphone) history.replaceState(history.state, '', location.pathname + location.search)
