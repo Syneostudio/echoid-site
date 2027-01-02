@@ -569,3 +569,5 @@
 01-02 13:58:47.689 E/WakeLock( 9526): GCM_CONN_ALARM release without a matched acquire!
 01-02 13:58:48.222 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2120905]
 01-02 13:58:52.499 I/fr.echoid.app(12631): oneway function results for code 3 on binder at 0x7f4da42dc530 will be dropped but finished with status UNKNOWN_TRANSACTION
+01-02 13:59:03.581 I/AndroidRuntime(12777): VM exiting with result code 0, cleanup skipped.
+01-02 13:59:04.907 I/fr.echoid.app(12631): Background concurrent copying GC freed 18418(1368KB) AllocSpace objects, 7(140KB) LOS objects, 49% free, 2395KB/4791KB, paused 75us,12us total 155.741ms
