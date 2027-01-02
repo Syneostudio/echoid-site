@@ -209,3 +209,32 @@
 01-02 13:03:44.479 I/NetworkScheduler.Stats( 3227): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 145 uptime_millis: 145 exec_start_elapsed_seconds: 161 [CONTEXT service_id=218 ]
 01-02 13:03:44.589 I/NetworkScheduler.Stats( 3227): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 162 [CONTEXT service_id=218 ]
 01-02 13:03:44.650 I/NetworkScheduler.Stats( 3227): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 68 uptime_millis: 68 exec_start_elapsed_seconds: 162 [CONTEXT service_id=218 ]
+01-02 13:03:53.398 W/WakeLock( 3227): GCM_HB_ALARM release without a matched acquire! [CONTEXT service_id=259 ]
+01-02 13:03:53.398 W/WakeLock( 3227): GCM_HB_ALARM counter does not exist
+01-02 13:03:53.563 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 178774]
+01-02 13:03:53.584 W/WakeLock( 3227): GCM_CONN_ALARM release without a matched acquire! [CONTEXT service_id=259 ]
+01-02 13:03:53.584 W/WakeLock( 3227): GCM_CONN_ALARM counter does not exist
+01-02 13:03:53.886 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 1011497]
+01-02 13:03:53.938 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 1011549]
+01-02 13:03:53.939 W/WakeLock( 3227): GCM_CONN_ALARM release without a matched acquire! [CONTEXT service_id=259 ]
+01-02 13:03:53.944 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 1011555]
+01-02 13:03:56.982 I/NetworkScheduler.Stats( 3227): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 174 [CONTEXT service_id=218 ]
+01-02 13:03:56.986 I/NetworkScheduler.Stats( 3227): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 231 uptime_millis: 231 exec_start_elapsed_seconds: 174 [CONTEXT service_id=218 ]
+01-02 13:03:57.513 W/WakeLock( 3227): GCM_HB_ALARM release without a matched acquire! [CONTEXT service_id=259 ]
+01-02 13:03:57.513 W/WakeLock( 3227): GCM_HB_ALARM counter does not exist
+01-02 13:03:57.531 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 705142]
+01-02 13:03:57.747 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 705357]
+01-02 13:03:57.751 W/WakeLock( 3227): GCM_CONN_ALARM release without a matched acquire! [CONTEXT service_id=259 ]
+01-02 13:03:57.751 W/WakeLock( 3227): GCM_CONN_ALARM counter does not exist
+01-02 13:03:57.767 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 705378]
+01-02 13:04:04.473 W/WakeLock( 3227): GCM_HB_ALARM release without a matched acquire! [CONTEXT service_id=259 ]
+01-02 13:04:04.473 W/WakeLock( 3227): GCM_HB_ALARM counter does not exist
+01-02 13:04:04.485 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 197296]
+01-02 13:04:04.487 W/WakeLock( 3227): GCM_CONN_ALARM release without a matched acquire! [CONTEXT service_id=259 ]
+01-02 13:04:04.487 W/WakeLock( 3227): GCM_CONN_ALARM counter does not exist
+01-02 13:04:04.649 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 1022260]
+01-02 13:04:04.727 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 1022338]
+01-02 13:04:04.732 W/WakeLock( 3227): GCM_CONN_ALARM release without a matched acquire! [CONTEXT service_id=259 ]
+01-02 13:04:04.734 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 1022344]
+01-02 13:04:04.793 I/NetworkScheduler.Stats( 3227): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 182 [CONTEXT service_id=218 ]
+01-02 13:04:04.800 I/NetworkScheduler.Stats( 3227): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 127 uptime_millis: 127 exec_start_elapsed_seconds: 182 [CONTEXT service_id=218 ]

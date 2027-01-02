@@ -46,3 +46,9 @@ runner      2885  340 30.8 6828112 5049756 ?     Sl   13:01   9:42 /usr/local/li
 runner      3520  100  0.0  10096  4220 ?        R    13:03   0:00 ps aux --sort=-%cpu
 runner      2992  4.7  0.2 1067472 37928 ?       Sl   13:01   0:08 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
 root        3489  4.4  0.1  42344 31432 ?        R    13:03   0:00 /usr/bin/python3 -u bin/WALinuxAgent-2.16.0.2-py3.12.egg -colle
+13:04:12
+Mem:           15983        5834        1845          55        8703       10148
+runner      2885  345 30.8 6828184 5050084 ?     Sl   13:01  11:03 /usr/local/lib/android/sdk/emulator/qemu/linux-x86_64/qemu-syst
+runner      3558  100  0.0  10096  4212 ?        R    13:04   0:00 ps aux --sort=-%cpu
+runner      2992  4.7  0.2 1067472 37964 ?       Sl   13:01   0:09 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
+root        2406  1.9  0.7 1439924 116644 ?      Sl   12:58   0:06 /tmp/provjobd1032620110
