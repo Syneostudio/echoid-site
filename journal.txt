@@ -43,3 +43,32 @@
 01-02 13:40:03.618 I/NetworkScheduler.Stats( 4763): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 590 uptime_millis: 590 exec_start_elapsed_seconds: 124 [CONTEXT service_id=218 ]
 01-02 13:40:04.373 I/NetworkScheduler.Stats( 4763): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 125 [CONTEXT service_id=218 ]
 01-02 13:40:04.376 I/NetworkScheduler.Stats( 4763): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 197 uptime_millis: 197 exec_start_elapsed_seconds: 125 [CONTEXT service_id=218 ]
+01-02 13:40:07.387 I/NetworkScheduler.Stats( 4763): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 128 [CONTEXT service_id=218 ]
+01-02 13:40:07.497 I/GCM-GMS ( 4977): Registering GMS for direct boot.
+01-02 13:40:07.715 W/GCM-GMS ( 4977): Failed to get direct boot token: java.io.IOException: AUTHENTICATION_FAILED
+01-02 13:40:07.734 I/NetworkScheduler.Stats( 4763): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 3 elapsed_millis: 409 uptime_millis: 409 exec_start_elapsed_seconds: 128 [CONTEXT service_id=218 ]
+01-02 13:40:08.115 I/AppsFilter( 4089): interaction: PackageSetting{1baa5be fr.echoid.app/10174} -> PackageSetting{9eca61f com.google.android.apps.messaging/10112} BLOCKED
+01-02 13:40:08.116 I/AppsFilter( 4089): interaction: PackageSetting{1baa5be fr.echoid.app/10174} -> PackageSetting{f5a5d6c com.android.camera2/10141} BLOCKED
+01-02 13:40:08.116 I/AppsFilter( 4089): interaction: PackageSetting{1baa5be fr.echoid.app/10174} -> PackageSetting{f78df35 com.google.android.apps.docs/10125} BLOCKED
+01-02 13:40:08.116 I/AppsFilter( 4089): interaction: PackageSetting{1baa5be fr.echoid.app/10174} -> PackageSetting{dad1f61 com.google.android.calendar/10122} BLOCKED
+01-02 13:40:08.116 I/AppsFilter( 4089): interaction: PackageSetting{1baa5be fr.echoid.app/10174} -> PackageSetting{2775fca com.google.android.settings.intelligence/10106} BLOCKED
+01-02 13:40:08.117 I/AppsFilter( 4089): interaction: PackageSetting{1baa5be fr.echoid.app/10174} -> PackageSetting{c3f853b com.android.remoteprovisioner/10150} BLOCKED
+01-02 13:40:08.696 I/NetworkScheduler.Stats( 4763): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 129 [CONTEXT service_id=218 ]
+01-02 13:40:08.707 I/GCM-GMS ( 4977): Registering GMS 745476177629
+01-02 13:40:09.156 W/GCM-GMS ( 4977): Failed to get registration: java.io.IOException: AUTHENTICATION_FAILED
+01-02 13:40:09.158 I/NetworkScheduler.Stats( 4763): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 3 elapsed_millis: 726 uptime_millis: 726 exec_start_elapsed_seconds: 129 [CONTEXT service_id=218 ]
+01-02 13:40:14.286 I/AppsFilter( 4089): interaction: PackageSetting{1baa5be fr.echoid.app/10174} -> PackageSetting{a41e9b9 com.google.android.gm/10144} BLOCKED
+01-02 13:40:17.196 I/AppsFilter( 4089): interaction: PackageSetting{1baa5be fr.echoid.app/10174} -> PackageSetting{4f7f4de com.google.android.settings.intelligence/10106} BLOCKED
+01-02 13:40:17.215 I/AppsFilter( 4089): interaction: PackageSetting{1baa5be fr.echoid.app/10174} -> PackageSetting{8f9518e com.google.android.settings.intelligence/10106} BLOCKED
+01-02 13:40:18.694 I/AppsFilter( 4089): interaction: PackageSetting{1baa5be fr.echoid.app/10174} -> PackageSetting{fc0262e com.google.android.youtube/10140} BLOCKED
+01-02 13:40:18.694 I/AppsFilter( 4089): interaction: PackageSetting{1baa5be fr.echoid.app/10174} -> PackageSetting{60675cf com.google.android.gm/10144} BLOCKED
+01-02 13:40:18.694 I/AppsFilter( 4089): interaction: PackageSetting{1baa5be fr.echoid.app/10174} -> PackageSetting{5bf6b5c com.google.android.setupwizard/10116} BLOCKED
+01-02 13:40:18.695 I/AppsFilter( 4089): interaction: PackageSetting{1baa5be fr.echoid.app/10174} -> PackageSetting{1bc5ead com.google.android.apps.maps/10138} BLOCKED
+01-02 13:40:18.695 I/AppsFilter( 4089): interaction: PackageSetting{1baa5be fr.echoid.app/10174} -> PackageSetting{a5eee65 com.google.android.apps.photos/10142} BLOCKED
+01-02 13:40:18.695 I/AppsFilter( 4089): interaction: PackageSetting{1baa5be fr.echoid.app/10174} -> PackageSetting{5a4242e com.google.android.projection.gearhead/10108} BLOCKED
+01-02 13:40:25.379 I/RecoverableKeyStoreGms( 4977): [RecoverableKeyStoreGmsInitOperation] Enabling com.google.android.gms.auth.folsom.service.GcmReceiverService.
+01-02 13:40:25.789 I/NetworkScheduler.Stats( 4763): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+01-02 13:40:25.790 I/NetworkScheduler.Stats( 4763): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 26 uptime_millis: 26 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+01-02 13:40:26.146 I/GCM-GMS ( 4977): Scheduling task to register GMS
+01-02 13:40:26.186 I/AlarmManager( 4763): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 167269]
+01-02 13:40:26.203 I/Icing   ( 4977): MaintenanceDriver: Registering all GCM Tasks.
