@@ -139,3 +139,9 @@ INFO         | Destroyed VkDevice:0x55e65368d000
 INFO         | Destroyed VkInstance:0x55e673acb800 for application:'Chromium' engine:''.
 INFO         | Created VkInstance:0x55e65b605800 for application:'Chromium' engine:''.
 INFO         | Created VkDevice:0x55e653138000 for application:'Chromium' instance:0x55e65b605800. ASTC emulation:on CPU decoding:off. Protected memory:off
+INFO         | Destroyed VkDevice:0x55e653138000
+INFO         | Destroyed VkInstance:0x55e65b605800 for application:'Chromium' engine:''.
+INFO         | Created VkInstance:0x55e64c4ab000 for application:'Chromium' engine:''.
+INFO         | Created VkDevice:0x55e675a75000 for application:'Chromium' instance:0x55e64c4ab000. ASTC emulation:on CPU decoding:off. Protected memory:off
+INFO         | Destroyed VkDevice:0x55e675a75000
+INFO         | Destroyed VkInstance:0x55e64c4ab000 for application:'Chromium' engine:''.
