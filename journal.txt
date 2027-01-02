@@ -497,3 +497,33 @@
 01-02 13:50:35.800 I/FontLog ( 7754): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
 01-02 13:50:36.006 I/GCM-GMS ( 7817): Registering GMS for direct boot.
 01-02 13:50:36.071 I/NetworkScheduler.Stats( 7754): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:3 exec_start_elapsed_seconds: 103 [CONTEXT service_id=218 ]
+01-02 13:50:37.171 I/GCM-GMS ( 7817): Got GMS direct boot token.
+01-02 13:50:37.336 I/NetworkScheduler.Stats( 7754): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:3 result: 1 elapsed_millis: 1597 uptime_millis: 1597 exec_start_elapsed_seconds: 103 [CONTEXT service_id=218 ]
+01-02 13:50:37.544 I/NetworkScheduler.Stats( 7754): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 104 [CONTEXT service_id=218 ]
+01-02 13:50:37.646 I/NetworkScheduler.Stats( 7754): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 183 uptime_millis: 183 exec_start_elapsed_seconds: 104 [CONTEXT service_id=218 ]
+01-02 13:50:37.817 E/ActivityTaskManager( 3326): setVisibility=false while transition is not collecting or finishing ActivityRecord{54ef6d5 u0 fr.echoid.app/.Ecran t9} caller=com.android.server.wm.ActivityRecord.setVisibility:5287 com.android.server.wm.ActivityRecord.makeInvisible:6077 com.android.server.wm.EnsureActivitiesVisibleHelper.setActivityVisibilityState:226 com.android.server.wm.EnsureActivitiesVisibleHelper.process:144 com.android.server.wm.TaskFragment.updateActivityVisibilities:1157 com.android.server.wm.Task.lambda$ensureActivitiesVisible$20:4878 com.android.server.wm.Task.$r8$lambda$glAS06h6u0gde7lZWW7SuxTbP1w:0 com.android.server.wm.Task$$ExternalSyntheticLambda16.accept:0 
+01-02 13:50:46.995 I/ActivityManager( 3326): Force stopping fr.echoid.app appid=10193 user=0: clear data
+01-02 13:50:46.996 I/ActivityManager( 3326): Killing 7965:fr.echoid.app/u0a193 (adj 700): stop fr.echoid.app due to clear data
+01-02 13:50:46.997 W/ActivityTaskManager( 3326): Force removing ActivityRecord{54ef6d5 u0 fr.echoid.app/.Ecran t9 f}}: app died, no saved state
+01-02 13:50:46.999 W/InputManager-JNI( 3326): Input channel object '949a92b fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 13:50:47.019 I/ActivityManager( 3326): Force stopping fr.echoid.app appid=10193 user=-1: clearApplicationUserData
+01-02 13:50:47.092 W/UsageStatsService( 3326): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 243627483)
+01-02 13:50:47.857 I/Icing   ( 7817): doRemovePackageData fr.echoid.app
+01-02 13:50:48.004 I/ActivityTaskManager( 3326): Destroy timeout of remove-task, attempt to kill Task{f922eea #9 type=standard A=10193:fr.echoid.app}
+01-02 13:50:48.168 I/ActivityTaskManager( 3326): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 13:50:48.312 I/ActivityManager( 3326): Start proc 8659:fr.echoid.app/u0a193 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:50:48.411 I/NetworkScheduler.Stats( 7754): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 115 [CONTEXT service_id=218 ]
+01-02 13:50:48.502 I/fr.echoid.app( 8659): Late-enabling -Xcheck:jni
+01-02 13:50:48.539 I/fr.echoid.app( 8659): Using CollectorTypeCC GC.
+01-02 13:50:48.540 W/fr.echoid.app( 8659): Unexpected CPU variant for x86: x86_64.
+01-02 13:50:48.540 W/fr.echoid.app( 8659): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+01-02 13:50:48.617 W/ziparchive( 8659): Unable to open '/data/app/~~ADrB9nP1xEAzD3iMFnSC6Q==/fr.echoid.app-PDTfjXwxrndHmqIbleQtIQ==/base.dm': No such file or directory
+01-02 13:50:48.617 W/ziparchive( 8659): Unable to open '/data/app/~~ADrB9nP1xEAzD3iMFnSC6Q==/fr.echoid.app-PDTfjXwxrndHmqIbleQtIQ==/base.dm': No such file or directory
+01-02 13:50:48.625 I/NetworkScheduler.Stats( 7754): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 210 uptime_millis: 210 exec_start_elapsed_seconds: 115 [CONTEXT service_id=218 ]
+01-02 13:50:49.669 I/AndroidRuntime( 8724): Using default boot image
+01-02 13:50:49.669 I/AndroidRuntime( 8724): Leaving lock profiling enabled
+01-02 13:50:50.181 W/InputManager-JNI( 3326): Input channel object '4f89722 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:50:52.204 I/ImeTracker( 3326): fr.echoid.app:f0ab3d3e: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-02 13:50:52.204 I/ImeTracker( 3326): fr.echoid.app:f0ab3d3e: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-02 13:50:52.208 I/GoogleInputMethodService( 4213): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=0 fieldName=null extras=null}, false)
+01-02 13:50:54.715 E/ActivityTaskManager( 3326): setVisibility=false while transition is not collecting or finishing ActivityRecord{b7a26b1 u0 fr.echoid.app/.Ecran t10} caller=com.android.server.wm.ActivityRecord.setVisibility:5287 com.android.server.wm.ActivityRecord.makeInvisible:6077 com.android.server.wm.EnsureActivitiesVisibleHelper.setActivityVisibilityState:226 com.android.server.wm.EnsureActivitiesVisibleHelper.process:144 com.android.server.wm.TaskFragment.updateActivityVisibilities:1157 com.android.server.wm.Task.lambda$ensureActivitiesVisible$20:4878 com.android.server.wm.Task.$r8$lambda$glAS06h6u0gde7lZWW7SuxTbP1w:0 com.android.server.wm.Task$$ExternalSyntheticLambda16.accept:0 

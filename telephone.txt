@@ -127,3 +127,7 @@ INFO         | Changing locale to fr-FR
 INFO         | Restarting framework.
 INFO         | Created VkInstance:0x560a4a079000 for application:'Chromium' engine:''.
 INFO         | Created VkDevice:0x560a48ee1000 for application:'Chromium' instance:0x560a4a079000. ASTC emulation:on CPU decoding:off. Protected memory:off
+INFO         | Destroyed VkDevice:0x560a48ee1000
+INFO         | Destroyed VkInstance:0x560a4a079000 for application:'Chromium' engine:''.
+INFO         | Created VkInstance:0x560a5a55c000 for application:'Chromium' engine:''.
+INFO         | Created VkDevice:0x560a3190d000 for application:'Chromium' instance:0x560a5a55c000. ASTC emulation:on CPU decoding:off. Protected memory:off
