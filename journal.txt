@@ -497,3 +497,11 @@
 01-02 14:57:47.724 I/cr_VariationsUtils(12017): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed"
 01-02 14:57:48.143 I/ActivityTaskManager( 3514): Displayed fr.echoid.app/.Ecran: +886ms
 01-02 14:57:48.647 W/InputManager-JNI( 3514): Input channel object '59eac78 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 14:58:00.643 I/NetworkScheduler.Stats( 8736): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 427 [CONTEXT service_id=218 ]
+01-02 14:58:00.649 I/NetworkScheduler.Stats( 8736): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 54 uptime_millis: 54 exec_start_elapsed_seconds: 427 [CONTEXT service_id=218 ]
+01-02 14:58:01.190 I/AndroidRuntime(12282): Using default boot image
+01-02 14:58:01.190 I/AndroidRuntime(12282): Leaving lock profiling enabled
+01-02 14:58:03.650 I/AndroidRuntime(12304): Using default boot image
+01-02 14:58:03.650 I/AndroidRuntime(12304): Leaving lock profiling enabled
+01-02 14:58:05.993 I/AndroidRuntime(12335): Using default boot image
+01-02 14:58:05.993 I/AndroidRuntime(12335): Leaving lock profiling enabled

@@ -38,3 +38,8 @@
  396 s        touchés : source >  >  >  >  >  >  >  >  >  >  >  > 
  396 s  oui   la vraie application, prise sur le site, s’installe : Success
  404 s        [22_installee] Signal Wi-Fi excellent | Signal excellent | Batterie en charge : 100 %. | 100 % | Activé | Internet,AndroidWifi | Internet | Bluetooth. | Bluetooth | Désactivé | Lampe de poche | Ne pas déranger. | Ne pas déranger | Sam. 2 janv. | Système Android | Réduire | Configurer le clavier physique | Appuyer pour sélectionner la langue et la disposition | Notifications silencieuses | Console série activée | Les performances so
+ 432 s        [23_ouverte] Signal Wi-Fi excellent | Signal excellent | Batterie en charge : 100 %. | 100 % | Activé | Internet,AndroidWifi | Internet | Bluetooth. | Bluetooth | Désactivé | Lampe de poche | Ne pas déranger. | Ne pas déranger | Sam. 2 janv. | Chrome | Réduire | En cours d'exécution dans Chrome | Vous verrez votre état de connexion à syneostudio.github.io, ainsi que vos données de navigation et les données du site dans Chrome | O
+ 434 s  oui   Chrome montre ECHOID en plein écran, sans sa barre : ["com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity","pas de barre"]
+ 437 s  RATÉ  … avec le lien gardé par Chrome (un faux, ici : ECHOID le refuse)
+
+ 437 s  5 réussis, 2 ratés
