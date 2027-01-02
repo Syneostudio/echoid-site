@@ -116,3 +116,21 @@
 01-02 13:02:45.457 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 633068]
 01-02 13:02:45.489 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 633100]
 01-02 13:02:45.827 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 633437]
+01-02 13:02:48.812 I/fr.echoid.app( 5019): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+01-02 13:02:50.441 I/AppsFilter( 2726): interaction: PackageSetting{b26df11 fr.echoid.app/10216} -> PackageSetting{80e6666 com.google.android.apps.messaging/10146} BLOCKED
+01-02 13:02:50.499 I/AppsFilter( 2726): interaction: PackageSetting{b26df11 fr.echoid.app/10216} -> PackageSetting{29e9c4c com.google.android.apps.safetyhub/10137} BLOCKED
+01-02 13:02:54.444 I/AppsFilter( 2726): interaction: PackageSetting{b26df11 fr.echoid.app/10216} -> PackageSetting{5bb5cc1 com.google.android.apps.safetyhub/10137} BLOCKED
+01-02 13:02:54.445 I/AppsFilter( 2726): interaction: PackageSetting{b26df11 fr.echoid.app/10216} -> PackageSetting{54f7c66 com.google.android.settings.intelligence/10135} BLOCKED
+01-02 13:02:55.636 I/AppsFilter( 2726): interaction: PackageSetting{b26df11 fr.echoid.app/10216} -> PackageSetting{8d41450 com.google.android.apps.messaging/10146} BLOCKED
+01-02 13:02:56.445 I/GCM-GMS ( 3756): Scheduling task to register GMS
+01-02 13:02:56.746 I/AlarmManager( 3227): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 125357]
+01-02 13:02:56.925 I/AppsFilter( 2726): interaction: PackageSetting{b26df11 fr.echoid.app/10216} -> PackageSetting{ad7b114 com.google.android.apps.messaging/10146} BLOCKED
+01-02 13:02:57.491 I/Icing   ( 3756): MaintenanceDriver: Registering all GCM Tasks.
+01-02 13:02:57.628 I/NewModuleOp( 3756): Enable component: com.google.android.gms.languageprofile.GcmReceiverService [CONTEXT service_id=167 ]
+01-02 13:02:57.643 I/NewModuleOp( 3756): Enable component: com.google.android.gms.languageprofile.GcmTaskService [CONTEXT service_id=167 ]
+01-02 13:02:57.730 I/NewModuleOp( 3756): Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+01-02 13:02:57.765 I/LPGcmTaskChimeraService( 3756): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 13:03:03.269 W/NetworkScheduler( 3227): Immediate task was not started com.google.android.gms/.tapandpay.gcmtask.TapAndPayGcmTaskService{u=0 tag="hce.dynamic_aid_registration.oneoff" trigger=window{start=0s,end=1s,earliest=-5s,latest=-4s} requirements=[NET_ANY,PREFERRED_CHARGING] attributes=[] scheduled=-5s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=PENDING retries=0 client_lib=GMS_TASK_SCHEDULER-252635000}. Rescheduling immediate tasks can cause excessive battery drain.
+01-02 13:03:03.408 I/NetworkScheduler.Stats( 3227): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 115 [CONTEXT service_id=218 ]
+01-02 13:03:03.851 I/NetworkScheduler.Stats( 3227): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 884 uptime_millis: 884 exec_start_elapsed_seconds: 115 [CONTEXT service_id=218 ]
+01-02 13:03:06.526 I/fr.echoid.app( 5019): Background concurrent mark compact GC freed 3250KB AllocSpace bytes, 10(452KB) LOS objects, 49% free, 2477KB/4955KB, paused 117us,5.676ms total 138.647ms
