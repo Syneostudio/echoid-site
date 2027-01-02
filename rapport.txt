@@ -14,3 +14,5 @@
  121 s        [21_02] Il manque une mise à jour à votre téléphone pour ouvrir ECHOID. Elle est gratuite. | La faire dans Google Play
  138 s        touché : null
  144 s        [21_03] Il manque une mise à jour à votre téléphone pour ouvrir ECHOID. Elle est gratuite. | La faire dans Google Play
+ 159 s        touché : null
+ 165 s        [21_04] Signal Wi-Fi excellent | Signal excellent | Batterie en charge : 100 %. | 100 % | Activé | Internet,AndroidWifi | Internet | Bluetooth. | Bluetooth | Désactivé | Lampe de poche | Ne pas déranger. | Ne pas déranger | Sam. 2 janv. | Notifications silencieuses | Système Android | Réduire | Console série activée | Les performances sont affectées. Pour désactiver la console série, vérifiez le bootloader. | Gérer
