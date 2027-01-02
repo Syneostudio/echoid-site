@@ -74,3 +74,42 @@
 01-02 14:44:55.956 I/AiAiEcho( 3097): AppFetcherImplV2 updateApps package:[fr.echoid.app], userId:[0], reason:[package is updated.].
 01-02 14:44:59.456 I/GCM-GMS ( 3246): Registering GMS 745476177629
 01-02 14:45:03.107 I/GCM-GMS ( 3246): Scheduling task to register GMS
+01-02 14:45:04.118 I/NetworkScheduler.Stats( 2765): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:7 exec_start_elapsed_seconds: 119 [CONTEXT service_id=218 ]
+01-02 14:45:04.728 I/AppsFilter( 2271): interaction: PackageSetting{59699d4 fr.echoid.app/10216} -> PackageSetting{49694b7 com.google.android.healthconnect.controller/10197} BLOCKED
+01-02 14:45:05.134 I/ActivityManager( 2271): Killing 4684:com.android.chrome:privileged_process0/u0a160 (adj 0): stop com.android.chrome due to from pid 5034
+01-02 14:45:05.159 I/ActivityManager( 2271): Killing 4479:com.android.chrome/u0a160 (adj 0): stop com.android.chrome due to from pid 5034
+01-02 14:45:05.220 I/AndroidRuntime( 4789): VM exiting with result code 0, cleanup skipped.
+01-02 14:45:05.771 I/ActivityManager( 2271): Killing 4405:fr.echoid.app/u0a216 (adj 700): kill background
+01-02 14:45:05.809 W/UsageStatsService( 2271): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 193751105)
+01-02 14:45:05.811 I/WindowManager( 2271): WIN DEATH: Window{387c0b u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:45:06.113 I/GCM-GMS ( 3246): Got GMS registration
+01-02 14:45:08.156 I/Icing   ( 3246): MaintenanceDriver: Registering all GCM Tasks.
+01-02 14:45:08.247 I/AlarmManager( 2765): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 659943]
+01-02 14:45:08.384 I/ActivityTaskManager( 2271): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 cmp=fr.echoid.app/.Ecran} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=2
+01-02 14:45:08.447 I/ActivityManager( 2271): Start proc 5098:fr.echoid.app/u0a216 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:45:08.452 I/fr.echoid.app( 5098): Late-enabling -Xcheck:jni
+01-02 14:45:08.550 I/fr.echoid.app( 5098): Using CollectorTypeCMC GC.
+01-02 14:45:08.551 W/fr.echoid.app( 5098): Unexpected CPU variant for x86: x86_64.
+01-02 14:45:08.551 W/fr.echoid.app( 5098): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+01-02 14:45:08.788 I/AlarmManager( 2765): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 660484]
+01-02 14:45:08.824 I/AlarmManager( 2765): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 660520]
+01-02 14:45:09.127 I/NewModuleOp( 3246): Enable component: com.google.android.gms.languageprofile.GcmReceiverService [CONTEXT service_id=167 ]
+01-02 14:45:09.158 I/NewModuleOp( 3246): Enable component: com.google.android.gms.languageprofile.GcmTaskService [CONTEXT service_id=167 ]
+01-02 14:45:09.324 I/NewModuleOp( 3246): Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+01-02 14:45:09.384 I/fr.echoid.app( 5098): AssetManager2(0x7be4f0e9e758) locale list changing from [] to [fr-FR]
+01-02 14:45:09.402 I/LPGcmTaskChimeraService( 3246): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 14:45:09.637 I/NetworkScheduler.Stats( 2765): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:7 result: 1 elapsed_millis: 8927 uptime_millis: 8927 exec_start_elapsed_seconds: 119 [CONTEXT service_id=218 ]
+01-02 14:45:09.723 I/fr.echoid.app( 5098): AssetManager2(0x7be4f0e9c818) locale list changing from [] to [fr-FR]
+01-02 14:45:10.952 I/ActivityTaskManager( 2271): Displayed fr.echoid.app/.Ecran for user 0: +2s75ms
+01-02 14:45:11.362 I/ImeTracker( 2271): fr.echoid.app:34097254: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 14:45:11.376 I/ImeTracker( 5098): fr.echoid.app:34097254: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 14:45:11.677 I/GoogleInputMethodService( 3015): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 14:45:11.684 W/PackageConfigPersister( 2271): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 14:45:13.012 I/fr.echoid.app( 5098): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+01-02 14:45:13.542 I/AppsFilter( 2271): interaction: PackageSetting{59699d4 fr.echoid.app/10216} -> PackageSetting{e51a6c0 com.google.android.settings.intelligence/10136} BLOCKED
+01-02 14:45:13.802 I/AppsFilter( 2271): interaction: PackageSetting{59699d4 fr.echoid.app/10216} -> PackageSetting{fd176a8 com.google.android.settings.intelligence/10136} BLOCKED
+01-02 14:45:13.840 I/AppsFilter( 2271): interaction: PackageSetting{59699d4 fr.echoid.app/10216} -> PackageSetting{3e4a73e com.google.android.settings.intelligence/10136} BLOCKED
+01-02 14:45:22.273 I/AlarmManager( 2765): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 150969]
+01-02 14:45:22.892 I/Authzen ( 3246): [AuthZenEventHandler] Handling event: com.google.android.gms.gcm.REGISTERED
+01-02 14:45:23.072 I/GCoreUlr( 2765): GCM registration ID changed: Intent { act=com.google.android.gms.gcm.REGISTERED flg=0x10 xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/com.google.android.location.reporting.service.GcmRegistrationReceiver (has extras) }
+01-02 14:45:23.372 I/AppsFilter( 2271): interaction: PackageSetting{59699d4 fr.echoid.app/10216} -> PackageSetting{e6cffb5 com.google.android.settings.intelligence/10136} BLOCKED

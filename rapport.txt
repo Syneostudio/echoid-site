@@ -2,3 +2,4 @@
  102 s  oui   elle s’installe : Success
 
  103 s  — Chrome montre : six ouvertures, sans une image blanche
+ 148 s        1 : {"prete":true,"noir":[4632,4632],"chargee":4715,"cadre":0,"lumiere":541}
