@@ -261,3 +261,63 @@
 01-02 14:11:01.913 I/AlarmManager( 3807): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 609545]
 01-02 14:11:02.008 I/AlarmManager( 3807): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 609640]
 01-02 14:11:02.065 I/AlarmManager( 3807): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 609696]
+01-02 14:11:06.830 I/AppsFilter( 3083): interaction: PackageSetting{bed88ce fr.echoid.app/10193} -> PackageSetting{34d2d11 com.google.android.apps.messaging/10131} BLOCKED
+01-02 14:11:06.830 I/AppsFilter( 3083): interaction: PackageSetting{bed88ce fr.echoid.app/10193} -> PackageSetting{7bd8e76 com.google.android.contacts/10155} BLOCKED
+01-02 14:11:07.592 I/BugleNetwork( 6597): NewLightTickleFcmHandler: Handling firebase new token
+01-02 14:11:07.621 I/BugleNetwork( 6597): NewLightTickleFcmHandler: Successfully handled firebase new token.
+01-02 14:11:07.706 I/ConditionProviders( 3083): Disallowing condition provider fr.echoid.app (userSet: true)
+01-02 14:11:07.707 I/BugleNetwork( 6597): NewLightTickleFcmHandler: Handling firebase new token
+01-02 14:11:07.758 I/RollbackManager( 3083): broadcast=ACTION_PACKAGE_FULLY_REMOVED pkg=fr.echoid.app
+01-02 14:11:07.759 I/BugleNetwork( 6597): NewLightTickleFcmHandler: Successfully handled firebase new token.
+01-02 14:11:07.773 I/Telecom ( 3083): CarModeTracker: Package fr.echoid.app is not tracked.: SSH.oR@AJw🔒
+01-02 14:11:07.829 W/ziparchive( 7078): Unable to open '/data/app/~~h1EKOMFdB4vZVJYswEAddw==/fr.echoid.app-3VKbeP7bNQh2FgJxItIMiA==/base.dm': No such file or directory
+01-02 14:11:07.831 W/ziparchive( 7078): Unable to open '/data/app/~~h1EKOMFdB4vZVJYswEAddw==/fr.echoid.app-3VKbeP7bNQh2FgJxItIMiA==/base.dm': No such file or directory
+01-02 14:11:07.836 E/misc    ( 7078): isReadonlyFilesystem(): statfs(/data/app/~~h1EKOMFdB4vZVJYswEAddw==/fr.echoid.app-3VKbeP7bNQh2FgJxItIMiA==/base.apk) failed: Operation not permitted
+01-02 14:11:07.855 I/SdkSandboxManager( 3083): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10193, mPackageName='fr.echoid.app, mAppProcessToken='null'}
+01-02 14:11:08.048 W/InputManager-JNI( 3083): Input channel object '52ed67a fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 14:11:08.257 I/WindowManager( 3083): finishDrawing of relaunch: Window{d0bbb83 u0 fr.echoid.app/fr.echoid.app.Ecran} 427ms
+01-02 14:11:08.317 I/ImeTracker( 3083): fr.echoid.app:7f085c4c: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-02 14:11:08.318 I/ImeTracker( 3083): fr.echoid.app:7f085c4c: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-02 14:11:08.320 I/GoogleInputMethodService( 3967): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=0 fieldName=null extras=null}, false)
+01-02 14:11:08.701 I/AiAiEcho( 4041): AppFetcherImplV2 onPackageRemoved fr.echoid.app.
+01-02 14:11:08.917 I/SafetyLabelChangedBroadcastReceiver( 3409): received broadcast packageName: fr.echoid.app, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+01-02 14:11:09.182 I/AiAiEcho( 4041): AppFetcherImplV2 updateApps package:[fr.echoid.app], userId:[0], reason:[package is added.].
+01-02 14:11:09.520 I/SafetyLabelChangedBroadcastReceiver( 3409): received broadcast packageName: fr.echoid.app, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+01-02 14:11:10.852 I/AiAiEcho( 4041): AppFetcherImpl onPackageChanged fr.echoid.app.
+01-02 14:11:10.889 I/AiAiEcho( 4041): AppIndexer Package:[fr.echoid.app] UserProfile:[0] Enabled:[true].
+01-02 14:11:10.891 I/AiAiEcho( 4041): AppFetcherImplV2 updateApps package:[fr.echoid.app], userId:[0], reason:[package is updated.].
+01-02 14:11:11.872 I/JobSchedulerImpl( 3967): JobSchedulerImpl.schedule():91 Schedule task: mdd_periodical_task_MDD.MAINTENANCE.PERIODIC.GCM.TASK (id=-1115903610). Success.
+01-02 14:11:12.026 I/BlockstoreStorage( 4175): Clearing Blockstore Data for package fr.echoid.app [CONTEXT service_id=258 ]
+01-02 14:11:12.115 W/GCM     ( 3807): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 14:11:12.116 W/GCM     ( 3807): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 14:11:12.116 I/FontLog ( 3807): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 14:11:12.151 E/UninstallPackageIntentO( 4175): Package still installed fr.echoid.app
+01-02 14:11:12.157 I/BlockstoreStorage( 4175): Clearing all the Blockstore Data for package fr.echoid.app [CONTEXT service_id=258 ]
+01-02 14:11:12.218 I/BlockstoreStorage( 4175): Clearing Blockstore Data for package fr.echoid.app [CONTEXT service_id=258 ]
+01-02 14:11:12.226 W/GCM     ( 3807): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 14:11:12.226 I/FontLog ( 3807): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 14:11:12.227 W/GCM     ( 3807): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 14:11:12.252 I/Icing   ( 4175): doRemovePackageData fr.echoid.app
+01-02 14:11:12.292 W/SQLiteLog( 4175): (28) double-quoted string literal: "fr.echoid.app"
+01-02 14:11:12.310 I/AlarmManager( 3807): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 115773]
+01-02 14:11:13.150 I/AppsFilter( 3083): interaction: PackageSetting{455363d fr.echoid.app/10193} -> PackageSetting{efcde32 com.google.android.settings.intelligence/10118} BLOCKED
+01-02 14:11:16.547 I/ActivityManager( 3083): Killing 7017:fr.echoid.app/u0a193 (adj 0): depends on provider com.google.android.gms/.fonts.provider.FontsProvider in dying proc com.google.android.gms.persistent (adj -10000)
+01-02 14:11:16.553 W/ActivityManager( 3083): Scheduling restart of crashed service com.google.android.gms/.gcm.nts.SchedulerService in 197614ms for start-requested
+01-02 14:11:16.553 W/ActivityManager( 3083): Scheduling restart of crashed service com.google.android.gms/.gcm.GcmService in 267613ms for start-requested
+01-02 14:11:16.562 I/ImeTracker( 3083): fr.echoid.app:aa940a01: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_REMOVE_CLIENT
+01-02 14:11:16.562 I/ImeTracker( 3083): fr.echoid.app:aa940a01: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-02 14:11:16.562 I/WindowManager( 3083): WIN DEATH: Window{d0bbb83 u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:11:16.563 W/InputManager-JNI( 3083): Input channel object 'd0bbb83 fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 14:11:16.581 W/ActivityTaskManager( 3083): Force removing ActivityRecord{4eca954 u0 fr.echoid.app/.Ecran t8}: app died, no saved state
+01-02 14:11:17.833 E/GCM     ( 7617): Compat called without init
+01-02 14:11:18.231 I/AlarmManager( 7617): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 104136]
+01-02 14:11:18.518 I/AlarmManager( 7617): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 626150]
+01-02 14:11:18.557 I/AlarmManager( 7617): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 626189]
+01-02 14:11:18.586 I/AlarmManager( 7617): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 626218]
+01-02 14:11:18.620 I/AppsFilter( 3083): interaction: PackageSetting{455363d fr.echoid.app/10193} -> PackageSetting{8af67cf com.google.android.apps.messaging/10131} BLOCKED
+01-02 14:11:18.621 I/AppsFilter( 3083): interaction: PackageSetting{455363d fr.echoid.app/10193} -> PackageSetting{d6a755c com.google.android.gm/10140} BLOCKED
+01-02 14:11:18.622 I/AppsFilter( 3083): interaction: PackageSetting{455363d fr.echoid.app/10193} -> PackageSetting{73e3065 com.google.android.contacts/10155} BLOCKED
+01-02 14:11:19.455 I/GCM-GMS ( 7703): Registering GMS for direct boot.
+01-02 14:11:19.521 I/NetworkScheduler.Stats( 7617): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:2 exec_start_elapsed_seconds: 96 [CONTEXT service_id=218 ]
+01-02 14:11:19.873 I/GCM-GMS ( 7703): Got GMS direct boot token.
+01-02 14:11:19.876 I/NetworkScheduler.Stats( 7617): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:2 result: 1 elapsed_millis: 721 uptime_millis: 721 exec_start_elapsed_seconds: 96 [CONTEXT service_id=218 ]
