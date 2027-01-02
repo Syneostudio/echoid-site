@@ -52,3 +52,9 @@ runner      2412  325 33.5 7623408 5493644 ?     Sl   14:29  10:25 /usr/local/li
 runner      2528  3.7  0.2 1133004 44056 ?       Sl   14:29   0:07 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
 root        1931  2.9  0.7 1439924 115984 ?      Sl   14:27   0:08 /tmp/provjobd2201551744
 runner      1986  1.1  0.8 274426108 137520 ?    Sl   14:27   0:03 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker sp
+14:32:38
+Mem:           15983        6284         256         100        9886        9698
+runner      2412  313 33.6 7678160 5500772 ?     Sl   14:29  11:09 /usr/local/lib/android/sdk/emulator/qemu/linux-x86_64/qemu-syst
+root        3396  4.3  0.0  23316 15436 ?        R    14:32   0:00 /usr/bin/python3 -u bin/WALinuxAgent-2.16.0.2-py3.12.egg -colle
+runner      2528  3.9  0.2 1133004 45148 ?       Sl   14:29   0:08 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
+root        1931  2.9  0.7 1439924 114956 ?      Sl   14:27   0:08 /tmp/provjobd2201551744

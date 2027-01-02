@@ -14,3 +14,6 @@
  174 s        touché : Paramètres
  182 s        [21_04] Installation d'applis inconnues | Parcourir vers le haut | Chrome | 109.0.5414.123 | Autoriser depuis cette source | Votre téléphone et vos données personnelles sont plus vulnérables aux attaques d'applis inconnues. En installant des applis depuis cette source, vous reconnaissez être responsable de tout dommage causé à votre téléphone ou de toute perte de données pouvant découler de leur utilisation.
  186 s        touché : Autoriser depuis cette source
+ 192 s        [21_04b] ECHOID | Voulez-vous mettre à jour cette appli ? | Annuler | Mettre à jour
+ 194 s        (il faut toucher « retour »)
+ 201 s        [21_05] Installation d'applis inconnues | Parcourir vers le haut | Chrome | 109.0.5414.123 | Autoriser depuis cette source | Votre téléphone et vos données personnelles sont plus vulnérables aux attaques d'applis inconnues. En installant des applis depuis cette source, vous reconnaissez être responsable de tout dommage causé à votre téléphone ou de toute perte de données pouvant découler de leur utilisation.
