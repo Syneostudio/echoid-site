@@ -168,3 +168,29 @@
 01-02 14:58:58.638 W/BugleRcsEngine( 5767): There is already an FCM tickle listener for message: Request re-configuration! [CONTEXT thread_id=71 ]
 01-02 14:58:58.638 W/BugleRcsEngine( 5767): There is already an FCM tickle listener for message: Reset Provisioning Engine! [CONTEXT thread_id=71 ]
 01-02 14:58:58.638 W/BugleRcsEngine( 5767): There is already an FCM tickle listener for message: Send keep-alive! [CONTEXT thread_id=71 ]
+01-02 14:59:03.586 I/AlarmManager( 2968): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 139342]
+01-02 14:59:03.945 I/GCM-GMS ( 3300): Scheduling task to register GMS
+01-02 14:59:06.846 I/RecoverableKeyStoreGms( 3300): [RecoverableKeyStoreGmsInitOperation] Enabling com.google.android.gms.auth.folsom.service.GcmReceiverService.
+01-02 14:59:10.685 I/GCM-GMS ( 3300): Scheduling task to register GMS
+01-02 14:59:10.855 I/NewModuleOp( 3300): Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+01-02 14:59:10.859 I/LPGcmTaskChimeraService( 3300): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 14:59:10.956 I/AndroidRuntime( 6059): Using default boot image
+01-02 14:59:10.956 I/AndroidRuntime( 6059): Leaving lock profiling enabled
+01-02 14:59:17.799 I/GCM     ( 3300): Checking if the GCM ID is available and maybe schedule a task to register GMS if not.
+01-02 14:59:17.827 I/GCM-GMS ( 3300): Scheduling task to register GMS
+01-02 14:59:17.859 W/NetworkScheduler( 2968): Immediate task was not started com.google.android.gms/.pay.gcmtask.PayGcmTaskService{u=0 tag="accountfreshener.oneoff" trigger=window{start=0s,end=1s,earliest=-2s,latest=-1s} requirements=[NET_ANY,PREFERRED_CHARGING] attributes=[] scheduled=-2s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=PENDING retries=0 client_lib=GMS_TASK_SCHEDULER-252635000}. Rescheduling immediate tasks can cause excessive battery drain.
+01-02 14:59:18.154 W/NetworkScheduler( 2968): Immediate task was not started com.google.android.gms/.pay.gcmtask.PayGcmTaskService{u=0 tag="issuerlocationsoneoff.sync" trigger=window{start=0s,end=1s,earliest=-2s,latest=-1s} requirements=[NET_UNMETERED,PREFERRED_NET_UNMETERED,PREFERRED_CHARGING] attributes=[] scheduled=-2s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=PENDING retries=0 client_lib=GMS_TASK_SCHEDULER-252635000}. Rescheduling immediate tasks can cause excessive battery drain.
+01-02 14:59:18.209 W/NetworkScheduler( 2968): Immediate task was not started com.google.android.gms/.pay.gcmtask.PayGcmTaskService{u=0 tag="passnotification.reschedule.oneoff" trigger=window{start=0s,end=1s,earliest=-2s,latest=-1s} requirements=[NET_ANY,PREFERRED_CHARGING] attributes=[] scheduled=-2s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=PENDING retries=0 client_lib=GMS_TASK_SCHEDULER-252635000}. Rescheduling immediate tasks can cause excessive battery drain.
+01-02 14:59:18.213 W/NetworkScheduler( 2968): Immediate task was not started com.google.android.gms/.pay.gcmtask.PayGcmTaskService{u=0 tag="hceserviceinitoneoff.sync" trigger=window{start=0s,end=1s,earliest=-2s,latest=-1s} requirements=[NET_ANY,PREFERRED_CHARGING] attributes=[PERSISTED] scheduled=-2s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=PENDING retries=0 client_lib=GMS_TASK_SCHEDULER-252635000}. Rescheduling immediate tasks can cause excessive battery drain.
+01-02 14:59:19.857 I/AlarmManager( 2968): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 169614]
+01-02 14:59:19.882 I/GCM-GMS ( 3300): Scheduling task to register GMS
+01-02 14:59:21.837 I/NetworkScheduler.Stats( 2968): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 143 [CONTEXT service_id=218 ]
+01-02 14:59:21.917 I/NetworkScheduler.Stats( 2968): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 3 elapsed_millis: 132 uptime_millis: 132 exec_start_elapsed_seconds: 143 [CONTEXT service_id=218 ]
+01-02 14:59:22.414 I/NetworkScheduler.Stats( 2968): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 143 [CONTEXT service_id=218 ]
+01-02 14:59:22.518 I/NetworkScheduler.Stats( 2968): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 411 uptime_millis: 411 exec_start_elapsed_seconds: 143 [CONTEXT service_id=218 ]
+01-02 14:59:22.743 I/NetworkScheduler.Stats( 2968): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 144 [CONTEXT service_id=218 ]
+01-02 14:59:22.841 I/GCM     ( 3300): Checking if the GCM ID is available and maybe schedule a task to register GMS if not.
+01-02 14:59:22.842 I/GCM-GMS ( 3300): Scheduling task to register GMS
+01-02 14:59:22.884 W/TapAndPay( 2968): No gcm id available, rescheduling [CONTEXT service_id=79 ]
+01-02 14:59:22.885 I/NetworkScheduler.Stats( 2968): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 3 elapsed_millis: 181 uptime_millis: 181 exec_start_elapsed_seconds: 144 [CONTEXT service_id=218 ]
+01-02 14:59:23.642 I/NetworkScheduler.Stats( 2968): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 145 [CONTEXT service_id=218 ]
