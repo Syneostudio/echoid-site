@@ -128,3 +128,5 @@ INFO         | Changing locale to fr-FR
 INFO         | Restarting framework.
 ERROR        | Failed to find ColorBuffer: 86
 ERROR        | Failed to bind to texture: invalid color buffer.
+ERROR        | Failed to find ColorBuffer: 247
+ERROR        | Failed to bind to texture: invalid color buffer.

@@ -1,0 +1,149 @@
+01-02 13:13:28.768 I/        (    0): AVX version of gcm_enc/dec engaged.
+01-02 13:13:36.779 I/AndroidRuntime(  338): Using default boot image
+01-02 13:13:36.779 I/AndroidRuntime(  338): Leaving lock profiling enabled
+01-02 13:13:40.483 W/PackageParsing(  532): Ignoring duplicate uses-permissions/uses-permissions-sdk-m: com.google.android.c2dm.permission.RECEIVE in package: com.google.android.gm at: Binary XML file line #334
+01-02 13:13:45.875 I/AndroidRuntime(  878): VM exiting with result code 0, cleanup skipped.
+01-02 13:13:55.320 I/SyncIntentOperation( 1257): Setting component enabled: com.google.android.gms.chromesync.sync.GcmBroadcastReceiver [CONTEXT service_id=80 ]
+01-02 13:13:56.213 I/GCM-GMS ( 1257): Scheduling task to register GMS
+01-02 13:13:56.803 I/AlarmManager( 1134): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 35704]
+01-02 13:13:56.998 E/GCM     ( 1134): Missing checkin config file
+01-02 13:13:57.032 W/GCM     ( 1134): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:13:57.033 E/WakeLock( 1134): GCM_HB_ALARM release without a matched acquire!
+01-02 13:13:57.033 W/WakeLock( 1134): GCM_HB_ALARM counter does not exist
+01-02 13:13:57.123 E/GCM     ( 1134): Missing checkin config file
+01-02 13:13:57.130 E/GCM     ( 1134): Missing checkin config file
+01-02 13:13:57.130 W/GCM     ( 1134): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:13:57.131 W/GCM     ( 1134): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:13:57.135 E/constellation( 1257): [event_manager] Couldn't get GCM token
+01-02 13:13:57.364 I/GCM-GMS ( 1257): Scheduling task to register GMS
+01-02 13:13:57.529 I/NewModuleOp( 1257): Enable component: com.google.android.gms.languageprofile.GcmReceiverService [CONTEXT service_id=167 ]
+01-02 13:13:57.530 I/NewModuleOp( 1257): Enable component: com.google.android.gms.languageprofile.GcmTaskService [CONTEXT service_id=167 ]
+01-02 13:13:57.531 I/NewModuleOp( 1257): Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+01-02 13:13:57.535 I/LPGcmTaskChimeraService( 1257): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 13:13:57.601 I/Icing   ( 1257): MaintenanceDriver: Registering all GCM Tasks.
+01-02 13:13:58.148 W/BroadcastQueue(  532): Target SDK mismatch: receiver ActivityInfo{aff8d02 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=532, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:13:58.172 W/BroadcastQueue(  532): Target SDK mismatch: receiver ActivityInfo{3ed3e75 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=532, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:13:58.172 W/BroadcastQueue(  532): Target SDK mismatch: receiver ActivityInfo{6c03c98 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=532, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:13:58.463 E/GCM     ( 1134): Missing checkin config file
+01-02 13:13:58.463 W/GCM     ( 1134): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:13:58.463 E/WakeLock( 1134): GCM_HB_ALARM release without a matched acquire!
+01-02 13:13:58.463 W/WakeLock( 1134): GCM_HB_ALARM counter does not exist
+01-02 13:13:58.471 E/GCM     ( 1134): Missing checkin config file
+01-02 13:13:58.471 W/GCM     ( 1134): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:13:58.472 E/GCM     ( 1134): Missing checkin config file
+01-02 13:13:58.472 W/GCM     ( 1134): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:13:58.472 E/WakeLock( 1134): GCM_HB_ALARM release without a matched acquire!
+01-02 13:13:58.472 W/WakeLock( 1134): GCM_HB_ALARM counter does not exist
+01-02 13:13:58.559 E/GCM     ( 1134): Missing checkin config file
+01-02 13:13:58.559 W/GCM     ( 1134): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:13:59.129 W/BroadcastQueue(  532): Target SDK mismatch: receiver ActivityInfo{ba3b0b2 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=532, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:13:59.129 W/BroadcastQueue(  532): Target SDK mismatch: receiver ActivityInfo{e6ccdb9 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=532, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:13:59.532 I/SubscribedFeeds( 1257): Setting ComponentInfo{com.google.android.gms/com.google.android.gms.subscribedfeeds.GcmReceiverService} to 1 [CONTEXT service_id=250 ]
+01-02 13:14:00.340 E/GCM     ( 1134): Missing checkin config file
+01-02 13:14:00.341 W/GCM     ( 1134): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:14:01.179 I/AndroidRuntime( 3372): Using default boot image
+01-02 13:14:01.179 I/AndroidRuntime( 3372): Leaving lock profiling enabled
+01-02 13:14:02.435 I/AndroidRuntime( 3622): VM exiting with result code 0, cleanup skipped.
+01-02 13:14:08.049 I/GCM-GMS ( 4259): Scheduling task to register GMS
+01-02 13:14:08.863 E/GCM     ( 3972): Missing checkin config file
+01-02 13:14:08.870 E/GCM     ( 3972): Missing checkin config file
+01-02 13:14:08.878 I/AlarmManager( 3972): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 42098]
+01-02 13:14:08.887 W/GCM     ( 3972): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:14:08.895 E/GCM     ( 3972): Missing checkin config file
+01-02 13:14:08.895 W/GCM     ( 3972): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:14:08.903 W/GCM     ( 3972): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:14:08.904 E/WakeLock( 3972): GCM_HB_ALARM release without a matched acquire!
+01-02 13:14:08.904 W/WakeLock( 3972): GCM_HB_ALARM counter does not exist
+01-02 13:14:09.124 E/GCM     ( 3972): Missing checkin config file
+01-02 13:14:09.124 W/GCM     ( 3972): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:14:09.184 I/SyncIntentOperation( 4259): Setting component enabled: com.google.android.gms.chromesync.sync.GcmBroadcastReceiver [CONTEXT service_id=80 ]
+01-02 13:14:09.866 E/GCM     ( 3972): Missing checkin config file
+01-02 13:14:09.866 W/GCM     ( 3972): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:14:09.867 E/WakeLock( 3972): GCM_HB_ALARM release without a matched acquire!
+01-02 13:14:09.867 W/WakeLock( 3972): GCM_HB_ALARM counter does not exist
+01-02 13:14:09.872 E/GCM     ( 3972): Missing checkin config file
+01-02 13:14:09.872 W/GCM     ( 3972): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:14:09.872 E/WakeLock( 3972): GCM_HB_ALARM release without a matched acquire!
+01-02 13:14:09.872 W/WakeLock( 3972): GCM_HB_ALARM counter does not exist
+01-02 13:14:09.881 I/AlarmManager( 3972): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 50670]
+01-02 13:14:09.956 E/GCM     ( 3972): Missing checkin config file
+01-02 13:14:09.956 W/GCM     ( 3972): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:14:10.115 W/BroadcastQueue( 3437): Target SDK mismatch: receiver ActivityInfo{411ff22 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=3437, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:14:10.390 I/GCM-GMS ( 4259): Scheduling task to register GMS
+01-02 13:14:10.433 I/Icing   ( 4259): MaintenanceDriver: Registering all GCM Tasks.
+01-02 13:14:10.498 W/BroadcastQueue( 3437): Target SDK mismatch: receiver ActivityInfo{2fe8cc1 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=3437, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:14:10.499 W/BroadcastQueue( 3437): Target SDK mismatch: receiver ActivityInfo{ba633fd com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=3437, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:14:10.536 I/NewModuleOp( 4259): Enable component: com.google.android.gms.languageprofile.GcmReceiverService [CONTEXT service_id=167 ]
+01-02 13:14:10.537 I/NewModuleOp( 4259): Enable component: com.google.android.gms.languageprofile.GcmTaskService [CONTEXT service_id=167 ]
+01-02 13:14:10.537 I/NewModuleOp( 4259): Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+01-02 13:14:10.543 I/LPGcmTaskChimeraService( 4259): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 13:14:11.499 E/GCM     ( 3972): Missing checkin config file
+01-02 13:14:11.499 W/GCM     ( 3972): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:14:11.730 I/SubscribedFeeds( 4259): Setting ComponentInfo{com.google.android.gms/com.google.android.gms.subscribedfeeds.GcmReceiverService} to 1 [CONTEXT service_id=250 ]
+01-02 13:14:11.811 E/GCM     ( 3972): Missing checkin config file
+01-02 13:14:11.811 W/GCM     ( 3972): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:14:12.613 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 44 [CONTEXT service_id=218 ]
+01-02 13:14:12.613 I/GCM-GMS ( 4259): Registering GMS for direct boot.
+01-02 13:14:12.810 I/GCM-GMS ( 4259): Got GMS direct boot token.
+01-02 13:14:12.813 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 209 uptime_millis: 209 exec_start_elapsed_seconds: 44 [CONTEXT service_id=218 ]
+01-02 13:14:12.827 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 45 [CONTEXT service_id=218 ]
+01-02 13:14:12.828 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 4 uptime_millis: 4 exec_start_elapsed_seconds: 45 [CONTEXT service_id=218 ]
+01-02 13:14:12.852 I/GCM-GMS ( 4259): Registering GMS 745476177629
+01-02 13:14:12.853 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 45 [CONTEXT service_id=218 ]
+01-02 13:14:13.405 I/GCM-GMS ( 4259): Got GMS registration
+01-02 13:14:13.408 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 566 uptime_millis: 566 exec_start_elapsed_seconds: 45 [CONTEXT service_id=218 ]
+01-02 13:14:14.188 I/AndroidRuntime( 6217): VM exiting with result code 0, cleanup skipped.
+01-02 13:14:15.746 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 48 [CONTEXT service_id=218 ]
+01-02 13:14:15.768 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 25 uptime_millis: 25 exec_start_elapsed_seconds: 48 [CONTEXT service_id=218 ]
+01-02 13:14:20.029 I/RecoverableKeyStoreGms( 4259): [RecoverableKeyStoreGmsInitOperation] Enabling com.google.android.gms.auth.folsom.service.GcmReceiverService.
+01-02 13:14:20.175 I/AlarmManager( 3972): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 69401]
+01-02 13:14:20.190 I/NewModuleOp( 4259): Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+01-02 13:14:20.190 I/LPGcmTaskChimeraService( 4259): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 13:14:20.999 I/RecoverableKeyStoreGms( 4259): [RecoverableKeyStoreGmsInitOperation] com.google.android.gms.auth.folsom.service.GcmReceiverService is already enabled. Ignore.
+01-02 13:14:21.134 I/Authzen ( 4259): [AuthZenEventHandler] Handling event: com.google.android.gms.gcm.REGISTERED
+01-02 13:14:21.136 I/GCoreUlr( 3972): GCM registration ID changed: Intent { act=com.google.android.gms.gcm.REGISTERED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/com.google.android.location.reporting.service.GcmRegistrationReceiver (has extras) }
+01-02 13:14:21.211 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 53 [CONTEXT service_id=218 ]
+01-02 13:14:21.211 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 14 uptime_millis: 14 exec_start_elapsed_seconds: 53 [CONTEXT service_id=218 ]
+01-02 13:14:21.226 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 53 [CONTEXT service_id=218 ]
+01-02 13:14:21.231 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 2 elapsed_millis: 44 uptime_millis: 44 exec_start_elapsed_seconds: 53 [CONTEXT service_id=218 ]
+01-02 13:14:21.260 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 53 [CONTEXT service_id=218 ]
+01-02 13:14:21.277 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 53 [CONTEXT service_id=218 ]
+01-02 13:14:21.280 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 40 uptime_millis: 40 exec_start_elapsed_seconds: 53 [CONTEXT service_id=218 ]
+01-02 13:14:21.285 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 2 elapsed_millis: 8 uptime_millis: 8 exec_start_elapsed_seconds: 53 [CONTEXT service_id=218 ]
+01-02 13:14:21.302 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 53 [CONTEXT service_id=218 ]
+01-02 13:14:21.302 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 53 [CONTEXT service_id=218 ]
+01-02 13:14:21.323 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 26 uptime_millis: 26 exec_start_elapsed_seconds: 53 [CONTEXT service_id=218 ]
+01-02 13:14:21.386 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 92 uptime_millis: 92 exec_start_elapsed_seconds: 53 [CONTEXT service_id=218 ]
+01-02 13:14:22.391 I/AndroidRuntime( 7521): VM exiting with result code 0, cleanup skipped.
+01-02 13:14:23.927 I/RecoverableKeyStoreGms( 4259): [RecoverableKeyStoreGmsInitOperation] com.google.android.gms.auth.folsom.service.GcmReceiverService is already enabled. Ignore.
+01-02 13:14:24.019 I/AlarmManager( 3972): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 586373]
+01-02 13:14:24.058 I/AlarmManager( 3972): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 586412]
+01-02 13:14:24.077 I/AlarmManager( 3972): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 586430]
+01-02 13:14:24.194 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 56 [CONTEXT service_id=218 ]
+01-02 13:14:24.198 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 17 uptime_millis: 17 exec_start_elapsed_seconds: 56 [CONTEXT service_id=218 ]
+01-02 13:14:24.274 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 56 [CONTEXT service_id=218 ]
+01-02 13:14:24.274 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 56 [CONTEXT service_id=218 ]
+01-02 13:14:24.277 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 41 uptime_millis: 41 exec_start_elapsed_seconds: 56 [CONTEXT service_id=218 ]
+01-02 13:14:24.284 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 2 elapsed_millis: 38 uptime_millis: 38 exec_start_elapsed_seconds: 56 [CONTEXT service_id=218 ]
+01-02 13:14:24.303 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 56 [CONTEXT service_id=218 ]
+01-02 13:14:24.306 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 56 [CONTEXT service_id=218 ]
+01-02 13:14:24.308 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 12 uptime_millis: 12 exec_start_elapsed_seconds: 56 [CONTEXT service_id=218 ]
+01-02 13:14:24.316 I/NetworkScheduler.Stats( 3972): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 8 uptime_millis: 8 exec_start_elapsed_seconds: 56 [CONTEXT service_id=218 ]
+01-02 13:14:24.398 W/ActivityManager( 3437): Exception when unbinding service com.google.android.gms/.pay.gcmtask.PayGcmTaskService
+01-02 13:14:24.399 W/ActivityManager( 3437): Exception when destroying service com.google.android.gms/.pay.gcmtask.PayGcmTaskService
+01-02 13:14:24.400 W/ActivityManager( 3437): Scheduling restart of crashed service com.google.android.gms/.gcm.nts.SchedulerService in 11000ms for start-requested
+01-02 13:14:24.400 W/ActivityManager( 3437): Scheduling restart of crashed service com.google.android.gms/.gcm.http.GoogleHttpService in 71000ms for connection
+01-02 13:14:24.400 W/ActivityManager( 3437): Scheduling restart of crashed service com.google.android.gms/.gcm.GcmService in 210999ms for start-requested
+01-02 13:14:24.615 E/GCM     ( 7743): Compat called without init
+01-02 13:14:24.642 I/WM-WorkerWrapper( 5233): Worker result SUCCESS for Work [ id=066dc9e5-b190-4025-9cc0-dbd4d109581d, tags={ MDD.MAINTENANCE.PERIODIC.GCM.TASK, com.google.android.libraries.mdi.download.workmanager.workers.PeriodicWorker } ]
+01-02 13:14:25.111 I/AlarmManager( 7743): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 58112]
+01-02 13:14:25.232 W/NetworkScheduler( 7743): Immediate task was not started com.google.android.gms/.languageprofile.GcmTaskService{u=0 tag="languageprofile.SyncOneoffWipeoutTask" trigger=window{start=0s,end=1s,earliest=0s,latest=0s} requirements=[NET_ANY] attributes=[PERSISTED] scheduled=0s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=PENDING retries=0 client_lib=GMS_TASK_SCHEDULER-225014000}. Rescheduling immediate tasks can cause excessive battery drain.
+01-02 13:14:25.316 I/NetworkScheduler.Stats( 7743): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 57 [CONTEXT service_id=218 ]
+01-02 13:14:25.317 I/NetworkScheduler.Stats( 7743): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 57 [CONTEXT service_id=218 ]
+01-02 13:14:25.318 I/NetworkScheduler.Stats( 7743): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 141 uptime_millis: 141 exec_start_elapsed_seconds: 57 [CONTEXT service_id=218 ]
+01-02 13:14:25.392 I/AlarmManager( 7743): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 587745]
+01-02 13:14:25.429 I/NetworkScheduler.Stats( 7743): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 309 uptime_millis: 309 exec_start_elapsed_seconds: 57 [CONTEXT service_id=218 ]
+01-02 13:14:25.433 I/AlarmManager( 7743): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 587787]
+01-02 13:14:25.435 I/AlarmManager( 7743): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 587788]
+01-02 13:14:25.462 I/NetworkScheduler.Stats( 7743): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 57 [CONTEXT service_id=218 ]
+01-02 13:14:25.476 I/NetworkScheduler.Stats( 7743): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 31 uptime_millis: 31 exec_start_elapsed_seconds: 57 [CONTEXT service_id=218 ]
