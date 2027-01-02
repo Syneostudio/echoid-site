@@ -69,3 +69,4 @@
  359 s  oui   elle s’ouvre dès qu’il revient : https://syneostudio.github.io/echoid-site/app/
 
  360 s  — Sans Chrome : la vraie lumière, calculée sans carte graphique
+ 407 s  oui   la page s’ouvre
