@@ -64,3 +64,9 @@ runner      2625  296 31.9 7198584 5233452 ?     Sl   13:51  11:35 /usr/local/li
 runner      3926 18.0  0.2 637348 42636 ?        Sl   13:55   0:00 python3 parler.py phrase.wav
 runner      2721  5.3  0.2 1133004 36684 ?       Sl   13:51   0:12 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
 root        3935  3.2  0.0  20588 11568 ?        R    13:55   0:00 /usr/bin/python3 -u bin/WALinuxAgent-2.16.0.2-py3.12.egg -colle
+13:56:11
+Mem:           15983        6012         315          54       10054        9970
+runner      2625  290 32.0 7201328 5238956 ?     Sl   13:51  12:24 /usr/local/lib/android/sdk/emulator/qemu/linux-x86_64/qemu-syst
+runner      2721  4.9  0.2 1133004 36704 ?       Sl   13:51   0:12 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
+root        2129  3.1  0.7 1439924 114788 ?      Sl   13:50   0:10 /tmp/provjobd1999897183
+root         403  2.4  0.0   5572  4708 ?        Ss   13:50   0:08 /usr/lib/linux-tools/7.0.0-1024-azure/hv_kvp_daemon -n

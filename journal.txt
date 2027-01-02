@@ -363,3 +363,11 @@
 01-02 13:55:48.119 I/GoogleInputMethodService( 5260): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
 01-02 13:55:48.407 I/ActivityTaskManager( 4276): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Secours (has extras)} from uid 2000
 01-02 13:55:48.531 I/fr.echoid.app(11147): Compiler allocated 4355KB to compile void android.view.ViewRootImpl.performTraversals()
+01-02 13:55:59.685 W/TapAndPay( 9526): 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-02 13:55:59.689 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 242 [CONTEXT service_id=218 ]
+01-02 13:55:59.690 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 18 uptime_millis: 18 exec_start_elapsed_seconds: 242 [CONTEXT service_id=218 ]
+01-02 13:56:00.936 I/AndroidRuntime(11435): VM exiting with result code 0, cleanup skipped.
+01-02 13:56:01.047 I/AndroidRuntime(11454): VM exiting with result code 0, cleanup skipped.
+01-02 13:56:01.114 I/AndroidRuntime(11478): VM exiting with result code 0, cleanup skipped.
+01-02 13:56:02.516 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 245 [CONTEXT service_id=218 ]
+01-02 13:56:02.605 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 255 uptime_millis: 255 exec_start_elapsed_seconds: 245 [CONTEXT service_id=218 ]
