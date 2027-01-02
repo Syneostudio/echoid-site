@@ -127,3 +127,8 @@ INFO         | Increasing screen off timeout, logcat buffer size to 2M.
 INFO         | Changing language, country or locale...
 INFO         | Changing locale to fr-FR
 INFO         | Restarting framework.
+INFO         | Created VkInstance:0x5615e6821800 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x5615e6821800 for application:'' engine:''.
+INFO         | Created VkInstance:0x5615f3f2e000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x5615f3f2e000 for application:'' engine:''.
+ERROR        | bad color buffer handle 372
