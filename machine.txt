@@ -10,3 +10,9 @@ runner      2625  225 28.8 6732280 4727640 ?     Sl   13:51   1:32 /usr/local/li
 root        2129  2.9  0.7 1439924 119336 ?      Sl   13:50   0:03 /tmp/provjobd1999897183
 runner      2184  2.8  0.8 274440344 131836 ?    Sl   13:51   0:02 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker sp
 root           1  2.7  0.1  25516 16976 ?        Ss   13:50   0:03 /sbin/init
+13:52:58
+Mem:           15983        5583         262          53       10534       10399
+runner      2625  270 29.5 6787844 4839848 ?     Sl   13:51   2:49 /usr/local/lib/android/sdk/emulator/qemu/linux-x86_64/qemu-syst
+runner      3020  100  0.0  10100  4280 ?        R    13:52   0:00 ps aux --sort=-%cpu
+root         403  3.0  0.0   5572  4708 ?        Ss   13:50   0:04 /usr/lib/linux-tools/7.0.0-1024-azure/hv_kvp_daemon -n
+root        2129  2.9  0.7 1439924 119300 ?      Sl   13:50   0:03 /tmp/provjobd1999897183
