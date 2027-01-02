@@ -681,3 +681,4 @@
 01-02 14:15:41.681 I/Launcher.IconCache( 2874): Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{fr.echoid.app/fr.echoid.app.Ecran}
 01-02 14:15:41.740 I/NetworkScheduler.Stats( 3011): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 357 [CONTEXT service_id=218 ]
 01-02 14:15:41.807 I/NetworkScheduler.Stats( 3011): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 66 uptime_millis: 66 exec_start_elapsed_seconds: 357 [CONTEXT service_id=218 ]
+01-02 14:15:54.825 W/fr.echoid.app( 9923): Cleared Reference was only reachable from finalizer (only reported once)
