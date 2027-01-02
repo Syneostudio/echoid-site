@@ -61,3 +61,8 @@
  337 s  RATÉ  Chrome montre : les permettre : introuvable : #page [data-cle="installer"]
 
  337 s  — Chrome montre : arriver d’un autre navigateur
+ 349 s  oui   il passe son lien : http://localhost:4180/?exemple&fige
+ 350 s  oui   l’application prévient, et l’ancien navigateur ne sonne plus : [["Un téléphone, avec l’application","tout"]]
+
+ 350 s  — Chrome montre : sans internet
+ 361 s  oui   elle le dit

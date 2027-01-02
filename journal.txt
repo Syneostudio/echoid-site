@@ -711,3 +711,47 @@
 01-02 13:26:24.848 W/ziparchive(11337): Unable to open '/data/app/~~wLZc_qlxv8lwoCEMuIic5w==/fr.echoid.app--qTvV6jkhmgZG3z8yb75_A==/base.dm': No such file or directory
 01-02 13:26:25.629 I/AndroidRuntime(11364): Using default boot image
 01-02 13:26:25.630 I/AndroidRuntime(11364): Leaving lock profiling enabled
+01-02 13:26:26.615 W/InputManager-JNI( 3112): Input channel object '66f3167 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:26:28.133 I/ImeTracker( 3112): fr.echoid.app:fb775320: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-02 13:26:28.133 I/ImeTracker( 3112): fr.echoid.app:fb775320: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-02 13:26:28.152 I/GoogleInputMethodService( 4021): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=0 fieldName=null extras=null}, false)
+01-02 13:26:28.934 I/NetworkScheduler.Stats( 7634): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 340 [CONTEXT service_id=218 ]
+01-02 13:26:29.030 I/NetworkScheduler.Stats( 7634): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 111 uptime_millis: 111 exec_start_elapsed_seconds: 340 [CONTEXT service_id=218 ]
+01-02 13:26:29.206 I/NetworkScheduler.Stats( 7634): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 341 [CONTEXT service_id=218 ]
+01-02 13:26:29.210 I/NetworkScheduler.Stats( 7634): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 50 uptime_millis: 50 exec_start_elapsed_seconds: 341 [CONTEXT service_id=218 ]
+01-02 13:26:30.690 I/AndroidRuntime(11542): Using default boot image
+01-02 13:26:30.690 I/AndroidRuntime(11542): Leaving lock profiling enabled
+01-02 13:26:35.862 I/ActivityManager( 3112): Force stopping fr.echoid.app appid=10193 user=0: from pid 11572
+01-02 13:26:35.880 I/ActivityManager( 3112): Killing 11337:fr.echoid.app/u0a193 (adj 700): stop fr.echoid.app due to from pid 11572
+01-02 13:26:35.881 W/ActivityTaskManager( 3112): Force removing ActivityRecord{b48264e u0 fr.echoid.app/.Accueil t15 f}}: app died, no saved state
+01-02 13:26:35.882 W/InputManager-JNI( 3112): Input channel object 'f61a4 fr.echoid.app/fr.echoid.app.Accueil (client)' was disposed without first being removed with the input manager!
+01-02 13:26:35.902 W/UsageStatsService( 3112): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 81442940)
+01-02 13:26:36.730 E/WakeLock( 7634): GCM_HB_ALARM release without a matched acquire!
+01-02 13:26:36.730 W/WakeLock( 7634): GCM_HB_ALARM counter does not exist
+01-02 13:26:36.750 I/AlarmManager( 7634): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 353480]
+01-02 13:26:36.757 E/WakeLock( 7634): GCM_CONN_ALARM release without a matched acquire!
+01-02 13:26:36.757 W/WakeLock( 7634): GCM_CONN_ALARM counter does not exist
+01-02 13:26:40.426 I/ActivityTaskManager( 3112): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=fr.echoid.app/.Ecran} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 13:26:40.468 I/ActivityManager( 3112): Start proc 11616:fr.echoid.app/u0a193 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:26:40.505 I/fr.echoid.app(11616): Late-enabling -Xcheck:jni
+01-02 13:26:40.554 I/fr.echoid.app(11616): Using CollectorTypeCC GC.
+01-02 13:26:40.555 W/fr.echoid.app(11616): Unexpected CPU variant for x86: x86_64.
+01-02 13:26:40.555 W/fr.echoid.app(11616): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+01-02 13:26:40.696 W/ziparchive(11616): Unable to open '/data/app/~~wLZc_qlxv8lwoCEMuIic5w==/fr.echoid.app--qTvV6jkhmgZG3z8yb75_A==/base.dm': No such file or directory
+01-02 13:26:40.696 W/ziparchive(11616): Unable to open '/data/app/~~wLZc_qlxv8lwoCEMuIic5w==/fr.echoid.app--qTvV6jkhmgZG3z8yb75_A==/base.dm': No such file or directory
+01-02 13:26:40.968 W/ziparchive( 3112): Unable to open '/data/app/~~wLZc_qlxv8lwoCEMuIic5w==/fr.echoid.app--qTvV6jkhmgZG3z8yb75_A==/base.dm': No such file or directory
+01-02 13:26:40.969 I/ActivityTaskManager( 3112): Displayed fr.echoid.app/.Ecran for user 0: +547ms
+01-02 13:26:41.049 I/ImeTracker( 3112): fr.echoid.app:7ec47f32: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-02 13:26:41.049 I/ImeTracker( 3112): fr.echoid.app:7ec47f32: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-02 13:26:41.055 I/GoogleInputMethodService( 4021): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=0 fieldName=null extras=null}, false)
+01-02 13:26:41.592 W/InputManager-JNI( 3112): Input channel object '4109351 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:26:41.788 E/WakeLock( 7634): GCM_HB_ALARM release without a matched acquire!
+01-02 13:26:41.788 W/WakeLock( 7634): GCM_HB_ALARM counter does not exist
+01-02 13:26:41.791 I/AlarmManager( 7634): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 363869]
+01-02 13:26:41.792 E/WakeLock( 7634): GCM_CONN_ALARM release without a matched acquire!
+01-02 13:26:45.222 I/AndroidRuntime(11652): Using default boot image
+01-02 13:26:45.222 I/AndroidRuntime(11652): Leaving lock profiling enabled
+01-02 13:26:47.770 I/AlarmManager( 7634): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2069848]
+01-02 13:26:47.806 I/AlarmManager( 7634): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2069884]
+01-02 13:26:47.807 E/WakeLock( 7634): GCM_CONN_ALARM release without a matched acquire!
+01-02 13:26:47.814 I/AlarmManager( 7634): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2069891]
