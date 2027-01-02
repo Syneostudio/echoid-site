@@ -1,0 +1,6 @@
+14:30:12
+Mem:           15983        2650        5826          53        7903       13332
+runner      2432  136 11.2 5908656 1838048 ?     Sl   14:29   0:27 /usr/local/lib/android/sdk/emulator/qemu/linux-x86_64/qemu-syst
+runner      2603  100  0.0  10100  4192 ?        R    14:30   0:00 ps aux --sort=-%cpu
+runner      2009  1.7  0.8 274425176 131544 ?    Sl   14:27   0:02 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker sp
+root        1935  1.4  0.7 1439924 115152 ?      Sl   14:26   0:03 /tmp/provjobd2684543147
