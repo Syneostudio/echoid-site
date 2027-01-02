@@ -46,3 +46,4 @@
  250 s        pile : Task{c67c89 #9 type=standard A=10175:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tran < Hist  #1: u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity} t9} < Hist  #0: u0 fr.echoid.app/.Ecran} t9} < Hist  #0: u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity} t6} < Task{c67c89 #9 type=standard A=10175:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tran
 
  250 s  — Chrome montre : la touche retour
+ 262 s  oui   le doigt ouvre « Mon salon »

@@ -416,3 +416,4 @@
 01-02 13:33:34.347 I/GoogleInputMethodService( 5194): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
 01-02 13:33:37.064 I/AndroidRuntime(12574): Using default boot image
 01-02 13:33:37.064 I/AndroidRuntime(12574): Leaving lock profiling enabled
+01-02 13:33:48.030 W/InputManager-JNI( 4381): Input channel object '41db64d fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
