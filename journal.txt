@@ -509,3 +509,56 @@
 01-02 14:23:22.844 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 40 uptime_millis: 40 exec_start_elapsed_seconds: 289 [CONTEXT service_id=218 ]
 01-02 14:23:29.569 I/ActivityTaskManager( 2556): START u0 {act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=echoid://alertes/... flg=0x14000000 xflg=0x4 pkg=fr.echoid.app cmp=fr.echoid.app/.Accord (has extras)} with LAUNCH_SINGLE_TOP from uid 10160 (sr=8748928) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
 01-02 14:23:29.624 I/ActivityTaskManager( 2556): START u0 {act=android.settings.APP_NOTIFICATION_SETTINGS xflg=0x4 cmp=com.android.settings/.Settings$AppNotificationSettingsActivity (has extras)} with LAUNCH_MULTIPLE from uid 10217 (sr=23775634) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+01-02 14:23:34.869 I/ImeTracker( 2556): fr.echoid.app:9aaccd6e: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 14:23:34.898 I/ImeTracker( 9173): fr.echoid.app:9aaccd6e: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 14:23:34.930 I/GoogleInputMethodService( 3261): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 14:23:34.931 W/PackageConfigPersister( 2556): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 14:23:40.077 I/ActivityManager( 2556): Force stopping fr.echoid.app appid=10217 user=0: clear data
+01-02 14:23:40.079 I/ActivityManager( 2556): Killing 9173:fr.echoid.app/u0a217 (adj 0): stop fr.echoid.app due to clear data
+01-02 14:23:40.080 W/ActivityTaskManager( 2556): Force removing ActivityRecord{84610967 u0 fr.echoid.app/.Ecran t13 f}}: app died, no saved state
+01-02 14:23:40.082 W/UsageStatsService( 2556): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 139743597)
+01-02 14:23:40.098 I/ActivityManager( 2556): Force stopping fr.echoid.app appid=10217 user=-1: clearApplicationUserData
+01-02 14:23:40.314 I/AppsFilter( 2556): interaction: PackageSetting{724f08f com.android.microdroid.empty_payload/10195} -> PackageSetting{ec31cf1 fr.echoid.app/10217} BLOCKED
+01-02 14:23:40.314 I/AppsFilter( 2556): interaction: PackageSetting{724f08f com.android.microdroid.empty_payload/10195} -> PackageSetting{ec31cf1 fr.echoid.app/10217} BLOCKED
+01-02 14:23:40.326 I/AppWidgetServiceImpl( 2556): Updating package stopped masked state for uid 10217 package fr.echoid.app isStopped false
+01-02 14:23:40.492 I/Icing   ( 3519): doRemovePackageData fr.echoid.app
+01-02 14:23:40.553 I/FuseDaemon( 3387): Successfully deleted rows in leveldb for owner_id:  and ownerPackageIdentifier: fr.echoid.app::0
+01-02 14:23:40.596 I/ActivityManager( 2556): Killing 9238:com.android.chrome:privileged_process0/u0a160 (adj 0): stop com.android.chrome due to from pid 9457
+01-02 14:23:40.597 I/ActivityManager( 2556): Killing 9191:com.android.chrome/u0a160 (adj 0): stop com.android.chrome due to from pid 9457
+01-02 14:23:41.219 I/ActivityTaskManager( 2556): START u0 {act=android.intent.action.VIEW dat=echoid://ouvrir/... flg=0x10000000 xflg=0x4 pkg=fr.echoid.app cmp=fr.echoid.app/.Accueil (has extras)} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 14:23:41.226 I/ActivityTaskManager( 2556): Destroy timeout of remove-task, attempt to kill Task{a3fd584 #13 type=standard A=10217:fr.echoid.app}
+01-02 14:23:41.295 I/ActivityManager( 2556): Start proc 9469:fr.echoid.app/u0a217 for next-top-activity {fr.echoid.app/fr.echoid.app.Accueil}
+01-02 14:23:41.305 I/fr.echoid.app( 9469): Late-enabling -Xcheck:jni
+01-02 14:23:41.329 I/fr.echoid.app( 9469): Using CollectorTypeCMC GC.
+01-02 14:23:41.420 W/fr.echoid.app( 9469): Unexpected CPU variant for x86: x86_64.
+01-02 14:23:41.420 W/fr.echoid.app( 9469): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+01-02 14:23:41.496 I/fr.echoid.app( 9469): AssetManager2(0x721fc6876618) locale list changing from [] to [fr-FR]
+01-02 14:23:41.610 I/fr.echoid.app( 9469): AssetManager2(0x721fc687b438) locale list changing from [] to [fr-FR]
+01-02 14:23:42.144 W/ActivityTaskManager( 2556): Activity top resumed state loss timeout for ActivityRecord{209170754 u0 fr.echoid.app/.Accueil t15}
+01-02 14:23:42.144 W/ActivityTaskManager( 2556): Activity pause timeout for ActivityRecord{209170754 u0 fr.echoid.app/.Accueil t15}
+01-02 14:23:43.819 I/AndroidRuntime( 9495): Using default boot image
+01-02 14:23:43.819 I/AndroidRuntime( 9495): Leaving lock profiling enabled
+01-02 14:23:44.504 I/fr.echoid.app( 9469): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+01-02 14:23:46.294 I/GrantPermissionsViewModel( 3084): Logged buttons presented and clicked permissionGroupName=android.permission-group.NOTIFICATIONS uid=10217 selectedPrecision=0 package=fr.echoid.app presentedButtons=9 clickedButton=1 isPermissionRationaleShown=false sessionId=7668198695762025975 targetSdk=36
+01-02 14:23:46.296 I/GrantPermissionsViewModel( 3084): Permission grant result requestId=7668198695762025975 callingUid=10217 callingPackage=fr.echoid.app permission=android.permission.POST_NOTIFICATIONS isImplicit=false result=4 isPermissionRationaleShown=falseisPackageRestrictedByEnhancedConfirmation=false
+01-02 14:23:46.443 I/ImeTracker( 2556): fr.echoid.app:3c92b50f: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 14:23:46.449 I/ImeTracker( 9469): fr.echoid.app:3c92b50f: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 14:23:46.459 I/GoogleInputMethodService( 3261): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 14:23:46.461 W/PackageConfigPersister( 2556): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 14:23:47.262 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 313 [CONTEXT service_id=218 ]
+01-02 14:23:47.496 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 225 uptime_millis: 225 exec_start_elapsed_seconds: 313 [CONTEXT service_id=218 ]
+01-02 14:23:50.032 I/ActivityManager( 2556): Force stopping fr.echoid.app appid=10217 user=0: from pid 9660
+01-02 14:23:50.033 I/ActivityManager( 2556): Killing 9469:fr.echoid.app/u0a217 (adj 0): stop fr.echoid.app due to from pid 9660
+01-02 14:23:50.035 W/ActivityTaskManager( 2556): Force removing ActivityRecord{209170754 u0 fr.echoid.app/.Accueil t15 f}}: app died, no saved state
+01-02 14:23:50.038 I/AppsFilter( 2556): interaction: PackageSetting{724f08f com.android.microdroid.empty_payload/10195} -> PackageSetting{4d85fc2 fr.echoid.app/10217} BLOCKED
+01-02 14:23:50.038 W/UsageStatsService( 2556): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 22642320)
+01-02 14:23:50.119 I/AppWidgetServiceImpl( 2556): Updating package stopped masked state for uid 10217 package fr.echoid.app isStopped true
+01-02 14:23:50.288 I/ActivityManager( 2556): Killing 9562:com.android.chrome:privileged_process0/u0a160 (adj 0): stop com.android.chrome due to from pid 9665
+01-02 14:23:50.294 I/ActivityManager( 2556): Killing 9524:com.android.chrome/u0a160 (adj 0): stop com.android.chrome due to from pid 9665
+01-02 14:23:50.327 I/AndroidRuntime( 9606): VM exiting with result code 0, cleanup skipped.
+01-02 14:23:51.498 W/WakeLock( 3033): GCM_HB_ALARM release without a matched acquire! [CONTEXT service_id=259 ]
+01-02 14:23:51.498 W/WakeLock( 3033): GCM_HB_ALARM counter does not exist
+01-02 14:23:51.498 W/WakeLock( 3033): GCM_CONN_ALARM release without a matched acquire! [CONTEXT service_id=259 ]
+01-02 14:23:51.498 W/WakeLock( 3033): GCM_CONN_ALARM counter does not exist
+01-02 14:23:53.507 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 319 [CONTEXT service_id=218 ]
+01-02 14:23:53.573 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 93 uptime_millis: 93 exec_start_elapsed_seconds: 319 [CONTEXT service_id=218 ]
