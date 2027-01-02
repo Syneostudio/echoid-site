@@ -3,3 +3,4 @@
 
   87 s  — Chrome montre : la 1.0 devient la 1.1
   88 s        Success
+ 126 s  oui   la 1.0 reçoit les alertes
