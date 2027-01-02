@@ -3,3 +3,6 @@
 
   88 s  — Chrome montre : la 1.0 devient la 1.1
   90 s        Success
+ 248 s  RATÉ  Chrome montre : la 1.0 devient la 1.1 : la page ne répond plus
+
+ 248 s  — Chrome montre : la première fois
