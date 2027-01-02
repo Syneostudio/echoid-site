@@ -371,3 +371,35 @@
 01-02 13:51:20.585 I/ActivityTaskManager( 2635): START u0 {act=fr.echoid.app.ALERTE.message-102 flg=0x10000000 xflg=0x4 cmp=fr.echoid.app/.Accueil (has extras)} with LAUNCH_SINGLE_TOP from uid 10217 (realCallingUid=10185) (BAL_ALLOW_NON_APP_VISIBLE_WINDOW [realCaller]) result code=0
 01-02 13:51:20.943 I/NotificationListener( 2993): received notification removed event - fr.echoid.app#UserHandle{0},category=-1
 01-02 13:51:20.954 I/ActivityTaskManager( 2635): Displayed fr.echoid.app/.Accueil for user 0: +335ms
+01-02 13:51:46.452 I/AlarmManager( 3133): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 795901]
+01-02 13:51:46.455 I/AlarmManager( 3133): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 315904]
+01-02 13:51:46.465 I/AlarmManager( 3133): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 795914]
+01-02 13:51:46.883 I/NotificationListener( 2993): received notification posted event - fr.echoid.app#UserHandle{0},category=-1
+01-02 13:51:47.294 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:10 exec_start_elapsed_seconds: 196 [CONTEXT service_id=218 ]
+01-02 13:51:47.295 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:10 result: 3 elapsed_millis: 222 uptime_millis: 222 exec_start_elapsed_seconds: 196 [CONTEXT service_id=218 ]
+01-02 13:51:48.868 I/NotificationListener( 2993): Handling notification state refresh for fr.echoid.app#0
+01-02 13:51:50.114 I/ActivityManager( 2635): Killing 6636:fr.echoid.app/u0a217 (adj 900): kill background
+01-02 13:51:50.125 W/UsageStatsService( 2635): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 265907771)
+01-02 13:51:50.217 I/WindowManager( 2635): WIN DEATH: Window{436e50e u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:51:52.009 I/AlarmManager( 3133): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 801458]
+01-02 13:51:52.051 I/AlarmManager( 3133): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 321500]
+01-02 13:51:52.081 I/ActivityManager( 2635): Start proc 8107:fr.echoid.app/u0a217 for broadcast {fr.echoid.app/fr.echoid.app.Reception}
+01-02 13:51:52.117 I/fr.echoid.app( 8107): Late-enabling -Xcheck:jni
+01-02 13:51:52.152 I/fr.echoid.app( 8107): Using CollectorTypeCMC GC.
+01-02 13:51:52.152 W/fr.echoid.app( 8107): Unexpected CPU variant for x86: x86_64.
+01-02 13:51:52.152 W/fr.echoid.app( 8107): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+01-02 13:51:52.445 I/fr.echoid.app( 8107): AssetManager2(0x75d0590e56f8) locale list changing from [] to [fr-FR]
+01-02 13:51:53.321 I/NotificationListener( 2993): received notification posted event - fr.echoid.app#UserHandle{0},category=-1
+01-02 13:51:53.495 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 202 [CONTEXT service_id=218 ]
+01-02 13:51:53.522 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 112 uptime_millis: 112 exec_start_elapsed_seconds: 202 [CONTEXT service_id=218 ]
+01-02 13:51:53.530 I/NotificationListener( 2993): received notification removed event - fr.echoid.app#UserHandle{0},category=-1
+01-02 13:51:54.438 E/StackScroll( 2871): Heads up view appearing 0|fr.echoid.app|1|message-104|10217 for ANIMATION_TYPE_ADD
+01-02 13:51:55.850 I/AndroidRuntime( 8231): Using default boot image
+01-02 13:51:55.850 I/AndroidRuntime( 8231): Leaving lock profiling enabled
+01-02 13:51:58.064 I/ActivityTaskManager( 2635): START u0 {act=fr.echoid.app.ALERTE.message-104 flg=0x10000000 xflg=0x4 cmp=fr.echoid.app/.Accueil (has extras)} with LAUNCH_SINGLE_TOP from uid 10217 (realCallingUid=10185) (BAL_ALLOW_NON_APP_VISIBLE_WINDOW [realCaller]) result code=2
+01-02 13:51:58.086 I/fr.echoid.app( 8107): AssetManager2(0x75d0590e24f8) locale list changing from [] to [fr-FR]
+01-02 13:51:58.161 I/NotificationListener( 2993): received notification removed event - fr.echoid.app#UserHandle{0},category=-1
+01-02 13:51:58.842 I/ActivityTaskManager( 2635): Displayed fr.echoid.app/.Ecran for user 0: +789ms
+01-02 13:51:59.645 I/fr.echoid.app( 8107): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+01-02 13:52:01.129 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 210 [CONTEXT service_id=218 ]
+01-02 13:52:01.542 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 294 uptime_millis: 294 exec_start_elapsed_seconds: 210 [CONTEXT service_id=218 ]
