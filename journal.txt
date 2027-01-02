@@ -343,3 +343,14 @@
 01-02 13:50:30.216 W/PackageConfigPersister( 2635): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
 01-02 13:50:35.904 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 125 [CONTEXT service_id=218 ]
 01-02 13:50:35.945 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 48 uptime_millis: 48 exec_start_elapsed_seconds: 125 [CONTEXT service_id=218 ]
+01-02 13:50:37.204 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 126 [CONTEXT service_id=218 ]
+01-02 13:50:37.251 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 53 uptime_millis: 53 exec_start_elapsed_seconds: 126 [CONTEXT service_id=218 ]
+01-02 13:50:38.264 I/LPGcmTaskChimeraService( 3590): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 13:50:38.865 I/AndroidRuntime( 7077): Using default boot image
+01-02 13:50:38.865 I/AndroidRuntime( 7077): Leaving lock profiling enabled
+01-02 13:50:42.518 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 131 [CONTEXT service_id=218 ]
+01-02 13:50:42.540 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 131 [CONTEXT service_id=218 ]
+01-02 13:50:42.544 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 1 elapsed_millis: 17 uptime_millis: 17 exec_start_elapsed_seconds: 131 [CONTEXT service_id=218 ]
+01-02 13:50:42.559 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 40 uptime_millis: 40 exec_start_elapsed_seconds: 131 [CONTEXT service_id=218 ]
+01-02 13:50:46.371 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 135 [CONTEXT service_id=218 ]
+01-02 13:50:46.372 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 5 uptime_millis: 5 exec_start_elapsed_seconds: 135 [CONTEXT service_id=218 ]

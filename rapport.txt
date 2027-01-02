@@ -13,3 +13,11 @@
  114 s  — Chrome montre : la première fois
  121 s  oui   le téléphone demande l’accord
  126 s  oui   la page s’ouvre
+ 134 s  oui   le mot de Chrome, en bas, se ferme avec « OK »
+ 134 s        {"venu":"android-app://fr.echoid.app/","adresse":"http://localhost:4180/?exemple&fige","plein":true,"ecran":[412,843,1.3125,915],"pont":false,"accord":"granted","ou":"https://fcm.googleapis.com/fcm/send/dMD9","longueurs":[87,22,87],"tablette":false}
+ 134 s  oui   elle vient de l’application, et l’adresse est propre
+ 134 s  oui   elle sait que les alertes sont permises
+ 134 s        com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity
+ 134 s        pile : Task{8134cca #9 type=standard A=10217:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tra < Hist  #1: u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity t9} < Hist  #0: u0 fr.echoid.app/.Ecran t9} < Hist  #1: u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5} < Task{8134cca #9 type=standard A=10217:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tra
+
+ 147 s  — Chrome montre : vos alertes
