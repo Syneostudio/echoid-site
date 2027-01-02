@@ -435,3 +435,34 @@
 01-02 13:24:35.674 I/fr.echoid.app( 7915): Background concurrent mark compact GC freed 1933KB AllocSpace bytes, 2(40KB) LOS objects, 49% free, 1781KB/3563KB, paused 39us,32.125ms total 150.271ms
 01-02 13:24:39.570 I/ActivityTaskManager( 2611): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 cmp=fr.echoid.app/.Ecran} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
 01-02 13:24:40.107 I/ActivityTaskManager( 2611): Displayed fr.echoid.app/.Ecran for user 0: +523ms
+01-02 13:24:46.196 I/AndroidRuntime( 8639): Using default boot image
+01-02 13:24:46.196 I/AndroidRuntime( 8639): Leaving lock profiling enabled
+01-02 13:24:48.671 I/NotificationListener( 2993): Handling notification state refresh for fr.echoid.app#0
+01-02 13:24:49.145 I/AppsFilter( 2611): interaction: PackageSetting{6b613e7 fr.echoid.app/10217} -> PackageSetting{3a94271 com.google.android.apps.photos/10161} BLOCKED
+01-02 13:24:51.035 I/ActivityTaskManager( 2611): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 cmp=fr.echoid.app/.Ecran} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=2
+01-02 13:24:51.304 I/AppsFilter( 2611): interaction: PackageSetting{6b613e7 fr.echoid.app/10217} -> PackageSetting{b279f7 com.google.android.apps.photos/10161} BLOCKED
+01-02 13:24:52.361 I/NetworkScheduler.Stats( 3105): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 261 [CONTEXT service_id=218 ]
+01-02 13:24:52.675 I/NetworkScheduler.Stats( 3105): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 336 uptime_millis: 336 exec_start_elapsed_seconds: 261 [CONTEXT service_id=218 ]
+01-02 13:24:57.417 I/AndroidRuntime( 8856): Using default boot image
+01-02 13:24:57.417 I/AndroidRuntime( 8856): Leaving lock profiling enabled
+01-02 13:24:59.487 I/WindowManager( 2611): WIN DEATH: Window{1322ac6 u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:24:59.488 I/ActivityManager( 2611): Process fr.echoid.app (pid 7915) has died: prev LAST
+01-02 13:24:59.490 W/UsageStatsService( 2611): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 44309555)
+01-02 13:25:01.669 I/AlarmManager( 3105): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 871147]
+01-02 13:25:01.672 I/AlarmManager( 3105): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 391150]
+01-02 13:25:01.677 I/AlarmManager( 3105): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 871155]
+01-02 13:25:01.682 I/ActivityManager( 2611): Start proc 8899:fr.echoid.app/u0a217 for broadcast {fr.echoid.app/fr.echoid.app.Reception}
+01-02 13:25:01.711 I/fr.echoid.app( 8899): Late-enabling -Xcheck:jni
+01-02 13:25:01.722 I/fr.echoid.app( 8899): Using CollectorTypeCMC GC.
+01-02 13:25:01.723 W/fr.echoid.app( 8899): Unexpected CPU variant for x86: x86_64.
+01-02 13:25:01.723 W/fr.echoid.app( 8899): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+01-02 13:25:01.749 I/fr.echoid.app( 8899): AssetManager2(0x777c04173618) locale list changing from [] to [fr-FR]
+01-02 13:25:01.986 I/NotificationListener( 2993): received notification posted event - fr.echoid.app#UserHandle{0},category=-1
+01-02 13:25:01.986 I/NotificationListener( 2993): received notification removed event - fr.echoid.app#UserHandle{0},category=-1
+01-02 13:25:02.014 I/fr.echoid.app( 8899): AssetManager2(0x777c04172fd8) locale list changing from [] to [fr-FR]
+01-02 13:25:02.633 I/NotificationListener( 2993): Handling notification state refresh for fr.echoid.app#0
+01-02 13:25:02.633 I/NotificationListener( 2993): Handling notification state refresh for fr.echoid.app#0
+01-02 13:25:05.936 I/ActivityManager( 2611): Killing 8899:fr.echoid.app/u0a217 (adj 900): permissions revoked
+01-02 13:25:06.366 I/NotificationListener( 2993): received notification removed event - fr.echoid.app#UserHandle{0},category=-1
+01-02 13:25:06.366 I/NotificationListener( 2993): received notification removed event - fr.echoid.app#UserHandle{0},category=-1
+01-02 13:25:06.367 I/NotificationListener( 2993): received notification removed event - fr.echoid.app#UserHandle{0},category=-1
