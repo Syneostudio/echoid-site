@@ -102,3 +102,49 @@
 01-02 13:44:57.842 I/AiAiEcho( 4158): AppFetcherImplV2 updateApps package:[fr.echoid.app], userId:[0], reason:[package is added.].
 01-02 13:44:58.477 W/InputManager-JNI( 3223): Input channel object '7ce5a2f fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
 01-02 13:44:59.140 I/ActivityTaskManager( 3223): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 13:44:59.740 I/BlockstoreStorage( 4283): Clearing Blockstore Data for package fr.echoid.app [CONTEXT service_id=258 ]
+01-02 13:44:59.826 W/ziparchive( 3223): Unable to open '/data/app/~~I8ee08SC1e47DKecls9RxA==/fr.echoid.app-m4Uv176xoTwouMmiLjQHBA==/base.dm': No such file or directory
+01-02 13:44:59.833 I/ActivityTaskManager( 3223): Displayed fr.echoid.app/.Ecran for user 0: +661ms
+01-02 13:44:59.855 I/ImeTracker( 3223): fr.echoid.app:8758b534: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-02 13:44:59.855 I/ImeTracker( 3223): fr.echoid.app:8758b534: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-02 13:44:59.859 I/FontLog ( 3964): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 13:44:59.865 I/GoogleInputMethodService( 4115): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=0 fieldName=null extras=null}, false)
+01-02 13:44:59.868 W/GCM     ( 3964): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 13:44:59.870 W/GCM     ( 3964): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 13:45:00.201 W/InputManager-JNI( 3223): Input channel object 'ce0119a Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:45:01.212 I/AlarmManager( 3964): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 157007]
+01-02 13:45:01.400 I/RecoverableKeyStoreGms( 4283): [RecoverableKeyStoreGmsInitOperation] Enabling com.google.android.gms.auth.folsom.service.GcmReceiverService.
+01-02 13:45:01.573 I/AppsFilter( 3223): interaction: PackageSetting{66d5834 fr.echoid.app/10192} -> PackageSetting{45df916 com.google.android.youtube/10139} BLOCKED
+01-02 13:45:01.573 I/AppsFilter( 3223): interaction: PackageSetting{66d5834 fr.echoid.app/10192} -> PackageSetting{aebf297 com.google.android.gm/10144} BLOCKED
+01-02 13:45:01.574 I/AppsFilter( 3223): interaction: PackageSetting{66d5834 fr.echoid.app/10192} -> PackageSetting{2b7a344 com.google.android.apps.maps/10153} BLOCKED
+01-02 13:45:02.590 I/GCoreUlr( 3964): GCM registration ID changed: Intent { act=com.google.android.gms.gcm.REGISTERED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/com.google.android.location.reporting.service.GcmRegistrationReceiver (has extras) }
+01-02 13:45:02.747 I/Authzen ( 4283): [AuthZenEventHandler] Handling event: com.google.android.gms.gcm.REGISTERED
+01-02 13:45:02.945 I/RecoverableKeyStoreGms( 4283): [RecoverableKeyStoreGmsInitOperation] com.google.android.gms.auth.folsom.service.GcmReceiverService is already enabled. Ignore.
+01-02 13:45:03.245 I/RecoverableKeyStoreGms( 4283): [RecoverableKeyStoreGmsInitOperation] com.google.android.gms.auth.folsom.service.GcmReceiverService is already enabled. Ignore.
+01-02 13:45:03.681 I/AiAiEcho( 4158): AppFetcherImpl onPackageChanged fr.echoid.app.
+01-02 13:45:03.686 I/AiAiEcho( 4158): AppIndexer Package:[fr.echoid.app] UserProfile:[0] Enabled:[true].
+01-02 13:45:03.686 I/AiAiEcho( 4158): AppFetcherImplV2 updateApps package:[fr.echoid.app], userId:[0], reason:[package is updated.].
+01-02 13:45:06.162 E/ActivityTaskManager( 3223): setVisibility=false while transition is not collecting or finishing ActivityRecord{a283a89 u0 fr.echoid.app/.Ecran t9} caller=com.android.server.wm.ActivityRecord.setVisibility:5287 com.android.server.wm.ActivityRecord.makeInvisible:6077 com.android.server.wm.EnsureActivitiesVisibleHelper.setActivityVisibilityState:226 com.android.server.wm.EnsureActivitiesVisibleHelper.process:144 com.android.server.wm.TaskFragment.updateActivityVisibilities:1157 com.android.server.wm.Task.lambda$ensureActivitiesVisible$20:4878 com.android.server.wm.Task.$r8$lambda$glAS06h6u0gde7lZWW7SuxTbP1w:0 com.android.server.wm.Task$$ExternalSyntheticLambda16.accept:0 
+01-02 13:45:08.737 I/GCM-GMS ( 4283): Registering GMS for direct boot.
+01-02 13:45:08.772 I/NetworkScheduler.Stats( 3964): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 133 [CONTEXT service_id=218 ]
+01-02 13:45:09.293 I/AppsFilter( 3223): interaction: PackageSetting{66d5834 fr.echoid.app/10192} -> PackageSetting{6167d28 com.google.android.apps.messaging/10131} BLOCKED
+01-02 13:45:10.196 I/GCM-GMS ( 4283): Got GMS direct boot token.
+01-02 13:45:11.489 W/ActivityManager( 3223): Scheduling restart of crashed service com.google.android.gms/.gcm.nts.SchedulerService in 100752ms for start-requested
+01-02 13:45:11.504 W/ActivityManager( 3223): Scheduling restart of crashed service com.google.android.gms/.gcm.GcmService in 270737ms for start-requested
+01-02 13:45:12.077 W/InputManager-JNI( 3223): Input channel object '721759f fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 13:45:13.194 E/GCM     ( 8054): Compat called without init
+01-02 13:45:14.122 I/AlarmManager( 8054): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 143804]
+01-02 13:45:14.618 I/AlarmManager( 8054): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 670411]
+01-02 13:45:14.640 I/AlarmManager( 8054): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 670434]
+01-02 13:45:14.648 I/AlarmManager( 8054): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 670442]
+01-02 13:45:15.349 I/AlarmManager( 8054): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 151143]
+01-02 13:45:18.560 I/RecoverableKeyStoreGms( 8115): [RecoverableKeyStoreGmsInitOperation] com.google.android.gms.auth.folsom.service.GcmReceiverService is already enabled. Ignore.
+01-02 13:45:19.070 I/AppsFilter( 3223): interaction: PackageSetting{66d5834 fr.echoid.app/10192} -> PackageSetting{9ef1299 com.google.android.settings.intelligence/10118} BLOCKED
+01-02 13:45:20.717 I/GCM-GMS ( 8115): Registering GMS for direct boot.
+01-02 13:45:20.719 I/NetworkScheduler.Stats( 8054): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+01-02 13:45:20.724 I/GCM-GMS ( 8115): Got GMS direct boot token.
+01-02 13:45:20.798 I/NetworkScheduler.Stats( 8054): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 54 uptime_millis: 54 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+01-02 13:45:20.972 I/NetworkScheduler.Stats( 8054): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+01-02 13:45:20.980 I/NetworkScheduler.Stats( 8054): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 66 uptime_millis: 66 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+01-02 13:45:21.126 I/NetworkScheduler.Stats( 8054): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+01-02 13:45:21.155 I/NetworkScheduler.Stats( 8054): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 50 uptime_millis: 50 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
