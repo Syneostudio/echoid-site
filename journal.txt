@@ -368,3 +368,6 @@
 01-02 13:51:14.524 I/NotificationListener( 2993): received notification posted event - fr.echoid.app#UserHandle{0},category=-1
 01-02 13:51:17.862 I/AndroidRuntime( 7837): Using default boot image
 01-02 13:51:17.862 I/AndroidRuntime( 7837): Leaving lock profiling enabled
+01-02 13:51:20.585 I/ActivityTaskManager( 2635): START u0 {act=fr.echoid.app.ALERTE.message-102 flg=0x10000000 xflg=0x4 cmp=fr.echoid.app/.Accueil (has extras)} with LAUNCH_SINGLE_TOP from uid 10217 (realCallingUid=10185) (BAL_ALLOW_NON_APP_VISIBLE_WINDOW [realCaller]) result code=0
+01-02 13:51:20.943 I/NotificationListener( 2993): received notification removed event - fr.echoid.app#UserHandle{0},category=-1
+01-02 13:51:20.954 I/ActivityTaskManager( 2635): Displayed fr.echoid.app/.Accueil for user 0: +335ms
