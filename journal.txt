@@ -363,3 +363,15 @@
 01-02 14:13:29.185 I/NetworkScheduler.Stats( 9903): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 222 [CONTEXT service_id=218 ]
 01-02 14:13:29.190 I/NetworkScheduler.Stats( 9903): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 6 uptime_millis: 6 exec_start_elapsed_seconds: 222 [CONTEXT service_id=218 ]
 01-02 14:13:50.329 I/AlarmManager( 9903): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 803213]
+01-02 14:14:11.973 I/ActivityManager( 4193): Killing 9236:fr.echoid.app/u0a175 (adj 900): kill background
+01-02 14:14:13.614 I/ActivityManager( 4193): Force stopping fr.echoid.app appid=10175 user=0: from pid 11321
+01-02 14:14:13.669 I/ActivityTaskManager( 4193): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} from uid 2000
+01-02 14:14:13.678 I/ActivityManager( 4193): Start proc 11342:fr.echoid.app/u0a175 for top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:14:13.681 I/fr.echoid.app(11342): Late-enabling -Xcheck:jni
+01-02 14:14:13.693 I/fr.echoid.app(11342): Using CollectorTypeCC GC.
+01-02 14:14:13.693 W/fr.echoid.app(11342): Unexpected CPU variant for x86: x86_64.
+01-02 14:14:13.693 W/fr.echoid.app(11342): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 14:14:13.725 W/ziparchive(11342): Unable to open '/data/app/~~sybggseDxShVVVk21Hm0CA==/fr.echoid.app-vF0Fzz100uFeDjWQoobWHA==/base.dm': No such file or directory
+01-02 14:14:13.725 W/ziparchive(11342): Unable to open '/data/app/~~sybggseDxShVVVk21Hm0CA==/fr.echoid.app-vF0Fzz100uFeDjWQoobWHA==/base.dm': No such file or directory
+01-02 14:14:14.137 I/fr.echoid.app(11342): Compiler allocated 4160KB to compile void android.widget.TextView.<init>(android.content.Context, android.util.AttributeSet, int, int)
+01-02 14:14:14.426 I/fr.echoid.app(11342): Compiler allocated 4355KB to compile void android.view.ViewRootImpl.performTraversals()
