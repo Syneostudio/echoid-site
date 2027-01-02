@@ -284,3 +284,20 @@
 01-02 14:30:57.433 I/AndroidRuntime( 9187): Leaving lock profiling enabled
 01-02 14:30:59.399 I/AndroidRuntime( 9205): Using default boot image
 01-02 14:30:59.399 I/AndroidRuntime( 9205): Leaving lock profiling enabled
+01-02 14:31:01.847 I/AndroidRuntime( 9223): Using default boot image
+01-02 14:31:01.847 I/AndroidRuntime( 9223): Leaving lock profiling enabled
+01-02 14:31:04.299 I/AndroidRuntime( 9245): Using default boot image
+01-02 14:31:04.299 I/AndroidRuntime( 9245): Leaving lock profiling enabled
+01-02 14:31:06.774 I/AndroidRuntime( 9263): Using default boot image
+01-02 14:31:06.774 I/AndroidRuntime( 9263): Leaving lock profiling enabled
+01-02 14:31:08.863 I/NetworkScheduler.Stats( 8441): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 133 [CONTEXT service_id=218 ]
+01-02 14:31:08.864 I/NetworkScheduler.Stats( 8441): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 6 uptime_millis: 6 exec_start_elapsed_seconds: 133 [CONTEXT service_id=218 ]
+01-02 14:31:09.241 I/AndroidRuntime( 9287): Using default boot image
+01-02 14:31:09.241 I/AndroidRuntime( 9287): Leaving lock profiling enabled
+01-02 14:31:11.711 I/AndroidRuntime( 9305): Using default boot image
+01-02 14:31:11.711 I/AndroidRuntime( 9305): Leaving lock profiling enabled
+01-02 14:31:16.154 I/A       ( 4405): SmartDictation: MDD Task: MDD.MAINTENANCE.PERIODIC.GCM.TASK done. Logging Dictation Formatting status.
+01-02 14:31:18.179 I/AndroidRuntime( 9516): Using default boot image
+01-02 14:31:18.179 I/AndroidRuntime( 9516): Leaving lock profiling enabled
+01-02 14:31:20.702 I/AndroidRuntime( 9588): Using default boot image
+01-02 14:31:20.702 I/AndroidRuntime( 9588): Leaving lock profiling enabled

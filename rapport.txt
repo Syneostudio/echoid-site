@@ -11,3 +11,5 @@
  116 s        [21_01b] ECHOID pour Android | ECHOID | La même application, et votre téléphone vous prévient tout de suite, même quand il dort. | 1 | Télécharger quand même  | s’il le demande | 2 | Ouvrir  | en haut de l’écran | 3 | ECHOID.apk  | si une liste s’ouvre | 4 | Elle est déjà installée | Accueil | La connexion est sécurisée. Informations sur le site | syneostudio.github.io/echoid-site/app/android/ | 1 onglet ouvert, appuyez pour 
  118 s        (il faut toucher « retour »)
  124 s        [21_02] Il manque une mise à jour à votre téléphone pour ouvrir ECHOID. Elle est gratuite. | La faire dans Google Play
+ 140 s        touché : null
+ 147 s        [21_03] Il manque une mise à jour à votre téléphone pour ouvrir ECHOID. Elle est gratuite. | La faire dans Google Play
