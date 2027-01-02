@@ -502,3 +502,31 @@
 01-02 14:13:44.041 I/fr.echoid.app( 8444): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
 01-02 14:13:44.301 I/NetworkScheduler.Stats( 3011): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 240 [CONTEXT service_id=218 ]
 01-02 14:13:44.374 I/NetworkScheduler.Stats( 3011): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 124 uptime_millis: 124 exec_start_elapsed_seconds: 240 [CONTEXT service_id=218 ]
+01-02 14:14:03.013 I/ActivityTaskManager( 2493): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 cmp=fr.echoid.app/.Ecran} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 14:14:03.304 I/ActivityTaskManager( 2493): Displayed fr.echoid.app/.Ecran for user 0: +287ms
+01-02 14:14:05.306 I/AppsFilter( 2493): interaction: PackageSetting{4da05d8 fr.echoid.app/10217} -> PackageSetting{c157f47 com.google.android.apps.photos/10161} BLOCKED
+01-02 14:14:07.041 I/AppsFilter( 2493): interaction: PackageSetting{4da05d8 fr.echoid.app/10217} -> PackageSetting{d9ad931 com.google.android.apps.photos/10161} BLOCKED
+01-02 14:14:10.785 I/AndroidRuntime( 8644): VM exiting with result code 0, cleanup skipped.
+01-02 14:14:12.646 I/ActivityTaskManager( 2493): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 cmp=fr.echoid.app/.Ecran} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=2
+01-02 14:14:13.184 I/ImeTracker( 2493): fr.echoid.app:a4a5456: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 14:14:13.186 I/ImeTracker( 8444): fr.echoid.app:a4a5456: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 14:14:13.188 I/GoogleInputMethodService( 3223): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 14:14:13.201 W/PackageConfigPersister( 2493): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 14:14:13.824 I/NetworkScheduler.Stats( 3011): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 269 [CONTEXT service_id=218 ]
+01-02 14:14:13.850 I/NetworkScheduler.Stats( 3011): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 67 uptime_millis: 67 exec_start_elapsed_seconds: 269 [CONTEXT service_id=218 ]
+01-02 14:14:14.979 I/fr.echoid.app( 8444): Background concurrent mark compact GC freed 2246KB AllocSpace bytes, 4(144KB) LOS objects, 49% free, 1840KB/3680KB, paused 95us,5.793ms total 24.814ms
+01-02 14:14:19.211 I/ActivityManager( 2493): Process fr.echoid.app (pid 8444) has died: fg  BTOP
+01-02 14:14:19.213 I/WindowManager( 2493): WIN DEATH: Window{e8ddaea u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:14:19.216 W/UsageStatsService( 2493): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 32974791)
+01-02 14:14:21.312 I/AlarmManager( 3011): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 877090]
+01-02 14:14:21.318 I/AlarmManager( 3011): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 397095]
+01-02 14:14:21.331 I/ActivityManager( 2493): Start proc 8927:fr.echoid.app/u0a217 for broadcast {fr.echoid.app/fr.echoid.app.Reception}
+01-02 14:14:21.335 I/AlarmManager( 3011): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 877113]
+01-02 14:14:21.348 I/fr.echoid.app( 8927): Late-enabling -Xcheck:jni
+01-02 14:14:21.364 I/fr.echoid.app( 8927): Using CollectorTypeCMC GC.
+01-02 14:14:21.364 W/fr.echoid.app( 8927): Unexpected CPU variant for x86: x86_64.
+01-02 14:14:21.364 W/fr.echoid.app( 8927): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+01-02 14:14:21.396 I/fr.echoid.app( 8927): AssetManager2(0x766f509c3e58) locale list changing from [] to [fr-FR]
+01-02 14:14:21.636 I/NotificationListener( 2874): received notification posted event - fr.echoid.app#UserHandle{0},category=-1
+01-02 14:14:21.702 I/fr.echoid.app( 8927): AssetManager2(0x766f509c2558) locale list changing from [] to [fr-FR]
+01-02 14:14:22.279 I/NotificationListener( 2874): Handling notification state refresh for fr.echoid.app#0
