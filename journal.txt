@@ -442,3 +442,37 @@
 01-02 14:35:00.184 I/AndroidRuntime(12741): Leaving lock profiling enabled
 01-02 14:35:02.760 I/AndroidRuntime(12760): Using default boot image
 01-02 14:35:02.760 I/AndroidRuntime(12760): Leaving lock profiling enabled
+01-02 14:35:09.012 I/AndroidRuntime(12788): Using default boot image
+01-02 14:35:09.012 I/AndroidRuntime(12788): Leaving lock profiling enabled
+01-02 14:35:11.056 I/AndroidRuntime(12816): Using default boot image
+01-02 14:35:11.056 I/AndroidRuntime(12816): Leaving lock profiling enabled
+01-02 14:35:13.197 I/AndroidRuntime(12835): Using default boot image
+01-02 14:35:13.197 I/AndroidRuntime(12835): Leaving lock profiling enabled
+01-02 14:35:15.696 I/AndroidRuntime(12855): Using default boot image
+01-02 14:35:15.696 I/AndroidRuntime(12855): Leaving lock profiling enabled
+01-02 14:35:18.315 I/AndroidRuntime(12875): Using default boot image
+01-02 14:35:18.315 I/AndroidRuntime(12875): Leaving lock profiling enabled
+01-02 14:35:20.845 I/AndroidRuntime(12894): Using default boot image
+01-02 14:35:20.845 I/AndroidRuntime(12894): Leaving lock profiling enabled
+01-02 14:35:23.386 I/AndroidRuntime(12913): Using default boot image
+01-02 14:35:23.386 I/AndroidRuntime(12913): Leaving lock profiling enabled
+01-02 14:35:25.522 I/ActivityManager( 4124): Force stopping fr.echoid.app appid=10175 user=-1: installPackageLI
+01-02 14:35:25.522 I/PackageManager( 4124): Update package fr.echoid.app code path from /data/app/~~j0gX9ALaFI184SIjhutpBw==/fr.echoid.app-stRtqrNcS1lgpSh4jvnScA== to /data/app/~~xJnU4_cc_3tajyQ6Fmb1lQ==/fr.echoid.app-ijm68qx_b85pAMnVN7tkHQ==; Retain data and using new
+01-02 14:35:25.523 I/ActivityManager( 4124): Killing 6543:fr.echoid.app/u0a175 (adj 920): stop fr.echoid.app due to installPackageLI
+01-02 14:35:25.525 W/ActivityTaskManager( 4124): Force removing ActivityRecord{4a93ae6 u0 fr.echoid.app/.Ecran} t7 f}}: app died, no saved state
+01-02 14:35:25.526 W/InputManager-JNI( 4124): Input channel object '2b96ec3 fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 14:35:25.617 W/UsageStatsService( 4124): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Ecran event : 23 instanceId : 30282181)
+01-02 14:35:25.619 W/ziparchive( 4124): Unable to open '/data/app/~~xJnU4_cc_3tajyQ6Fmb1lQ==/fr.echoid.app-ijm68qx_b85pAMnVN7tkHQ==/base.dm': No such file or directory
+01-02 14:35:25.620 I/PackageDexOptimizer( 4124): Running dexopt (dexoptNeeded=1) on: /data/app/~~xJnU4_cc_3tajyQ6Fmb1lQ==/fr.echoid.app-ijm68qx_b85pAMnVN7tkHQ==/base.apk pkg=fr.echoid.app isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/~~xJnU4_cc_3tajyQ6Fmb1lQ==/fr.echoid.app-ijm68qx_b85pAMnVN7tkHQ==/oat classLoaderContext=PCL[]{}
+01-02 14:35:25.634 W/dex2oat64(12941): /apex/com.android.art/bin/dex2oat64 --zip-fd=8 --zip-location=base.apk --oat-fd=9 --oat-location=/data/app/~~xJnU4_cc_3tajyQ6Fmb1lQ==/fr.echoid.app-ijm68qx_b85pAMnVN7tkHQ==/oat/x86_64/base.odex --input-vdex-fd=-1 --output-vdex-fd=10 --swap-fd=11 --classpath-dir=/data/app/~~xJnU4_cc_3tajyQ6Fmb1lQ==/fr.echoid.app-ijm68qx_b85pAMnVN7tkHQ== --class-loader-context=PCL[]{} --compact-dex-level=none --instruction-set=x86_64 --instruction-set-features=default --instruction-set-variant=x86_64 --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:36 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m
+01-02 14:35:25.634 I/dex2oat64(12941): /apex/com.android.art/bin/dex2oat64 --input-vdex-fd=-1 --output-vdex-fd=10 --classpath-dir=/data/app/~~xJnU4_cc_3tajyQ6Fmb1lQ==/fr.echoid.app-ijm68qx_b85pAMnVN7tkHQ== --class-loader-context=PCL[]{} --compact-dex-level=none --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info
+01-02 14:35:25.718 I/ActivityManager( 4124): Force stopping fr.echoid.app appid=10175 user=0: pkg removed
+01-02 14:35:25.735 I/SdkSandboxManager( 4124): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10175, mPackageName='fr.echoid.app'}
+01-02 14:35:25.735 I/SdkSandboxManager( 4124): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10175, mPackageName='fr.echoid.app'}
+01-02 14:35:25.773 I/Telecom ( 4124): CarModeTracker: Package fr.echoid.app is not tracked.: SSH.oR@AYE
+01-02 14:35:25.806 W/AlarmManager( 4124): Package fr.echoid.app, uid 10175 lost permission to set exact alarms!
+01-02 14:35:25.823 E/VerityUtils( 4124): Failed to measure fs-verity, errno 1: /data/app/~~xJnU4_cc_3tajyQ6Fmb1lQ==/fr.echoid.app-ijm68qx_b85pAMnVN7tkHQ==/base.apk
+01-02 14:35:25.832 W/SQLiteLog(10062): (28) double-quoted string literal: "fr.echoid.app"
+01-02 14:35:25.843 I/ProximityAuth( 9891): [RecentAppsMediator] Package added: (user=UserHandle{0}) fr.echoid.app
+01-02 14:35:25.850 I/FontLog ( 9891): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 14:35:25.898 E/VerityUtils( 4124): Failed to measure fs-verity, errno 1: /data/app/~~xJnU4_cc_3tajyQ6Fmb1lQ==/fr.echoid.app-ijm68qx_b85pAMnVN7tkHQ==/base.apk
