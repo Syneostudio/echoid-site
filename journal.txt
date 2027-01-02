@@ -96,3 +96,105 @@
 01-02 15:00:53.837 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 3 elapsed_millis: 31 uptime_millis: 31 exec_start_elapsed_seconds: 75 [CONTEXT service_id=218 ]
 01-02 15:00:53.862 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 75 [CONTEXT service_id=218 ]
 01-02 15:00:53.868 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 15 uptime_millis: 15 exec_start_elapsed_seconds: 75 [CONTEXT service_id=218 ]
+01-02 15:01:03.503 I/MediaProvider( 3923): Invalidating LocalCallingIdentity cache for package fr.echoid.app. Reason: package android.intent.action.PACKAGE_ADDED
+01-02 15:01:03.513 I/GsaVoiceInteractionSrv( 3943): O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) }
+01-02 15:01:03.564 I/ActivityManager( 3119): Force stopping fr.echoid.app appid=10145 user=0: from pid 6680
+01-02 15:01:03.598 W/GCM     ( 3617): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 15:01:03.599 W/GCM     ( 3617): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 15:01:03.599 I/FontLog ( 3617): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 15:01:03.629 I/ActivityManager( 3119): Force stopping fr.echoid.app appid=10145 user=-1: deletePackageX
+01-02 15:01:03.837 W/xwg     ( 4102): Couldn't find application info for package fr.echoid.app
+01-02 15:01:03.852 E/WorkSourceUtil( 4102): Could not find package: fr.echoid.app
+01-02 15:01:03.857 E/Icing   ( 4102): Package fr.echoid.app not found
+01-02 15:01:03.870 E/Vision  ( 4102): Failed to find package fr.echoid.app
+01-02 15:01:03.884 I/ActivityManager( 3119): Force stopping fr.echoid.app appid=10145 user=0: pkg removed
+01-02 15:01:03.990 W/AppInfoHelper( 3515): Application not found: fr.echoid.app
+01-02 15:01:03.990 W/AppInfoHelper( 3515): android.content.pm.PackageManager$NameNotFoundException: fr.echoid.app
+01-02 15:01:04.202 I/RollbackManager( 3119): broadcast=ACTION_PACKAGE_FULLY_REMOVED pkg=fr.echoid.app
+01-02 15:01:04.205 I/GsaVoiceInteractionSrv( 3943): O received Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:fr.echoid.app flg=0x4000010 (has extras) }
+01-02 15:01:04.206 I/MediaProvider( 3923): Invalidating LocalCallingIdentity cache for package fr.echoid.app. Reason: package android.intent.action.PACKAGE_REMOVED
+01-02 15:01:04.225 W/WifiService( 3119): Couldn't get PackageInfo for package:fr.echoid.app
+01-02 15:01:04.225 I/GameManagerService( 3119): Disabling downscale for fr.echoid.app
+01-02 15:01:04.244 I/Telecom ( 3119): CarModeTracker: Package fr.echoid.app is not tracked.: SSH.oR@AGY
+01-02 15:01:04.246 W/WifiService( 3119): Couldn't get PackageInfo for package:fr.echoid.app
+01-02 15:01:04.247 I/ConditionProviders( 3119): Disallowing condition provider fr.echoid.app (userSet: true)
+01-02 15:01:04.338 I/PasspointManager( 3119): No app ops listener found for fr.echoid.app
+01-02 15:01:04.358 I/PasspointManager( 3119): No app ops listener found for fr.echoid.app
+01-02 15:01:04.724 I/ActivityManager( 3119): Killing 6702:com.android.chrome/u0a118 (adj 905): stop com.android.chrome due to set debug app
+01-02 15:01:05.108 W/SQLiteLog( 4102): (28) double-quoted string literal: "fr.echoid.app"
+01-02 15:01:05.180 I/Icing   ( 4102): doRemovePackageData fr.echoid.app
+01-02 15:01:08.819 I/PackageDexOptimizer( 3119): Running dexopt (dexoptNeeded=1) on: /data/app/~~2pg1LK9oHzPENttQDAhT7w==/fr.echoid.app-7PVJizZaTw4T96FA-I65dA==/base.apk pkg=fr.echoid.app isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/~~2pg1LK9oHzPENttQDAhT7w==/fr.echoid.app-7PVJizZaTw4T96FA-I65dA==/oat classLoaderContext=PCL[]{}
+01-02 15:01:08.919 W/dex2oat64( 6868): /apex/com.android.art/bin/dex2oat64 --zip-fd=8 --zip-location=base.apk --oat-fd=9 --oat-location=/data/app/~~2pg1LK9oHzPENttQDAhT7w==/fr.echoid.app-7PVJizZaTw4T96FA-I65dA==/oat/x86_64/base.odex --input-vdex-fd=-1 --output-vdex-fd=10 --swap-fd=11 --classpath-dir=/data/app/~~2pg1LK9oHzPENttQDAhT7w==/fr.echoid.app-7PVJizZaTw4T96FA-I65dA== --class-loader-context=PCL[]{} --compact-dex-level=none --instruction-set=x86_64 --instruction-set-features=default --instruction-set-variant=x86_64 --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:36 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m
+01-02 15:01:08.919 I/dex2oat64( 6868): /apex/com.android.art/bin/dex2oat64 --input-vdex-fd=-1 --output-vdex-fd=10 --classpath-dir=/data/app/~~2pg1LK9oHzPENttQDAhT7w==/fr.echoid.app-7PVJizZaTw4T96FA-I65dA== --class-loader-context=PCL[]{} --compact-dex-level=none --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info
+01-02 15:01:09.360 I/MediaProvider( 3923): Invalidating LocalCallingIdentity cache for package fr.echoid.app. Reason: package android.intent.action.PACKAGE_ADDED
+01-02 15:01:09.361 I/GsaVoiceInteractionSrv( 3943): O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) }
+01-02 15:01:09.363 I/ActivityTaskManager( 3119): START u0 {act=android.intent.action.VIEW dat=echoid://ouvrir flg=0x10000000 pkg=fr.echoid.app cmp=fr.echoid.app/.Ecran (has extras)} from uid 2000
+01-02 15:01:09.426 E/AppHibernationService( 3119): Package fr.echoid.app is not installed for user 0
+01-02 15:01:09.426 E/AppHibernationService( 3119): Package fr.echoid.app is not installed for any user
+01-02 15:01:09.512 W/fr.echoid.app( 6882): Unexpected CPU variant for X86 using defaults: x86_64
+01-02 15:01:09.606 I/ActivityManager( 3119): Start proc 6882:fr.echoid.app/u0a146 for pre-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 15:01:10.469 I/cr_VariationsUtils( 6882): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed_new"
+01-02 15:01:10.469 I/cr_VariationsUtils( 6882): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed"
+01-02 15:01:11.548 I/FontLog ( 3617): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 15:01:11.548 W/GCM     ( 3617): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 15:01:11.555 W/GCM     ( 3617): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 15:01:11.684 I/fr.echoid.app( 6882): Background young concurrent copying GC freed 9578(859KB) AllocSpace objects, 3(124KB) LOS objects, 91% free, 2336KB/26MB, paused 26us,11us total 171.501ms
+01-02 15:01:12.248 I/ActivityTaskManager( 3119): Displayed fr.echoid.app/.Ecran: +2s840ms
+01-02 15:01:13.158 W/InputManager-JNI( 3119): Input channel object 'c4e9d08 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 15:01:14.434 I/WM-WorkerWrapper( 6015): Worker result SUCCESS for Work [ id=f4022977-f997-4af9-9f8a-f1733797c37e, tags={ MDD.MAINTENANCE.PERIODIC.GCM.TASK, com.google.android.libraries.mdi.download.workmanager.workers.PeriodicWorker } ]
+01-02 15:01:14.532 I/RecoverableKeyStoreGms( 4102): [RecoverableKeyStoreGmsInitOperation] Enabling com.google.android.gms.auth.folsom.service.GcmReceiverService.
+01-02 15:01:14.613 I/AndroidRuntime( 7439): VM exiting with result code 0, cleanup skipped.
+01-02 15:01:15.200 I/BugleNetwork( 6015): NewLightTickleFcmHandler: Handling firebase new token
+01-02 15:01:15.252 I/GCM-GMS ( 4102): Scheduling task to register GMS
+01-02 15:01:15.341 I/AlarmManager( 3617): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 114306]
+01-02 15:01:15.375 I/NewModuleOp( 4102): Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+01-02 15:01:15.375 I/LPGcmTaskChimeraService( 4102): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 15:01:15.534 I/BugleNetwork( 6015): NewLightTickleFcmHandler: Handling firebase new token
+01-02 15:01:15.538 I/BugleNetwork( 6015): NewLightTickleFcmHandler: Successfully handled firebase new token.
+01-02 15:01:15.540 I/BugleNetwork( 6015): NewLightTickleFcmHandler: Successfully handled firebase new token.
+01-02 15:01:15.845 I/AlarmManager( 3617): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 627493]
+01-02 15:01:15.900 I/AlarmManager( 3617): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 627548]
+01-02 15:01:15.942 I/AlarmManager( 3617): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 627589]
+01-02 15:01:16.482 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 98 [CONTEXT service_id=218 ]
+01-02 15:01:16.507 I/AlarmManager( 3617): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 128156]
+01-02 15:01:16.515 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 100 uptime_millis: 100 exec_start_elapsed_seconds: 98 [CONTEXT service_id=218 ]
+01-02 15:01:16.570 I/RecoverableKeyStoreGms( 4102): [RecoverableKeyStoreGmsInitOperation] com.google.android.gms.auth.folsom.service.GcmReceiverService is already enabled. Ignore.
+01-02 15:01:16.607 I/GCM-GMS ( 4102): Registering GMS 745476177629
+01-02 15:01:16.701 I/GCM-GMS ( 4102): Scheduling task to register GMS
+01-02 15:01:16.733 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 98 [CONTEXT service_id=218 ]
+01-02 15:01:16.770 I/AndroidRuntime( 7686): VM exiting with result code 0, cleanup skipped.
+01-02 15:01:17.175 I/GCM-GMS ( 4102): Got GMS registration
+01-02 15:01:17.185 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 597 uptime_millis: 597 exec_start_elapsed_seconds: 98 [CONTEXT service_id=218 ]
+01-02 15:01:17.343 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 98 [CONTEXT service_id=218 ]
+01-02 15:01:17.410 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 88 uptime_millis: 88 exec_start_elapsed_seconds: 98 [CONTEXT service_id=218 ]
+01-02 15:01:17.467 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 99 [CONTEXT service_id=218 ]
+01-02 15:01:17.467 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 99 [CONTEXT service_id=218 ]
+01-02 15:01:17.497 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 64 uptime_millis: 64 exec_start_elapsed_seconds: 99 [CONTEXT service_id=218 ]
+01-02 15:01:17.556 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 99 [CONTEXT service_id=218 ]
+01-02 15:01:17.584 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 36 uptime_millis: 36 exec_start_elapsed_seconds: 99 [CONTEXT service_id=218 ]
+01-02 15:01:17.674 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 99 [CONTEXT service_id=218 ]
+01-02 15:01:17.690 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 41 uptime_millis: 41 exec_start_elapsed_seconds: 99 [CONTEXT service_id=218 ]
+01-02 15:01:17.716 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 237 uptime_millis: 237 exec_start_elapsed_seconds: 99 [CONTEXT service_id=218 ]
+01-02 15:01:20.180 I/RecoverableKeyStoreGms( 4102): [RecoverableKeyStoreGmsInitOperation] com.google.android.gms.auth.folsom.service.GcmReceiverService is already enabled. Ignore.
+01-02 15:01:20.581 W/BroadcastQueue( 3119): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+01-02 15:01:20.582 W/BroadcastQueue( 3119): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+01-02 15:01:20.582 W/BroadcastQueue( 3119): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+01-02 15:01:20.582 W/BroadcastQueue( 3119): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+01-02 15:01:20.590 W/BroadcastQueue( 3119): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+01-02 15:01:20.591 W/BroadcastQueue( 3119): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+01-02 15:01:20.737 I/MediaProvider( 3923): Begin Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:fr.echoid.app flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+01-02 15:01:20.739 I/MediaProvider( 3923): End Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED dat=package:fr.echoid.app flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+01-02 15:01:20.741 W/BroadcastQueue( 3119): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+01-02 15:01:20.742 W/BroadcastQueue( 3119): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+01-02 15:01:20.742 W/BroadcastQueue( 3119): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+01-02 15:01:20.742 W/BroadcastQueue( 3119): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+01-02 15:01:21.078 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 102 [CONTEXT service_id=218 ]
+01-02 15:01:21.095 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 25 uptime_millis: 25 exec_start_elapsed_seconds: 102 [CONTEXT service_id=218 ]
+01-02 15:01:21.100 I/Authzen ( 4102): [AuthZenEventHandler] Handling event: com.google.android.gms.gcm.REGISTERED
+01-02 15:01:21.103 I/GCoreUlr( 3617): GCM registration ID changed: Intent { act=com.google.android.gms.gcm.REGISTERED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/com.google.android.location.reporting.service.GcmRegistrationReceiver (has extras) }
+01-02 15:01:21.174 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 102 [CONTEXT service_id=218 ]
+01-02 15:01:21.182 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 11 uptime_millis: 11 exec_start_elapsed_seconds: 102 [CONTEXT service_id=218 ]
+01-02 15:01:21.216 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 102 [CONTEXT service_id=218 ]
+01-02 15:01:21.224 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 23 uptime_millis: 23 exec_start_elapsed_seconds: 102 [CONTEXT service_id=218 ]
+01-02 15:01:21.336 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 102 [CONTEXT service_id=218 ]
+01-02 15:01:21.578 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 279 uptime_millis: 279 exec_start_elapsed_seconds: 102 [CONTEXT service_id=218 ]

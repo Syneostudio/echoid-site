@@ -1,0 +1,6 @@
+  87 s  Android 12 (31), WebView 91.0.4472.114, Google 22.50.14 (190800-499278674), Chrome 91.0.4472.114, dictée googletts.google-speech-apk_20210729.00_p0.387528199.tnt
+  87 s  oui   elle s’installe : Success
+
+  87 s  — le vrai chemin, depuis le site
+  92 s        Chrome a déjà le droit d’installer : REQUEST_INSTALL_PACKAGES: allow
+  93 s  oui   la vraie 1.0 est là, comme sur son téléphone : Success
