@@ -384,3 +384,12 @@
 01-02 14:54:28.935 I/ImeTracker( 3391): fr.echoid.app:27ee6f18: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
 01-02 14:54:28.935 I/ImeTracker( 3391): fr.echoid.app:27ee6f18: onCancelled at PHASE_SERVER_SHOULD_HIDE
 01-02 14:54:28.944 I/GoogleInputMethodService( 4273): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=0 fieldName=null extras=null}, false)
+01-02 14:54:33.843 E/ActivityTaskManager( 3391): setVisibility=false while transition is not collecting or finishing ActivityRecord{cc1c71d u0 fr.echoid.app/.Ecran t11} caller=com.android.server.wm.ActivityRecord.setVisibility:5287 com.android.server.wm.ActivityRecord.makeInvisible:6077 com.android.server.wm.EnsureActivitiesVisibleHelper.setActivityVisibilityState:226 com.android.server.wm.EnsureActivitiesVisibleHelper.process:144 com.android.server.wm.TaskFragment.updateActivityVisibilities:1157 com.android.server.wm.Task.lambda$ensureActivitiesVisible$20:4878 com.android.server.wm.Task.$r8$lambda$glAS06h6u0gde7lZWW7SuxTbP1w:0 com.android.server.wm.Task$$ExternalSyntheticLambda16.accept:0 
+01-02 14:54:41.871 I/AndroidRuntime(10051): Using default boot image
+01-02 14:54:41.871 I/AndroidRuntime(10051): Leaving lock profiling enabled
+01-02 14:54:46.755 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 225 [CONTEXT service_id=218 ]
+01-02 14:54:46.758 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 58 uptime_millis: 58 exec_start_elapsed_seconds: 225 [CONTEXT service_id=218 ]
+01-02 14:54:47.218 I/AndroidRuntime(10163): Using default boot image
+01-02 14:54:47.218 I/AndroidRuntime(10163): Leaving lock profiling enabled
+01-02 14:54:49.558 I/AndroidRuntime(10192): Using default boot image
+01-02 14:54:49.558 I/AndroidRuntime(10192): Leaving lock profiling enabled
