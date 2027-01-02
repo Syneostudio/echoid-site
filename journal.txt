@@ -1,0 +1,16 @@
+01-02 14:09:43.951 I/        (    0): AVX version of gcm_enc/dec engaged.
+01-02 14:09:52.908 I/AndroidRuntime(  349): Using default boot image
+01-02 14:09:52.908 I/AndroidRuntime(  349): Leaving lock profiling enabled
+01-02 14:09:55.772 W/PackageParsing(  534): Ignoring duplicate uses-permissions/uses-permissions-sdk-m: com.google.android.c2dm.permission.RECEIVE in package: com.google.android.gm at: Binary XML file line #309
+01-02 14:10:06.674 I/AndroidRuntime( 1001): VM exiting with result code 0, cleanup skipped.
+01-02 14:10:17.249 I/AndroidRuntime( 3017): Using default boot image
+01-02 14:10:17.249 I/AndroidRuntime( 3017): Leaving lock profiling enabled
+01-02 14:10:19.322 I/AndroidRuntime( 3316): VM exiting with result code 0, cleanup skipped.
+01-02 14:10:33.690 I/GCM-GMS ( 4175): Scheduling task to register GMS
+01-02 14:10:40.013 I/SyncIntentOperation( 4175): Setting component enabled: com.google.android.gms.chromesync.sync.GcmBroadcastReceiver [CONTEXT service_id=80 ]
+01-02 14:10:40.947 E/WakeLock( 3807): GCM_HB_ALARM release without a matched acquire!
+01-02 14:10:40.947 W/WakeLock( 3807): GCM_HB_ALARM counter does not exist
+01-02 14:10:41.558 I/AlarmManager( 3807): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 65648]
+01-02 14:10:41.848 E/WakeLock( 3807): GCM_HB_ALARM release without a matched acquire!
+01-02 14:10:41.848 W/WakeLock( 3807): GCM_HB_ALARM counter does not exist
+01-02 14:10:42.382 E/constellation( 4175): [event_manager] Couldn't get GCM token
