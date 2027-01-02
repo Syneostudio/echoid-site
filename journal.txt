@@ -534,3 +534,17 @@
 01-02 14:14:56.036 I/AndroidRuntime( 8585): Leaving lock profiling enabled
 01-02 14:14:59.626 I/AndroidRuntime( 8711): Using default boot image
 01-02 14:14:59.626 I/AndroidRuntime( 8711): Leaving lock profiling enabled
+01-02 14:15:02.560 I/AndroidRuntime( 8756): Using default boot image
+01-02 14:15:02.560 I/AndroidRuntime( 8756): Leaving lock profiling enabled
+01-02 14:15:05.124 I/AndroidRuntime( 8784): Using default boot image
+01-02 14:15:05.124 I/AndroidRuntime( 8784): Leaving lock profiling enabled
+01-02 14:15:07.746 I/AndroidRuntime( 8813): Using default boot image
+01-02 14:15:07.746 I/AndroidRuntime( 8813): Leaving lock profiling enabled
+01-02 14:15:10.333 I/AndroidRuntime( 8841): Using default boot image
+01-02 14:15:10.333 I/AndroidRuntime( 8841): Leaving lock profiling enabled
+01-02 14:15:12.936 I/AndroidRuntime( 8870): Using default boot image
+01-02 14:15:12.936 I/AndroidRuntime( 8870): Leaving lock profiling enabled
+01-02 14:15:15.546 I/AndroidRuntime( 8897): Using default boot image
+01-02 14:15:15.546 I/AndroidRuntime( 8897): Leaving lock profiling enabled
+01-02 14:15:21.110 I/NetworkScheduler.Stats( 7617): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 338 [CONTEXT service_id=218 ]
+01-02 14:15:21.115 I/NetworkScheduler.Stats( 7617): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 50 uptime_millis: 50 exec_start_elapsed_seconds: 338 [CONTEXT service_id=218 ]
