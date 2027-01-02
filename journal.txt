@@ -113,3 +113,24 @@
 01-02 14:45:22.892 I/Authzen ( 3246): [AuthZenEventHandler] Handling event: com.google.android.gms.gcm.REGISTERED
 01-02 14:45:23.072 I/GCoreUlr( 2765): GCM registration ID changed: Intent { act=com.google.android.gms.gcm.REGISTERED flg=0x10 xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/com.google.android.location.reporting.service.GcmRegistrationReceiver (has extras) }
 01-02 14:45:23.372 I/AppsFilter( 2271): interaction: PackageSetting{59699d4 fr.echoid.app/10216} -> PackageSetting{e6cffb5 com.google.android.settings.intelligence/10136} BLOCKED
+01-02 14:45:27.722 I/ActivityManager( 2271): Killing 5299:com.android.chrome:privileged_process0/u0a160 (adj 0): stop com.android.chrome due to from pid 5848
+01-02 14:45:27.760 I/ActivityManager( 2271): Killing 5237:com.android.chrome/u0a160 (adj 0): stop com.android.chrome due to from pid 5848
+01-02 14:45:28.746 I/AppsFilter( 2271): interaction: PackageSetting{59699d4 fr.echoid.app/10216} -> PackageSetting{8bc56ae com.google.android.youtube/10152} BLOCKED
+01-02 14:45:28.746 I/AppsFilter( 2271): interaction: PackageSetting{59699d4 fr.echoid.app/10216} -> PackageSetting{e279c33 com.google.android.apps.maps/10159} BLOCKED
+01-02 14:45:30.129 I/NetworkScheduler.Stats( 2765): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 148 [CONTEXT service_id=218 ]
+01-02 14:45:31.047 I/ActivityTaskManager( 2271): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 cmp=fr.echoid.app/.Ecran} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=2
+01-02 14:45:31.492 I/NetworkScheduler.Stats( 2765): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 3398 uptime_millis: 3398 exec_start_elapsed_seconds: 148 [CONTEXT service_id=218 ]
+01-02 14:45:32.441 I/ImeTracker( 2271): fr.echoid.app:9b8c20f6: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 14:45:32.457 I/ImeTracker( 5098): fr.echoid.app:9b8c20f6: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 14:45:32.479 I/GoogleInputMethodService( 3015): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 14:45:32.484 W/PackageConfigPersister( 2271): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 14:45:33.966 W/NetworkScheduler( 2765): Immediate task was not started com.google.android.gms/.tapandpay.gcmtask.TapAndPayGcmTaskService{u=0 tag="hce.dynamic_aid_registration.oneoff" trigger=window{start=0s,end=1s,earliest=-2s,latest=-1s} requirements=[NET_ANY,PREFERRED_CHARGING] attributes=[] scheduled=-2s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=PENDING retries=0 client_lib=GMS_TASK_SCHEDULER-252635000}. Rescheduling immediate tasks can cause excessive battery drain.
+01-02 14:45:34.104 I/AppsFilter( 2271): interaction: PackageSetting{59699d4 fr.echoid.app/10216} -> PackageSetting{15792f0 com.google.android.apps.messaging/10146} BLOCKED
+01-02 14:45:34.109 I/AppsFilter( 2271): interaction: PackageSetting{59699d4 fr.echoid.app/10216} -> PackageSetting{7a24b38 com.google.android.apps.safetyhub/10137} BLOCKED
+01-02 14:45:37.975 I/fr.echoid.app( 5098): Background concurrent mark compact GC freed 1565KB AllocSpace bytes, 4(144KB) LOS objects, 49% free, 1765KB/3531KB, paused 69us,51.827ms total 520.168ms
+01-02 14:45:42.274 I/AppsFilter( 2271): interaction: PackageSetting{59699d4 fr.echoid.app/10216} -> PackageSetting{40a9c83 com.google.android.apps.messaging/10146} BLOCKED
+01-02 14:45:44.734 I/AppsFilter( 2271): interaction: PackageSetting{59699d4 fr.echoid.app/10216} -> PackageSetting{3c9ca21 com.google.android.apps.messaging/10146} BLOCKED
+01-02 14:45:44.736 I/AppsFilter( 2271): interaction: PackageSetting{59699d4 fr.echoid.app/10216} -> PackageSetting{73d4d34 com.google.android.apps.safetyhub/10137} BLOCKED
+01-02 14:45:45.754 I/AppsFilter( 2271): interaction: PackageSetting{59699d4 fr.echoid.app/10216} -> PackageSetting{afbcad0 com.google.android.apps.safetyhub/10137} BLOCKED
+01-02 14:45:46.125 I/ActivityManager( 2271): Killing 5986:com.android.chrome:privileged_process0/u0a160 (adj 200): stop com.android.chrome due to from pid 6548
+01-02 14:45:46.151 I/ActivityManager( 2271): Killing 5903:com.android.chrome/u0a160 (adj 200): stop com.android.chrome due to from pid 6548
