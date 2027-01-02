@@ -129,3 +129,9 @@ INFO         | Changing locale to fr-FR
 INFO         | Restarting framework.
 INFO         | Created VkInstance:0x564e91fac000 for application:'' engine:''.
 INFO         | Destroyed VkInstance:0x564e91fac000 for application:'' engine:''.
+INFO         | Created VkInstance:0x564e8333a000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x564e8333a000 for application:'' engine:''.
+dlopen "libcuda.so" failed!
+dlopen "libcuda.so" failed!
+dlopen "libcuda.so" failed!
+Failed to call cuInit, cannot use nvidia cuvid decoder for h264 stream
