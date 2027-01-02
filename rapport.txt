@@ -2,3 +2,4 @@
   90 s  oui   elle s’installe : Success
 
   90 s  — enquête : la touche retour
+ 113 s        au départ : 0 dans [auto_toplevel:/?exemple], a été touchée : true, longueur 1, état null
