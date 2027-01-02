@@ -6,3 +6,4 @@
  170 s        2 : {"prete":true,"noir":[4168,4168],"chargee":4206,"cadre":0,"lumiere":541}
  195 s        3 : {"prete":true,"noir":[3924,3924],"chargee":3933,"cadre":0,"lumiere":541}
  224 s        4 : {"prete":true,"noir":[5721,5721],"chargee":6990,"cadre":0,"lumiere":541}
+ 248 s        5 : {"prete":true,"noir":[4766,4766],"chargee":4909,"cadre":0,"lumiere":541}
