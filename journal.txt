@@ -548,3 +548,6 @@
 01-02 14:15:15.546 I/AndroidRuntime( 8897): Leaving lock profiling enabled
 01-02 14:15:21.110 I/NetworkScheduler.Stats( 7617): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 338 [CONTEXT service_id=218 ]
 01-02 14:15:21.115 I/NetworkScheduler.Stats( 7617): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 50 uptime_millis: 50 exec_start_elapsed_seconds: 338 [CONTEXT service_id=218 ]
+01-02 14:15:26.160 I/NetworkScheduler.Stats( 7617): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 343 [CONTEXT service_id=218 ]
+01-02 14:15:26.161 W/TapAndPay( 7617): 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-02 14:15:26.165 I/NetworkScheduler.Stats( 7617): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 19 uptime_millis: 19 exec_start_elapsed_seconds: 343 [CONTEXT service_id=218 ]
