@@ -334,3 +334,6 @@
 01-02 13:51:27.867 I/NetworkScheduler.Stats( 9309): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
 01-02 13:51:27.890 W/TapAndPay( 9309): 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
 01-02 13:51:27.908 I/NetworkScheduler.Stats( 9309): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 102 uptime_millis: 102 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+01-02 13:51:35.349 I/AndroidRuntime(10719): Using default boot image
+01-02 13:51:35.349 I/AndroidRuntime(10719): Leaving lock profiling enabled
+01-02 13:51:39.922 I/A       ( 5419): NGA Sync: MDD Task: MDD.MAINTENANCE.PERIODIC.GCM.TASK done.
