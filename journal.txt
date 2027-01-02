@@ -209,3 +209,4 @@
 01-02 14:04:24.756 I/LPGcmTaskChimeraService( 3678): Scheduling sync task. [CONTEXT service_id=167 ]
 01-02 14:04:37.679 I/NetworkScheduler.Stats( 3283): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 159 [CONTEXT service_id=218 ]
 01-02 14:04:37.682 I/NetworkScheduler.Stats( 3283): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 5 uptime_millis: 5 exec_start_elapsed_seconds: 159 [CONTEXT service_id=218 ]
+01-02 14:05:17.625 I/AppsFilter( 2763): interaction: PackageSetting{a8d3bbc fr.echoid.app/10216} -> PackageSetting{8b1e7d0 com.google.android.settings.intelligence/10135} BLOCKED
