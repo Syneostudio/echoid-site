@@ -196,3 +196,5 @@
 01-02 13:45:18.234 I/NetworkScheduler.Stats( 2994): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 140 [CONTEXT service_id=218 ]
 01-02 13:45:18.288 I/NetworkScheduler.Stats( 2994): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 90 uptime_millis: 90 exec_start_elapsed_seconds: 140 [CONTEXT service_id=218 ]
 01-02 13:45:19.782 I/LPGcmTaskChimeraService( 3264): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 13:45:26.165 I/NetworkScheduler.Stats( 2994): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 148 [CONTEXT service_id=218 ]
+01-02 13:45:26.168 I/NetworkScheduler.Stats( 2994): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 7 uptime_millis: 7 exec_start_elapsed_seconds: 148 [CONTEXT service_id=218 ]
