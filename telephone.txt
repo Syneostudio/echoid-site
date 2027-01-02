@@ -139,3 +139,10 @@ INFO         | Created VkInstance:0x5611a39f3800 for application:'' engine:''.
 INFO         | Destroyed VkInstance:0x5611a39f3800 for application:'' engine:''.
 INFO         | Created VkInstance:0x5611a39f3800 for application:'Chromium' engine:''.
 INFO         | Created VkDevice:0x561198f4a000 for application:'Chromium' instance:0x5611a39f3800. ASTC emulation:on CPU decoding:off. Protected memory:off
+INFO         | Destroyed VkDevice:0x561198f4a000
+INFO         | Destroyed VkInstance:0x5611a39f3800 for application:'Chromium' engine:''.
+ERROR        | bad color buffer handle 587
+INFO         | Created VkInstance:0x5611b42a5000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x5611b42a5000 for application:'' engine:''.
+INFO         | Created VkInstance:0x5611b42a5000 for application:'Chromium' engine:''.
+INFO         | Created VkDevice:0x5611907f3000 for application:'Chromium' instance:0x5611b42a5000. ASTC emulation:on CPU decoding:off. Protected memory:off
