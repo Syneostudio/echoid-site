@@ -5,3 +5,11 @@
   96 s        Success
  119 s  oui   la 1.0 reçoit les alertes
  122 s  oui   la 1.1 prend sa place : Success
+ 130 s  oui   Chrome montre la page
+ 130 s        {"venu":"android-app://fr.echoid.app/","adresse":"http://localhost:4180/?exemple&fige","plein":true,"ecran":[412,843,1.3125,915],"pont":false,"accord":"granted","ou":"https://fcm.googleapis.com/fcm/send/ecsy","longueurs":[87,22,87],"tablette":false,"lien":43}
+ 130 s        pile : Task{5b84bd5 #8 type=standard A=10217:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tra < Hist  #1: u0 com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabActivity t8} < Hist  #0: u0 fr.echoid.app/.Ecran t8} < Hist  #1: u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5} < Task{5b84bd5 #8 type=standard A=10217:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tra
+ 130 s  oui   même adresse chez Google, accord gardé, lien rendu
+
+ 130 s  — Chrome montre : la première fois
+ 140 s  oui   le téléphone demande l’accord
+ 146 s  oui   la page s’ouvre
