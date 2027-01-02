@@ -11,3 +11,4 @@
   95 s  oui   « retour » quitte ECHOID
 
   95 s  5 réussis, 0 ratés
+fini
