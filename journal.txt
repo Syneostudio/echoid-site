@@ -134,3 +134,24 @@
 01-02 14:45:45.754 I/AppsFilter( 2271): interaction: PackageSetting{59699d4 fr.echoid.app/10216} -> PackageSetting{afbcad0 com.google.android.apps.safetyhub/10137} BLOCKED
 01-02 14:45:46.125 I/ActivityManager( 2271): Killing 5986:com.android.chrome:privileged_process0/u0a160 (adj 200): stop com.android.chrome due to from pid 6548
 01-02 14:45:46.151 I/ActivityManager( 2271): Killing 5903:com.android.chrome/u0a160 (adj 200): stop com.android.chrome due to from pid 6548
+01-02 14:45:46.738 I/ActivityManager( 2271): Killing 5098:fr.echoid.app/u0a216 (adj 700): kill background
+01-02 14:45:46.846 I/WindowManager( 2271): WIN DEATH: Window{218ee07 u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:45:46.943 W/UsageStatsService( 2271): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 193751105)
+01-02 14:45:50.493 I/ActivityTaskManager( 2271): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 cmp=fr.echoid.app/.Ecran} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=2
+01-02 14:45:50.887 I/fr.echoid.app( 6641): Late-enabling -Xcheck:jni
+01-02 14:45:50.915 I/fr.echoid.app( 6641): Using CollectorTypeCMC GC.
+01-02 14:45:50.915 W/fr.echoid.app( 6641): Unexpected CPU variant for x86: x86_64.
+01-02 14:45:50.915 W/fr.echoid.app( 6641): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+01-02 14:45:50.964 I/ActivityManager( 2271): Start proc 6641:fr.echoid.app/u0a216 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:45:51.426 I/fr.echoid.app( 6641): AssetManager2(0x7be4f0e9e758) locale list changing from [] to [fr-FR]
+01-02 14:45:51.694 I/fr.echoid.app( 6641): AssetManager2(0x7be4f0ea0378) locale list changing from [] to [fr-FR]
+01-02 14:45:53.245 I/ActivityTaskManager( 2271): Displayed fr.echoid.app/.Ecran for user 0: +3s507ms
+01-02 14:45:53.273 I/ImeTracker( 2271): fr.echoid.app:ca93c386: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 14:45:53.276 I/ImeTracker( 6641): fr.echoid.app:ca93c386: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 14:45:53.286 I/GoogleInputMethodService( 3015): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 14:45:53.293 W/PackageConfigPersister( 2271): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 14:45:55.879 I/fr.echoid.app( 6641): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+01-02 14:46:05.569 I/ActivityManager( 2271): Killing 6794:com.android.chrome:privileged_process0/u0a160 (adj 0): stop com.android.chrome due to from pid 7070
+01-02 14:46:05.672 I/ActivityManager( 2271): Killing 6692:com.android.chrome/u0a160 (adj 0): stop com.android.chrome due to from pid 7070
+01-02 14:46:05.828 I/AndroidRuntime( 6918): VM exiting with result code 0, cleanup skipped.
+01-02 14:46:06.155 I/AppsFilter( 2271): interaction: PackageSetting{59699d4 fr.echoid.app/10216} -> PackageSetting{8933a56 com.google.android.apps.messaging/10146} BLOCKED
