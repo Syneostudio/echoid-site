@@ -354,3 +354,17 @@
 01-02 13:50:42.559 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 40 uptime_millis: 40 exec_start_elapsed_seconds: 131 [CONTEXT service_id=218 ]
 01-02 13:50:46.371 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 135 [CONTEXT service_id=218 ]
 01-02 13:50:46.372 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 5 uptime_millis: 5 exec_start_elapsed_seconds: 135 [CONTEXT service_id=218 ]
+01-02 13:51:01.380 I/AlarmManager( 3133): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 750830]
+01-02 13:51:01.476 I/AlarmManager( 3133): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 750925]
+01-02 13:51:01.779 I/NotificationListener( 2993): received notification posted event - fr.echoid.app#UserHandle{0},category=-1
+01-02 13:51:06.371 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 155 [CONTEXT service_id=218 ]
+01-02 13:51:06.373 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 3 uptime_millis: 3 exec_start_elapsed_seconds: 155 [CONTEXT service_id=218 ]
+01-02 13:51:06.381 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 155 [CONTEXT service_id=218 ]
+01-02 13:51:06.386 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 7 uptime_millis: 7 exec_start_elapsed_seconds: 155 [CONTEXT service_id=218 ]
+01-02 13:51:10.525 I/AppsFilter( 2635): interaction: PackageSetting{81fb0cf fr.echoid.app/10217} -> PackageSetting{ca22251 com.google.android.settings.intelligence/10135} BLOCKED
+01-02 13:51:11.466 I/NotificationListener( 2993): received notification removed event - fr.echoid.app#UserHandle{0},category=-1
+01-02 13:51:14.241 I/AlarmManager( 3133): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 763690]
+01-02 13:51:14.287 I/AlarmManager( 3133): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 283735]
+01-02 13:51:14.524 I/NotificationListener( 2993): received notification posted event - fr.echoid.app#UserHandle{0},category=-1
+01-02 13:51:17.862 I/AndroidRuntime( 7837): Using default boot image
+01-02 13:51:17.862 I/AndroidRuntime( 7837): Leaving lock profiling enabled
