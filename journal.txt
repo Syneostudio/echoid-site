@@ -1,0 +1,17 @@
+01-02 13:01:22.847 I/        (    0): AVX version of gcm_enc/dec engaged.
+01-02 13:01:34.468 W/PackageParsing(  534): Ignoring duplicate uses-permissions/uses-permissions-sdk-m: com.google.android.c2dm.permission.RECEIVE in package: com.google.android.gm at: Binary XML file line #309
+01-02 13:01:45.233 I/AndroidRuntime( 1000): VM exiting with result code 0, cleanup skipped.
+01-02 13:01:56.107 I/AndroidRuntime( 2951): Using default boot image
+01-02 13:01:56.107 I/AndroidRuntime( 2951): Leaving lock profiling enabled
+01-02 13:01:58.245 I/AndroidRuntime( 3265): VM exiting with result code 0, cleanup skipped.
+01-02 13:02:09.994 I/GCM-GMS ( 4302): Scheduling task to register GMS
+01-02 13:02:12.901 I/AlarmManager( 3757): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 60145]
+01-02 13:02:13.422 I/ActivityManager( 3020): Start proc 5569:com.android.imsserviceentitlement/u0a117 for broadcast {com.android.imsserviceentitlement/com.android.imsserviceentitlement.fcm.FcmRegistrationReceiver}
+01-02 13:02:13.479 E/WakeLock( 3757): GCM_HB_ALARM release without a matched acquire!
+01-02 13:02:13.479 W/WakeLock( 3757): GCM_HB_ALARM counter does not exist
+01-02 13:02:13.721 E/WakeLock( 3757): GCM_HB_ALARM release without a matched acquire!
+01-02 13:02:13.721 W/WakeLock( 3757): GCM_HB_ALARM counter does not exist
+01-02 13:02:14.670 I/SyncIntentOperation( 4302): Setting component enabled: com.google.android.gms.chromesync.sync.GcmBroadcastReceiver [CONTEXT service_id=80 ]
+01-02 13:02:19.576 I/NetworkScheduler.Stats( 3757): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 54 [CONTEXT service_id=218 ]
+01-02 13:02:20.026 E/constellation( 4302): [event_manager] Couldn't get GCM token
+01-02 13:02:21.062 I/NetworkScheduler.Stats( 3757): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 4083 uptime_millis: 4083 exec_start_elapsed_seconds: 54 [CONTEXT service_id=218 ]
