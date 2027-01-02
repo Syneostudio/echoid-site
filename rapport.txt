@@ -7,3 +7,6 @@
  156 s        3 : {"prete":true,"noir":[3336,3336],"lumiere":541}
  172 s        4 : {"prete":true,"noir":[2324,2324],"lumiere":541}
  190 s        5 : {"prete":true,"noir":[2108,2108],"lumiere":541}
+ 206 s        6 : {"prete":true,"noir":[3548,3548],"lumiere":541}
+
+ 211 s  1 réussis, 0 ratés

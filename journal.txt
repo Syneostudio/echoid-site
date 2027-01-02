@@ -252,3 +252,11 @@
 01-02 14:34:59.061 I/NetworkScheduler.Stats( 3062): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 179 [CONTEXT service_id=218 ]
 01-02 14:34:59.094 I/NetworkScheduler.Stats( 3062): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 46 uptime_millis: 46 exec_start_elapsed_seconds: 179 [CONTEXT service_id=218 ]
 01-02 14:34:59.531 I/fr.echoid.app( 8000): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+01-02 14:35:11.247 I/ActivityManager( 2563): Killing 8082:com.android.chrome:privileged_process0/u0a161 (adj 0): stop com.android.chrome due to from pid 8311
+01-02 14:35:11.248 I/ActivityManager( 2563): Killing 8026:com.android.chrome/u0a161 (adj 0): stop com.android.chrome due to from pid 8311
+01-02 14:35:13.730 I/ActivityTaskManager( 2563): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 cmp=fr.echoid.app/.Ecran} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=2
+01-02 14:35:15.214 I/NetworkScheduler.Stats( 3062): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 195 [CONTEXT service_id=218 ]
+01-02 14:35:15.279 I/NetworkScheduler.Stats( 3062): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 69 uptime_millis: 69 exec_start_elapsed_seconds: 195 [CONTEXT service_id=218 ]
+01-02 14:35:16.224 I/AppsFilter( 2563): interaction: PackageSetting{1a159e2 fr.echoid.app/10216} -> PackageSetting{f0d1f2f com.google.android.settings.intelligence/10137} BLOCKED
+01-02 14:35:18.490 I/NetworkScheduler.Stats( 3062): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 199 [CONTEXT service_id=218 ]
+01-02 14:35:18.496 I/NetworkScheduler.Stats( 3062): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 60 uptime_millis: 60 exec_start_elapsed_seconds: 199 [CONTEXT service_id=218 ]
