@@ -474,3 +474,16 @@
 01-02 13:35:17.797 I/GoogleInputMethodService( 5194): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
 01-02 13:36:07.053 I/NetworkScheduler.Stats(10311): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 401 [CONTEXT service_id=218 ]
 01-02 13:36:07.056 I/NetworkScheduler.Stats(10311): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 7 uptime_millis: 7 exec_start_elapsed_seconds: 401 [CONTEXT service_id=218 ]
+01-02 13:36:27.860 I/ActivityManager( 4381): Killing 13310:fr.echoid.app/u0a175 (adj 700): permissions revoked
+01-02 13:36:27.872 I/WindowManager( 4381): WIN DEATH: Window{52496f5 u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:36:27.872 W/InputManager-JNI( 4381): Input channel object '52496f5 fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 13:36:27.875 W/UsageStatsService( 4381): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 23183658)
+01-02 13:36:29.446 I/WindowManager( 4381):   Force removing ActivityRecord{ff63b1b u0 fr.echoid.app/.Ecran} t12}
+01-02 13:36:29.676 I/ActivityTaskManager( 4381): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} from uid 2000
+01-02 13:36:29.703 I/ActivityManager( 4381): Start proc 13698:fr.echoid.app/u0a175 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:36:29.738 I/fr.echoid.app(13698): Late-enabling -Xcheck:jni
+01-02 13:36:29.764 I/fr.echoid.app(13698): Using CollectorTypeCC GC.
+01-02 13:36:29.765 W/fr.echoid.app(13698): Unexpected CPU variant for x86: x86_64.
+01-02 13:36:29.765 W/fr.echoid.app(13698): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 13:36:29.797 W/ziparchive(13698): Unable to open '/data/app/~~s_5RHvjm6h9c2PCUWc9Kmg==/fr.echoid.app-hfTCGwrVMT8FLkJLSHvaqQ==/base.dm': No such file or directory
+01-02 13:36:29.797 W/ziparchive(13698): Unable to open '/data/app/~~s_5RHvjm6h9c2PCUWc9Kmg==/fr.echoid.app-hfTCGwrVMT8FLkJLSHvaqQ==/base.dm': No such file or directory
