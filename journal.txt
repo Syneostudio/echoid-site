@@ -1,0 +1,98 @@
+01-02 14:59:39.796 I/        (    0): AVX version of gcm_enc/dec engaged.
+01-02 14:59:49.149 I/AndroidRuntime(  336): Using default boot image
+01-02 14:59:49.149 I/AndroidRuntime(  336): Leaving lock profiling enabled
+01-02 14:59:55.162 W/PackageParsing(  529): Ignoring duplicate uses-permissions/uses-permissions-sdk-m: com.google.android.c2dm.permission.RECEIVE in package: com.google.android.gm at: Binary XML file line #334
+01-02 15:00:03.834 I/AndroidRuntime(  861): VM exiting with result code 0, cleanup skipped.
+01-02 15:00:19.534 I/GCM-GMS ( 1212): Scheduling task to register GMS
+01-02 15:00:20.237 I/SyncIntentOperation( 1212): Setting component enabled: com.google.android.gms.chromesync.sync.GcmBroadcastReceiver [CONTEXT service_id=80 ]
+01-02 15:00:20.296 I/AlarmManager( 1099): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 50708]
+01-02 15:00:20.343 E/GCM     ( 1099): Missing checkin config file
+01-02 15:00:20.343 E/GCM     ( 1099): Missing checkin config file
+01-02 15:00:20.429 W/GCM     ( 1099): GCM FAILED TO INITIALIZE - missing checkin
+01-02 15:00:20.429 E/WakeLock( 1099): GCM_HB_ALARM release without a matched acquire!
+01-02 15:00:20.429 W/WakeLock( 1099): GCM_HB_ALARM counter does not exist
+01-02 15:00:20.430 W/GCM     ( 1099): GCM FAILED TO INITIALIZE - missing checkin
+01-02 15:00:20.589 E/GCM     ( 1099): Missing checkin config file
+01-02 15:00:20.589 W/GCM     ( 1099): GCM FAILED TO INITIALIZE - missing checkin
+01-02 15:00:20.833 E/GCM     ( 1099): Missing checkin config file
+01-02 15:00:20.833 W/GCM     ( 1099): GCM FAILED TO INITIALIZE - missing checkin
+01-02 15:00:20.833 E/WakeLock( 1099): GCM_HB_ALARM release without a matched acquire!
+01-02 15:00:20.833 W/WakeLock( 1099): GCM_HB_ALARM counter does not exist
+01-02 15:00:21.053 W/BroadcastQueue(  529): Target SDK mismatch: receiver ActivityInfo{307e3c7 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=529, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 15:00:22.395 E/GCM     ( 1099): Missing checkin config file
+01-02 15:00:22.395 W/GCM     ( 1099): GCM FAILED TO INITIALIZE - missing checkin
+01-02 15:00:22.411 E/GCM     ( 1099): Missing checkin config file
+01-02 15:00:22.411 W/GCM     ( 1099): GCM FAILED TO INITIALIZE - missing checkin
+01-02 15:00:22.413 E/constellation( 1212): [event_manager] Couldn't get GCM token
+01-02 15:00:22.434 E/GCM     ( 1099): Missing checkin config file
+01-02 15:00:22.434 W/GCM     ( 1099): GCM FAILED TO INITIALIZE - missing checkin
+01-02 15:00:22.857 W/BroadcastQueue(  529): Target SDK mismatch: receiver ActivityInfo{aa50884 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=529, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 15:00:22.857 W/BroadcastQueue(  529): Target SDK mismatch: receiver ActivityInfo{8681d33 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=529, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 15:00:23.423 I/GCM-GMS ( 1212): Scheduling task to register GMS
+01-02 15:00:23.685 I/Icing   ( 1212): MaintenanceDriver: Registering all GCM Tasks.
+01-02 15:00:23.766 I/NewModuleOp( 1212): Enable component: com.google.android.gms.languageprofile.GcmReceiverService [CONTEXT service_id=167 ]
+01-02 15:00:23.769 I/NewModuleOp( 1212): Enable component: com.google.android.gms.languageprofile.GcmTaskService [CONTEXT service_id=167 ]
+01-02 15:00:23.769 I/NewModuleOp( 1212): Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+01-02 15:00:23.774 I/LPGcmTaskChimeraService( 1212): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 15:00:23.788 I/GCM-GMS ( 1212): Registering GMS for direct boot.
+01-02 15:00:23.989 I/GCM-GMS ( 1212): Registering GMS 745476177629
+01-02 15:00:24.004 E/GCM     ( 1099): Missing checkin config file
+01-02 15:00:24.004 W/GCM     ( 1099): GCM FAILED TO INITIALIZE - missing checkin
+01-02 15:00:24.005 E/GCM     ( 1099): Missing checkin config file
+01-02 15:00:24.005 W/GCM     ( 1099): GCM FAILED TO INITIALIZE - missing checkin
+01-02 15:00:24.013 W/GCM-GMS ( 1212): Failed to get registration: java.io.IOException: AUTHENTICATION_FAILED
+01-02 15:00:24.014 W/GCM-GMS ( 1212): Failed to get direct boot token: java.io.IOException: AUTHENTICATION_FAILED
+01-02 15:00:25.027 I/AndroidRuntime( 3048): Using default boot image
+01-02 15:00:25.027 I/AndroidRuntime( 3048): Leaving lock profiling enabled
+01-02 15:00:27.019 I/AndroidRuntime( 3309): VM exiting with result code 0, cleanup skipped.
+01-02 15:00:31.526 W/BroadcastQueue( 3119): Target SDK mismatch: receiver ActivityInfo{d095af7 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=3119, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 15:00:39.607 I/AlarmManager( 3617): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 69913]
+01-02 15:00:40.885 E/GCM     ( 3617): Missing checkin config file
+01-02 15:00:40.894 E/GCM     ( 3617): Missing checkin config file
+01-02 15:00:40.900 E/GCM     ( 3617): Missing checkin config file
+01-02 15:00:40.938 W/GCM     ( 3617): GCM FAILED TO INITIALIZE - missing checkin
+01-02 15:00:40.939 E/WakeLock( 3617): GCM_HB_ALARM release without a matched acquire!
+01-02 15:00:40.939 W/WakeLock( 3617): GCM_HB_ALARM counter does not exist
+01-02 15:00:40.950 W/GCM     ( 3617): GCM FAILED TO INITIALIZE - missing checkin
+01-02 15:00:40.996 W/GCM     ( 3617): GCM FAILED TO INITIALIZE - missing checkin
+01-02 15:00:41.471 I/GCM-GMS ( 4102): Scheduling task to register GMS
+01-02 15:00:42.697 E/GCM     ( 3617): Missing checkin config file
+01-02 15:00:42.697 W/GCM     ( 3617): GCM FAILED TO INITIALIZE - missing checkin
+01-02 15:00:42.697 E/WakeLock( 3617): GCM_HB_ALARM release without a matched acquire!
+01-02 15:00:42.697 W/WakeLock( 3617): GCM_HB_ALARM counter does not exist
+01-02 15:00:42.714 W/BroadcastQueue( 3119): Target SDK mismatch: receiver ActivityInfo{868e48c com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=3119, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 15:00:42.715 W/BroadcastQueue( 3119): Target SDK mismatch: receiver ActivityInfo{9608edb com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=3119, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 15:00:43.011 E/GCM     ( 3617): Missing checkin config file
+01-02 15:00:43.011 W/GCM     ( 3617): GCM FAILED TO INITIALIZE - missing checkin
+01-02 15:00:43.556 E/GCM     ( 3617): Missing checkin config file
+01-02 15:00:43.556 W/GCM     ( 3617): GCM FAILED TO INITIALIZE - missing checkin
+01-02 15:00:47.119 E/GCM     ( 3617): Missing checkin config file
+01-02 15:00:47.119 W/GCM     ( 3617): GCM FAILED TO INITIALIZE - missing checkin
+01-02 15:00:47.768 E/GCM     ( 3617): Missing checkin config file
+01-02 15:00:47.768 W/GCM     ( 3617): GCM FAILED TO INITIALIZE - missing checkin
+01-02 15:00:48.038 I/GCM-GMS ( 4102): Scheduling task to register GMS
+01-02 15:00:49.125 I/NewModuleOp( 4102): Enable component: com.google.android.gms.languageprofile.GcmReceiverService [CONTEXT service_id=167 ]
+01-02 15:00:49.126 I/NewModuleOp( 4102): Enable component: com.google.android.gms.languageprofile.GcmTaskService [CONTEXT service_id=167 ]
+01-02 15:00:49.126 I/NewModuleOp( 4102): Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+01-02 15:00:49.161 I/LPGcmTaskChimeraService( 4102): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 15:00:52.256 E/GCM     ( 3617): Missing checkin config file
+01-02 15:00:52.256 W/GCM     ( 3617): GCM FAILED TO INITIALIZE - missing checkin
+01-02 15:00:52.545 E/GCM     ( 3617): Missing checkin config file
+01-02 15:00:52.551 W/GCM     ( 3617): GCM FAILED TO INITIALIZE - missing checkin
+01-02 15:00:52.860 E/GCM     ( 3617): Missing checkin config file
+01-02 15:00:52.860 W/GCM     ( 3617): GCM FAILED TO INITIALIZE - missing checkin
+01-02 15:00:53.125 I/SubscribedFeeds( 4102): Setting ComponentInfo{com.google.android.gms/com.google.android.gms.subscribedfeeds.GcmReceiverService} to 1 [CONTEXT service_id=250 ]
+01-02 15:00:53.763 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 75 [CONTEXT service_id=218 ]
+01-02 15:00:53.764 I/GCM-GMS ( 4102): Registering GMS for direct boot.
+01-02 15:00:53.788 E/GCM     ( 3617): Missing checkin config file
+01-02 15:00:53.788 W/GCM     ( 3617): GCM FAILED TO INITIALIZE - missing checkin
+01-02 15:00:53.789 W/GCM-GMS ( 4102): Failed to get direct boot token: java.io.IOException: AUTHENTICATION_FAILED
+01-02 15:00:53.791 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 3 elapsed_millis: 39 uptime_millis: 39 exec_start_elapsed_seconds: 75 [CONTEXT service_id=218 ]
+01-02 15:00:53.815 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 75 [CONTEXT service_id=218 ]
+01-02 15:00:53.816 I/GCM-GMS ( 4102): Registering GMS 745476177629
+01-02 15:00:53.832 E/GCM     ( 3617): Missing checkin config file
+01-02 15:00:53.832 W/GCM     ( 3617): GCM FAILED TO INITIALIZE - missing checkin
+01-02 15:00:53.833 W/GCM-GMS ( 4102): Failed to get registration: java.io.IOException: AUTHENTICATION_FAILED
+01-02 15:00:53.837 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 3 elapsed_millis: 31 uptime_millis: 31 exec_start_elapsed_seconds: 75 [CONTEXT service_id=218 ]
+01-02 15:00:53.862 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 75 [CONTEXT service_id=218 ]
+01-02 15:00:53.868 I/NetworkScheduler.Stats( 3617): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 15 uptime_millis: 15 exec_start_elapsed_seconds: 75 [CONTEXT service_id=218 ]
