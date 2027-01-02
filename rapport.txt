@@ -20,3 +20,5 @@
  207 s        touché : null
  214 s        [21_06] Signal Wi-Fi excellent | Signal : bon | Batterie en charge : 100 %. | 100 % | Activé | Internet,AndroidWifi | Internet | Bluetooth. | Bluetooth | Désactivé | Lampe de poche | Ne pas déranger. | Ne pas déranger | Sam. 2 janv. | Système Android | Réduire | Configurer le clavier physique | Appuyer pour sélectionner la langue et la disposition | Notifications silencieuses | Console série activée | Les performances sont a
  230 s        touché : null
+ 236 s        [21_07] Signal Wi-Fi excellent | Signal : bon | Batterie en charge : 100 %. | 100 % | Activé | Internet,AndroidWifi | Internet | Bluetooth. | Bluetooth | Désactivé | Lampe de poche | Ne pas déranger. | Ne pas déranger | Sam. 2 janv. | Système Android | Réduire | Configurer le clavier physique | Appuyer pour sélectionner la langue et la disposition | Notifications silencieuses | Console série activée | Les performances sont a
+ 251 s        touché : null
