@@ -129,3 +129,5 @@ INFO         | Changing locale to fr-FR
 INFO         | Restarting framework.
 ERROR        | Failed to find ColorBuffer: 164
 ERROR        | Failed to bind to texture: invalid color buffer.
+ERROR        | Failed to find ColorBuffer: 142
+ERROR        | Failed to bind to texture: invalid color buffer.
