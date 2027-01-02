@@ -466,3 +466,20 @@
 01-02 13:25:06.366 I/NotificationListener( 2993): received notification removed event - fr.echoid.app#UserHandle{0},category=-1
 01-02 13:25:06.366 I/NotificationListener( 2993): received notification removed event - fr.echoid.app#UserHandle{0},category=-1
 01-02 13:25:06.367 I/NotificationListener( 2993): received notification removed event - fr.echoid.app#UserHandle{0},category=-1
+01-02 13:25:07.627 I/AndroidRuntime( 8797): VM exiting with result code 0, cleanup skipped.
+01-02 13:25:07.973 I/ActivityTaskManager( 2611): START u0 {flg=0x10000000 xflg=0x5 cmp=fr.echoid.app/.Ecran (has extras)} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 13:25:08.020 I/ActivityManager( 2611): Start proc 8983:fr.echoid.app/u0a217 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:25:08.052 I/fr.echoid.app( 8983): Late-enabling -Xcheck:jni
+01-02 13:25:08.083 I/fr.echoid.app( 8983): Using CollectorTypeCMC GC.
+01-02 13:25:08.083 W/fr.echoid.app( 8983): Unexpected CPU variant for x86: x86_64.
+01-02 13:25:08.083 W/fr.echoid.app( 8983): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+01-02 13:25:08.314 I/fr.echoid.app( 8983): AssetManager2(0x777c041745b8) locale list changing from [] to [fr-FR]
+01-02 13:25:08.346 I/fr.echoid.app( 8983): AssetManager2(0x777c04178438) locale list changing from [] to [fr-FR]
+01-02 13:25:09.787 I/ActivityTaskManager( 2611): Displayed fr.echoid.app/.Ecran for user 0: +1s868ms
+01-02 13:25:10.636 I/fr.echoid.app( 8983): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+01-02 13:25:10.833 I/NetworkScheduler.Stats( 3105): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 280 [CONTEXT service_id=218 ]
+01-02 13:25:10.967 I/NetworkScheduler.Stats( 3105): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 195 uptime_millis: 195 exec_start_elapsed_seconds: 280 [CONTEXT service_id=218 ]
+01-02 13:25:11.076 I/NetworkScheduler.Stats( 3105): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 280 [CONTEXT service_id=218 ]
+01-02 13:25:11.097 I/NetworkScheduler.Stats( 3105): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 43 uptime_millis: 43 exec_start_elapsed_seconds: 280 [CONTEXT service_id=218 ]
+01-02 13:25:12.512 I/AndroidRuntime( 9131): Using default boot image
+01-02 13:25:12.512 I/AndroidRuntime( 9131): Leaving lock profiling enabled

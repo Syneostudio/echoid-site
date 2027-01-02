@@ -60,3 +60,4 @@
  277 s  oui   « retour » quitte ECHOID, sans le rouvrir : com.google.android.apps.nexuslauncher/.NexusLauncherActivity
 
  277 s  — Chrome montre : les permettre
+ 291 s  RATÉ  la page sait qu’elles sont bloquées, et propose la touche : Une notification sur cet appareil jamais l’essentiel tout Un e-mail jamais le soir à chaque fois Les notifications, à partir de 8 h jusqu’à 20 h L’essentiel : messages, questions, et ce qui change auj
