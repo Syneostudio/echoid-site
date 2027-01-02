@@ -342,3 +342,27 @@
 01-02 13:55:23.809 I/LPGcmTaskChimeraService( 3142): Scheduling sync task. [CONTEXT service_id=167 ]
 01-02 13:55:30.783 I/NetworkScheduler.Stats( 2684): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 210 [CONTEXT service_id=218 ]
 01-02 13:55:30.788 I/NetworkScheduler.Stats( 2684): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 19 uptime_millis: 19 exec_start_elapsed_seconds: 210 [CONTEXT service_id=218 ]
+01-02 13:55:44.451 I/ActivityTaskManager( 2179): START u0 {flg=0x10000000 xflg=0x4 cmp=fr.echoid.app/.Secours (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=2
+01-02 13:55:45.023 I/ImeTracker( 2179): fr.echoid.app:dfdf2b2a: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 13:55:45.031 I/ImeTracker( 6219): fr.echoid.app:dfdf2b2a: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 13:55:45.035 I/GoogleInputMethodService( 2923): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 13:55:45.039 W/PackageConfigPersister( 2179): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 13:55:45.091 I/AlarmManager( 2684): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 824860]
+01-02 13:55:45.098 I/AlarmManager( 2684): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 344866]
+01-02 13:55:45.523 I/ImeTracker( 2179): fr.echoid.app:e829e8f7: onRequestHide at ORIGIN_SERVER reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR fromUser false
+01-02 13:55:45.525 I/GoogleInputMethodService( 2923): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 13:55:45.529 W/PackageConfigPersister( 2179): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 13:55:45.541 I/ImeTracker( 6219): fr.echoid.app:e829e8f7: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 13:55:48.414 I/AlarmManager( 2684): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 828183]
+01-02 13:55:48.441 I/AlarmManager( 2684): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 348205]
+01-02 13:55:48.464 I/AlarmManager( 2684): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 828234]
+01-02 13:55:48.687 I/NotificationListener( 2578): received notification posted event - fr.echoid.app#UserHandle{0},category=-1
+01-02 13:55:49.360 I/AppsFilter( 2179): interaction: PackageSetting{27ca90b fr.echoid.app/10216} -> PackageSetting{eff503d com.google.android.settings.intelligence/10135} BLOCKED
+01-02 13:55:50.867 E/StackScroll( 2420): Heads up view appearing 0|fr.echoid.app|1|message-103|10216 for ANIMATION_TYPE_ADD
+01-02 13:55:52.157 I/AndroidRuntime( 6842): Using default boot image
+01-02 13:55:52.157 I/AndroidRuntime( 6842): Leaving lock profiling enabled
+01-02 13:55:54.366 I/ActivityTaskManager( 2179): START u0 {act=fr.echoid.app.ALERTE.message-103 flg=0x10000000 xflg=0x4 cmp=fr.echoid.app/.Accueil (has extras)} with LAUNCH_SINGLE_TOP from uid 10216 (realCallingUid=10186) (BAL_ALLOW_NON_APP_VISIBLE_WINDOW [realCaller]) result code=0
+01-02 13:55:54.438 I/fr.echoid.app( 6219): AssetManager2(0x78f39df53958) locale list changing from [] to [fr-FR]
+01-02 13:55:54.481 I/ActivityTaskManager( 2179): START u0 {act=fr.echoid.app.ALERTE.message-103 flg=0x10400000 xflg=0x4 cmp=fr.echoid.app/.Secours (has extras)} with LAUNCH_SINGLE_TASK from uid 10216 (sr=96556714) (BAL_ALLOW_VISIBLE_WINDOW) result code=3
+01-02 13:55:54.493 W/ActivityTaskManager( 2179): Duplicate finish request for r=ActivityRecord{96556714 u0 fr.echoid.app/.Accueil t9 f}}
+01-02 13:55:54.519 I/NotificationListener( 2578): received notification removed event - fr.echoid.app#UserHandle{0},category=-1
