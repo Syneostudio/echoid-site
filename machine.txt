@@ -52,3 +52,18 @@ runner      2404  281 32.4 7400908 5309044 ?     Sl   14:31   9:00 /usr/local/li
 runner      2501  4.0  0.2 1067472 43040 ?       Sl   14:31   0:07 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
 root        1916  2.4  0.7 1439924 116224 ?      Sl   14:30   0:06 /tmp/provjobd1888425034
 runner      1983  0.9  0.8 274426456 135864 ?    Sl   14:30   0:02 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker sp
+[    6.822958] audit: type=1400 audit(1798900218.272:188): apparmor="DENIED" operation="capable" class="cap" profile="systemd-detect-virt" pid=1044 comm="systemd-detect-" capability=38  capname="perfmon"
+[    6.823219] audit: type=1400 audit(1798900218.272:189): apparmor="DENIED" operation="sendmsg" class="file" profile="systemd-detect-virt" name="/att/systemd-detect-virt/run/systemd/notify" pid=1044 comm="systemd-detect-" requested_mask="w" denied_mask="w" fsuid=0 ouid=0
+[    6.859695] ephemeral0: Can't lookup blockdev
+[    7.030173] block nvme0n1: No UUID available providing old NGUID
+[    7.077849] NET: Registered PF_QIPCRTR protocol family
+[    7.113589] loop0: detected capacity change from 0 to 8
+[    7.270359] audit: type=1400 audit(1798900218.719:190): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/usr/lib/snapd/snap-confine" pid=1272 comm="apparmor_parser"
+[    7.493570] audit: type=1400 audit(1798900218.942:191): apparmor="STATUS" operation="profile_load" profile="unconfined" name="docker-default" pid=1387 comm="apparmor_parser"
+[    7.663301] Initializing XFRM netlink socket
+[    7.674257] bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
+[    7.785109] systemd-fstab-generator[1648]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   16.394218] systemd-fstab-generator[1878]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   16.649349] Adding 3145724k swap on /swapfile.  Priority:-1 extents:23 across:153100288k SS
+[   49.209341] hv_balloon: Max. dynamic memory size: 16384 MB
+[   78.085549] kvm: kvm [2404]: vcpu0, guest rIP: 0xffffffff9ae03a51 Unhandled WRMSR(0xc0010007) = 0xffff
