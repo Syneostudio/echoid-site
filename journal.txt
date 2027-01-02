@@ -34,3 +34,18 @@
 01-02 14:34:32.543 I/SdkSandboxManager( 4278): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10174, mPackageName='fr.echoid.app'}
 01-02 14:34:32.871 I/ActivityManager( 4278): Force stopping fr.echoid.app appid=10174 user=0: from pid 5191
 01-02 14:34:33.800 I/ActivityTaskManager( 4278): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} from uid 2000
+01-02 14:34:38.462 I/Launcher.IconCache( 4806): Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:34:47.823 I/AlarmManager( 4950): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 142241]
+01-02 14:34:48.227 I/GCM-GMS ( 5209): Scheduling task to register GMS
+01-02 14:34:48.316 E/WakeLock( 4950): GCM_HB_ALARM release without a matched acquire!
+01-02 14:34:48.316 W/WakeLock( 4950): GCM_HB_ALARM counter does not exist
+01-02 14:34:48.426 E/WakeLock( 4950): GCM_HB_ALARM release without a matched acquire!
+01-02 14:34:48.426 W/WakeLock( 4950): GCM_HB_ALARM counter does not exist
+01-02 14:34:49.247 W/BroadcastQueue( 4278): Target SDK mismatch: receiver ActivityInfo{14ff665 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4278, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 14:34:49.369 W/BroadcastQueue( 4278): Target SDK mismatch: receiver ActivityInfo{9dc8b45 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4278, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 14:34:52.847 E/WakeLock( 4950): GCM_HB_ALARM release without a matched acquire!
+01-02 14:34:52.847 W/WakeLock( 4950): GCM_HB_ALARM counter does not exist
+01-02 14:34:52.891 E/WakeLock( 4950): GCM_HB_ALARM release without a matched acquire!
+01-02 14:34:52.891 W/WakeLock( 4950): GCM_HB_ALARM counter does not exist
+01-02 14:34:52.892 I/AlarmManager( 4950): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 153271]
+01-02 14:34:55.515 I/NetworkScheduler.Stats( 4950): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 145 [CONTEXT service_id=218 ]
