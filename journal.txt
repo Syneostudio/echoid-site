@@ -337,3 +337,11 @@
 01-02 13:51:35.349 I/AndroidRuntime(10719): Using default boot image
 01-02 13:51:35.349 I/AndroidRuntime(10719): Leaving lock profiling enabled
 01-02 13:51:39.922 I/A       ( 5419): NGA Sync: MDD Task: MDD.MAINTENANCE.PERIODIC.GCM.TASK done.
+01-02 13:51:51.836 I/NetworkScheduler.Stats( 9309): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 170 [CONTEXT service_id=218 ]
+01-02 13:51:51.839 I/NetworkScheduler.Stats( 9309): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 8 uptime_millis: 8 exec_start_elapsed_seconds: 170 [CONTEXT service_id=218 ]
+01-02 13:51:56.952 I/AlarmManager( 9309): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 735378]
+01-02 13:51:57.031 W/GCM     ( 9309): Invalid request, no callback for what: 3
+01-02 13:51:57.032 I/AlarmManager( 9309): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 735457]
+01-02 13:52:10.160 I/AlarmManager( 9309): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 748585]
+01-02 13:52:10.174 I/AlarmManager( 9309): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 308591]
+01-02 13:52:10.189 W/GCM     ( 9309): Invalid request, no callback for what: 3
