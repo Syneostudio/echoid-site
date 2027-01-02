@@ -460,3 +460,24 @@
 01-02 13:55:59.348 I/ActivityTaskManager( 4256): Displayed fr.echoid.app/.Ecran: +888ms
 01-02 13:55:59.372 I/GoogleInputMethodService( 5126): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
 01-02 13:55:59.843 W/InputManager-JNI( 4256): Input channel object '3a0318c Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:56:08.445 I/ActivityTaskManager( 4256): START u0 {act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=echoid://alertes/... flg=0x14000000 pkg=fr.echoid.app cmp=fr.echoid.app/.Accueil (has extras)} from uid 10125
+01-02 13:56:13.932 I/GoogleInputMethodService( 5126): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 13:56:18.895 I/ActivityManager( 4256): Force stopping fr.echoid.app appid=10175 user=0: clear data
+01-02 13:56:18.896 I/ActivityManager( 4256): Killing 13403:fr.echoid.app/u0a175 (adj 0): stop fr.echoid.app due to clear data
+01-02 13:56:18.898 W/ActivityTaskManager( 4256): Force removing ActivityRecord{e85f232 u0 fr.echoid.app/.Ecran} t13 f}}: app died, no saved state
+01-02 13:56:18.902 W/UsageStatsService( 4256): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 247863869)
+01-02 13:56:18.904 W/InputManager-JNI( 4256): Input channel object 'b62c3a7 fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 13:56:18.925 I/ActivityManager( 4256): Force stopping fr.echoid.app appid=10175 user=-1: clearApplicationUserData
+01-02 13:56:20.591 I/ActivityTaskManager( 4256): START u0 {act=android.intent.action.VIEW dat=echoid://ouvrir/... flg=0x10000000 pkg=fr.echoid.app cmp=fr.echoid.app/.Accueil (has extras)} from uid 2000
+01-02 13:56:20.633 I/Icing   ( 9359): doRemovePackageData fr.echoid.app
+01-02 13:56:20.728 I/ActivityManager( 4256): Start proc 13774:fr.echoid.app/u0a175 for next-top-activity {fr.echoid.app/fr.echoid.app.Accueil}
+01-02 13:56:20.731 I/fr.echoid.app(13774): Late-enabling -Xcheck:jni
+01-02 13:56:20.752 I/fr.echoid.app(13774): Using CollectorTypeCC GC.
+01-02 13:56:20.753 W/fr.echoid.app(13774): Unexpected CPU variant for x86: x86_64.
+01-02 13:56:20.753 W/fr.echoid.app(13774): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 13:56:20.995 W/ziparchive(13774): Unable to open '/data/app/~~PYdYxJDazW_YkQ9n4BnqBA==/fr.echoid.app-ZrK6TqqqDREf8zOVYwJpyQ==/base.dm': No such file or directory
+01-02 13:56:20.995 W/ziparchive(13774): Unable to open '/data/app/~~PYdYxJDazW_YkQ9n4BnqBA==/fr.echoid.app-ZrK6TqqqDREf8zOVYwJpyQ==/base.dm': No such file or directory
+01-02 13:56:21.577 I/AndroidRuntime(13799): Using default boot image
+01-02 13:56:21.577 I/AndroidRuntime(13799): Leaving lock profiling enabled
+01-02 13:56:22.655 W/InputManager-JNI( 4256): Input channel object '244365a Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:56:24.014 I/GoogleInputMethodService( 5126): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
