@@ -423,3 +423,14 @@
 01-02 14:12:31.649 I/AlarmManager( 3011): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 767427]
 01-02 14:12:31.963 I/NotificationListener( 2874): received notification posted event - fr.echoid.app#UserHandle{0},category=-1
 01-02 14:12:32.098 I/AlarmManager( 3011): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 767876]
+01-02 14:12:34.702 I/NetworkScheduler.Stats( 3011): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 170 [CONTEXT service_id=218 ]
+01-02 14:12:34.703 I/NetworkScheduler.Stats( 3011): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 6 uptime_millis: 6 exec_start_elapsed_seconds: 170 [CONTEXT service_id=218 ]
+01-02 14:12:41.767 I/NotificationListener( 2874): received notification removed event - fr.echoid.app#UserHandle{0},category=-1
+01-02 14:12:44.670 I/AlarmManager( 3011): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 780448]
+01-02 14:12:44.674 I/AlarmManager( 3011): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 300452]
+01-02 14:12:44.932 I/NotificationListener( 2874): received notification posted event - fr.echoid.app#UserHandle{0},category=-1
+01-02 14:12:47.884 I/AndroidRuntime( 7518): Using default boot image
+01-02 14:12:47.884 I/AndroidRuntime( 7518): Leaving lock profiling enabled
+01-02 14:12:50.021 I/ActivityTaskManager( 2493): START u0 {act=fr.echoid.app.ALERTE.message-102 flg=0x10000000 xflg=0x4 cmp=fr.echoid.app/.Accueil (has extras)} with LAUNCH_SINGLE_TOP from uid 10217 (realCallingUid=10182) (BAL_ALLOW_NON_APP_VISIBLE_WINDOW [realCaller]) result code=0
+01-02 14:12:50.076 I/NotificationListener( 2874): received notification removed event - fr.echoid.app#UserHandle{0},category=-1
+01-02 14:12:50.366 I/ActivityTaskManager( 2493): Displayed fr.echoid.app/.Accueil for user 0: +349ms

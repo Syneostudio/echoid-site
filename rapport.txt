@@ -27,3 +27,8 @@
  169 s  — Chrome montre : une alerte sous ses yeux
  169 s        (Essai 101 : acceptée par Google, essai 1, 0 s)
  170 s  oui   elle sonne : 163 ms
+ 180 s  oui   … puis se range toute seule : 8075 ms
+
+ 180 s  — Chrome montre : une alerte, ECHOID derrière
+ 182 s        (Essai 102 : acceptée par Google, essai 1, 0 s)
+ 182 s  oui   elle sonne : 31 ms
