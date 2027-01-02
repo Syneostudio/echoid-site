@@ -327,3 +327,12 @@
 01-02 14:20:49.815 I/AndroidRuntime( 7120): Leaving lock profiling enabled
 01-02 14:20:51.548 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 138 [CONTEXT service_id=218 ]
 01-02 14:20:51.551 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 14 uptime_millis: 14 exec_start_elapsed_seconds: 138 [CONTEXT service_id=218 ]
+01-02 14:21:02.428 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 148 [CONTEXT service_id=218 ]
+01-02 14:21:02.429 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 4 uptime_millis: 4 exec_start_elapsed_seconds: 148 [CONTEXT service_id=218 ]
+01-02 14:21:07.414 I/AlarmManager( 3033): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 753935]
+01-02 14:21:07.514 I/AlarmManager( 3033): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 754035]
+01-02 14:21:07.701 I/NotificationListener( 2885): received notification posted event - fr.echoid.app#UserHandle{0},category=-1
+01-02 14:21:17.456 I/NotificationListener( 2885): received notification removed event - fr.echoid.app#UserHandle{0},category=-1
+01-02 14:21:20.530 I/AlarmManager( 3033): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 767051]
+01-02 14:21:20.532 I/AlarmManager( 3033): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 287053]
+01-02 14:21:20.768 I/NotificationListener( 2885): received notification posted event - fr.echoid.app#UserHandle{0},category=-1

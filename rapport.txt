@@ -20,3 +20,15 @@
  140 s  oui   elle sait que les alertes sont permises
  140 s        com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity
  140 s        pile : Task{7a3dcde #8 type=standard A=10217:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tra < Hist  #1: u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity t8} < Hist  #0: u0 fr.echoid.app/.Ecran t8} < Hist  #1: u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t2} < Task{7a3dcde #8 type=standard A=10217:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tra
+
+ 151 s  — Chrome montre : vos alertes
+ 153 s  oui   ce téléphone est noté : ["Un téléphone, avec l’application","tout","https://fcm.googleapis.com/fcm/send/d0vc",87,22]
+
+ 155 s  — Chrome montre : une alerte sous ses yeux
+ 156 s        (Essai 101 : acceptée par Google, essai 1, 0 s)
+ 156 s  oui   elle sonne : 108 ms
+ 166 s  oui   … puis se range toute seule : 8914 ms
+
+ 166 s  — Chrome montre : une alerte, ECHOID derrière
+ 169 s        (Essai 102 : acceptée par Google, essai 1, 0 s)
+ 169 s  oui   elle sonne : 25 ms
