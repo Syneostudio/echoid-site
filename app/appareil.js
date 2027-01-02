@@ -27,5 +27,7 @@ if (appareil) {
   }
   if (!navigator.wakeLock) Object.defineProperty(navigator, 'wakeLock', { value: { request: async () => { pont.tenirAllume(true); return { release: async () => pont.tenirAllume(false) } } } })
 }
+// Il est passé du navigateur à la vraie application (android/reprise.js), et l'icône d'avant est encore là : les deux se ressemblent, l'ancienne se présente.
+export const ancienneIcone = () => { try { return !appareil && !!localStorage.getItem('echoid-parti') && !matchMedia('(display-mode: browser)').matches } catch { return false } }
 // (bloqué deux fois, le micro ne se redemande plus tout seul)
 export const MICRO_BLOQUE = 'Le micro est bloqué pour ECHOID. Pour le permettre : les paramètres du téléphone, « Applications », « ECHOID », puis « Autorisations ».'

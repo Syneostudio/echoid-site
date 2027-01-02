@@ -7,7 +7,7 @@ import { feuille } from './agenda.js'
 import { joli } from './elements.js'
 import { oreille } from './espace/oreille.js'
 import { reprendre, seReconnaitre, surveiller } from './alertes.js'
-import { appareil } from './appareil.js'
+import { ancienneIcone, appareil } from './appareil.js'
 import { direCorrection, direFait, enAttente, lireMessage } from './journal.js'
 import { creerMonde } from './lumiere/monde.js'
 import { creerMots } from './mots.js'
@@ -573,6 +573,7 @@ function demarrer() {
   if (Q.has('alerte')) { const d = demande('alerte', 'id', 'rendez_vous', 'journal'); setTimeout(() => ouvrirLAlerte(d), tard(1500)) }
   // (il arrive du navigateur : l'écran s'ouvre d'abord, puis le téléphone pose sa question)
   if (Q.has('venu')) { const d = demande('venu', 'alertes', 'ancien'); setTimeout(() => reprendre(d).then((r) => { if (r) { recevoir(r); dire(d.alertes === 'tout' ? 'ECHOID vous préviendra ici pour tout.' : 'ECHOID vous préviendra ici pour l’essentiel.') } }, (x) => dire(x.message, null, true)), tard(3800)) }
+  if (ancienneIcone()) setTimeout(() => dire('Ici, c’est l’ancienne icône. Enlevez-la, et gardez l’autre.', null, true), tard(3600))
   appareil?.dire('prete')
   if (Q.has('telephone') && !enLigne) import('./telephone.js').then((x) => x.montrer(dire)).catch((x) => console.error(x))
   const redire = () => { if (e.ici === 'salon' && !pages.occupe()) { pages.perimer(); peindre({ leger: true, vite: true }) } }

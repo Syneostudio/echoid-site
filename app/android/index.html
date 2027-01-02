@@ -14,11 +14,14 @@
 html { background: #000; color-scheme: dark }
 body { min-height: 100dvh; display: grid; place-content: center; justify-items: center; padding: 48px 32px; text-align: center; color: #c3d2f2; font: 400 17px/1.55 Inter, system-ui, sans-serif; letter-spacing: -.005em; text-wrap: balance; -webkit-tap-highlight-color: transparent }
 [hidden] { display: none !important }
-#signe { width: 132px } #nom { width: 132px; margin: 22px 0 46px }
-section { display: grid; justify-items: center; gap: 30px; max-width: 330px }
+#signe { width: 132px } #nom { width: 132px; margin: 22px 0 38px }
+section { display: grid; justify-items: center; gap: 26px; max-width: 330px }
 .touche { display: inline-grid; place-items: center; min-height: 56px; padding: 0 38px; border-radius: 28px; font-size: 18px; font-weight: 500; color: #fff; text-decoration: none; background: rgb(160 192 255 / .1); box-shadow: 0 0 0 1px rgb(190 212 255 / .34) inset, 0 0 44px rgb(110 160 255 / .2) }
 .touche:active { background: rgb(160 192 255 / .2) }
 .touche, .second { white-space: nowrap }
+/* ce que le téléphone demande, avec ses mots à lui, tant que l'application ne vient pas de Google Play */
+ol { padding: 0; list-style: none; counter-reset: n; text-align: left; font-size: 15px; line-height: 2; color: #c3d2f2; text-wrap: nowrap }
+li { counter-increment: n } li::before { content: counter(n); display: inline-block; width: 22px; color: #6f86b8 } small { font-size: 14px; color: #8ea3cf }
 .second { font-size: 15px; color: #8ea3cf } a.second { padding: 12px 8px; text-decoration: none }
 </style>
 </head>
@@ -28,6 +31,13 @@ section { display: grid; justify-items: center; gap: 30px; max-width: 330px }
 <section id="installer" hidden>
   <p>La même application, et votre téléphone vous prévient tout de suite, même quand il dort.</p>
   <a class="touche" href="ECHOID.apk" download>Installer</a>
+  <ol>
+    <li>Télécharger quand même</li>
+    <li>Ouvrir <small>en haut de l’écran</small></li>
+    <li>Paramètres</li>
+    <li>Autoriser depuis cette source <small>puis retour</small></li>
+    <li>Installer</li>
+  </ol>
   <a class="second" href="?reprendre">Elle est déjà installée</a>
 </section>
 <section id="ouvrir" hidden>
