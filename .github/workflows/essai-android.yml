@@ -1,0 +1,49 @@
+# Un téléphone Android imité, prêté par GitHub, le temps des essais de l'application (ANDROID/essais/nuage.mjs). Il ne publie rien sur le site.
+name: essai-android3
+on:
+  push:
+    branches: [essai-android3]
+permissions:
+  contents: write
+concurrency:
+  group: essai-android3
+  cancel-in-progress: true
+jobs:
+  essai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ANDROID_AVD_HOME: /home/runner/.android/avd
+      ESSAI: ${{ matrix.android }}
+      ETAPES: "vrai chemin"
+    strategy:
+      fail-fast: false
+      matrix:
+        android: [33l, 36l]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: le téléphone
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+          mkdir -p "$ANDROID_AVD_HOME"
+          python3 -m pip install -q --break-system-packages grpcio-tools &
+          V="${ESSAI%%[a-z]*}"; S="$ANDROID_HOME/cmdline-tools/latest/bin"
+          "$S/sdkmanager" --install "system-images;android-$V;google_apis;x86_64" emulator platform-tools > /dev/null
+          echo no | "$S/avdmanager" create avd -n essai -k "system-images;android-$V;google_apis;x86_64" -d pixel_6
+          wait
+          python3 -m grpc_tools.protoc -I"$ANDROID_HOME/emulator/lib" --python_out=. --grpc_python_out=. "$ANDROID_HOME/emulator/lib/emulator_controller.proto"
+      - name: les essais
+        run: |
+          export PATH="$PATH:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator"
+          mkdir -p resultats
+          case "$ESSAI" in *l) G=lavapipe ;; *g) G=guest ;; *) G=swiftshader_indirect ;; esac
+          (emulator -avd essai -no-window -no-audio -no-boot-anim -no-snapshot -change-locale fr-FR -gpu $G -memory 4096 -cores 3 >> resultats/telephone.txt 2>&1; echo "ARRÊTÉ, code $?" >> resultats/telephone.txt) &
+          rendre() { (cd resultats && git init -q -b r 2> /dev/null; git add -A && git -c user.name=ECHOID -c user.email=Syneostudio@users.noreply.github.com commit -q --allow-empty -m "Résultats" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" r:refs/heads/essai-android3-resultats-155525-${{ matrix.android }}) || true; }
+          machine() { { date +%T; free -m | sed -n 2p; ps aux --sort=-%cpu | sed -n 2,5p | cut -c1-130; } >> resultats/machine.txt; }
+          timeout 1400 node --no-warnings essai.mjs &
+          while kill -0 $! 2> /dev/null; do sleep 20; machine; rendre; done
+          sudo dmesg | tail -15 >> resultats/machine.txt; echo fini >> resultats/rapport.txt; rendre
