@@ -98,3 +98,66 @@
 01-02 14:35:16.957 I/NetworkScheduler.Stats( 4950): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 19 uptime_millis: 19 exec_start_elapsed_seconds: 167 [CONTEXT service_id=218 ]
 01-02 14:35:17.025 I/NetworkScheduler.Stats( 4950): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 167 [CONTEXT service_id=218 ]
 01-02 14:35:17.053 I/AppsFilter( 4278): interaction: PackageSetting{327cde7 fr.echoid.app/10174} -> PackageSetting{330d1b7 com.google.android.gm/10144} BLOCKED
+01-02 14:35:17.866 I/NetworkScheduler.Stats( 4950): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 883 uptime_millis: 883 exec_start_elapsed_seconds: 167 [CONTEXT service_id=218 ]
+01-02 14:35:18.032 I/NetworkScheduler.Stats( 4950): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 168 [CONTEXT service_id=218 ]
+01-02 14:35:18.033 I/NetworkScheduler.Stats( 4950): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 78 uptime_millis: 78 exec_start_elapsed_seconds: 168 [CONTEXT service_id=218 ]
+01-02 14:35:18.488 I/JobSchedulerImpl( 5280): JobSchedulerImpl.schedule():91 Schedule task: mdd_periodical_task_MDD.MAINTENANCE.PERIODIC.GCM.TASK (id=-1115903610). Success.
+01-02 14:35:18.655 I/RecoverableKeyStoreGms( 5209): [RecoverableKeyStoreGmsInitOperation] com.google.android.gms.auth.folsom.service.GcmReceiverService is already enabled. Ignore.
+01-02 14:35:19.320 I/AlarmManager( 4950): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 699699]
+01-02 14:35:19.361 I/AlarmManager( 4950): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 699740]
+01-02 14:35:19.396 I/AlarmManager( 4950): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 699774]
+01-02 14:35:19.609 I/AlarmManager( 4950): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 199981]
+01-02 14:35:19.717 I/RecoverableKeyStoreGms( 5209): [RecoverableKeyStoreGmsInitOperation] com.google.android.gms.auth.folsom.service.GcmReceiverService is already enabled. Ignore.
+01-02 14:35:19.808 I/GCoreUlr( 4950): GCM registration ID changed: Intent { act=com.google.android.gms.gcm.REGISTERED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/com.google.android.location.reporting.service.GcmRegistrationReceiver (has extras) }
+01-02 14:35:19.829 I/Authzen ( 5209): [AuthZenEventHandler] Handling event: com.google.android.gms.gcm.REGISTERED
+01-02 14:35:19.845 I/AndroidRuntime( 7834): VM exiting with result code 0, cleanup skipped.
+01-02 14:35:19.925 I/NetworkScheduler.Stats( 4950): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 170 [CONTEXT service_id=218 ]
+01-02 14:35:19.926 I/NetworkScheduler.Stats( 4950): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 21 uptime_millis: 21 exec_start_elapsed_seconds: 170 [CONTEXT service_id=218 ]
+01-02 14:35:19.951 I/AndroidRuntime( 8714): VM exiting with result code 0, cleanup skipped.
+01-02 14:35:20.007 I/NetworkScheduler.Stats( 4950): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 170 [CONTEXT service_id=218 ]
+01-02 14:35:20.018 I/NetworkScheduler.Stats( 4950): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 31 uptime_millis: 31 exec_start_elapsed_seconds: 170 [CONTEXT service_id=218 ]
+01-02 14:35:20.070 I/AndroidRuntime( 8732): VM exiting with result code 0, cleanup skipped.
+01-02 14:35:20.164 I/AndroidRuntime( 8752): VM exiting with result code 0, cleanup skipped.
+01-02 14:35:20.250 I/AndroidRuntime( 8772): VM exiting with result code 0, cleanup skipped.
+01-02 14:35:20.344 I/AndroidRuntime( 8790): VM exiting with result code 0, cleanup skipped.
+01-02 14:35:20.435 I/AndroidRuntime( 8808): VM exiting with result code 0, cleanup skipped.
+01-02 14:35:20.534 I/AndroidRuntime( 8827): VM exiting with result code 0, cleanup skipped.
+01-02 14:35:20.629 I/AndroidRuntime( 8847): VM exiting with result code 0, cleanup skipped.
+01-02 14:35:20.758 I/AndroidRuntime( 8866): VM exiting with result code 0, cleanup skipped.
+01-02 14:35:20.847 I/AndroidRuntime( 8889): VM exiting with result code 0, cleanup skipped.
+01-02 14:35:20.944 I/AndroidRuntime( 8907): VM exiting with result code 0, cleanup skipped.
+01-02 14:35:21.025 I/AndroidRuntime( 8925): VM exiting with result code 0, cleanup skipped.
+01-02 14:35:21.105 I/AndroidRuntime( 8944): VM exiting with result code 0, cleanup skipped.
+01-02 14:35:21.200 I/AndroidRuntime( 8962): VM exiting with result code 0, cleanup skipped.
+01-02 14:35:21.303 I/AndroidRuntime( 8980): VM exiting with result code 0, cleanup skipped.
+01-02 14:35:21.373 I/AndroidRuntime( 8998): VM exiting with result code 0, cleanup skipped.
+01-02 14:35:21.473 I/AndroidRuntime( 9016): VM exiting with result code 0, cleanup skipped.
+01-02 14:35:23.249 I/AppsFilter( 4278): interaction: PackageSetting{327cde7 fr.echoid.app/10174} -> PackageSetting{d4c2175 com.google.android.settings.intelligence/10107} BLOCKED
+01-02 14:35:25.388 I/ActivityManager( 4278): Killing 6497:com.android.chrome/u0a126 (adj 935): depends on provider com.google.android.gms/.fonts.provider.FontsProvider in dying proc com.google.android.gms.persistent (adj -10000)
+01-02 14:35:25.394 W/ActivityManager( 4278): Scheduling restart of crashed service com.google.android.gms/.gcm.GcmService in 210968ms for start-requested
+01-02 14:35:25.394 W/ActivityManager( 4278): Scheduling restart of crashed service com.google.android.gms/.gcm.nts.SchedulerService in 230968ms for start-requested
+01-02 14:35:25.447 I/ActivityManager( 4278): Process com.android.chrome:privileged_process0 (pid 6629) has died: fg  SVC 
+01-02 14:35:26.524 I/AlarmManager( 9217): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 180299]
+01-02 14:35:26.677 I/AlarmManager( 9217): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 707056]
+01-02 14:35:26.787 I/AlarmManager( 9217): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 707151]
+01-02 14:35:26.830 I/AlarmManager( 9217): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 707209]
+01-02 14:35:27.367 I/NetworkScheduler.Stats( 9217): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 177 [CONTEXT service_id=218 ]
+01-02 14:35:27.368 I/NetworkScheduler.Stats( 9217): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 96 uptime_millis: 96 exec_start_elapsed_seconds: 177 [CONTEXT service_id=218 ]
+01-02 14:35:32.015 I/RecoverableKeyStoreGms( 9290): [RecoverableKeyStoreGmsInitOperation] com.google.android.gms.auth.folsom.service.GcmReceiverService is already enabled. Ignore.
+01-02 14:35:32.350 I/AlarmManager( 9217): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 192729]
+01-02 14:35:32.684 I/NetworkScheduler.Stats( 9217): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 182 [CONTEXT service_id=218 ]
+01-02 14:35:32.691 I/NetworkScheduler.Stats( 9217): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 55 uptime_millis: 55 exec_start_elapsed_seconds: 182 [CONTEXT service_id=218 ]
+01-02 14:35:33.280 I/NetworkScheduler.Stats( 9217): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+01-02 14:35:33.291 I/NetworkScheduler.Stats( 9217): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 16 uptime_millis: 16 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+01-02 14:35:33.318 I/NetworkScheduler.Stats( 9217): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+01-02 14:35:33.324 I/NetworkScheduler.Stats( 9217): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 14 uptime_millis: 14 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+01-02 14:35:33.347 I/NetworkScheduler.Stats( 9217): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+01-02 14:35:33.352 I/NetworkScheduler.Stats( 9217): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 14 uptime_millis: 14 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+01-02 14:35:33.373 I/NetworkScheduler.Stats( 9217): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+01-02 14:35:33.378 I/NetworkScheduler.Stats( 9217): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 14 uptime_millis: 14 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+01-02 14:35:33.406 I/NetworkScheduler.Stats( 9217): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+01-02 14:35:33.413 I/NetworkScheduler.Stats( 9217): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 21 uptime_millis: 21 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+01-02 14:35:33.445 I/NetworkScheduler.Stats( 9217): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+01-02 14:35:33.463 I/NetworkScheduler.Stats( 9217): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 31 uptime_millis: 31 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+01-02 14:35:33.485 I/NetworkScheduler.Stats( 9217): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
+01-02 14:35:33.491 I/NetworkScheduler.Stats( 9217): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 13 uptime_millis: 13 exec_start_elapsed_seconds: 183 [CONTEXT service_id=218 ]
