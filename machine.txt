@@ -16,3 +16,9 @@ runner      2620  261 28.4 6714396 4657268 ?     Sl   13:28   2:48 /usr/local/li
 runner      3020  100  0.0  10100  4308 ?        R    13:29   0:00 ps aux --sort=-%cpu
 root        2126  3.0  0.7 1374316 118356 ?      Sl   13:27   0:03 /tmp/provjobd3504000389
 root           1  2.6  0.1  25624 16880 ?        Ss   13:27   0:03 /sbin/init
+13:29:56
+Mem:           15983        5436        2551          53        8393       10546
+runner      2620  289 28.6 6715040 4684160 ?     Sl   13:28   4:08 /usr/local/lib/android/sdk/emulator/qemu/linux-x86_64/qemu-syst
+runner      3075  100  0.0  10100  4268 ?        R    13:29   0:00 ps aux --sort=-%cpu
+runner      2724  4.1  0.1 1133272 28384 ?       Sl   13:28   0:03 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
+root        2126  2.9  0.7 1374316 117240 ?      Rl   13:27   0:03 /tmp/provjobd3504000389
