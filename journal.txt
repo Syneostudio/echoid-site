@@ -462,3 +462,13 @@
 01-02 13:35:04.543 W/fr.echoid.app(13310): Known variants: atom, sandybridge, silvermont, kabylake, default
 01-02 13:35:04.622 W/ziparchive(13310): Unable to open '/data/app/~~s_5RHvjm6h9c2PCUWc9Kmg==/fr.echoid.app-hfTCGwrVMT8FLkJLSHvaqQ==/base.dm': No such file or directory
 01-02 13:35:04.622 W/ziparchive(13310): Unable to open '/data/app/~~s_5RHvjm6h9c2PCUWc9Kmg==/fr.echoid.app-hfTCGwrVMT8FLkJLSHvaqQ==/base.dm': No such file or directory
+01-02 13:35:05.294 I/AndroidRuntime(13335): Using default boot image
+01-02 13:35:05.294 I/AndroidRuntime(13335): Leaving lock profiling enabled
+01-02 13:35:06.760 W/InputManager-JNI( 4381): Input channel object '93d4b82 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:35:07.708 I/GoogleInputMethodService( 5194): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 13:35:10.276 I/AndroidRuntime(13512): Using default boot image
+01-02 13:35:10.276 I/AndroidRuntime(13512): Leaving lock profiling enabled
+01-02 13:35:14.877 I/ActivityTaskManager( 4381): START u0 {act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=echoid://alertes/... flg=0x14000000 pkg=fr.echoid.app cmp=fr.echoid.app/.Accueil (has extras)} from uid 10125
+01-02 13:35:15.113 I/AndroidRuntime(13548): Using default boot image
+01-02 13:35:15.113 I/AndroidRuntime(13548): Leaving lock profiling enabled
+01-02 13:35:17.797 I/GoogleInputMethodService( 5194): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)

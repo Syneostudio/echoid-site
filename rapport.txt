@@ -61,3 +61,6 @@
  341 s  oui   « retour » quitte ECHOID, sans le rouvrir : com.google.android.apps.nexuslauncher/.NexusLauncherActivity}
 
  341 s  — Chrome montre : il refuse d’abord, puis il choisit
+ 344 s  oui   il refuse
+ 352 s  oui   les choix restent là
+ 355 s  oui   il choisit : le téléphone redemande
