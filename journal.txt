@@ -398,3 +398,11 @@
 01-02 13:56:13.581 W/PackageConfigPersister( 2179): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
 01-02 13:56:14.789 I/ImeTracker( 6219): fr.echoid.app:67fa8a74: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
 01-02 13:56:16.073 I/NotificationListener( 2578): Handling notification state refresh for fr.echoid.app#0
+01-02 13:56:36.757 I/AlarmManager( 2684): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 876526]
+01-02 13:56:36.761 I/AlarmManager( 2684): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 396530]
+01-02 13:56:36.775 I/AlarmManager( 2684): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 876544]
+01-02 13:56:36.976 I/NotificationListener( 2578): received notification posted event - fr.echoid.app#UserHandle{0},category=-1
+01-02 13:56:36.977 I/NotificationListener( 2578): received notification removed event - fr.echoid.app#UserHandle{0},category=-1
+01-02 13:56:37.371 I/NotificationListener( 2578): Handling notification state refresh for fr.echoid.app#0
+01-02 13:56:37.371 I/NotificationListener( 2578): Handling notification state refresh for fr.echoid.app#0
+01-02 13:56:38.104 I/NetworkScheduler.Stats( 2684): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:10 exec_start_elapsed_seconds: 277 [CONTEXT service_id=218 ]
