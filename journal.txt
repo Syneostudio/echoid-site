@@ -557,3 +557,15 @@
 01-02 13:58:33.575 I/ActivityTaskManager( 4276): Displayed fr.echoid.app/.Secours: +2s35ms
 01-02 13:58:33.628 I/GoogleInputMethodService( 5260): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
 01-02 13:58:34.354 W/InputManager-JNI( 4276): Input channel object '8e12095 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:58:45.992 W/BroadcastQueue( 4276): Target SDK mismatch: receiver ActivityInfo{1c1ae30 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4276, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:58:46.349 E/WakeLock( 9526): GCM_HB_ALARM release without a matched acquire!
+01-02 13:58:46.386 W/WakeLock( 9526): GCM_HB_ALARM counter does not exist
+01-02 13:58:46.525 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 416804]
+01-02 13:58:46.562 W/BroadcastQueue( 4276): Target SDK mismatch: receiver ActivityInfo{f750360 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4276, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:58:46.656 E/WakeLock( 9526): GCM_CONN_ALARM release without a matched acquire!
+01-02 13:58:46.677 W/WakeLock( 9526): GCM_CONN_ALARM counter does not exist
+01-02 13:58:47.387 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2120070]
+01-02 13:58:47.617 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2120300]
+01-02 13:58:47.689 E/WakeLock( 9526): GCM_CONN_ALARM release without a matched acquire!
+01-02 13:58:48.222 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2120905]
+01-02 13:58:52.499 I/fr.echoid.app(12631): oneway function results for code 3 on binder at 0x7f4da42dc530 will be dropped but finished with status UNKNOWN_TRANSACTION
