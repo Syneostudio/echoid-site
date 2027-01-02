@@ -178,3 +178,15 @@ INFO         | Created VkInstance:0x5615d7ffe000 for application:'Chromium' engi
 INFO         | Created VkDevice:0x5615d0635000 for application:'Chromium' instance:0x5615d7ffe000. ASTC emulation:on CPU decoding:off. Protected memory:off
 INFO         | Destroyed VkDevice:0x5615d0635000
 INFO         | Destroyed VkInstance:0x5615d7ffe000 for application:'Chromium' engine:''.
+INFO         | Created VkInstance:0x5615e0a02800 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x5615e0a02800 for application:'' engine:''.
+INFO         | Created VkInstance:0x5615e0a02800 for application:'Chromium' engine:''.
+INFO         | Created VkDevice:0x5615d0635000 for application:'Chromium' instance:0x5615e0a02800. ASTC emulation:on CPU decoding:off. Protected memory:off
+ERROR        | flushColorBufferFromVk: Failed to find ColorBuffer:944
+ERROR        | flushColorBufferFromVk: Failed to find ColorBuffer:872
+INFO         | Destroyed VkDevice:0x5615d0635000
+INFO         | Destroyed VkInstance:0x5615e0a02800 for application:'Chromium' engine:''.
+INFO         | Created VkInstance:0x5615d0190800 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x5615d0190800 for application:'' engine:''.
+INFO         | Created VkInstance:0x5615d0190800 for application:'Chromium' engine:''.
+INFO         | Created VkDevice:0x5615caa8f000 for application:'Chromium' instance:0x5615d0190800. ASTC emulation:on CPU decoding:off. Protected memory:off
