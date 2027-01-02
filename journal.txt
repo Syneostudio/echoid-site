@@ -402,3 +402,29 @@
 01-02 14:23:51.234 W/InputManager-JNI( 4437): Input channel object '1f9407 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
 01-02 14:23:51.239 I/GoogleInputMethodService( 5276): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
 01-02 14:24:06.983 W/ActivityTaskManager( 4437): Activity top resumed state loss timeout for ActivityRecord{379fc88 u0 fr.echoid.app/.Ecran} t11 f}}
+01-02 14:24:07.590 W/InputManager-JNI( 4437): Input channel object '29e8194 fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 14:24:09.985 I/ActivityTaskManager( 4437): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=fr.echoid.app/.Ecran} from uid 2000
+01-02 14:24:10.197 W/ziparchive( 4437): Unable to open '/data/app/~~MB7SrpK_ZRA89JRvj8RR_Q==/fr.echoid.app-8RFHxEE87Evp4dqLxaSKyg==/base.dm': No such file or directory
+01-02 14:24:10.197 I/ActivityTaskManager( 4437): Displayed fr.echoid.app/.Ecran: +204ms
+01-02 14:24:10.385 W/InputManager-JNI( 4437): Input channel object '8c6a280 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 14:24:17.443 I/ActivityManager( 4437): Killing 12314:com.android.chrome:privileged_process0/u0a125 (adj 200): stop com.android.chrome due to from pid 12564
+01-02 14:24:17.444 I/ActivityManager( 4437): Killing 12263:com.android.chrome/u0a125 (adj 200): stop com.android.chrome due to from pid 12564
+01-02 14:24:19.142 I/ActivityTaskManager( 4437): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=fr.echoid.app/.Ecran} from uid 2000
+01-02 14:24:19.350 W/ziparchive( 4437): Unable to open '/data/app/~~MB7SrpK_ZRA89JRvj8RR_Q==/fr.echoid.app-8RFHxEE87Evp4dqLxaSKyg==/base.dm': No such file or directory
+01-02 14:24:19.362 I/GoogleInputMethodService( 5276): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 14:24:19.365 W/InputManager-JNI( 4437): Input channel object '60f766 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 14:24:25.539 I/ActivityManager( 4437): Process fr.echoid.app (pid 12240) has died: fg  BTOP
+01-02 14:24:25.540 I/WindowManager( 4437): WIN DEATH: Window{ec64198 u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:24:25.540 W/InputManager-JNI( 4437): Input channel object 'ec64198 fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 14:24:25.543 W/UsageStatsService( 4437): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 149424404)
+01-02 14:24:27.630 I/AlarmManager( 8941): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 877831]
+01-02 14:24:27.635 I/AlarmManager( 8941): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 437835]
+01-02 14:24:27.639 I/AlarmManager( 8941): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 877840]
+01-02 14:24:27.644 I/ActivityManager( 4437): Start proc 12739:fr.echoid.app/u0a175 for broadcast {fr.echoid.app/fr.echoid.app.Reception}
+01-02 14:24:27.653 I/fr.echoid.app(12739): Late-enabling -Xcheck:jni
+01-02 14:24:27.671 I/fr.echoid.app(12739): Using CollectorTypeCC GC.
+01-02 14:24:27.671 W/fr.echoid.app(12739): Unexpected CPU variant for x86: x86_64.
+01-02 14:24:27.671 W/fr.echoid.app(12739): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 14:24:27.707 W/ziparchive(12739): Unable to open '/data/app/~~MB7SrpK_ZRA89JRvj8RR_Q==/fr.echoid.app-8RFHxEE87Evp4dqLxaSKyg==/base.dm': No such file or directory
+01-02 14:24:27.707 W/ziparchive(12739): Unable to open '/data/app/~~MB7SrpK_ZRA89JRvj8RR_Q==/fr.echoid.app-8RFHxEE87Evp4dqLxaSKyg==/base.dm': No such file or directory
+01-02 14:24:27.730 W/GCM     ( 8941): Invalid request, no callback for what: 3
