@@ -418,3 +418,8 @@
 01-02 13:56:50.490 I/InputDispatcher( 4276): aaf93b2 fr.echoid.app/fr.echoid.app.Secours (server) spent 2563ms processing FocusEvent(hasFocus=true)
 01-02 13:56:50.693 I/GoogleInputMethodService( 5260): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
 01-02 13:56:52.338 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 855021]
+01-02 13:57:12.370 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 875053]
+01-02 13:57:12.374 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 435056]
+01-02 13:57:12.394 W/GCM     ( 9526): Invalid request, no callback for what: 3
+01-02 13:57:12.694 W/BroadcastQueue( 4276): Background execution not allowed: receiving Intent { act=android.intent.action.ACTION_POWER_CONNECTED flg=0x4000010 (has extras) } to com.google.android.gms/.gcm.nts.SchedulerReceiver
+01-02 13:57:12.777 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 875460]
