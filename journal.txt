@@ -39,3 +39,90 @@
 01-02 14:51:50.313 I/AndroidRuntime( 3448): Using default boot image
 01-02 14:51:50.313 I/AndroidRuntime( 3448): Leaving lock profiling enabled
 01-02 14:51:52.586 I/AndroidRuntime( 3705): VM exiting with result code 0, cleanup skipped.
+01-02 14:52:02.161 I/ActivityManager( 3514): Force stopping fr.echoid.app appid=10145 user=0: from pid 5001
+01-02 14:52:02.655 I/ActivityManager( 3514): Force stopping fr.echoid.app appid=10145 user=-1: deletePackageX
+01-02 14:52:02.655 W/SignedConfig( 3514): Got null PackageInfo for fr.echoid.app; user 0
+01-02 14:52:02.656 W/GameManagerService( 3514): Invalid package config for fr.echoid.app:[Name:fr.echoid.app Modes: {}]
+01-02 14:52:02.656 I/GameManagerService( 3514): Disabling downscale for fr.echoid.app
+01-02 14:52:02.660 W/OverlayManager( 3514): Android package for 'fr.echoid.app' could not be found; continuing as if package was never added
+01-02 14:52:02.672 I/MediaProvider( 4212): Invalidating LocalCallingIdentity cache for package fr.echoid.app. Reason: package android.intent.action.PACKAGE_ADDED
+01-02 14:52:02.887 E/PermissionMonitor( 3514): NameNotFoundException fr.echoid.app
+01-02 14:52:02.887 W/StatsCompanionService( 3514): android.content.pm.PackageManager$NameNotFoundException: fr.echoid.app
+01-02 14:52:02.896 W/BackupManagerService( 3514): [UserID:0] Can't resolve new app fr.echoid.app
+01-02 14:52:03.143 E/UsbProfileGroupSettingsManager( 3514): handlePackageUpdate could not find package 0/fr.echoid.app
+01-02 14:52:03.143 E/UsbProfileGroupSettingsManager( 3514): android.content.pm.PackageManager$NameNotFoundException: fr.echoid.app
+01-02 14:52:03.146 W/PackageManager( 3514): Failed to get package setting. Package fr.echoid.app is not installed
+01-02 14:52:03.147 E/MidiService( 3514): handlePackageUpdate could not find package fr.echoid.app
+01-02 14:52:03.147 E/MidiService( 3514): android.content.pm.PackageManager$NameNotFoundException: fr.echoid.app
+01-02 14:52:04.180 I/GsaVoiceInteractionSrv( 4228): O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) }
+01-02 14:52:04.339 I/GCM-GMS ( 4350): Scheduling task to register GMS
+01-02 14:52:04.852 I/ActivityManager( 3514): Force stopping fr.echoid.app appid=10145 user=0: pkg removed
+01-02 14:52:04.885 I/RollbackManager( 3514): broadcast=ACTION_PACKAGE_FULLY_REMOVED pkg=fr.echoid.app
+01-02 14:52:04.891 I/MediaProvider( 4212): Invalidating LocalCallingIdentity cache for package fr.echoid.app. Reason: package android.intent.action.PACKAGE_REMOVED
+01-02 14:52:04.910 W/WifiService( 3514): Couldn't get PackageInfo for package:fr.echoid.app
+01-02 14:52:04.910 I/GameManagerService( 3514): Disabling downscale for fr.echoid.app
+01-02 14:52:04.995 I/PasspointManager( 3514): No app ops listener found for fr.echoid.app
+01-02 14:52:05.045 I/Telecom ( 3514): CarModeTracker: Package fr.echoid.app is not tracked.: SSH.oR@AD0
+01-02 14:52:05.046 W/WifiService( 3514): Couldn't get PackageInfo for package:fr.echoid.app
+01-02 14:52:05.046 I/ConditionProviders( 3514): Disallowing condition provider fr.echoid.app (userSet: true)
+01-02 14:52:05.217 I/PasspointManager( 3514): No app ops listener found for fr.echoid.app
+01-02 14:52:05.786 I/GsaVoiceInteractionSrv( 4228): O received Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:fr.echoid.app flg=0x4000010 (has extras) }
+01-02 14:52:07.089 W/GetAppInfoRunnableTask( 4350): Failed to find package fr.echoid.app
+01-02 14:52:07.448 I/AlarmManager( 4024): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 81431]
+01-02 14:52:07.960 E/GCM     ( 4024): Missing checkin config file
+01-02 14:52:07.960 E/GCM     ( 4024): Missing checkin config file
+01-02 14:52:07.961 E/GCM     ( 4024): Missing checkin config file
+01-02 14:52:07.968 E/GCM     ( 4024): Missing checkin config file
+01-02 14:52:08.073 W/GCM     ( 4024): GCM FAILED TO INITIALIZE - missing checkin
+01-02 14:52:08.074 W/GCM     ( 4024): GCM FAILED TO INITIALIZE - missing checkin
+01-02 14:52:08.130 W/GCM     ( 4024): GCM FAILED TO INITIALIZE - missing checkin
+01-02 14:52:08.132 W/GCM     ( 4024): GCM FAILED TO INITIALIZE - missing checkin
+01-02 14:52:08.138 E/WakeLock( 4024): GCM_HB_ALARM release without a matched acquire!
+01-02 14:52:08.139 W/WakeLock( 4024): GCM_HB_ALARM counter does not exist
+01-02 14:52:08.588 E/GCM     ( 4024): Missing checkin config file
+01-02 14:52:08.588 W/GCM     ( 4024): GCM FAILED TO INITIALIZE - missing checkin
+01-02 14:52:08.588 E/WakeLock( 4024): GCM_HB_ALARM release without a matched acquire!
+01-02 14:52:08.588 W/WakeLock( 4024): GCM_HB_ALARM counter does not exist
+01-02 14:52:10.618 I/PackageDexOptimizer( 3514): Running dexopt (dexoptNeeded=1) on: /data/app/~~sni84X2XxE1sb4CDIyMYgg==/fr.echoid.app-Vhpwgm17lLV14yAOoakNBg==/base.apk pkg=fr.echoid.app isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/~~sni84X2XxE1sb4CDIyMYgg==/fr.echoid.app-Vhpwgm17lLV14yAOoakNBg==/oat classLoaderContext=PCL[]{}
+01-02 14:52:10.723 W/dex2oat64( 5540): /apex/com.android.art/bin/dex2oat64 --zip-fd=8 --zip-location=base.apk --oat-fd=9 --oat-location=/data/app/~~sni84X2XxE1sb4CDIyMYgg==/fr.echoid.app-Vhpwgm17lLV14yAOoakNBg==/oat/x86_64/base.odex --input-vdex-fd=-1 --output-vdex-fd=10 --swap-fd=11 --classpath-dir=/data/app/~~sni84X2XxE1sb4CDIyMYgg==/fr.echoid.app-Vhpwgm17lLV14yAOoakNBg== --class-loader-context=PCL[]{} --compact-dex-level=none --instruction-set=x86_64 --instruction-set-features=default --instruction-set-variant=x86_64 --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:36 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m
+01-02 14:52:10.723 I/dex2oat64( 5540): /apex/com.android.art/bin/dex2oat64 --input-vdex-fd=-1 --output-vdex-fd=10 --classpath-dir=/data/app/~~sni84X2XxE1sb4CDIyMYgg==/fr.echoid.app-Vhpwgm17lLV14yAOoakNBg== --class-loader-context=PCL[]{} --compact-dex-level=none --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info
+01-02 14:52:11.042 I/MediaProvider( 4212): Invalidating LocalCallingIdentity cache for package fr.echoid.app. Reason: package android.intent.action.PACKAGE_ADDED
+01-02 14:52:11.057 I/GsaVoiceInteractionSrv( 4228): O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) }
+01-02 14:52:11.105 I/ActivityTaskManager( 3514): START u0 {act=android.intent.action.VIEW dat=echoid://ouvrir flg=0x10000000 pkg=fr.echoid.app cmp=fr.echoid.app/.Ecran (has extras)} from uid 2000
+01-02 14:52:11.184 I/ActivityManager( 3514): Start proc 5574:fr.echoid.app/u0a146 for pre-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:52:11.199 W/fr.echoid.app( 5574): Unexpected CPU variant for X86 using defaults: x86_64
+01-02 14:52:11.651 I/cr_VariationsUtils( 5574): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed_new"
+01-02 14:52:11.651 I/cr_VariationsUtils( 5574): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed"
+01-02 14:52:12.107 W/BroadcastQueue( 3514): Target SDK mismatch: receiver ActivityInfo{aada28c com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=3514, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 14:52:12.110 W/BroadcastQueue( 3514): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+01-02 14:52:12.110 W/BroadcastQueue( 3514): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+01-02 14:52:12.110 W/BroadcastQueue( 3514): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+01-02 14:52:12.110 W/BroadcastQueue( 3514): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+01-02 14:52:12.110 W/BroadcastQueue( 3514): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+01-02 14:52:12.186 E/GCM     ( 4024): Missing checkin config file
+01-02 14:52:12.212 W/GCM     ( 4024): GCM FAILED TO INITIALIZE - missing checkin
+01-02 14:52:12.417 W/ActivityTaskManager( 3514): Activity top resumed state loss timeout for ActivityRecord{7b2781e u0 fr.echoid.app/.Ecran t9}
+01-02 14:52:12.419 W/ActivityTaskManager( 3514): Activity pause timeout for ActivityRecord{7b2781e u0 fr.echoid.app/.Ecran t9}
+01-02 14:52:12.983 I/ActivityTaskManager( 3514): Displayed fr.echoid.app/.Ecran: +1s871ms
+01-02 14:52:13.166 W/GCM     ( 4024): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 14:52:13.168 W/GCM     ( 4024): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 14:52:13.168 I/FontLog ( 4024): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 14:52:13.174 E/UninstallPackageIntentO( 4350): Package still installed fr.echoid.app
+01-02 14:52:13.435 W/SQLiteLog( 4350): (28) double-quoted string literal: "fr.echoid.app"
+01-02 14:52:13.456 W/BroadcastQueue( 3514): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+01-02 14:52:13.456 W/BroadcastQueue( 3514): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+01-02 14:52:13.457 W/BroadcastQueue( 3514): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+01-02 14:52:13.588 I/GCM-GMS ( 4350): Scheduling task to register GMS
+01-02 14:52:13.698 W/InputManager-JNI( 3514): Input channel object '5a76cf6 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 14:52:13.815 I/FontLog ( 4024): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 14:52:13.816 W/GCM     ( 4024): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 14:52:13.816 W/GCM     ( 4024): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 14:52:14.000 I/Icing   ( 4350): MaintenanceDriver: Registering all GCM Tasks.
+01-02 14:52:14.142 I/NewModuleOp( 4350): Enable component: com.google.android.gms.languageprofile.GcmReceiverService [CONTEXT service_id=167 ]
+01-02 14:52:14.143 I/NewModuleOp( 4350): Enable component: com.google.android.gms.languageprofile.GcmTaskService [CONTEXT service_id=167 ]
+01-02 14:52:14.143 I/NewModuleOp( 4350): Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+01-02 14:52:14.149 I/LPGcmTaskChimeraService( 4350): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 14:52:14.520 I/Icing   ( 4350): doRemovePackageData fr.echoid.app
+01-02 14:52:15.345 E/GCM     ( 4024): Missing checkin config file
+01-02 14:52:15.345 W/GCM     ( 4024): GCM FAILED TO INITIALIZE - missing checkin
+01-02 14:52:15.641 I/SubscribedFeeds( 4350): Setting ComponentInfo{com.google.android.gms/com.google.android.gms.subscribedfeeds.GcmReceiverService} to 1 [CONTEXT service_id=250 ]

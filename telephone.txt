@@ -130,3 +130,5 @@ ERROR        | Failed to find ColorBuffer: 140
 ERROR        | Failed to bind to texture: invalid color buffer.
 ERROR        | Failed to find ColorBuffer: 171
 ERROR        | Failed to bind to texture: invalid color buffer.
+ERROR        | Failed to find ColorBuffer: 328
+ERROR        | Failed to bind to texture: invalid color buffer.
