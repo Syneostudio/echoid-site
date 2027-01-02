@@ -327,3 +327,14 @@
 01-02 14:22:37.996 I/AlarmManager( 8941): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 768197]
 01-02 14:22:38.090 I/AlarmManager( 8941): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 768291]
 01-02 14:22:38.151 W/GCM     ( 8941): Invalid request, no callback for what: 3
+01-02 14:22:50.968 I/AlarmManager( 8941): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 781169]
+01-02 14:22:50.976 I/AlarmManager( 8941): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 341172]
+01-02 14:22:50.986 W/GCM     ( 8941): Invalid request, no callback for what: 3
+01-02 14:22:52.631 E/StackScroll( 4625): Heads up view disappearing 0|fr.echoid.app|1|message-102|10175 for ANIMATION_TYPE_ADD
+01-02 14:22:54.388 I/AndroidRuntime(11341): Using default boot image
+01-02 14:22:54.390 I/AndroidRuntime(11341): Leaving lock profiling enabled
+01-02 14:22:56.643 I/ActivityTaskManager( 4437): START u0 {act=fr.echoid.app.ALERTE.message-102 flg=0x10000000 cmp=fr.echoid.app/.Accueil (has extras)} from uid 10175
+01-02 14:22:57.019 W/ziparchive( 4437): Unable to open '/data/app/~~MB7SrpK_ZRA89JRvj8RR_Q==/fr.echoid.app-8RFHxEE87Evp4dqLxaSKyg==/base.dm': No such file or directory
+01-02 14:22:57.019 I/ActivityTaskManager( 4437): Displayed fr.echoid.app/.Accueil: +370ms
+01-02 14:22:57.668 W/InputManager-JNI( 4437): Input channel object '83d9ce7 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 14:22:58.095 W/InputManager-JNI( 4437): Input channel object '1e33a39 fr.echoid.app/fr.echoid.app.Accueil (client)' was disposed without first being removed with the input manager!
