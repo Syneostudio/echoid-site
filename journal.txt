@@ -229,3 +229,5 @@
 01-02 14:06:03.905 W/PackageConfigPersister( 2763): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
 01-02 14:06:04.659 I/NetworkScheduler.Stats( 3283): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 246 [CONTEXT service_id=218 ]
 01-02 14:06:04.673 I/NetworkScheduler.Stats( 3283): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 35 uptime_millis: 35 exec_start_elapsed_seconds: 246 [CONTEXT service_id=218 ]
+01-02 14:06:30.026 I/AppsFilter( 2763): interaction: PackageSetting{a8d3bbc fr.echoid.app/10216} -> PackageSetting{ec72d6e com.google.android.apps.photos/10161} BLOCKED
+01-02 14:06:31.292 I/AppsFilter( 2763): interaction: PackageSetting{a8d3bbc fr.echoid.app/10216} -> PackageSetting{401da84 com.google.android.apps.photos/10161} BLOCKED

@@ -16,3 +16,12 @@
 
  246 s  — enquête : deux « retour », à 4 s
  253 s        au départ : Chrome 0 sur 1, page 0 1 agenda null false
+ 257 s        au salon : Chrome 1 sur 2, page 1 2 salon {"ecran":"salon"} true
+ 259 s        dans le réglage : Chrome 2 sur 3, page 2 3 salon {"ecran":"salon","fiche":true} true
+ 263 s        après un « retour » : Chrome 1 sur 3, page 1 3 salon {"ecran":"salon"} true
+ 263 s        la page : 28 pointerdown menu (0, agenda) | 28 pointerup menu (0, agenda) | 29 click menu (0, agenda) | 1622 pointerdown menu-salon (0, agenda) | 1623 pointerup menu-salon (0, agenda) | 1631 click menu-salon (0, agenda) | 1632 pushState {"ecran":"salon"} (0, agenda) | 3716 pointerdown alertes (1, salon) | 3716 pointerup alertes (1, salon) | 3719 click alertes (1, salon) | 3721 pushState {"ecran":"salon","fiche":true} (1, salon) | 6262 popstate {"ecran":"salon"} (1, salon) | 6563 … puis (1, salon)
+ 266 s        après deux : com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity
+ 266 s        après deux : Chrome 0 sur 3, page 0 3 agenda null true
+ 266 s        la page : 3719 click alertes (1, salon) | 3721 pushState {"ecran":"salon","fiche":true} (1, salon) | 6262 popstate {"ecran":"salon"} (1, salon) | 6563 … puis (1, salon) | 10383 popstate null (0, agenda) | 10687 … puis (0, agenda)
+
+ 266 s  1 réussis, 2 ratés
