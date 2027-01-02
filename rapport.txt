@@ -6,3 +6,13 @@
  226 s  RATÉ  Chrome montre : il refuse d’abord, puis il choisit : la page ne répond pas
 
  226 s  — enquête : deux « retour », à 1.5 s
+ 236 s        au départ : Chrome 0 sur 1, page 0 1 agenda null false
+ 239 s        au salon : Chrome 0 sur 1, page 0 1 salon null true
+ 242 s        dans le réglage : Chrome 1 sur 2, page 1 2 salon {"fiche":true} true
+ 244 s        après un « retour » : Chrome 0 sur 2, page 0 2 salon null true
+ 244 s        la page : 30 pointerdown menu (0, agenda) | 33 pointerup menu (0, agenda) | 35 click menu (0, agenda) | 1585 pointerdown menu-salon (0, agenda) | 1585 pointerup menu-salon (0, agenda) | 1586 click menu-salon (0, agenda) | 3835 pointerdown alertes (0, salon) | 3839 pointerup alertes (0, salon) | 3842 click alertes (0, salon) | 3848 pushState {"fiche":true} (0, salon) | 6391 popstate null (0, salon) | 6691 … puis (0, salon)
+ 246 s        après deux : com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+ 246 s          2763  3219 W system_server: Long monitor contention with owner android.anim (2790) at void com.android.server.wm.AbsAppSnapshotController.lambda$recordSnapshotInner$0(com ||   3003  3037 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#19) android.os.BinderProxy@73f8dc6@0 ||   2763  2786 V WindowManager: Finish Transition (#19): created at 01-02 14:06:00.256 collect-started=0.053ms request-sent=0.083ms started=2.666ms ready=423.135ms sent=768.8 ||   6963  6963 D VRI[TranslucentCustomTabActivity]: visibilityChanged oldVisibility=true newVisibility=false ||   3003  3037 V WindowManagerShell: All active transition animations finished ||   3488  3488 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043  ||   6963  6963 E cr_CompositorSurfaceMgr: surfaceDestroyed format : -3 ||   2763  3219 W system_server: Long monitor contention with owner android.anim (2790) at void com.android.server.wm.WindowAnimator.lambda$new$1(long)(WindowAnimator.java:118 ||   2763  3219 D CoreBackPreview: Window{57718b u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity}: Setting back callback OnBackInvoke ||   6963  7013 I cr_BindingManager: onTrimMemory: level=20, size=0 ||   6963  6963 I cr_VideoPersist: Dismiss activity with reason 2 ||   6963  6963 I cr_VideoPersist: Dismiss activity with reason 4
+
+ 246 s  — enquête : deux « retour », à 4 s
+ 253 s        au départ : Chrome 0 sur 1, page 0 1 agenda null false
