@@ -118,3 +118,9 @@ runner      2953  102 31.9 7211824 5221808 ?     Sl   14:09   7:22 /usr/local/li
 root        2394  2.5  0.7 1439924 114848 ?      Sl   14:08   0:13 /tmp/provjobd951068205
 runner      3052  2.2  0.2 1067472 40188 ?       Sl   14:09   0:09 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
 runner      2955  0.5  0.5 10165660 97068 ?      Sl   14:09   0:02 node --no-warnings essai.mjs
+14:17:19
+Mem:           15983        6026         208          55       10147        9956
+runner      2953 97.5 31.9 7244632 5221832 ?     Sl   14:09   7:22 /usr/local/lib/android/sdk/emulator/qemu/linux-x86_64/qemu-syst
+root        2394  2.5  0.7 1439924 114856 ?      Sl   14:08   0:13 /tmp/provjobd951068205
+runner      3052  2.1  0.2 1067472 40188 ?       Sl   14:09   0:09 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
+runner      2955  0.5  0.6 10166172 100384 ?     Sl   14:09   0:02 node --no-warnings essai.mjs
