@@ -623,3 +623,25 @@
 01-02 13:24:15.804 E/StackScroll( 3309): Heads up view disappearing 0|fr.echoid.app|1|message-104|10193 for ANIMATION_TYPE_ADD
 01-02 13:24:17.411 I/AndroidRuntime( 9981): Using default boot image
 01-02 13:24:17.411 I/AndroidRuntime( 9981): Leaving lock profiling enabled
+01-02 13:24:19.442 I/ActivityTaskManager( 3112): START u0 {act=fr.echoid.app.ALERTE.message-104 flg=0x10000000 cmp=fr.echoid.app/.Accueil (has extras)} with LAUNCH_SINGLE_TOP from uid 10193 (realCallingUid=10168) (BAL_ALLOW_PENDING_INTENT) result code=2
+01-02 13:24:20.820 W/ziparchive( 3112): Unable to open '/data/app/~~wLZc_qlxv8lwoCEMuIic5w==/fr.echoid.app--qTvV6jkhmgZG3z8yb75_A==/base.dm': No such file or directory
+01-02 13:24:20.821 I/ActivityTaskManager( 3112): Displayed fr.echoid.app/.Ecran for user 0: +1s383ms
+01-02 13:24:20.946 I/ImeTracker( 3112): fr.echoid.app:e9e3c754: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-02 13:24:20.946 I/ImeTracker( 3112): fr.echoid.app:e9e3c754: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-02 13:24:20.955 I/GoogleInputMethodService( 4021): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=0 fieldName=null extras=null}, false)
+01-02 13:24:21.679 W/InputManager-JNI( 3112): Input channel object '31a5c53 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:24:22.172 I/NetworkScheduler.Stats( 7634): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 214 [CONTEXT service_id=218 ]
+01-02 13:24:22.336 I/NetworkScheduler.Stats( 7634): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 153 uptime_millis: 153 exec_start_elapsed_seconds: 214 [CONTEXT service_id=218 ]
+01-02 13:24:25.718 I/AndroidRuntime(10299): Using default boot image
+01-02 13:24:25.718 I/AndroidRuntime(10299): Leaving lock profiling enabled
+01-02 13:24:31.303 I/NetworkScheduler.Stats( 7634): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 223 [CONTEXT service_id=218 ]
+01-02 13:24:31.309 I/NetworkScheduler.Stats( 7634): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 14 uptime_millis: 14 exec_start_elapsed_seconds: 223 [CONTEXT service_id=218 ]
+01-02 13:24:35.860 I/ActivityTaskManager( 3112): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=2
+01-02 13:24:36.415 W/ziparchive( 3112): Unable to open '/data/app/~~wLZc_qlxv8lwoCEMuIic5w==/fr.echoid.app--qTvV6jkhmgZG3z8yb75_A==/base.dm': No such file or directory
+01-02 13:24:36.497 I/ImeTracker( 3112): fr.echoid.app:92d58641: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-02 13:24:36.499 I/ImeTracker( 3112): fr.echoid.app:92d58641: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-02 13:24:36.513 I/GoogleInputMethodService( 4021): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=0 fieldName=null extras=null}, false)
+01-02 13:24:37.116 I/NetworkScheduler.Stats( 7634): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 229 [CONTEXT service_id=218 ]
+01-02 13:24:37.166 I/NetworkScheduler.Stats( 7634): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 71 uptime_millis: 71 exec_start_elapsed_seconds: 229 [CONTEXT service_id=218 ]
+01-02 13:24:38.839 I/AndroidRuntime(10619): Using default boot image
+01-02 13:24:38.839 I/AndroidRuntime(10619): Leaving lock profiling enabled
