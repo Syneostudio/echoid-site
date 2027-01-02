@@ -3,3 +3,6 @@
 
   62 s  — Chrome montre la page simple
   72 s        (Google ne connaît pas encore ce téléphone tout neuf)
+  93 s  oui   elle vient de l’application, avec l’adresse de Google : {"venu":"android-app://fr.echoid.app/","accord":"granted","adresse":"https://fcm.googleapis.com/fcm/send/dBqq","cle":87,"secret":22,"pour":87,"tablette":false}
+  95 s        (Essai 101 : acceptée par Google, essai 1, 0 s)
+ 104 s  oui   ECHOID derrière, elle sonne : 8791 ms
