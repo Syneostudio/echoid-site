@@ -2,3 +2,4 @@
   82 s  oui   elle s’installe : Success
 
   82 s  — le vrai chemin, depuis le site
+  89 s  oui   la vraie 1.0 est là, comme sur son téléphone : Success
