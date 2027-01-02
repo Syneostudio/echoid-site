@@ -64,3 +64,80 @@
 01-02 13:49:28.341 I/ActivityManager( 3412): Start proc 5329:fr.echoid.app/u0a145 for pre-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
 01-02 13:49:28.358 I/fr.echoid.app( 5329): Late-enabling -Xcheck:jni
 01-02 13:49:28.390 W/fr.echoid.app( 5329): Unexpected CPU variant for X86 using defaults: x86_64
+01-02 13:49:29.044 W/BroadcastQueue( 3412): Target SDK mismatch: receiver ActivityInfo{17258cb com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=3412, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:49:29.065 I/ActivityTaskManager( 3412): Displayed fr.echoid.app/.Ecran: +757ms
+01-02 13:49:29.113 W/BroadcastQueue( 3412): Target SDK mismatch: receiver ActivityInfo{af61633 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=3412, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:49:29.114 W/BroadcastQueue( 3412): Target SDK mismatch: receiver ActivityInfo{6364dee com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=3412, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:49:29.114 W/BroadcastQueue( 3412): Target SDK mismatch: receiver ActivityInfo{9da0925 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=3412, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:49:29.114 W/BroadcastQueue( 3412): Target SDK mismatch: receiver ActivityInfo{3f4cb08 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=3412, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:49:29.169 E/GCM     ( 3915): Missing checkin config file
+01-02 13:49:29.170 W/GCM     ( 3915): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:49:29.389 W/BroadcastQueue( 3412): Target SDK mismatch: receiver ActivityInfo{14afe3c com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=3412, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:49:29.389 W/BroadcastQueue( 3412): Target SDK mismatch: receiver ActivityInfo{709f84b com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=3412, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:49:29.577 E/GCM     ( 3915): Missing checkin config file
+01-02 13:49:29.623 W/GCM     ( 3915): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:49:29.628 W/ECHOID  ( 5329): Inscription : google : AUTHENTICATION_FAILED
+01-02 13:49:29.672 W/GCM     ( 3915): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 13:49:29.673 I/FontLog ( 3915): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 13:49:29.675 W/GCM     ( 3915): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 13:49:29.945 W/InputManager-JNI( 3412): Input channel object '2ad9705 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:49:30.068 W/BroadcastQueue( 3412): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+01-02 13:49:30.068 W/BroadcastQueue( 3412): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+01-02 13:49:30.068 W/BroadcastQueue( 3412): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+01-02 13:49:30.069 W/BroadcastQueue( 3412): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+01-02 13:49:30.069 W/BroadcastQueue( 3412): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+01-02 13:49:30.937 E/GCM     ( 3915): Missing checkin config file
+01-02 13:49:30.937 W/GCM     ( 3915): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:49:30.947 I/GCM-GMS ( 4275): Scheduling task to register GMS
+01-02 13:49:31.097 I/NewModuleOp( 4275): Enable component: com.google.android.gms.languageprofile.GcmReceiverService [CONTEXT service_id=167 ]
+01-02 13:49:31.097 I/NewModuleOp( 4275): Enable component: com.google.android.gms.languageprofile.GcmTaskService [CONTEXT service_id=167 ]
+01-02 13:49:31.102 I/NewModuleOp( 4275): Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+01-02 13:49:31.113 I/LPGcmTaskChimeraService( 4275): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 13:49:31.142 I/Icing   ( 4275): MaintenanceDriver: Registering all GCM Tasks.
+01-02 13:49:31.527 I/Icing   ( 4275): doRemovePackageData fr.echoid.app
+01-02 13:49:31.647 E/GCM     ( 3915): Missing checkin config file
+01-02 13:49:31.647 W/GCM     ( 3915): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:49:31.893 E/GCM     ( 3915): Missing checkin config file
+01-02 13:49:31.914 W/GCM     ( 3915): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:49:31.914 E/WakeLock( 3915): GCM_HB_ALARM release without a matched acquire!
+01-02 13:49:31.914 W/WakeLock( 3915): GCM_HB_ALARM counter does not exist
+01-02 13:49:32.020 E/GCM     ( 3915): Missing checkin config file
+01-02 13:49:32.021 W/GCM     ( 3915): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:49:32.021 E/WakeLock( 3915): GCM_HB_ALARM release without a matched acquire!
+01-02 13:49:32.021 W/WakeLock( 3915): GCM_HB_ALARM counter does not exist
+01-02 13:49:32.028 I/AlarmManager( 3915): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 74498]
+01-02 13:49:35.051 E/GCM     ( 3915): Missing checkin config file
+01-02 13:49:35.060 W/GCM     ( 3915): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:49:35.350 I/SubscribedFeeds( 4275): Setting ComponentInfo{com.google.android.gms/com.google.android.gms.subscribedfeeds.GcmReceiverService} to 1 [CONTEXT service_id=250 ]
+01-02 13:49:36.982 E/GCM     ( 3915): Missing checkin config file
+01-02 13:49:36.982 W/GCM     ( 3915): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:49:36.987 E/GCM     ( 3915): Missing checkin config file
+01-02 13:49:36.988 W/GCM     ( 3915): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:49:37.076 I/GCM-GMS ( 4275): Registering GMS for direct boot.
+01-02 13:49:37.079 I/NetworkScheduler.Stats( 3915): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 69 [CONTEXT service_id=218 ]
+01-02 13:49:37.080 E/GCM     ( 3915): Missing checkin config file
+01-02 13:49:37.080 W/GCM     ( 3915): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:49:37.163 E/GCM     ( 3915): Missing checkin config file
+01-02 13:49:37.164 W/GCM     ( 3915): GCM FAILED TO INITIALIZE - missing checkin
+01-02 13:49:37.175 W/GCM-GMS ( 4275): Failed to get direct boot token: java.io.IOException: AUTHENTICATION_FAILED
+01-02 13:49:37.184 I/NetworkScheduler.Stats( 3915): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 3 elapsed_millis: 137 uptime_millis: 137 exec_start_elapsed_seconds: 69 [CONTEXT service_id=218 ]
+01-02 13:49:37.390 I/NetworkScheduler.Stats( 3915): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 69 [CONTEXT service_id=218 ]
+01-02 13:49:37.547 I/NetworkScheduler.Stats( 3915): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 192 uptime_millis: 192 exec_start_elapsed_seconds: 69 [CONTEXT service_id=218 ]
+01-02 13:49:37.872 I/GCM     ( 3915): GCM config loaded
+01-02 13:49:39.670 I/NetworkScheduler.Stats( 3915): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 72 [CONTEXT service_id=218 ]
+01-02 13:49:39.671 I/GCM-GMS ( 4275): Registering GMS 745476177629
+01-02 13:49:40.600 I/GCM-GMS ( 4275): Got GMS registration
+01-02 13:49:40.605 I/NetworkScheduler.Stats( 3915): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 943 uptime_millis: 943 exec_start_elapsed_seconds: 72 [CONTEXT service_id=218 ]
+01-02 13:49:41.255 I/MediaProvider( 4154): Begin Intent { act=android.intent.action.PACKAGE_DATA_CLEARED dat=package:fr.echoid.app flg=0x1000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+01-02 13:49:41.257 I/MediaProvider( 4154): End Intent { act=android.intent.action.PACKAGE_DATA_CLEARED dat=package:fr.echoid.app flg=0x1000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+01-02 13:49:41.267 I/NetworkScheduler.Stats( 3915): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 73 [CONTEXT service_id=218 ]
+01-02 13:49:41.278 I/NetworkScheduler.Stats( 3915): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 15 uptime_millis: 15 exec_start_elapsed_seconds: 73 [CONTEXT service_id=218 ]
+01-02 13:49:43.633 I/BugleNetwork( 5140): NewLightTickleFcmHandler: Handling firebase new token
+01-02 13:49:43.965 I/BugleNetwork( 5140): NewLightTickleFcmHandler: Handling firebase new token
+01-02 13:49:43.976 I/BugleNetwork( 5140): NewLightTickleFcmHandler: Successfully handled firebase new token.
+01-02 13:49:43.995 I/BugleNetwork( 5140): NewLightTickleFcmHandler: Successfully handled firebase new token.
+01-02 13:49:47.733 W/GCM     ( 3915): Failed sending response to request: 1
+01-02 13:49:48.497 I/RecoverableKeyStoreGms( 4275): [RecoverableKeyStoreGmsInitOperation] Enabling com.google.android.gms.auth.folsom.service.GcmReceiverService.
+01-02 13:49:48.767 I/NewModuleOp( 4275): Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+01-02 13:49:48.767 I/LPGcmTaskChimeraService( 4275): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 13:49:48.777 I/AlarmManager( 3915): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 101248]

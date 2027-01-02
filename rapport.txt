@@ -2,3 +2,4 @@
   62 s  oui   elle s’installe : Success
 
   62 s  — Chrome montre la page simple
+  72 s        (Google ne connaît pas encore ce téléphone tout neuf)
