@@ -1,0 +1,34 @@
+01-02 13:29:26.897 I/        (    0): AVX version of gcm_enc/dec engaged.
+01-02 13:29:42.742 W/PackageParsing(  501): Ignoring duplicate uses-permissions/uses-permissions-sdk-m: com.google.android.c2dm.permission.RECEIVE in package: com.google.android.gm at: Binary XML file line #337
+01-02 13:30:12.410 I/AndroidRuntime(  942): VM exiting with result code 0, cleanup skipped.
+01-02 13:30:35.981 W/BroadcastQueue(  501): Target SDK mismatch: receiver ActivityInfo{941c1e9 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=501, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:30:36.341 I/AlarmManager( 1152): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 72463]
+01-02 13:30:36.473 E/WakeLock( 1152): GCM_HB_ALARM release without a matched acquire!
+01-02 13:30:36.473 W/WakeLock( 1152): GCM_HB_ALARM counter does not exist
+01-02 13:30:36.491 E/WakeLock( 1152): GCM_HB_ALARM release without a matched acquire!
+01-02 13:30:36.491 W/WakeLock( 1152): GCM_HB_ALARM counter does not exist
+01-02 13:30:37.225 I/SyncIntentOperation( 1400): Setting component enabled: com.google.android.gms.chromesync.sync.GcmBroadcastReceiver [CONTEXT service_id=80 ]
+01-02 13:30:40.079 I/NetworkScheduler.Stats( 1152): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 72 [CONTEXT service_id=218 ]
+01-02 13:30:40.757 I/GCM-GMS ( 1400): Scheduling task to register GMS
+01-02 13:30:41.579 E/WakeLock( 1152): GCM_HB_ALARM release without a matched acquire!
+01-02 13:30:41.579 W/WakeLock( 1152): GCM_HB_ALARM counter does not exist
+01-02 13:30:41.766 E/WakeLock( 1152): GCM_HB_ALARM release without a matched acquire!
+01-02 13:30:41.772 W/WakeLock( 1152): GCM_HB_ALARM counter does not exist
+01-02 13:30:42.015 I/AlarmManager( 1152): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 76925]
+01-02 13:30:42.282 I/NetworkScheduler.Stats( 1152): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 4091 uptime_millis: 4091 exec_start_elapsed_seconds: 72 [CONTEXT service_id=218 ]
+01-02 13:30:42.610 I/AlarmManager( 1152): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 87377]
+01-02 13:30:42.728 E/constellation( 1400): [event_manager] Couldn't get GCM token
+01-02 13:30:43.492 I/NetworkScheduler.Stats( 1152): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 77 [CONTEXT service_id=218 ]
+01-02 13:30:43.552 I/NetworkScheduler.Stats( 1152): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 890 uptime_millis: 890 exec_start_elapsed_seconds: 77 [CONTEXT service_id=218 ]
+01-02 13:30:43.921 I/GCM-GMS ( 1400): Scheduling task to register GMS
+01-02 13:30:44.364 I/Icing   ( 1400): MaintenanceDriver: Registering all GCM Tasks.
+01-02 13:30:44.921 I/NewModuleOp( 1400): Enable component: com.google.android.gms.languageprofile.GcmReceiverService [CONTEXT service_id=167 ]
+01-02 13:30:44.923 I/NewModuleOp( 1400): Enable component: com.google.android.gms.languageprofile.GcmTaskService [CONTEXT service_id=167 ]
+01-02 13:30:44.923 I/NewModuleOp( 1400): Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+01-02 13:30:44.924 I/LPGcmTaskChimeraService( 1400): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 13:30:47.058 W/BroadcastQueue(  501): Target SDK mismatch: receiver ActivityInfo{9958a4f com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=501, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:30:47.058 W/BroadcastQueue(  501): Target SDK mismatch: receiver ActivityInfo{7e3f5ba com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=501, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:30:47.135 E/WakeLock( 1152): GCM_HB_ALARM release without a matched acquire!
+01-02 13:30:47.135 W/WakeLock( 1152): GCM_HB_ALARM counter does not exist
+01-02 13:30:47.193 E/WakeLock( 1152): GCM_HB_ALARM release without a matched acquire!
+01-02 13:30:47.193 W/WakeLock( 1152): GCM_HB_ALARM counter does not exist
