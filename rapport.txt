@@ -10,3 +10,4 @@
  240 s        6 : {"prete":true,"noir":[3788,3788],"chargee":3816,"cadre":0,"lumiere":541}
 
  245 s  1 réussis, 0 ratés
+fini

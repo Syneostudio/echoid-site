@@ -70,3 +70,18 @@ runner      2610  338 32.6 7272468 5345416 ?     Sl   14:42  14:29 /usr/local/li
 runner      2704  5.6  0.2 1133004 36720 ?       Sl   14:42   0:14 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
 root        2120  1.7  0.7 1440180 116664 ?      Sl   14:41   0:05 /tmp/provjobd1054090862
 runner      2183  1.0  0.9 274426096 150948 ?    Sl   14:41   0:03 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker sp
+[    9.837382] audit: type=1400 audit(1798900906.686:186): apparmor="DENIED" operation="sendmsg" class="file" profile="systemd-detect-virt" name="/att/systemd-detect-virt/run/systemd/journal/socket" pid=1294 comm="systemd-detect-" requested_mask="w" denied_mask="w" fsuid=0 ouid=0
+[    9.837388] audit: type=1400 audit(1798900906.686:187): apparmor="DENIED" operation="capable" class="cap" profile="systemd-detect-virt" pid=1294 comm="systemd-detect-" capability=38  capname="perfmon"
+[    9.837391] audit: type=1400 audit(1798900906.686:188): apparmor="DENIED" operation="sendmsg" class="file" profile="systemd-detect-virt" name="/att/systemd-detect-virt/run/systemd/notify" pid=1294 comm="systemd-detect-" requested_mask="w" denied_mask="w" fsuid=0 ouid=0
+[   10.025102] audit: type=1400 audit(1798900906.874:189): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="rsyslogd" pid=1280 comm="apparmor_parser"
+[   10.389751] loop0: detected capacity change from 0 to 8
+[   10.550149] NET: Registered PF_QIPCRTR protocol family
+[   10.612167] audit: type=1400 audit(1798900907.461:190): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/usr/lib/snapd/snap-confine" pid=1463 comm="apparmor_parser"
+[   11.211846] audit: type=1400 audit(1798900908.060:191): apparmor="STATUS" operation="profile_load" profile="unconfined" name="docker-default" pid=1648 comm="apparmor_parser"
+[   11.465277] Initializing XFRM netlink socket
+[   11.485213] bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
+[   11.735713] systemd-fstab-generator[1934]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   15.451264] systemd-fstab-generator[2079]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   15.868096] Adding 3145724k swap on /swapfile.  Priority:-1 extents:8 across:9576444k 
+[   49.739468] hv_balloon: Max. dynamic memory size: 16384 MB
+[   82.336888] kvm: kvm [2610]: vcpu0, guest rIP: 0xffffffffa4009cbd Unhandled WRMSR(0xc2) = 0xffff
