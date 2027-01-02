@@ -428,3 +428,54 @@
 01-02 13:53:24.069 I/GoogleInputMethodService( 3375): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
 01-02 13:53:24.079 W/PackageConfigPersister( 2635): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
 01-02 13:53:24.101 I/ImeTracker( 8107): fr.echoid.app:1c2616f1: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 13:53:30.122 I/WindowManager( 2635): WIN DEATH: Window{6b8d58a u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:53:30.124 I/ActivityManager( 2635): Process fr.echoid.app (pid 8107) has died: fg  BTOP
+01-02 13:53:30.127 W/UsageStatsService( 2635): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 191014018)
+01-02 13:53:32.299 I/AlarmManager( 3133): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 901748]
+01-02 13:53:32.303 I/AlarmManager( 3133): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 421752]
+01-02 13:53:32.309 I/AlarmManager( 3133): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 901758]
+01-02 13:53:32.314 I/ActivityManager( 2635): Start proc 9266:fr.echoid.app/u0a217 for broadcast {fr.echoid.app/fr.echoid.app.Reception}
+01-02 13:53:32.340 I/fr.echoid.app( 9266): Late-enabling -Xcheck:jni
+01-02 13:53:32.353 I/fr.echoid.app( 9266): Using CollectorTypeCMC GC.
+01-02 13:53:32.353 W/fr.echoid.app( 9266): Unexpected CPU variant for x86: x86_64.
+01-02 13:53:32.353 W/fr.echoid.app( 9266): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+01-02 13:53:32.384 I/fr.echoid.app( 9266): AssetManager2(0x75d0590e56f8) locale list changing from [] to [fr-FR]
+01-02 13:53:32.646 I/fr.echoid.app( 9266): AssetManager2(0x75d0590e4a78) locale list changing from [] to [fr-FR]
+01-02 13:53:32.752 I/NotificationListener( 2993): received notification posted event - fr.echoid.app#UserHandle{0},category=-1
+01-02 13:53:32.760 I/NotificationListener( 2993): received notification removed event - fr.echoid.app#UserHandle{0},category=-1
+01-02 13:53:33.217 I/NotificationListener( 2993): Handling notification state refresh for fr.echoid.app#0
+01-02 13:53:33.217 I/NotificationListener( 2993): Handling notification state refresh for fr.echoid.app#0
+01-02 13:53:36.415 I/ActivityManager( 2635): Force stopping fr.echoid.app appid=10217 user=0: clear data
+01-02 13:53:36.416 I/ActivityManager( 2635): Killing 9266:fr.echoid.app/u0a217 (adj 900): stop fr.echoid.app due to clear data
+01-02 13:53:36.438 I/ActivityManager( 2635): Force stopping fr.echoid.app appid=10217 user=-1: clearApplicationUserData
+01-02 13:53:36.442 I/NotificationListener( 2993): received notification removed event - fr.echoid.app#UserHandle{0},category=-1
+01-02 13:53:36.443 I/NotificationListener( 2993): received notification removed event - fr.echoid.app#UserHandle{0},category=-1
+01-02 13:53:36.509 I/NotificationListener( 2993): received notification removed event - fr.echoid.app#UserHandle{0},category=-1
+01-02 13:53:36.553 I/AppsFilter( 2635): interaction: PackageSetting{299c318 com.android.microdroid.empty_payload/10214} -> PackageSetting{81fb0cf fr.echoid.app/10217} BLOCKED
+01-02 13:53:36.553 I/AppsFilter( 2635): interaction: PackageSetting{299c318 com.android.microdroid.empty_payload/10214} -> PackageSetting{81fb0cf fr.echoid.app/10217} BLOCKED
+01-02 13:53:36.592 I/AppWidgetServiceImpl( 2635): Updating package stopped masked state for uid 10217 package fr.echoid.app isStopped false
+01-02 13:53:36.682 I/Icing   ( 3590): doRemovePackageData fr.echoid.app
+01-02 13:53:36.735 I/FuseDaemon( 3440): Successfully deleted rows in leveldb for owner_id:  and ownerPackageIdentifier: fr.echoid.app::0
+01-02 13:53:37.170 I/AndroidRuntime( 9312): VM exiting with result code 0, cleanup skipped.
+01-02 13:53:37.724 I/ActivityTaskManager( 2635): START u0 {flg=0x10000000 xflg=0x5 cmp=fr.echoid.app/.Ecran (has extras)} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 13:53:37.745 I/ActivityManager( 2635): Start proc 9402:fr.echoid.app/u0a217 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:53:37.777 I/fr.echoid.app( 9402): Late-enabling -Xcheck:jni
+01-02 13:53:37.819 I/fr.echoid.app( 9402): Using CollectorTypeCMC GC.
+01-02 13:53:37.820 W/fr.echoid.app( 9402): Unexpected CPU variant for x86: x86_64.
+01-02 13:53:37.820 W/fr.echoid.app( 9402): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+01-02 13:53:38.160 I/fr.echoid.app( 9402): AssetManager2(0x75d0590e9258) locale list changing from [] to [fr-FR]
+01-02 13:53:38.210 I/fr.echoid.app( 9402): AssetManager2(0x75d0590e7638) locale list changing from [] to [fr-FR]
+01-02 13:53:38.878 W/ActivityTaskManager( 2635): Activity top resumed state loss timeout for ActivityRecord{194057513 u0 fr.echoid.app/.Ecran t12}
+01-02 13:53:38.879 W/ActivityTaskManager( 2635): Activity pause timeout for ActivityRecord{194057513 u0 fr.echoid.app/.Ecran t12}
+01-02 13:53:40.151 I/fr.echoid.app( 9402): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+01-02 13:53:40.742 I/AndroidRuntime( 9426): Using default boot image
+01-02 13:53:40.742 I/AndroidRuntime( 9426): Leaving lock profiling enabled
+01-02 13:53:42.858 I/GrantPermissionsViewModel( 3176): Logged buttons presented and clicked permissionGroupName=android.permission-group.NOTIFICATIONS uid=10217 selectedPrecision=0 package=fr.echoid.app presentedButtons=9 clickedButton=8 isPermissionRationaleShown=false sessionId=-6954420155189105392 targetSdk=36
+01-02 13:53:42.860 I/GrantPermissionsViewModel( 3176): Permission grant result requestId=-6954420155189105392 callingUid=10217 callingPackage=fr.echoid.app permission=android.permission.POST_NOTIFICATIONS isImplicit=false result=6 isPermissionRationaleShown=falseisPackageRestrictedByEnhancedConfirmation=false
+01-02 13:53:43.015 I/ImeTracker( 2635): fr.echoid.app:d8838afe: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 13:53:43.027 I/GoogleInputMethodService( 3375): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 13:53:43.035 W/PackageConfigPersister( 2635): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 13:53:43.041 I/ImeTracker( 9402): fr.echoid.app:d8838afe: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 13:53:48.464 I/ActivityTaskManager( 2635): START u0 {act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=echoid://alertes/... flg=0x14000000 xflg=0x4 pkg=fr.echoid.app cmp=fr.echoid.app/.Accueil (has extras)} with LAUNCH_SINGLE_TOP from uid 10161 (sr=30645106) (BAL_ALLOW_VISIBLE_WINDOW) result code=3
+01-02 13:53:48.619 I/AndroidRuntime( 9613): Using default boot image
+01-02 13:53:48.619 I/AndroidRuntime( 9613): Leaving lock profiling enabled

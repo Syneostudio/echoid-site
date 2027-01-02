@@ -58,3 +58,12 @@
 
  292 s  — Chrome montre : Chrome se met à jour, puis notre programme s’arrête
  295 s        pile : Hist  #1: u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5} < Task{557e3cd #10 type=standard A=10217:fr.echoid.app U=0 visible=false visibleRequested=false mode=fullscreen  < Hist  #0: u0 fr.echoid.app/.Ecran t10} < Task{557e3cd #10 type=standard A=10217:fr.echoid.app U=0 visible=false visibleRequested=false mode=fullscreen 
+ 301 s  oui   l’icône rouvre ECHOID du premier coup : com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity
+ 303 s  oui   notre programme arrêté, la page reste : com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity
+ 303 s        (Essai 105 : acceptée par Google, essai 1, 0 s)
+ 304 s  oui   … et une alerte sonne quand même : 304 ms
+ 307 s  oui   « retour » quitte ECHOID, sans le rouvrir : com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+
+ 307 s  — Chrome montre : il refuse d’abord, puis il choisit
+ 314 s  oui   il refuse
+ 319 s  oui   les choix restent là
