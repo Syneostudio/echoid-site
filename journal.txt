@@ -272,3 +272,45 @@
 01-02 13:31:45.980 I/GoogleInputMethodService( 5194): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
 01-02 13:31:50.160 I/AndroidRuntime( 9418): Using default boot image
 01-02 13:31:50.160 I/AndroidRuntime( 9418): Leaving lock profiling enabled
+01-02 13:31:51.928 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+01-02 13:31:51.938 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 38 uptime_millis: 38 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+01-02 13:31:57.359 I/AlarmManager( 5083): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 182127]
+01-02 13:31:57.661 I/JobSchedulerImpl( 5194): JobSchedulerImpl.schedule():91 Schedule task: mdd_periodical_task_MDD.MAINTENANCE.PERIODIC.GCM.TASK (id=-1115903610). Success.
+01-02 13:31:58.010 I/AlarmManager( 5083): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 182778]
+01-02 13:31:58.043 I/GCoreUlr( 5083): GCM registration ID changed: Intent { act=com.google.android.gms.gcm.REGISTERED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/com.google.android.location.reporting.service.GcmRegistrationReceiver (has extras) }
+01-02 13:31:58.062 I/Authzen ( 5444): [AuthZenEventHandler] Handling event: com.google.android.gms.gcm.REGISTERED
+01-02 13:31:58.082 I/Icing   ( 5444): doRemovePackageData fr.echoid.app
+01-02 13:31:58.163 I/AlarmManager( 5083): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 182930]
+01-02 13:31:58.187 I/AndroidRuntime( 7873): VM exiting with result code 0, cleanup skipped.
+01-02 13:31:58.291 I/AndroidRuntime( 9625): VM exiting with result code 0, cleanup skipped.
+01-02 13:31:58.320 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 153 [CONTEXT service_id=218 ]
+01-02 13:31:58.349 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 26 uptime_millis: 26 exec_start_elapsed_seconds: 153 [CONTEXT service_id=218 ]
+01-02 13:31:58.416 I/AndroidRuntime( 9644): VM exiting with result code 0, cleanup skipped.
+01-02 13:31:58.489 I/AndroidRuntime( 9668): VM exiting with result code 0, cleanup skipped.
+01-02 13:31:58.568 I/AndroidRuntime( 9688): VM exiting with result code 0, cleanup skipped.
+01-02 13:31:58.652 I/AndroidRuntime( 9706): VM exiting with result code 0, cleanup skipped.
+01-02 13:31:58.731 I/AndroidRuntime( 9724): VM exiting with result code 0, cleanup skipped.
+01-02 13:31:58.818 I/AndroidRuntime( 9742): VM exiting with result code 0, cleanup skipped.
+01-02 13:31:58.897 I/AndroidRuntime( 9766): VM exiting with result code 0, cleanup skipped.
+01-02 13:31:58.972 I/AndroidRuntime( 9784): VM exiting with result code 0, cleanup skipped.
+01-02 13:31:59.023 I/AndroidRuntime( 9803): VM exiting with result code 0, cleanup skipped.
+01-02 13:31:59.076 I/AndroidRuntime( 9823): VM exiting with result code 0, cleanup skipped.
+01-02 13:31:59.134 I/AndroidRuntime( 9841): VM exiting with result code 0, cleanup skipped.
+01-02 13:31:59.199 I/AndroidRuntime( 9859): VM exiting with result code 0, cleanup skipped.
+01-02 13:31:59.251 I/AndroidRuntime( 9877): VM exiting with result code 0, cleanup skipped.
+01-02 13:31:59.311 I/AndroidRuntime( 9895): VM exiting with result code 0, cleanup skipped.
+01-02 13:31:59.371 I/AndroidRuntime( 9913): VM exiting with result code 0, cleanup skipped.
+01-02 13:31:59.438 I/AndroidRuntime( 9931): VM exiting with result code 0, cleanup skipped.
+01-02 13:32:01.300 I/AppsFilter( 4381): interaction: PackageSetting{c436dae fr.echoid.app/10175} -> PackageSetting{663ff4d com.google.android.settings.intelligence/10106} BLOCKED
+01-02 13:32:03.246 W/ActivityManager( 4381): Scheduling restart of crashed service com.google.android.gms/.gcm.nts.SchedulerService in 90999ms for start-requested
+01-02 13:32:03.247 W/ActivityManager( 4381): Scheduling restart of crashed service com.google.android.gms/.gcm.GcmService in 160999ms for start-requested
+01-02 13:32:03.610 E/GCM     (10311): Compat called without init
+01-02 13:32:03.848 I/AlarmManager(10311): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 160750]
+01-02 13:32:04.432 I/NetworkScheduler.Stats(10311): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 159 [CONTEXT service_id=218 ]
+01-02 13:32:04.458 I/NetworkScheduler.Stats(10311): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 33 uptime_millis: 33 exec_start_elapsed_seconds: 159 [CONTEXT service_id=218 ]
+01-02 13:32:05.918 I/AlarmManager(10311): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 690684]
+01-02 13:32:05.940 I/AlarmManager(10311): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 690707]
+01-02 13:32:05.943 I/AlarmManager(10311): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 690710]
+01-02 13:32:09.331 I/AndroidRuntime(10596): VM exiting with result code 0, cleanup skipped.
+01-02 13:32:09.413 I/AndroidRuntime(10617): VM exiting with result code 0, cleanup skipped.
+01-02 13:32:09.476 I/AndroidRuntime(10640): VM exiting with result code 0, cleanup skipped.
