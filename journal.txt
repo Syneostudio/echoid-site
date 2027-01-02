@@ -683,3 +683,24 @@
 01-02 13:55:36.271 W/UsageStatsService( 3326): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 182660804)
 01-02 13:55:36.278 I/WindowManager( 3326): WIN DEATH: Window{d93c442 u0 fr.echoid.app/fr.echoid.app.Ecran}
 01-02 13:55:36.278 W/InputManager-JNI( 3326): Input channel object 'd93c442 fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 13:55:37.821 I/WindowManager( 3326):   Force removing ActivityRecord{bac5156 u0 fr.echoid.app/.Ecran t13}
+01-02 13:55:38.256 I/ActivityTaskManager( 3326): Add Task{7ab05d7 #13 type=standard A=10193:fr.echoid.app} to hidden list because adding Task{5e3b569 #14 type=standard A=10193:fr.echoid.app}
+01-02 13:55:38.257 I/ActivityTaskManager( 3326): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 13:55:38.278 I/ActivityManager( 3326): Start proc 11951:fr.echoid.app/u0a193 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:55:38.346 I/fr.echoid.app(11951): Late-enabling -Xcheck:jni
+01-02 13:55:38.376 I/fr.echoid.app(11951): Using CollectorTypeCC GC.
+01-02 13:55:38.376 W/fr.echoid.app(11951): Unexpected CPU variant for x86: x86_64.
+01-02 13:55:38.376 W/fr.echoid.app(11951): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+01-02 13:55:38.440 W/ziparchive(11951): Unable to open '/data/app/~~ADrB9nP1xEAzD3iMFnSC6Q==/fr.echoid.app-PDTfjXwxrndHmqIbleQtIQ==/base.dm': No such file or directory
+01-02 13:55:38.442 W/ziparchive(11951): Unable to open '/data/app/~~ADrB9nP1xEAzD3iMFnSC6Q==/fr.echoid.app-PDTfjXwxrndHmqIbleQtIQ==/base.dm': No such file or directory
+01-02 13:55:38.765 I/NetworkScheduler.Stats( 7754): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 406 [CONTEXT service_id=218 ]
+01-02 13:55:38.798 W/TapAndPay( 7754): 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-02 13:55:38.799 I/NetworkScheduler.Stats( 7754): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 60 uptime_millis: 60 exec_start_elapsed_seconds: 406 [CONTEXT service_id=218 ]
+01-02 13:55:39.000 W/ziparchive( 3326): Unable to open '/data/app/~~ADrB9nP1xEAzD3iMFnSC6Q==/fr.echoid.app-PDTfjXwxrndHmqIbleQtIQ==/base.dm': No such file or directory
+01-02 13:55:39.001 I/ActivityTaskManager( 3326): Displayed fr.echoid.app/.Ecran for user 0: +749ms
+01-02 13:55:39.016 I/ImeTracker( 3326): fr.echoid.app:2bc43cc: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-02 13:55:39.016 I/ImeTracker( 3326): fr.echoid.app:2bc43cc: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-02 13:55:39.023 I/GoogleInputMethodService( 4213): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=0 fieldName=null extras=null}, false)
+01-02 13:55:39.550 W/InputManager-JNI( 3326): Input channel object '3160ac6 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:55:41.302 E/ActivityTaskManager( 3326): setVisibility=false while transition is not collecting or finishing ActivityRecord{db69bf0 u0 fr.echoid.app/.Ecran t14} caller=com.android.server.wm.ActivityRecord.setVisibility:5287 com.android.server.wm.ActivityRecord.makeInvisible:6077 com.android.server.wm.EnsureActivitiesVisibleHelper.setActivityVisibilityState:226 com.android.server.wm.EnsureActivitiesVisibleHelper.process:144 com.android.server.wm.TaskFragment.updateActivityVisibilities:1157 com.android.server.wm.Task.lambda$ensureActivitiesVisible$20:4878 com.android.server.wm.Task.$r8$lambda$glAS06h6u0gde7lZWW7SuxTbP1w:0 com.android.server.wm.Task$$ExternalSyntheticLambda16.accept:0 
+01-02 13:55:53.068 I/ActivityTaskManager( 3326): START u0 {act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=echoid://alertes/... flg=0x14000000 pkg=fr.echoid.app cmp=fr.echoid.app/.Accueil (has extras)} with LAUNCH_SINGLE_TOP from uid 10149 (BAL_ALLOW_VISIBLE_WINDOW) result code=3
