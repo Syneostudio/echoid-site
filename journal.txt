@@ -406,3 +406,17 @@
 01-02 13:56:37.371 I/NotificationListener( 2578): Handling notification state refresh for fr.echoid.app#0
 01-02 13:56:37.371 I/NotificationListener( 2578): Handling notification state refresh for fr.echoid.app#0
 01-02 13:56:38.104 I/NetworkScheduler.Stats( 2684): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:10 exec_start_elapsed_seconds: 277 [CONTEXT service_id=218 ]
+01-02 13:56:38.433 I/NetworkScheduler.Stats( 2684): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:10 result: 3 elapsed_millis: 432 uptime_millis: 432 exec_start_elapsed_seconds: 277 [CONTEXT service_id=218 ]
+01-02 13:56:40.882 I/NotificationListener( 2578): Handling notification state refresh for fr.echoid.app#0
+01-02 13:56:40.882 I/NotificationListener( 2578): Handling notification state refresh for fr.echoid.app#0
+01-02 13:56:43.901 I/ActivityManager( 2179): Killing 6219:fr.echoid.app/u0a216 (adj 700): kill background
+01-02 13:56:43.904 I/AndroidRuntime( 6261): VM exiting with result code 0, cleanup skipped.
+01-02 13:56:43.907 W/UsageStatsService( 2179): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Secours event : 23 instanceId : 104048307)
+01-02 13:56:43.937 I/WindowManager( 2179): WIN DEATH: Window{4e9f6c1 u0 fr.echoid.app/fr.echoid.app.Secours}
+01-02 13:56:45.981 I/NotificationListener( 2578): Handling notification state refresh for fr.echoid.app#0
+01-02 13:56:45.981 I/NotificationListener( 2578): Handling notification state refresh for fr.echoid.app#0
+01-02 13:56:46.163 I/AppsFilter( 2179): interaction: PackageSetting{27ca90b fr.echoid.app/10216} -> PackageSetting{48bf6de com.google.android.apps.photos/10161} BLOCKED
+01-02 13:56:50.114 I/AppsFilter( 2179): interaction: PackageSetting{27ca90b fr.echoid.app/10216} -> PackageSetting{728abca com.google.android.apps.photos/10161} BLOCKED
+01-02 13:56:51.663 I/AppsFilter( 2179): interaction: PackageSetting{27ca90b fr.echoid.app/10216} -> PackageSetting{eb516e6 com.google.android.apps.photos/10161} BLOCKED
+01-02 13:56:51.831 W/NotifRow( 2420): cancelAppearDrawing childKey: 0|fr.echoid.app|1|message-106|10216 wasDrawing:false
+01-02 13:56:51.832 W/NotifRow( 2420): cancelAppearDrawing childKey: 0|fr.echoid.app|1|message-104|10216 wasDrawing:false
