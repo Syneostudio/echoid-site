@@ -780,3 +780,16 @@
 01-02 13:27:02.342 I/NetworkScheduler.Stats( 7634): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 130 uptime_millis: 130 exec_start_elapsed_seconds: 374 [CONTEXT service_id=218 ]
 01-02 13:27:04.284 I/AndroidRuntime(12186): Using default boot image
 01-02 13:27:04.285 I/AndroidRuntime(12186): Leaving lock profiling enabled
+01-02 13:27:12.741 E/WakeLock( 7634): GCM_HB_ALARM release without a matched acquire!
+01-02 13:27:12.757 W/WakeLock( 7634): GCM_HB_ALARM counter does not exist
+01-02 13:27:12.841 I/AlarmManager( 7634): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 390104]
+01-02 13:27:12.893 E/WakeLock( 7634): GCM_CONN_ALARM release without a matched acquire!
+01-02 13:27:12.898 W/WakeLock( 7634): GCM_CONN_ALARM counter does not exist
+01-02 13:27:13.354 W/fr.echoid.app(11616): Cleared Reference was only reachable from finalizer (only reported once)
+01-02 13:27:18.152 I/AlarmManager( 7634): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2100230]
+01-02 13:27:18.188 I/AlarmManager( 7634): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2100266]
+01-02 13:27:18.189 E/WakeLock( 7634): GCM_CONN_ALARM release without a matched acquire!
+01-02 13:27:18.212 I/AlarmManager( 7634): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2100290]
+01-02 13:27:30.303 I/NetworkScheduler.Stats( 7634): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 402 [CONTEXT service_id=218 ]
+01-02 13:27:30.305 W/TapAndPay( 7634): 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-02 13:27:30.308 I/NetworkScheduler.Stats( 7634): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 170 uptime_millis: 170 exec_start_elapsed_seconds: 402 [CONTEXT service_id=218 ]
