@@ -490,3 +490,17 @@
 01-02 14:58:23.232 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 33 uptime_millis: 33 exec_start_elapsed_seconds: 446 [CONTEXT service_id=218 ]
 01-02 14:58:23.563 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 447 [CONTEXT service_id=218 ]
 01-02 14:58:23.629 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 126 uptime_millis: 126 exec_start_elapsed_seconds: 447 [CONTEXT service_id=218 ]
+01-02 14:58:29.908 I/AndroidRuntime( 8767): Using default boot image
+01-02 14:58:29.908 I/AndroidRuntime( 8767): Leaving lock profiling enabled
+01-02 14:58:32.400 I/artd    ( 7040): GetBestInfo: odex next to the dex file (/data/app/~~QzfrNAeoKHZ_pHIRrmxNAg==/fr.echoid.app-Fa_I56RNPxJnTuIyBtCmUA==/oat/x86_64/base.odex) is kOatUpToDate with filter 'verify' executable 'false'
+01-02 14:58:32.643 I/AndroidRuntime( 8787): Using default boot image
+01-02 14:58:32.643 I/AndroidRuntime( 8787): Leaving lock profiling enabled
+01-02 14:58:34.145 I/AndroidRuntime( 8787): NOTE: attach of thread 'binder:8787_4' failed
+01-02 14:58:35.471 I/AndroidRuntime( 8804): Using default boot image
+01-02 14:58:35.472 I/AndroidRuntime( 8804): Leaving lock profiling enabled
+01-02 14:58:38.699 I/AndroidRuntime( 8820): Using default boot image
+01-02 14:58:38.699 I/AndroidRuntime( 8820): Leaving lock profiling enabled
+01-02 14:58:41.846 I/AndroidRuntime( 8837): Using default boot image
+01-02 14:58:41.846 I/AndroidRuntime( 8837): Leaving lock profiling enabled
+01-02 14:58:44.925 I/AndroidRuntime( 8856): Using default boot image
+01-02 14:58:44.925 I/AndroidRuntime( 8856): Leaving lock profiling enabled
