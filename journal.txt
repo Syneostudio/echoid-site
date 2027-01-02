@@ -256,3 +256,47 @@
 01-02 15:01:38.810 I/AndroidRuntime( 8998): Leaving lock profiling enabled
 01-02 15:01:40.874 I/AndroidRuntime( 9029): Using default boot image
 01-02 15:01:40.874 I/AndroidRuntime( 9029): Leaving lock profiling enabled
+01-02 15:01:42.985 I/MediaProvider( 3923): Open with lower FS for /storage/emulated/0/Download/.pending-1799506902-ECHOID.apk. Uid: 10118
+01-02 15:01:43.160 I/NetworkScheduler.Stats( 8126): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 124 [CONTEXT service_id=218 ]
+01-02 15:01:43.177 I/NetworkScheduler.Stats( 8126): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 118 uptime_millis: 118 exec_start_elapsed_seconds: 124 [CONTEXT service_id=218 ]
+01-02 15:01:44.859 W/PhenotypeConfigurationU( 8126): Update for unknown DeviceConfig package com.google.android.gms.gcm [CONTEXT service_id=204 ]
+01-02 15:01:44.859 W/PhenotypeConfigurationU( 8126): bqxl: No package exists for config package: com.google.android.gms.gcm
+01-02 15:01:45.169 I/PTCommittedOperation( 8126): Receive new configuration for com.google.android.gms.gcm
+01-02 15:01:45.269 I/NetworkScheduler.Stats( 8126): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 126 [CONTEXT service_id=218 ]
+01-02 15:01:45.347 I/NetworkScheduler.Stats( 8126): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 110 uptime_millis: 110 exec_start_elapsed_seconds: 126 [CONTEXT service_id=218 ]
+01-02 15:01:45.688 I/PTCommittedOperation( 8126): Receive new configuration for com.google.android.gms.gcm
+01-02 15:01:45.776 I/NetworkScheduler.Stats( 8126): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 127 [CONTEXT service_id=218 ]
+01-02 15:01:45.823 I/NetworkScheduler.Stats( 8126): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 70 uptime_millis: 70 exec_start_elapsed_seconds: 127 [CONTEXT service_id=218 ]
+01-02 15:01:46.178 I/LPGcmTaskChimeraService( 8092): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 15:01:47.397 W/PhenotypeConfigurationU( 8126): Update for unknown DeviceConfig package com.google.android.gms.gcm [CONTEXT service_id=204 ]
+01-02 15:01:47.397 W/PhenotypeConfigurationU( 8126): bqxl: No package exists for config package: com.google.android.gms.gcm
+01-02 15:01:47.483 I/AndroidRuntime( 9128): Using default boot image
+01-02 15:01:47.483 I/AndroidRuntime( 9128): Leaving lock profiling enabled
+01-02 15:01:48.838 I/PTCommittedOperation( 8126): Receive new configuration for com.google.android.gms.gcm
+01-02 15:01:48.933 I/NetworkScheduler.Stats( 8126): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 130 [CONTEXT service_id=218 ]
+01-02 15:01:48.934 I/NetworkScheduler.Stats( 8126): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 54 uptime_millis: 54 exec_start_elapsed_seconds: 130 [CONTEXT service_id=218 ]
+01-02 15:01:49.422 W/PhenotypeConfigurationU( 8126): Update for unknown DeviceConfig package com.google.android.gms.gcm [CONTEXT service_id=204 ]
+01-02 15:01:49.422 W/PhenotypeConfigurationU( 8126): bqxl: No package exists for config package: com.google.android.gms.gcm
+01-02 15:01:49.831 I/AndroidRuntime( 9169): Using default boot image
+01-02 15:01:49.831 I/AndroidRuntime( 9169): Leaving lock profiling enabled
+01-02 15:01:50.073 I/PTCommittedOperation( 8126): Receive new configuration for com.google.android.gms.gcm
+01-02 15:01:50.247 I/NetworkScheduler.Stats( 8126): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 131 [CONTEXT service_id=218 ]
+01-02 15:01:50.275 I/NetworkScheduler.Stats( 8126): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 23 uptime_millis: 23 exec_start_elapsed_seconds: 131 [CONTEXT service_id=218 ]
+01-02 15:01:51.742 I/PTCommittedOperation( 8126): Receive new configuration for com.google.android.gms.gcm
+01-02 15:01:51.763 W/PhenotypeConfigurationU( 8126): Update for unknown DeviceConfig package com.google.android.gms.gcm [CONTEXT service_id=204 ]
+01-02 15:01:51.763 W/PhenotypeConfigurationU( 8126): bqxl: No package exists for config package: com.google.android.gms.gcm
+01-02 15:01:51.865 I/AndroidRuntime( 9196): Using default boot image
+01-02 15:01:51.865 I/AndroidRuntime( 9196): Leaving lock profiling enabled
+01-02 15:01:51.997 I/NetworkScheduler.Stats( 8126): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 133 [CONTEXT service_id=218 ]
+01-02 15:01:52.021 I/NetworkScheduler.Stats( 8126): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 41 uptime_millis: 41 exec_start_elapsed_seconds: 133 [CONTEXT service_id=218 ]
+01-02 15:01:54.369 I/AndroidRuntime( 9232): Using default boot image
+01-02 15:01:54.369 I/AndroidRuntime( 9232): Leaving lock profiling enabled
+01-02 15:01:56.829 I/AndroidRuntime( 9251): Using default boot image
+01-02 15:01:56.829 I/AndroidRuntime( 9251): Leaving lock profiling enabled
+01-02 15:01:59.310 I/AndroidRuntime( 9270): Using default boot image
+01-02 15:01:59.310 I/AndroidRuntime( 9270): Leaving lock profiling enabled
+01-02 15:02:00.391 I/AccessibilityNodeInfoDumper( 9270): Null child 0/2, parent: android.view.accessibility.AccessibilityNodeInfo@1bb28; boundsInParent: Rect(0, 147 - 413, 935); boundsInScreen: Rect(0, 210 - 1084, 2276); packageName: com.android.chrome; className: android.webkit.WebView; text: ECHOID pour Android; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: true; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: true; importantForAccessibility: false; visible: true; actions: [AccessibilityAction: ACTION_NEXT_HTML_ELEMENT - null, AccessibilityAction: ACTION_PREVIOUS_HTML_ELEMENT - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null, AccessibilityAction: ACTION_CONTEXT_CLICK - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_CLEAR_FOCUS - null, AccessibilityAction: ACTION_CLEAR_ACCESSIBILITY_FOCUS - null]
+01-02 15:02:01.781 I/AndroidRuntime( 9294): Using default boot image
+01-02 15:02:01.781 I/AndroidRuntime( 9294): Leaving lock profiling enabled
+01-02 15:02:04.273 I/AndroidRuntime( 9319): Using default boot image
+01-02 15:02:04.273 I/AndroidRuntime( 9319): Leaving lock profiling enabled
