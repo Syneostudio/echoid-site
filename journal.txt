@@ -476,3 +476,29 @@
 01-02 14:35:25.843 I/ProximityAuth( 9891): [RecentAppsMediator] Package added: (user=UserHandle{0}) fr.echoid.app
 01-02 14:35:25.850 I/FontLog ( 9891): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
 01-02 14:35:25.898 E/VerityUtils( 4124): Failed to measure fs-verity, errno 1: /data/app/~~xJnU4_cc_3tajyQ6Fmb1lQ==/fr.echoid.app-ijm68qx_b85pAMnVN7tkHQ==/base.apk
+01-02 14:35:31.113 I/AndroidRuntime(13002): Using default boot image
+01-02 14:35:31.114 I/AndroidRuntime(13002): Leaving lock profiling enabled
+01-02 14:35:33.115 I/AndroidRuntime(13024): Using default boot image
+01-02 14:35:33.115 I/AndroidRuntime(13024): Leaving lock profiling enabled
+01-02 14:35:33.136 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 386 [CONTEXT service_id=218 ]
+01-02 14:35:33.154 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 37 uptime_millis: 37 exec_start_elapsed_seconds: 386 [CONTEXT service_id=218 ]
+01-02 14:35:33.277 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 386 [CONTEXT service_id=218 ]
+01-02 14:35:33.305 I/NetworkScheduler.Stats( 9891): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 61 uptime_millis: 61 exec_start_elapsed_seconds: 386 [CONTEXT service_id=218 ]
+01-02 14:35:35.713 I/AndroidRuntime(13082): Using default boot image
+01-02 14:35:35.713 I/AndroidRuntime(13082): Leaving lock profiling enabled
+01-02 14:35:38.289 I/AndroidRuntime(13113): Using default boot image
+01-02 14:35:38.289 I/AndroidRuntime(13113): Leaving lock profiling enabled
+01-02 14:35:40.873 I/AndroidRuntime(13142): Using default boot image
+01-02 14:35:40.873 I/AndroidRuntime(13142): Leaving lock profiling enabled
+01-02 14:35:43.471 I/AndroidRuntime(13186): Using default boot image
+01-02 14:35:43.471 I/AndroidRuntime(13186): Leaving lock profiling enabled
+01-02 14:35:45.551 I/ActivityTaskManager( 4124): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=fr.echoid.app/.Ecran} from uid 2000
+01-02 14:35:45.567 I/ActivityManager( 4124): Start proc 13216:fr.echoid.app/u0a175 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:35:45.579 I/fr.echoid.app(13216): Using CollectorTypeCC GC.
+01-02 14:35:45.580 W/fr.echoid.app(13216): Unexpected CPU variant for x86: x86_64.
+01-02 14:35:45.580 W/fr.echoid.app(13216): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 14:35:46.153 W/fr.echoid.app(13216): Entry not found
+01-02 14:35:47.914 I/ActivityTaskManager( 4124): Displayed fr.echoid.app/.Ecran: +2s295ms
+01-02 14:35:48.236 I/AndroidRuntime(13327): Using default boot image
+01-02 14:35:48.236 I/AndroidRuntime(13327): Leaving lock profiling enabled
+01-02 14:35:48.926 W/InputManager-JNI( 4124): Input channel object '8a719af Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
