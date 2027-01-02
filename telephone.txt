@@ -143,3 +143,13 @@ INFO         | Destroyed VkDevice:0x55ae51860000
 INFO         | Destroyed VkInstance:0x55ae40710000 for application:'Chromium' engine:''.
 INFO         | Created VkInstance:0x55ae696b9000 for application:'Chromium' engine:''.
 INFO         | Created VkDevice:0x55ae5cd4c000 for application:'Chromium' instance:0x55ae696b9000. ASTC emulation:on CPU decoding:off. Protected memory:off
+INFO         | Destroyed VkDevice:0x55ae5cd4c000
+INFO         | Destroyed VkInstance:0x55ae696b9000 for application:'Chromium' engine:''.
+INFO         | Created VkInstance:0x55ae5563b000 for application:'Chromium' engine:''.
+INFO         | Created VkDevice:0x55ae3f457000 for application:'Chromium' instance:0x55ae5563b000. ASTC emulation:on CPU decoding:off. Protected memory:off
+ERROR        | Failed to find ColorBuffer: 872
+ERROR        | Failed to bind to texture: invalid color buffer.
+INFO         | Destroyed VkDevice:0x55ae3f457000
+INFO         | Destroyed VkInstance:0x55ae5563b000 for application:'Chromium' engine:''.
+INFO         | Created VkInstance:0x55ae79abc000 for application:'Chromium' engine:''.
+INFO         | Created VkDevice:0x55ae6746d000 for application:'Chromium' instance:0x55ae79abc000. ASTC emulation:on CPU decoding:off. Protected memory:off

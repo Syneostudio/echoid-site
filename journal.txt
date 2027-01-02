@@ -428,3 +428,47 @@
 01-02 14:24:27.707 W/ziparchive(12739): Unable to open '/data/app/~~MB7SrpK_ZRA89JRvj8RR_Q==/fr.echoid.app-8RFHxEE87Evp4dqLxaSKyg==/base.dm': No such file or directory
 01-02 14:24:27.707 W/ziparchive(12739): Unable to open '/data/app/~~MB7SrpK_ZRA89JRvj8RR_Q==/fr.echoid.app-8RFHxEE87Evp4dqLxaSKyg==/base.dm': No such file or directory
 01-02 14:24:27.730 W/GCM     ( 8941): Invalid request, no callback for what: 3
+01-02 14:24:29.167 W/InputManager-JNI( 4437): Input channel object '77e3b80 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 14:24:31.533 I/ActivityManager( 4437): Force stopping fr.echoid.app appid=10175 user=0: clear data
+01-02 14:24:31.533 I/ActivityManager( 4437): Killing 12739:fr.echoid.app/u0a175 (adj 900): stop fr.echoid.app due to clear data
+01-02 14:24:31.535 I/ActivityManager( 4437): Force stopping fr.echoid.app appid=10175 user=-1: clearApplicationUserData
+01-02 14:24:31.667 I/ActivityManager( 4437): Force stopping fr.echoid.app appid=10175 user=0: from pid 12862
+01-02 14:24:31.716 I/Icing   ( 9041): doRemovePackageData fr.echoid.app
+01-02 14:24:31.850 I/ActivityManager( 4437): Killing 12627:com.android.chrome:privileged_process0/u0a125 (adj 0): stop com.android.chrome due to set debug app
+01-02 14:24:31.859 I/ActivityManager( 4437): Killing 12575:com.android.chrome/u0a125 (adj 0): stop com.android.chrome due to set debug app
+01-02 14:24:32.363 I/ActivityTaskManager( 4437): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} from uid 2000
+01-02 14:24:32.397 I/ActivityManager( 4437): Start proc 12902:fr.echoid.app/u0a175 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:24:32.404 I/fr.echoid.app(12902): Late-enabling -Xcheck:jni
+01-02 14:24:32.441 I/fr.echoid.app(12902): Using CollectorTypeCC GC.
+01-02 14:24:32.445 W/fr.echoid.app(12902): Unexpected CPU variant for x86: x86_64.
+01-02 14:24:32.445 W/fr.echoid.app(12902): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 14:24:32.501 W/ziparchive(12902): Unable to open '/data/app/~~MB7SrpK_ZRA89JRvj8RR_Q==/fr.echoid.app-8RFHxEE87Evp4dqLxaSKyg==/base.dm': No such file or directory
+01-02 14:24:32.501 W/ziparchive(12902): Unable to open '/data/app/~~MB7SrpK_ZRA89JRvj8RR_Q==/fr.echoid.app-8RFHxEE87Evp4dqLxaSKyg==/base.dm': No such file or directory
+01-02 14:24:33.094 I/AndroidRuntime(12927): Using default boot image
+01-02 14:24:33.094 I/AndroidRuntime(12927): Leaving lock profiling enabled
+01-02 14:24:33.956 W/InputManager-JNI( 4437): Input channel object '8241189 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 14:24:35.440 I/GoogleInputMethodService( 5276): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 14:24:41.242 I/ActivityTaskManager( 4437): START u0 {act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=echoid://alertes/... flg=0x14000000 pkg=fr.echoid.app cmp=fr.echoid.app/.Accord (has extras)} from uid 10125
+01-02 14:24:41.381 I/AndroidRuntime(13124): Using default boot image
+01-02 14:24:41.381 I/AndroidRuntime(13124): Leaving lock profiling enabled
+01-02 14:24:44.110 I/GoogleInputMethodService( 5276): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 14:24:44.465 W/InputManager-JNI( 4437): Input channel object '548701a fr.echoid.app/fr.echoid.app.Accord (client)' was disposed without first being removed with the input manager!
+01-02 14:24:45.225 I/ActivityManager( 4437): Killing 12902:fr.echoid.app/u0a175 (adj 0): permissions revoked
+01-02 14:24:45.228 W/UsageStatsService( 4437): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 121465229)
+01-02 14:24:45.248 I/WindowManager( 4437): WIN DEATH: Window{e541ffa u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:24:45.248 W/InputManager-JNI( 4437): Input channel object 'e541ffa fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 14:24:46.820 I/WindowManager( 4437):   Force removing ActivityRecord{b5d1742 u0 fr.echoid.app/.Ecran} t14}
+01-02 14:24:46.821 I/ActivityManager( 4437): Killing 13012:com.android.chrome:privileged_process0/u0a125 (adj 0): stop com.android.chrome due to set debug app
+01-02 14:24:46.823 I/ActivityManager( 4437): Killing 12964:com.android.chrome/u0a125 (adj 0): stop com.android.chrome due to set debug app
+01-02 14:24:47.031 I/ActivityTaskManager( 4437): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} from uid 2000
+01-02 14:24:47.046 I/ActivityManager( 4437): Start proc 13235:fr.echoid.app/u0a175 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:24:47.081 I/fr.echoid.app(13235): Late-enabling -Xcheck:jni
+01-02 14:24:47.117 I/fr.echoid.app(13235): Using CollectorTypeCC GC.
+01-02 14:24:47.121 W/fr.echoid.app(13235): Unexpected CPU variant for x86: x86_64.
+01-02 14:24:47.121 W/fr.echoid.app(13235): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 14:24:47.291 W/ziparchive(13235): Unable to open '/data/app/~~MB7SrpK_ZRA89JRvj8RR_Q==/fr.echoid.app-8RFHxEE87Evp4dqLxaSKyg==/base.dm': No such file or directory
+01-02 14:24:47.291 W/ziparchive(13235): Unable to open '/data/app/~~MB7SrpK_ZRA89JRvj8RR_Q==/fr.echoid.app-8RFHxEE87Evp4dqLxaSKyg==/base.dm': No such file or directory
+01-02 14:24:47.888 W/ziparchive( 4437): Unable to open '/data/app/~~MB7SrpK_ZRA89JRvj8RR_Q==/fr.echoid.app-8RFHxEE87Evp4dqLxaSKyg==/base.dm': No such file or directory
+01-02 14:24:47.889 I/ActivityTaskManager( 4437): Displayed fr.echoid.app/.Ecran: +856ms
+01-02 14:24:48.027 I/GoogleInputMethodService( 5276): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 14:24:48.475 W/InputManager-JNI( 4437): Input channel object '49a962b Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
