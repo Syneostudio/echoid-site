@@ -1,10 +1,11 @@
 // Le micro, pour enregistrer la voix du patron. Le son reste dans l'appareil tant qu'on ne l'a pas envoyé (ecran_ma_voix.js).
+import { MICRO_BLOQUE, appareil } from './appareil.js'
 import { CADENCE, enWav, forceDe } from './enregistrement.js'
 import { mesurer, son } from './ecouter.js'
 import { iphone } from './porte.js'
 
 // (bloqué une fois, le micro ne se redemande plus tout seul. Sur un ordinateur, on dit où le permettre : le chemin est le même que pour les notifications)
-const bloque = () => `Le micro est bloqué. ${/Android/.test(navigator.userAgent) || iphone ? 'Permettez à ECHOID de l’utiliser, puis recommencez' : `Pour le permettre : ${matchMedia('(display-mode: browser)').matches ? 'tout en haut, le petit signe juste avant l’adresse, puis « Micro »' : 'les trois points, en haut de la fenêtre, puis les autorisations du site'}`}.`
+const bloque = () => appareil ? MICRO_BLOQUE : `Le micro est bloqué. ${/Android/.test(navigator.userAgent) || iphone ? 'Permettez à ECHOID de l’utiliser, puis recommencez' : `Pour le permettre : ${matchMedia('(display-mode: browser)').matches ? 'tout en haut, le petit signe juste avant l’adresse, puis « Micro »' : 'les trois points, en haut de la fenêtre, puis les autorisations du site'}`}.`
 const PANNES = {
   NotFoundError: 'Aucun micro trouvé. Branchez-en un.',
   NotReadableError: 'Une autre application tient le micro. Fermez-la, puis recommencez.',

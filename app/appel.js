@@ -1,4 +1,5 @@
 // L'appel : la phrase secrète (porte.js), le micro, le module d'ElevenLabs, puis la conversation. Les clés restent chez Supabase.
+import { MICRO_BLOQUE, appareil } from './appareil.js'
 import { son, mesurer } from './ecouter.js'
 import { joli } from './elements.js'
 import { demander, Souci } from './porte.js'
@@ -15,7 +16,7 @@ export const preparer = () => chargement ??= window.ElevenLabsClient ? Promise.r
 
 async function verifierLeMicro() {
   try { (await navigator.mediaDevices.getUserMedia({ audio: true })).getTracks().forEach((piste) => piste.stop()) } catch (erreur) {
-    throw new Souci({ NotAllowedError: 'Le micro est bloqué pour cette page. Autorisez-le dans le navigateur, puis rappelez.', NotFoundError: 'Aucun micro trouvé. Branchez-en un, puis rappelez.', NotReadableError: 'Un autre programme occupe le micro. Fermez-le, puis rappelez.' }[erreur.name] ?? `Le micro ne répond pas (${erreur.name}).`)
+    throw new Souci({ NotAllowedError: appareil ? MICRO_BLOQUE : 'Le micro est bloqué pour cette page. Autorisez-le dans le navigateur, puis rappelez.', NotFoundError: 'Aucun micro trouvé. Branchez-en un, puis rappelez.', NotReadableError: 'Un autre programme occupe le micro. Fermez-le, puis rappelez.' }[erreur.name] ?? `Le micro ne répond pas (${erreur.name}).`)
   }
 }
 // ce qu'ElevenLabs reproche, quand il coupe : ses mots sont en anglais

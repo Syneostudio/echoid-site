@@ -6,7 +6,8 @@ import { geante, icone, mots as enMots, net, nomCourt, phraseQuiTient, SIGNES } 
 import { feuille } from './agenda.js'
 import { joli } from './elements.js'
 import { oreille } from './espace/oreille.js'
-import { seReconnaitre, surveiller } from './alertes.js'
+import { reprendre, seReconnaitre, surveiller } from './alertes.js'
+import { appareil } from './appareil.js'
 import { direCorrection, direFait, enAttente, lireMessage } from './journal.js'
 import { creerMonde } from './lumiere/monde.js'
 import { creerMots } from './mots.js'
@@ -36,7 +37,7 @@ function lignes(texte, taille_, l) { regle.innerHTML = `<div style="width:${l * 
 function mesurer(html, taille_) { const S = t?.S ?? 1, c = `${html}|${taille_}|${S}`; let l = largeurs.get(c); if (l === undefined) { regle.innerHTML = `<span class="texte heure" style="font-size:${taille_ * S}px">${html}</span>`; l = regle.firstChild.getBoundingClientRect().width / S; largeurs.set(c, l) } return l }
 function taille() {
   const W = innerWidth, H = innerHeight, tel = W < 960 || (W < 1100 && H > W)
-  const S = tel ? Math.min(W / 393, W > 560 ? 1.3 : 1.12, Math.max(.8, H / 600)) : Math.max(.8, Math.min(W / 1920, H / 1000)), [haut, pied] = MARGES ?? ['Top', 'Bottom'].map((c) => parseFloat(getComputedStyle($('marges'))[`padding${c}`]) / S), monte = tel && visualViewport ? (H - visualViewport.height) / S : 0
+  const S = tel ? Math.min(W / 393, W > 560 ? 1.3 : 1.12, Math.max(.8, H / 600)) : Math.max(.8, Math.min(W / 1920, H / 1000)), [haut, pied] = MARGES ?? appareil?.marges.map((v) => v / S) ?? ['Top', 'Bottom'].map((c) => parseFloat(getComputedStyle($('marges'))[`padding${c}`]) / S), monte = tel ? (appareil ? appareil.clavier : visualViewport ? H - visualViewport.height : 0) / S : 0
   return { tel, S, L: W / S, H: H / S, large, mesurer, signe: signeHtml, marque: tel ? marque(18, 8.5, 9) : marque(25, 11.5, 13), haut: Math.max(12, haut), pied, clavier: monte > 110 ? monte : 0 }
 }
 
@@ -157,7 +158,7 @@ const agir = {
   ecrire() { if (e.foyer?.genre === 'question') return $('reponse').focus(); if (ECRANS[e.ici]?.grand) agir.ecran('agenda'); if (t.tel) oublier(); e.ecrit = true; peindre({ leger: !t.tel, vite: true }); $('dire').classList.add('la'); $('phrase').focus() },
   // sa note, pour le patron seul : elle s'écrit dans la barre, « Entrée » et c'est noté
   ecrireLaNote(r) { const p = $('phrase'); laisserLaDictee(); if (t.tel) { oublier(); e.annonce = coeurDuClient(e, r) } e.note = { id: r.id, nom: r.nom, avant: r.note ?? '' }; e.ecrit = true; peindre({ leger: !t.tel, vite: true }); $('dire').classList.add('la'); p.maxLength = 500; p.value = e.note.avant; p.focus(); p.setSelectionRange(p.value.length, p.value.length) },
-  parler() { if (dictee) return dictee.arreter(); if (pages.enLecture()) return dire('Finissez votre lecture, ou touchez « Arrêter ».'); if (e.note) rangerLaBarre(); if (ECRANS[e.ici]?.grand) agir.ecran('agenda'); if (!Dictee.possible()) { agir.ecrire(); return dire('La dictée ne marche pas dans ce navigateur : écrivez-lui.') } if (e.foyer?.question) { agir.question(e.foyer.question.question); return ecouter() } if (t.tel) oublier(); e.ecrit = true; ecouter() },
+  parler() { if (dictee) return dictee.arreter(); if (pages.enLecture()) return dire('Finissez votre lecture, ou touchez « Arrêter ».'); if (e.note) rangerLaBarre(); if (ECRANS[e.ici]?.grand) agir.ecran('agenda'); if (!Dictee.possible()) { agir.ecrire(); return dire(Dictee.impossible) } if (e.foyer?.question) { agir.question(e.foyer.question.question); return ecouter() } if (t.tel) oublier(); e.ecrit = true; ecouter() },
   // la conversation d'où vient un rendez-vous ou un message, quand on l'a
   conversation(r) { const c = conversationDe(r); return c ? () => lireLaConversation(c) : null },
   prendre: (r, ev) => tirer(r, ev),
@@ -368,7 +369,7 @@ const suivreLeDoigt = (x, y, fin = false) => { for (const { e: el } of doigt.mot
 $('ecran').addEventListener('touchstart', (ev) => { doigt = ev.touches.length > 1 || e.foyer || e.ecrit || e.ici !== 'agenda' || e.repos || !derniere ? null : { x: ev.touches[0].clientX, y: ev.touches[0].clientY, t: performance.now(), sens: '', mots: [], pistes: [] }; if (doigt && defil.actif) { defil.n++; doigt.sens = 'y'; doigt.s0 = deploye() } }, { passive: true })
 $('ecran').addEventListener('touchmove', (ev) => { if (!doigt) return; const dx = ev.touches[0].clientX - doigt.x, dy = ev.touches[0].clientY - doigt.y; if (!doigt.sens) { if (Math.hypot(dx, dy) < 10) return; doigt.sens = Math.abs(dx) > Math.abs(dy) ? 'x' : 'y'; if (doigt.sens === 'y' && saisirLeDefil()) { doigt.s0 = deploye(); doigt.y = ev.touches[0].clientY } const [a, b] = derniere.sol; doigt.mots = mots.tous().filter((m) => m.y > a && m.y < b && !/^(heure\d|reglette|maintenant)/.test(m.cle)) } doigt.dx = dx; doigt.dy = dy; if (doigt.sens === 'x') suivreLeDoigt(dx * (dx > 0 && !agir.avant ? .15 : .5), 0); else if (doigt.s0 !== undefined) { const y = ev.touches[0].clientY, h = performance.now(); doigt.pistes = [...doigt.pistes.filter((z) => h - z[0] < 90), [h, y]]; placerLeDefil(doigt.s0 - (y - doigt.y) / t.S) } }, { passive: true })
 for (const n of ['touchend', 'touchcancel']) $('ecran').addEventListener(n, () => { const d = doigt; if (!d?.sens) { doigt = null; return } if (d.s0 !== undefined) { const [a, b] = [d.pistes[0], d.pistes.at(-1)], v = a && b && b[0] > a[0] && performance.now() - b[0] < 60 ? -(b[1] - a[1]) / t.S / (b[0] - a[0]) * 1000 : 0, vise = deploye() + v * .16, { T: T1, max } = defil; doigt = null; appui = 0; avale = performance.now(); return lacherLeDefil(vise < T1 ? (vise > T1 * (e.repli > .5 && v >= 0 ? .4 : .5) ? T1 : 0) : Math.min(T1 + max, vise), v) } const v = performance.now() - d.t; suivreLeDoigt(0, 0, true); doigt = null; appui = 0; avale = performance.now(); if (n === 'touchcancel') return; if (d.sens === 'x' && (Math.abs(d.dx) > 70 || Math.abs(d.dx) > 28 && v < 260)) { if (d.dx < 0 || agir.avant) agir.naviguer(d.dx < 0 ? 1 : -1) } })
-visualViewport?.addEventListener('resize', () => { if (t?.tel && tout) peindre({ w: 13, vite: true, force: true }) })
+const aLaPlace = () => { if (t?.tel && tout) peindre({ w: 13, vite: true, force: true }) }; visualViewport?.addEventListener('resize', aLaPlace); appareil?.ecouter((dit, etat) => { if (etat) aLaPlace() })
 // (pendant qu'un doigt appuie, l'écran attend : redessiné à cet instant, le bouton changerait sous le doigt)
 addEventListener('pointerdown', () => { appui = performance.now() }, true); addEventListener('click', () => { appui = 0 }, true); for (const n of ['pointerup', 'pointercancel']) addEventListener(n, () => setTimeout(() => { appui = 0; if (attend) peindre(attend) }, 60), true)
 // toucher à côté : ce qu'on avait ouvert se referme
@@ -536,6 +537,7 @@ let minute = ''; const battre = () => { if (!prete || fige || document.hidden) r
 // (en ligne, on entre avec un lien : le même endroit le demande, si l'adresse ne l'a pas)
 if (enLigne) { $('cle-titre').textContent = 'Votre lien personnel'; Object.assign($('cle-phrase'), { type: 'text', autocomplete: 'off', placeholder: 'Collez-le ici', ariaLabel: 'Votre lien personnel' }) }
 demanderLaCleAvec((refus) => new Promise((fini) => { const b = $('cle'); $('cle-refus').textContent = refus || (enLigne ? 'ECHOID s’ouvre avec le lien que vous avez reçu.' : ''); b.returnValue = ''; b.showModal(); b.addEventListener('close', () => { fini(b.returnValue === 'oui' ? $('cle-phrase').value.trim() : ''); $('cle-phrase').value = '' }, { once: true }) }))
+if (appareil) $('cle').querySelector('form').append(Object.assign(document.createElement('button'), { type: 'button', textContent: 'Le reprendre dans Chrome', onclick: () => appareil.dire('reprendre') }))          // (il s'en servait là avant : android/reprise.js)
 for (const b of document.querySelectorAll('[data-ferme]')) b.onclick = () => b.closest('dialog').close()
 
 // ——— Les alertes : une nouvelle arrive pendant qu'on regarde, ou l'on vient de toucher une notification ———
@@ -543,7 +545,8 @@ async function ouvrirLAlerte({ rendez_vous, journal }) {
   if (e.repos) seReveiller(); await rafraichir(true); if (e.ici !== 'agenda') agir.ecran('agenda')
   const r = tout.agenda.find((y) => y.id === Number(rendez_vous)), m = tout.messages.find((y) => y.id === Number(journal)); if (r) agir.fait({ rendez_vous: r.id }); else if (m) agir.message(m); else return revenir(); garder(dernierId(tout))
 }
-navigator.serviceWorker?.addEventListener('message', ({ data }) => { if (!prete) return; if (data?.ouvrir) ouvrirLAlerte(data.ouvrir); else if (data?.alerte && !document.hidden && !e.tenu) rafraichir() })
+const entendreLAlerte = (dit) => { if (!prete) return; if (dit?.ouvrir) ouvrirLAlerte(dit.ouvrir); else if (dit?.alerte && !document.hidden && !e.tenu) rafraichir() }
+navigator.serviceWorker?.addEventListener('message', ({ data }) => entendreLAlerte(data)); appareil?.ecouter(entendreLAlerte)
 
 // ——— En route : l'horizon se tire, l'arche s'allume, puis les mots, dans l'ordre où on les lit ———
 const ouvrir = () => { monde.cacher(); monde.naitre(); mots.vider(); peindre({ attente: 520, retard: 30, sens: [0, 12], force: true }) }
@@ -565,7 +568,12 @@ function demarrer() {
   if (prete || !tout || !monde) return; prete = true; $('panne').textContent = ''; e.exemple = EXEMPLES(); globalThis.echoid = { pages, revenir, seReposer, attendre: (s) => { geste = performance.now() - s * 1000; seReposer() }, ligne: enCommunication, entendre, dicter: ecouter,  battre, attente: () => vue?.d * 60, e, agir, mots, monde, peindre, faire, ouvrir, rafraichir, get tout() { return tout } }
   if (fige) { peindre({ direct: true }); monde.figer() } else if (CALME.matches) peindre({ direct: true }); else repeter().then(() => { ouvrir(); monde.tourner(); setTimeout(() => { lireLesConversations(); revenir() }, 3200); return preparerLesVues() }).catch((x) => console.error(x))
   corps.classList.add('ouvert'); globalThis.pret = performance.now()
-  if (Q.has('alerte')) { const d = Object.fromEntries(Q); for (const c of ['alerte', 'id', 'rendez_vous', 'journal']) Q.delete(c); history.replaceState(history.state, '', `./${`${Q}` && `?${Q}`.replace(/=(?=&|$)/g, '')}`); setTimeout(() => ouvrirLAlerte(d), fige || CALME.matches ? 0 : 1500) }
+  // (ce que l'adresse demande une seule fois s'en efface aussitôt)
+  const demande = (...noms) => { const d = Object.fromEntries(Q); for (const c of noms) Q.delete(c); history.replaceState(history.state, '', `./${`${Q}` && `?${Q}`.replace(/=(?=&|$)/g, '')}`); return d }, tard = (ms) => (fige || CALME.matches ? 0 : ms)
+  if (Q.has('alerte')) { const d = demande('alerte', 'id', 'rendez_vous', 'journal'); setTimeout(() => ouvrirLAlerte(d), tard(1500)) }
+  // (il arrive du navigateur : l'écran s'ouvre d'abord, puis le téléphone pose sa question)
+  if (Q.has('venu')) { const d = demande('venu', 'alertes', 'ancien'); setTimeout(() => reprendre(d).then((r) => { if (r) { recevoir(r); dire(d.alertes === 'tout' ? 'ECHOID vous préviendra ici pour tout.' : 'ECHOID vous préviendra ici pour l’essentiel.') } }, (x) => dire(x.message, null, true)), tard(3800)) }
+  appareil?.dire('prete')
   if (Q.has('telephone') && !enLigne) import('./telephone.js').then((x) => x.montrer(dire)).catch((x) => console.error(x))
   const redire = () => { if (e.ici === 'salon' && !pages.occupe()) { pages.perimer(); peindre({ leger: true, vite: true }) } }
   surveiller(redire); seReconnaitre(tout).then((r) => { if (r?.salon) recevoir(r); if (r) redire() }).catch(() => {})

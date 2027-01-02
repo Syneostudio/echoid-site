@@ -1,12 +1,13 @@
 // Lui parler au lieu de lui écrire. C'est la dictée du navigateur qui écrit les mots : elle est gratuite et n'utilise aucun crédit.
-// (le son part vers le service de dictée du navigateur, comme quand on dicte un message sur un téléphone)
+// (le son part vers le service de dictée du navigateur, comme quand on dicte un message sur un téléphone. Dans la vraie application, c'est celui du téléphone : appareil.js)
+import { MICRO_BLOQUE, appareil } from './appareil.js'
 import { mesurer, son } from './ecouter.js'
 import { oreille } from './espace/oreille.js'
 
 const Dictee = () => globalThis.SpeechRecognition ?? globalThis.webkitSpeechRecognition
-export const possible = () => !!Dictee()
+export const possible = () => !!Dictee(), impossible = `La dictée ne marche pas ${appareil ? 'sur ce téléphone' : 'dans ce navigateur'} : écrivez-lui.`
 const PANNES = {
-  'not-allowed': 'Le micro est bloqué pour cette page. Autorisez-le dans le navigateur.', 'service-not-allowed': 'La dictée est coupée dans ce navigateur. Écrivez-lui.', 'audio-capture': 'Aucun micro trouvé. Branchez-en un.',
+  'not-allowed': appareil ? MICRO_BLOQUE : 'Le micro est bloqué pour cette page. Autorisez-le dans le navigateur.', 'service-not-allowed': 'La dictée est coupée dans ce navigateur. Écrivez-lui.', 'audio-capture': 'Aucun micro trouvé. Branchez-en un.',
   network: 'La dictée ne répond pas. Écrivez-lui.', 'language-not-supported': 'La dictée ne connaît pas le français ici. Écrivez-lui.', 'no-speech': 'Je n’ai rien entendu.', aborted: '',
 }
 

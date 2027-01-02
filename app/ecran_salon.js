@@ -155,7 +155,7 @@ export const salon = {
       .filter(Boolean).map(([nom, dit]) => h('span', { class: 'une-regle' }, h('small', {}, nom), h('span', {}, dit)))))
   },
   lesAlertes(x) {
-    const { tout, ui, faire, redessiner } = x, s = tout.salon, la = alertes.ici(tout), non = alertes.empechement(), email = ui.email ?? parEmail(s), attendent = tout.en_retard?.emails ?? 0
+    const { tout, ui, faire, redessiner } = x, s = tout.salon, la = alertes.ici(tout), non = alertes.empechement(), remede = alertes.remede(), email = ui.email ?? parEmail(s), attendent = tout.en_retard?.emails ?? 0
     const regler = (d, dit) => faire('regler', { reglages: d }, { dit, defaire: ['regler', { reglages: Object.fromEntries(Object.keys(d).map((k) => [k, s[k]])) }] })
     // (le premier e-mail part tout de suite : on sait ainsi s'il arrive)
     const premier = (r) => (!r.premiere ? 'C’est noté.' : r.premiere.ok ? 'Un premier e-mail vient de partir : regardez votre boîte.' : alertes.direSouci(r.premiere))
@@ -165,7 +165,7 @@ export const salon = {
     }))
     return [
       h('div', { class: 'groupes' },
-        groupe('Une notification sur cet appareil', non ? [h('p', { class: 'second milieu' }, non), alertes.installable() && h('div', { class: 'touches' }, action('Installer ECHOID', alertes.installer, { signe: 'plus', 'data-cle': 'installer' }))] : choix(enChoix(ICI), la, (v) => this.sonnerIci(x, v), 'Une notification sur cet appareil'),
+        groupe('Une notification sur cet appareil', non ? [h('p', { class: 'second milieu' }, non), remede && h('div', { class: 'touches' }, action(remede.mot, remede.faire, { signe: remede.signe, 'data-cle': 'installer' }))] : choix(enChoix(ICI), la, (v) => this.sonnerIci(x, v), 'Une notification sur cet appareil'),
           ui.attend && h('p', { class: 'second milieu' }, alertes.consigne())),
         groupe('Un e-mail', choix(enChoix(EMAIL), email, (v) => {
           ui.regle = 'email'; if (v === email) return
@@ -184,7 +184,7 @@ export const salon = {
     const { tout, ui, faire, dire, redessiner } = x, avant = alertes.ici(tout); if (v === avant) return; ui.regle = 'ici'
     const dit = { jamais: 'ECHOID ne vous préviendra plus ici.', essentiel: 'ECHOID vous préviendra ici pour l’essentiel.', tout: 'ECHOID vous préviendra ici pour tout.' }[v], garder = () => alertes.retenirLeChoix(v)
     if (avant !== 'jamais') return faire('appareil', { empreinte: alertes.moi(), quoi: v === 'jamais' ? null : v }, { dit, ensuite: garder, defaire: ['appareil', { empreinte: alertes.moi(), quoi: avant }], retour: () => alertes.retenirLeChoix(avant) })
-    if (globalThis.Notification?.permission === 'default') { ui.attend = true; redessiner() }          // (la consigne reste écrite tant que le navigateur attend sa réponse)
+    if (alertes.accord() === 'default') { ui.attend = true; redessiner() }          // (la consigne reste écrite tant que le navigateur attend sa réponse)
     let a; try { a = await alertes.sAbonner() } catch (non) { ui.attend = false; redessiner(); return dire(non.message, null, true) }
     ui.attend = false
     return faire('appareil', { ...a, quoi: v }, { dit: (r) => (r.premiere?.ok === false ? 'C’est réglé, mais la première notification n’est pas partie.' : dit), ensuite: garder, defaire: ['appareil', { empreinte: alertes.moi() }], retour: () => alertes.retenirLeChoix(null) })
