@@ -355,3 +355,5 @@
 01-02 13:16:59.723 I/AppsFilter( 2473): interaction: PackageSetting{a643436 fr.echoid.app/10217} -> PackageSetting{e1686d2 com.google.android.settings.intelligence/10136} BLOCKED
 01-02 13:17:37.280 I/NetworkScheduler.Stats( 3005): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 234 [CONTEXT service_id=218 ]
 01-02 13:17:37.295 I/NetworkScheduler.Stats( 3005): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 24 uptime_millis: 24 exec_start_elapsed_seconds: 234 [CONTEXT service_id=218 ]
+01-02 13:18:07.495 I/AppsFilter( 2473): interaction: PackageSetting{a643436 fr.echoid.app/10217} -> PackageSetting{c6e7f66 com.google.android.apps.photos/10159} BLOCKED
+01-02 13:18:08.625 I/AppsFilter( 2473): interaction: PackageSetting{a643436 fr.echoid.app/10217} -> PackageSetting{fd3044b com.google.android.apps.photos/10159} BLOCKED
