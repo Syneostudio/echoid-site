@@ -94,3 +94,9 @@ runner      2625  194 30.9 6759612 5072316 ?     Sl   13:28  11:10 /usr/local/li
 runner      3913  100  0.0  10096  4280 ?        R    13:34   0:00 ps aux --sort=-%cpu
 runner      2724  5.0  0.2 1068524 40320 ?       Sl   13:28   0:17 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
 root        2121  2.9  0.7 1440244 115448 ?      Sl   13:27   0:11 /tmp/provjobd3852469839
+13:34:36
+Mem:           15983        5847        1975          56        8560       10135
+runner      2625  185 30.9 6759612 5072356 ?     Sl   13:28  11:16 /usr/local/lib/android/sdk/emulator/qemu/linux-x86_64/qemu-syst
+runner      2724  4.7  0.2 1068524 40320 ?       Sl   13:28   0:17 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
+root        2121  2.9  0.7 1440244 115624 ?      Sl   13:27   0:12 /tmp/provjobd3852469839
+root         398  1.8  0.0   5572  4708 ?        Ss   13:27   0:07 /usr/lib/linux-tools/7.0.0-1024-azure/hv_kvp_daemon -n
