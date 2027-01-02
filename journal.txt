@@ -33,3 +33,145 @@
 01-02 14:19:48.620 I/GCM     ( 3519): Checking if the GCM ID is available and maybe schedule a task to register GMS if not.
 01-02 14:19:48.620 I/GCM-GMS ( 3519): Scheduling task to register GMS
 01-02 14:19:49.752 W/hucc    ( 3519): 	at ggcm.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+01-02 14:19:55.881 I/GCM-GMS ( 3519): Scheduling task to register GMS
+01-02 14:19:56.081 I/PackageManager( 2556): installation completed for package:fr.echoid.app. Final code path: /data/app/~~hGcYg8bGMKaG0f4MRtsROw==/fr.echoid.app-I1TTj4VqvLfqXm8sZgQ-sQ==
+01-02 14:19:56.081 I/AppsFilter( 2556): interaction: PackageSetting{aed46ef com.android.microdroid.empty_payload/10195} -> PackageSetting{3b8f809 fr.echoid.app/10216} BLOCKED
+01-02 14:19:56.504 I/SatelliteAppTracker( 2879): onPackageAdded : fr.echoid.app
+01-02 14:19:56.512 I/ActivityManager( 2556): Force stopping fr.echoid.app appid=10216 user=0: from pid 5103
+01-02 14:19:56.522 I/SafetyLabelChangedBroadcastReceiver( 3084): received broadcast packageName: fr.echoid.app, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+01-02 14:19:56.561 I/SdkSandboxManager( 2556): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10216, mPackageName='fr.echoid.app, mAppProcessToken='null'}
+01-02 14:19:56.563 I/AppsFilter( 2556): interaction: PackageSetting{f00a69a com.android.microdroid.empty_payload/10195} -> PackageSetting{b260bcb fr.echoid.app/10216} BLOCKED
+01-02 14:19:56.771 I/GCM     ( 3519): Checking if the GCM ID is available and maybe schedule a task to register GMS if not.
+01-02 14:19:56.771 I/GCM-GMS ( 3519): Scheduling task to register GMS
+01-02 14:19:57.022 I/AiAiEcho( 3370): AppFetcherImplV2 updateApps package:[fr.echoid.app], userId:[0], reason:[package is added.].
+01-02 14:19:57.181 I/AppsFilter( 2556): interaction: PackageSetting{c16d571 com.android.microdroid.empty_payload/10195} -> PackageSetting{c862fef fr.echoid.app/10216} BLOCKED
+01-02 14:19:57.198 W/VvmPkgInstalledRcvr( 2879): carrierVvmPkgAdded: carrier vvm packages doesn't contain fr.echoid.app
+01-02 14:19:57.199 I/ActivityManager( 2556): Force stopping fr.echoid.app appid=10216 user=-1: deletePackageX
+01-02 14:19:57.261 E/BackupTransportManager( 2556): [UserID:0] Trying to register transports from package not found fr.echoid.app
+01-02 14:19:57.469 W/PermissionService( 2556): getPermissionFlags: Unknown package fr.echoid.app
+01-02 14:19:57.469 W/PermissionService( 2556): updatePermissionFlags: Unknown package fr.echoid.app
+01-02 14:19:57.469 W/PermissionService( 2556): getPermissionFlags: Unknown package fr.echoid.app
+01-02 14:19:57.469 W/PermissionService( 2556): updatePermissionFlags: Unknown package fr.echoid.app
+01-02 14:19:57.525 I/ActivityManager( 2556): Force stopping fr.echoid.app appid=10216 user=0: pkg removed
+01-02 14:19:57.560 W/WifiService( 2556): Couldn't get PackageInfo for package:fr.echoid.app
+01-02 14:19:57.563 I/SatelliteAppTracker( 2879): onPackageRemoved : fr.echoid.app
+01-02 14:19:57.563 E/AppWidgetServiceImpl( 2556): java.lang.IllegalArgumentException: Unknown target package: fr.echoid.app
+01-02 14:19:57.563 I/AppWidgetServiceImpl( 2556): removeHostsAndProvidersForPackageLocked() pkg=fr.echoid.app userId=0
+01-02 14:19:57.628 I/RollbackManager( 2556): broadcast=ACTION_PACKAGE_FULLY_REMOVED pkg=fr.echoid.app
+01-02 14:19:57.635 I/PasspointManager( 2556): No app ops listener found for fr.echoid.app
+01-02 14:19:57.635 W/WifiService( 2556): Couldn't get PackageInfo for package:fr.echoid.app
+01-02 14:19:57.635 I/PasspointManager( 2556): No app ops listener found for fr.echoid.app
+01-02 14:19:57.636 I/GCM     ( 3519): Checking if the GCM ID is available and maybe schedule a task to register GMS if not.
+01-02 14:19:57.636 I/GCM-GMS ( 3519): Scheduling task to register GMS
+01-02 14:19:57.651 I/GCM     ( 3519): Checking if the GCM ID is available and maybe schedule a task to register GMS if not.
+01-02 14:19:57.651 I/GCM-GMS ( 3519): Scheduling task to register GMS
+01-02 14:19:57.709 I/Telecom ( 2556): CarModeTracker: Package fr.echoid.app is not tracked.: SSH.oR@ANA🔒
+01-02 14:19:57.720 E/NotificationPrefHelper( 2556): could not restore fr.echoid.app
+01-02 14:19:57.720 E/NotificationPrefHelper( 2556): android.content.pm.PackageManager$NameNotFoundException: fr.echoid.app
+01-02 14:19:57.744 I/AiAiEcho( 3370): AppFetcherImplV2 onPackageRemoved fr.echoid.app.
+01-02 14:19:57.915 I/ConditionProviders( 2556): Disallowing condition provider fr.echoid.app (userSet: true)
+01-02 14:19:58.123 I/GCM-GMS ( 3519): Scheduling task to register GMS
+01-02 14:19:58.512 I/Icing   ( 3519): MaintenanceDriver: Registering all GCM Tasks.
+01-02 14:19:58.647 I/PackageManager( 2556): installation completed for package:fr.echoid.app. Final code path: /data/app/~~V1wbvE9rQbhzKX9jIZFTKQ==/fr.echoid.app-Y7GKb-BSr7wV_90VkoA7sA==
+01-02 14:19:58.647 I/AppsFilter( 2556): interaction: PackageSetting{f00a69a com.android.microdroid.empty_payload/10195} -> PackageSetting{88ed178 fr.echoid.app/10217} BLOCKED
+01-02 14:19:58.903 I/ActivityTaskManager( 2556): START u0 {flg=0x10000000 xflg=0x5 cmp=fr.echoid.app/.Ecran (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 14:19:59.005 I/NewModuleOp( 3519): Enable component: com.google.android.gms.languageprofile.GcmReceiverService [CONTEXT service_id=167 ]
+01-02 14:19:59.056 I/NewModuleOp( 3519): Enable component: com.google.android.gms.languageprofile.GcmTaskService [CONTEXT service_id=167 ]
+01-02 14:19:59.088 I/NewModuleOp( 3519): Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+01-02 14:19:59.090 I/LPGcmTaskChimeraService( 3519): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 14:19:59.309 I/AppsFilter( 2556): interaction: PackageSetting{f00a69a com.android.microdroid.empty_payload/10195} -> PackageSetting{fab9fb5 fr.echoid.app/10217} BLOCKED
+01-02 14:19:59.411 I/ActivityManager( 2556): Start proc 5186:fr.echoid.app/u0a217 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:19:59.437 I/fr.echoid.app( 5186): Late-enabling -Xcheck:jni
+01-02 14:19:59.453 I/AiAiEcho( 3370): AppFetcherImplV2 updateApps package:[fr.echoid.app], userId:[0], reason:[package is added.].
+01-02 14:19:59.510 I/fr.echoid.app( 5186): Using CollectorTypeCMC GC.
+01-02 14:19:59.515 W/fr.echoid.app( 5186): Unexpected CPU variant for x86: x86_64.
+01-02 14:19:59.515 W/fr.echoid.app( 5186): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+01-02 14:19:59.782 I/fr.echoid.app( 5186): AssetManager2(0x721fc6876618) locale list changing from [] to [fr-FR]
+01-02 14:19:59.794 I/SatelliteAppTracker( 2879): onPackageAdded : fr.echoid.app
+01-02 14:19:59.814 I/fr.echoid.app( 5186): AssetManager2(0x721fc687b438) locale list changing from [] to [fr-FR]
+01-02 14:19:59.816 I/AppWidgetServiceImpl( 2556): Updating package stopped masked state for uid 10217 package fr.echoid.app isStopped false
+01-02 14:19:59.835 I/fr.echoid.app( 5186): AssetManager2(0x721fc6878558) locale list changing from [] to [fr-FR]
+01-02 14:19:59.837 I/SdkSandboxManager( 2556): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10217, mPackageName='fr.echoid.app, mAppProcessToken='null'}
+01-02 14:19:59.877 W/VvmPkgInstalledRcvr( 2879): carrierVvmPkgAdded: carrier vvm packages doesn't contain fr.echoid.app
+01-02 14:19:59.914 I/AppsFilter( 2556): interaction: PackageSetting{724f08f com.android.microdroid.empty_payload/10195} -> PackageSetting{9a02f1c fr.echoid.app/10217} BLOCKED
+01-02 14:19:59.965 I/fr.echoid.app( 5186): AssetManager2(0x721fc6881b58) locale list changing from [] to [fr-FR]
+01-02 14:19:59.967 I/fr.echoid.app( 5186): AssetManager2(0x721fc687ec78) locale list changing from [] to [fr-FR]
+01-02 14:19:59.967 I/SatelliteAppTracker( 2879): onPackageModified : fr.echoid.app
+01-02 14:19:59.969 I/fr.echoid.app( 5186): AssetManager2(0x721fc687d378) locale list changing from [] to [fr-FR]
+01-02 14:19:59.970 I/fr.echoid.app( 5186): AssetManager2(0x721fc687fc18) locale list changing from [] to [fr-FR]
+01-02 14:19:59.972 I/fr.echoid.app( 5186): AssetManager2(0x721fc687d9b8) locale list changing from [] to [fr-FR]
+01-02 14:19:59.975 W/fr.echoid.app( 5186): Failed to find entry 'classes.dex': Entry not found
+01-02 14:20:00.013 I/GCM     ( 3519): Checking if the GCM ID is available and maybe schedule a task to register GMS if not.
+01-02 14:20:00.013 I/GCM-GMS ( 3519): Scheduling task to register GMS
+01-02 14:20:00.081 I/AppsFilter( 2556): interaction: PackageSetting{9a02f1c fr.echoid.app/10217} -> PackageSetting{d03321 com.google.android.apps.messaging/10146} BLOCKED
+01-02 14:20:00.081 I/AppsFilter( 2556): interaction: PackageSetting{9a02f1c fr.echoid.app/10217} -> PackageSetting{6e18a34 com.google.android.apps.safetyhub/10137} BLOCKED
+01-02 14:20:00.114 I/cr_VariationsUtils( 5186): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed_new"
+01-02 14:20:00.114 I/cr_VariationsUtils( 5186): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed"
+01-02 14:20:00.406 W/GCM     ( 3033): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 14:20:00.417 I/FontLog ( 3033): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 14:20:00.502 I/fr.echoid.app( 5186): AssetManager2(0x721fc6878b98) locale list changing from [] to [fr-FR]
+01-02 14:20:00.505 I/fr.echoid.app( 5186): AssetManager2(0x721fc6883db8) locale list changing from [] to [fr-FR]
+01-02 14:20:00.545 I/AiAiEcho( 3370): AppIndexer Package:[fr.echoid.app] UserProfile:[0] Enabled:[true].
+01-02 14:20:00.545 I/AiAiEcho( 3370): AppFetcherImplV2 updateApps package:[fr.echoid.app], userId:[0], reason:[package is updated.].
+01-02 14:20:00.660 I/Blockstore( 3519): [PackageIntentOperation] Deleted restore credential for package fr.echoid.app is successful: true [CONTEXT service_id=258 ]
+01-02 14:20:00.709 I/Blockstore( 3519): [DataStoreImpl] Clearing all the Blockstore Data for package fr.echoid.app [CONTEXT service_id=258 ]
+01-02 14:20:00.711 I/Blockstore( 3519): [DataStoreImpl] Removing Blockstore data for packages [fr.echoid.app] [CONTEXT service_id=258 ]
+01-02 14:20:00.720 I/Blockstore( 3519): [DataStoreImpl] Clearing Blockstore Data for package fr.echoid.app [CONTEXT service_id=258 ]
+01-02 14:20:00.773 I/fr.echoid.app( 5186): AssetManager2(0x721fc6883138) locale list changing from [] to [fr-FR]
+01-02 14:20:00.775 I/SafetyLabelChangedBroadcastReceiver( 3084): received broadcast packageName: fr.echoid.app, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+01-02 14:20:00.898 I/Blockstore( 3519): [DataStoreImpl] Clearing Blockstore Data for package fr.echoid.app [CONTEXT service_id=258 ]
+01-02 14:20:00.979 I/FontLog ( 3033): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 14:20:01.229 W/GCM     ( 3033): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 14:20:01.604 I/ActivityTaskManager( 2556): Displayed fr.echoid.app/.Ecran for user 0: +2s700ms
+01-02 14:20:01.681 I/ImeTracker( 2556): fr.echoid.app:a1309ac6: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 14:20:01.726 I/GoogleInputMethodService( 3261): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 14:20:01.732 W/PackageConfigPersister( 2556): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 14:20:01.760 I/ImeTracker( 5186): fr.echoid.app:a1309ac6: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 14:20:02.128 W/SQLiteLog( 3519): (28) double-quoted string literal: "fr.echoid.app"
+01-02 14:20:02.213 I/fr.echoid.app( 5186): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+01-02 14:20:03.492 I/GCM     ( 3519): Checking if the GCM ID is available and maybe schedule a task to register GMS if not.
+01-02 14:20:03.492 I/GCM-GMS ( 3519): Scheduling task to register GMS
+01-02 14:20:04.416 I/GCM     ( 3519): Checking if the GCM ID is available and maybe schedule a task to register GMS if not.
+01-02 14:20:04.419 I/GCM-GMS ( 3519): Scheduling task to register GMS
+01-02 14:20:05.659 I/AppsFilter( 2556): interaction: PackageSetting{9a02f1c fr.echoid.app/10217} -> PackageSetting{d26eaeb com.google.android.youtube/10152} BLOCKED
+01-02 14:20:05.659 I/AppsFilter( 2556): interaction: PackageSetting{9a02f1c fr.echoid.app/10217} -> PackageSetting{d9cee1 com.google.android.apps.messaging/10146} BLOCKED
+01-02 14:20:05.660 I/AppsFilter( 2556): interaction: PackageSetting{9a02f1c fr.echoid.app/10217} -> PackageSetting{ccbd406 com.google.android.apps.safetyhub/10137} BLOCKED
+01-02 14:20:05.660 I/AppsFilter( 2556): interaction: PackageSetting{9a02f1c fr.echoid.app/10217} -> PackageSetting{fbf8912 com.google.android.apps.maps/10161} BLOCKED
+01-02 14:20:07.216 W/NetworkScheduler( 3033): Immediate task was not started com.google.android.gms/.tapandpay.gcmtask.TapAndPayGcmTaskService{u=0 tag="hce.dynamic_aid_registration.oneoff" trigger=window{start=0s,end=1s,earliest=0s,latest=0s} requirements=[NET_ANY,PREFERRED_CHARGING] attributes=[] scheduled=0s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=PENDING retries=0 client_lib=GMS_TASK_SCHEDULER-252635000}. Rescheduling immediate tasks can cause excessive battery drain.
+01-02 14:20:08.814 I/AlarmManager( 3033): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 625335]
+01-02 14:20:08.853 I/GoogleInputMethodService( 3261): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=12000000, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 14:20:08.859 W/PackageConfigPersister( 2556): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 14:20:08.922 I/AlarmManager( 3033): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 625443]
+01-02 14:20:09.000 I/AlarmManager( 3033): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 625521]
+01-02 14:20:10.034 I/Icing   ( 3519): doRemovePackageData fr.echoid.app
+01-02 14:20:10.277 I/AndroidRuntime( 5723): Using default boot image
+01-02 14:20:10.277 I/AndroidRuntime( 5723): Leaving lock profiling enabled
+01-02 14:20:13.067 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 99 [CONTEXT service_id=218 ]
+01-02 14:20:13.397 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 381 uptime_millis: 381 exec_start_elapsed_seconds: 99 [CONTEXT service_id=218 ]
+01-02 14:20:13.887 I/GrantPermissionsViewModel( 3084): Logged buttons presented and clicked permissionGroupName=android.permission-group.NOTIFICATIONS uid=10217 selectedPrecision=0 package=fr.echoid.app presentedButtons=9 clickedButton=1 isPermissionRationaleShown=false sessionId=7927544334869109090 targetSdk=36
+01-02 14:20:13.889 I/GrantPermissionsViewModel( 3084): Permission grant result requestId=7927544334869109090 callingUid=10217 callingPackage=fr.echoid.app permission=android.permission.POST_NOTIFICATIONS isImplicit=false result=4 isPermissionRationaleShown=falseisPackageRestrictedByEnhancedConfirmation=false
+01-02 14:20:14.096 I/ImeTracker( 2556): fr.echoid.app:f8503bac: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 14:20:14.098 I/ImeTracker( 5186): fr.echoid.app:f8503bac: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 14:20:14.107 I/GoogleInputMethodService( 3261): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=12000000, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 14:20:14.111 W/PackageConfigPersister( 2556): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 14:20:14.510 I/RecoverableKeyStoreGms( 3519): [RecoverableKeyStoreGmsInitOperation] Enabling com.google.android.gms.auth.folsom.service.GcmReceiverService.
+01-02 14:20:15.116 I/GCM-GMS ( 3519): Scheduling task to register GMS
+01-02 14:20:15.149 I/AlarmManager( 3033): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 106670]
+01-02 14:20:15.203 I/GCM-GMS ( 3519): Scheduling task to register GMS
+01-02 14:20:15.231 I/NewModuleOp( 3519): Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+01-02 14:20:15.231 I/LPGcmTaskChimeraService( 3519): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 14:20:15.698 I/AppsFilter( 2556): interaction: PackageSetting{9a02f1c fr.echoid.app/10217} -> PackageSetting{f0fa5d7 com.google.android.apps.messaging/10146} BLOCKED
+01-02 14:20:15.700 I/AppsFilter( 2556): interaction: PackageSetting{9a02f1c fr.echoid.app/10217} -> PackageSetting{97b4ec4 com.google.android.apps.safetyhub/10137} BLOCKED
+01-02 14:20:16.124 W/BugleRcsEngine( 5646): There is already an FCM tickle listener for message: Request re-configuration! [CONTEXT thread_id=74 ]
+01-02 14:20:16.124 W/BugleRcsEngine( 5646): There is already an FCM tickle listener for message: Reset Provisioning Engine! [CONTEXT thread_id=74 ]
+01-02 14:20:16.124 W/BugleRcsEngine( 5646): There is already an FCM tickle listener for message: Send keep-alive! [CONTEXT thread_id=74 ]
+01-02 14:20:16.148 I/GCM-GMS ( 3519): Registering GMS 745476177629
+01-02 14:20:16.547 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 102 [CONTEXT service_id=218 ]
+01-02 14:20:16.574 W/NetworkScheduler( 3033): Immediate task was not started com.google.android.gms/.pay.gcmtask.PayGcmTaskService{u=0 tag="accountfreshener.oneoff" trigger=window{start=0s,end=1s,earliest=0s,latest=0s} requirements=[NET_ANY,PREFERRED_CHARGING] attributes=[] scheduled=0s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=PENDING retries=0 client_lib=GMS_TASK_SCHEDULER-252635000}. Rescheduling immediate tasks can cause excessive battery drain.
+01-02 14:20:16.580 W/NetworkScheduler( 3033): Immediate task was not started com.google.android.gms/.pay.gcmtask.PayGcmTaskService{u=0 tag="issuerlocationsoneoff.sync" trigger=window{start=0s,end=1s,earliest=0s,latest=0s} requirements=[NET_UNMETERED,PREFERRED_NET_UNMETERED,PREFERRED_CHARGING] attributes=[] scheduled=0s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=PENDING retries=0 client_lib=GMS_TASK_SCHEDULER-252635000}. Rescheduling immediate tasks can cause excessive battery drain.
+01-02 14:20:16.583 W/NetworkScheduler( 3033): Immediate task was not started com.google.android.gms/.pay.gcmtask.PayGcmTaskService{u=0 tag="passnotification.reschedule.oneoff" trigger=window{start=0s,end=1s,earliest=0s,latest=0s} requirements=[NET_ANY,PREFERRED_CHARGING] attributes=[] scheduled=0s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=PENDING retries=0 client_lib=GMS_TASK_SCHEDULER-252635000}. Rescheduling immediate tasks can cause excessive battery drain.
+01-02 14:20:16.596 W/NetworkScheduler( 3033): Immediate task was not started com.google.android.gms/.pay.gcmtask.PayGcmTaskService{u=0 tag="hceserviceinitoneoff.sync" trigger=window{start=0s,end=1s,earliest=0s,latest=0s} requirements=[NET_ANY,PREFERRED_CHARGING] attributes=[PERSISTED] scheduled=0s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=PENDING retries=0 client_lib=GMS_TASK_SCHEDULER-252635000}. Rescheduling immediate tasks can cause excessive battery drain.
+01-02 14:20:16.842 I/GCM-GMS ( 3519): Got GMS registration
+01-02 14:20:16.849 I/NetworkScheduler.Stats( 3033): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 929 uptime_millis: 929 exec_start_elapsed_seconds: 102 [CONTEXT service_id=218 ]
+01-02 14:20:16.863 I/GCoreUlr( 3033): GCM registration ID changed: Intent { act=com.google.android.gms.gcm.REGISTERED flg=0x10 xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/com.google.android.location.reporting.service.GcmRegistrationReceiver (has extras) }
+01-02 14:20:16.875 I/Authzen ( 3519): [AuthZenEventHandler] Handling event: com.google.android.gms.gcm.REGISTERED
