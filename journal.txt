@@ -526,3 +526,12 @@
 01-02 13:56:46.157 E/WakeLock( 9309): GCM_CONN_ALARM release without a matched acquire!
 01-02 13:56:46.157 W/WakeLock( 9309): GCM_CONN_ALARM counter does not exist
 01-02 13:56:46.177 I/AlarmManager( 9309): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 1024603]
+01-02 13:56:50.394 I/Launcher.IconCache( 4710): Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:56:50.844 I/ActivityTaskManager( 4256): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} from uid 2000
+01-02 13:56:50.854 I/ActivityTaskManager( 4256): Add Task{6cc82cf #16 type=standard A=10175:fr.echoid.app} to hidden list because adding Task{494c45a #17 type=standard A=10175:fr.echoid.app}
+01-02 13:56:50.876 W/InputManager-JNI( 4256): Input channel object 'dcb6aa7 fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 13:56:51.983 W/ziparchive( 4256): Unable to open '/data/app/~~PYdYxJDazW_YkQ9n4BnqBA==/fr.echoid.app-ZrK6TqqqDREf8zOVYwJpyQ==/base.dm': No such file or directory
+01-02 13:56:51.987 I/ActivityTaskManager( 4256): Displayed fr.echoid.app/.Ecran: +1s63ms
+01-02 13:56:52.735 W/InputManager-JNI( 4256): Input channel object '75824d8 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:56:53.613 I/NetworkScheduler.Stats( 9309): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 471 [CONTEXT service_id=218 ]
+01-02 13:56:53.747 I/NetworkScheduler.Stats( 9309): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 174 uptime_millis: 174 exec_start_elapsed_seconds: 471 [CONTEXT service_id=218 ]
