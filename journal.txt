@@ -379,3 +379,26 @@
 01-02 14:23:44.995 I/NetworkScheduler.Stats( 8941): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 8 uptime_millis: 8 exec_start_elapsed_seconds: 275 [CONTEXT service_id=218 ]
 01-02 14:23:45.394 I/AndroidRuntime(12158): Using default boot image
 01-02 14:23:45.394 I/AndroidRuntime(12158): Leaving lock profiling enabled
+01-02 14:23:47.453 I/AndroidRuntime(12177): Using default boot image
+01-02 14:23:47.453 I/AndroidRuntime(12177): Leaving lock profiling enabled
+01-02 14:23:49.652 I/ActivityManager( 4437): Force stopping fr.echoid.app appid=10175 user=0: from pid 12212
+01-02 14:23:49.655 I/ActivityManager( 4437): Killing 11637:fr.echoid.app/u0a175 (adj 700): stop fr.echoid.app due to from pid 12212
+01-02 14:23:49.669 I/WindowManager( 4437): WIN DEATH: Window{aa24cd0 u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:23:49.669 W/InputManager-JNI( 4437): Input channel object 'aa24cd0 fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 14:23:49.891 W/ActivityTaskManager( 4437): Force removing ActivityRecord{2242a7e u0 fr.echoid.app/.Ecran} t10 f}}: app died, no saved state
+01-02 14:23:49.926 W/UsageStatsService( 4437): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 13374521)
+01-02 14:23:50.188 I/ActivityManager( 4437): Killing 11889:com.android.chrome:privileged_process0/u0a125 (adj 200): stop com.android.chrome due to set debug app
+01-02 14:23:50.191 I/ActivityManager( 4437): Killing 11815:com.android.chrome/u0a125 (adj 200): stop com.android.chrome due to set debug app
+01-02 14:23:50.511 I/ActivityTaskManager( 4437): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} from uid 2000
+01-02 14:23:50.541 I/ActivityManager( 4437): Start proc 12240:fr.echoid.app/u0a175 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:23:50.560 I/fr.echoid.app(12240): Late-enabling -Xcheck:jni
+01-02 14:23:50.595 I/fr.echoid.app(12240): Using CollectorTypeCC GC.
+01-02 14:23:50.595 W/fr.echoid.app(12240): Unexpected CPU variant for x86: x86_64.
+01-02 14:23:50.595 W/fr.echoid.app(12240): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 14:23:50.644 W/ziparchive(12240): Unable to open '/data/app/~~MB7SrpK_ZRA89JRvj8RR_Q==/fr.echoid.app-8RFHxEE87Evp4dqLxaSKyg==/base.dm': No such file or directory
+01-02 14:23:50.644 W/ziparchive(12240): Unable to open '/data/app/~~MB7SrpK_ZRA89JRvj8RR_Q==/fr.echoid.app-8RFHxEE87Evp4dqLxaSKyg==/base.dm': No such file or directory
+01-02 14:23:51.208 W/ziparchive( 4437): Unable to open '/data/app/~~MB7SrpK_ZRA89JRvj8RR_Q==/fr.echoid.app-8RFHxEE87Evp4dqLxaSKyg==/base.dm': No such file or directory
+01-02 14:23:51.209 I/ActivityTaskManager( 4437): Displayed fr.echoid.app/.Ecran: +696ms
+01-02 14:23:51.234 W/InputManager-JNI( 4437): Input channel object '1f9407 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 14:23:51.239 I/GoogleInputMethodService( 5276): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 14:24:06.983 W/ActivityTaskManager( 4437): Activity top resumed state loss timeout for ActivityRecord{379fc88 u0 fr.echoid.app/.Ecran} t11 f}}
