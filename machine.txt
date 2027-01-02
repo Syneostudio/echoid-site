@@ -142,3 +142,18 @@ runner      2558  209 36.5 7893064 5871256 ?     Sl   13:48  17:51 /usr/local/li
 runner      2654  1.8  0.2 1133040 37064 ?       Sl   13:49   0:09 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
 root        2105  1.7  0.7 1374664 115588 ?      Sl   13:47   0:10 /tmp/provjobd2288319388
 runner      2148  0.6  1.0 274426192 163516 ?    Sl   13:47   0:03 /home/runner/actions-runner/extracted/bin/Runner.Worker spawncl
+[   14.863375] EXT4-fs (dm-0): resized filesystem to 39031035
+[   14.872461] ephemeral0: Can't lookup blockdev
+[   14.915956] systemd-fstab-generator[1157]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   15.333470] ephemeral0: Can't lookup blockdev
+[   15.639375] loop2: detected capacity change from 0 to 8
+[   15.964148] nvme nvme0: using unchecked data buffer
+[   16.484323] NET: Registered PF_QIPCRTR protocol family
+[   20.229301] systemd-fstab-generator[1817]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   20.518595] zram: Added device: zram0
+[   20.528744] zram0: detected capacity change from 0 to 6291456
+[   20.532831] Adding 3145724k swap on /dev/zram0.  Priority:-1 extents:1 across:3145724k SS
+[   21.043511] kauditd_printk_skb: 180 callbacks suppressed
+[   21.043516] audit: type=1400 audit(1798897644.976:192): apparmor="STATUS" operation="profile_load" profile="unconfined" name="docker-default" pid=1885 comm="apparmor_parser"
+[   21.360482] Initializing XFRM netlink socket
+[   21.373991] bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
