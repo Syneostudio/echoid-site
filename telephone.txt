@@ -132,3 +132,12 @@ INFO         | Destroyed VkInstance:0x5615e6821800 for application:'' engine:''.
 INFO         | Created VkInstance:0x5615f3f2e000 for application:'' engine:''.
 INFO         | Destroyed VkInstance:0x5615f3f2e000 for application:'' engine:''.
 ERROR        | bad color buffer handle 372
+INFO         | Created VkInstance:0x5615e5534000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x5615e5534000 for application:'' engine:''.
+INFO         | Created VkInstance:0x5615dbd60000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x5615dbd60000 for application:'' engine:''.
+INFO         | Created VkInstance:0x5615dbd60000 for application:'Chromium' engine:''.
+INFO         | Created VkDevice:0x5615dec3e000 for application:'Chromium' instance:0x5615dbd60000. ASTC emulation:on CPU decoding:off. Protected memory:off
+INFO         | Destroyed VkDevice:0x5615dec3e000
+INFO         | Destroyed VkInstance:0x5615dbd60000 for application:'Chromium' engine:''.
+ERROR        | bad color buffer handle 469
