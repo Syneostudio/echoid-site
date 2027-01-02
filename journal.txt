@@ -385,3 +385,13 @@
 01-02 13:23:29.738 I/ActivityTaskManager( 2611): Displayed fr.echoid.app/.Accueil for user 0: +318ms
 01-02 13:23:34.725 I/AndroidRuntime( 7696): Using default boot image
 01-02 13:23:34.725 I/AndroidRuntime( 7696): Leaving lock profiling enabled
+01-02 13:23:57.461 I/AlarmManager( 3105): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 806939]
+01-02 13:23:57.464 I/AlarmManager( 3105): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 326942]
+01-02 13:23:57.482 I/AlarmManager( 3105): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 806960]
+01-02 13:23:58.171 I/NotificationListener( 2993): received notification posted event - fr.echoid.app#UserHandle{0},category=-1
+01-02 13:23:58.553 I/NetworkScheduler.Stats( 3105): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:10 exec_start_elapsed_seconds: 207 [CONTEXT service_id=218 ]
+01-02 13:23:58.555 I/NetworkScheduler.Stats( 3105): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:10 result: 3 elapsed_millis: 534 uptime_millis: 534 exec_start_elapsed_seconds: 207 [CONTEXT service_id=218 ]
+01-02 13:23:59.703 I/NotificationListener( 2993): Handling notification state refresh for fr.echoid.app#0
+01-02 13:24:01.055 I/ActivityManager( 2611): Killing 6699:fr.echoid.app/u0a217 (adj 900): kill background
+01-02 13:24:01.179 W/UsageStatsService( 2611): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 181333216)
+01-02 13:24:01.316 I/WindowManager( 2611): WIN DEATH: Window{14e345d u0 fr.echoid.app/fr.echoid.app.Ecran}
