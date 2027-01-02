@@ -112,3 +112,24 @@
 01-02 14:59:58.203 W/GCM-GMS ( 4979): Failed to get registration: java.io.IOException: AUTHENTICATION_FAILED
 01-02 14:59:58.232 I/NetworkScheduler.Stats( 4602): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 3 elapsed_millis: 1898 uptime_millis: 1898 exec_start_elapsed_seconds: 113 [CONTEXT service_id=218 ]
 01-02 14:59:58.459 I/NetworkScheduler.Stats( 4602): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 3 elapsed_millis: 12441 uptime_millis: 12441 exec_start_elapsed_seconds: 102 [CONTEXT service_id=218 ]
+01-02 15:00:09.895 I/RecoverableKeyStoreGms( 4979): [RecoverableKeyStoreGmsInitOperation] Enabling com.google.android.gms.auth.folsom.service.GcmReceiverService.
+01-02 15:00:11.486 I/AndroidRuntime( 7784): Using default boot image
+01-02 15:00:11.486 I/AndroidRuntime( 7784): Leaving lock profiling enabled
+01-02 15:00:12.221 I/GCM-GMS ( 4979): Scheduling task to register GMS
+01-02 15:00:15.704 I/BugleNetwork( 5217): NewLightTickleFcmHandler: Handling firebase new token
+01-02 15:00:17.748 I/BugleNetwork( 5217): NewLightTickleFcmHandler: Handling firebase new token
+01-02 15:00:18.779 I/BugleNetwork( 5217): NewLightTickleFcmHandler: Successfully handled firebase new token.
+01-02 15:00:18.935 I/NetworkScheduler.Stats( 4602): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 135 [CONTEXT service_id=218 ]
+01-02 15:00:18.936 I/GCM-GMS ( 4979): Registering GMS 745476177629
+01-02 15:00:18.988 I/BugleNetwork( 5217): NewLightTickleFcmHandler: Successfully handled firebase new token.
+01-02 15:00:20.359 I/GCM-GMS ( 4979): Got GMS registration
+01-02 15:00:20.473 I/GCoreUlr( 4602): GCM registration ID changed: Intent { act=com.google.android.gms.gcm.REGISTERED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/com.google.android.location.reporting.service.GcmRegistrationReceiver (has extras) }
+01-02 15:00:20.483 I/NetworkScheduler.Stats( 4602): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 1991 uptime_millis: 1991 exec_start_elapsed_seconds: 135 [CONTEXT service_id=218 ]
+01-02 15:00:20.627 I/Authzen ( 4979): [AuthZenEventHandler] Handling event: com.google.android.gms.gcm.REGISTERED
+01-02 15:00:24.887 I/NetworkScheduler.Stats( 4602): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 142 [CONTEXT service_id=218 ]
+01-02 15:00:25.646 I/NetworkScheduler.Stats( 4602): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 194 uptime_millis: 194 exec_start_elapsed_seconds: 142 [CONTEXT service_id=218 ]
+01-02 15:00:28.003 I/AndroidRuntime( 8446): Using default boot image
+01-02 15:00:28.003 I/AndroidRuntime( 8446): Leaving lock profiling enabled
+01-02 15:00:28.664 I/AlarmManager( 4602): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 675852]
+01-02 15:00:28.775 I/AlarmManager( 4602): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 675963]
+01-02 15:00:28.793 I/AlarmManager( 4602): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 675981]
