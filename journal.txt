@@ -1,0 +1,4 @@
+01-02 14:58:04.275 I/        (    0): AVX version of gcm_enc/dec engaged.
+01-02 14:58:19.425 W/PackageParsing(  499): Ignoring duplicate uses-permissions/uses-permissions-sdk-m: com.google.android.c2dm.permission.RECEIVE in package: com.google.android.gm at: Binary XML file line #337
+01-02 14:58:32.988 I/AndroidRuntime(  923): VM exiting with result code 0, cleanup skipped.
+01-02 14:58:45.624 W/BroadcastQueue(  499): Target SDK mismatch: receiver ActivityInfo{1a16a49 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=499, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
