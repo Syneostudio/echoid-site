@@ -297,3 +297,19 @@
 01-02 14:58:07.911 I/AndroidRuntime( 9588): Leaving lock profiling enabled
 01-02 14:58:09.945 I/AndroidRuntime( 9607): Using default boot image
 01-02 14:58:09.945 I/AndroidRuntime( 9607): Leaving lock profiling enabled
+01-02 14:58:14.769 I/AndroidRuntime( 9637): Using default boot image
+01-02 14:58:14.769 I/AndroidRuntime( 9637): Leaving lock profiling enabled
+01-02 14:58:16.793 I/AndroidRuntime( 9656): Using default boot image
+01-02 14:58:16.793 I/AndroidRuntime( 9656): Leaving lock profiling enabled
+01-02 14:58:17.922 I/AccessibilityNodeInfoDumper( 9656): Null child 0/2, parent: android.view.accessibility.AccessibilityNodeInfo@1bf55; boundsInParent: Rect(0, 147 - 413, 935); boundsInScreen: Rect(0, 210 - 1084, 2276); packageName: com.android.chrome; className: android.webkit.WebView; text: ECHOID pour Android; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: true; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: true; importantForAccessibility: false; visible: true; actions: [AccessibilityAction: ACTION_NEXT_HTML_ELEMENT - null, AccessibilityAction: ACTION_PREVIOUS_HTML_ELEMENT - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null, AccessibilityAction: ACTION_CONTEXT_CLICK - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_CLEAR_FOCUS - null, AccessibilityAction: ACTION_CLEAR_ACCESSIBILITY_FOCUS - null]
+01-02 14:58:17.923 I/AccessibilityNodeInfoDumper( 9656): Null child 1/2, parent: android.view.accessibility.AccessibilityNodeInfo@1bf55; boundsInParent: Rect(0, 147 - 413, 935); boundsInScreen: Rect(0, 210 - 1084, 2276); packageName: com.android.chrome; className: android.webkit.WebView; text: ECHOID pour Android; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: true; focused: true; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: true; importantForAccessibility: false; visible: true; actions: [AccessibilityAction: ACTION_NEXT_HTML_ELEMENT - null, AccessibilityAction: ACTION_PREVIOUS_HTML_ELEMENT - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null, AccessibilityAction: ACTION_CONTEXT_CLICK - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_CLEAR_FOCUS - null, AccessibilityAction: ACTION_CLEAR_ACCESSIBILITY_FOCUS - null]
+01-02 14:58:23.125 I/AndroidRuntime( 9697): Using default boot image
+01-02 14:58:23.125 I/AndroidRuntime( 9697): Leaving lock profiling enabled
+01-02 14:58:25.409 I/AndroidRuntime( 9766): Using default boot image
+01-02 14:58:25.409 I/AndroidRuntime( 9766): Leaving lock profiling enabled
+01-02 14:58:27.445 I/AndroidRuntime( 9842): Using default boot image
+01-02 14:58:27.445 I/AndroidRuntime( 9842): Leaving lock profiling enabled
+01-02 14:58:30.007 I/AndroidRuntime( 9900): Using default boot image
+01-02 14:58:30.007 I/AndroidRuntime( 9900): Leaving lock profiling enabled
+01-02 14:58:32.557 I/AndroidRuntime(10019): Using default boot image
+01-02 14:58:32.557 I/AndroidRuntime(10019): Leaving lock profiling enabled
