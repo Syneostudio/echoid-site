@@ -246,3 +246,23 @@
 01-02 14:31:51.800 W/PhenotypeConfigurationU( 9891): bwix: No package exists for config package: com.google.android.gms.gcm
 01-02 14:31:54.080 I/AndroidRuntime(10603): Using default boot image
 01-02 14:31:54.080 I/AndroidRuntime(10603): Leaving lock profiling enabled
+01-02 14:31:55.159 I/AndroidRuntime(10637): VM exiting with result code 0, cleanup skipped.
+01-02 14:31:55.227 I/AndroidRuntime(10655): VM exiting with result code 0, cleanup skipped.
+01-02 14:31:56.308 I/AndroidRuntime(10676): Using default boot image
+01-02 14:31:56.308 I/AndroidRuntime(10676): Leaving lock profiling enabled
+01-02 14:31:57.979 I/AndroidRuntime(10693): VM exiting with result code 0, cleanup skipped.
+01-02 14:31:58.107 I/AndroidRuntime(10712): VM exiting with result code 0, cleanup skipped.
+01-02 14:31:58.176 I/AndroidRuntime(10730): VM exiting with result code 0, cleanup skipped.
+01-02 14:32:03.891 I/AndroidRuntime(10810): Using default boot image
+01-02 14:32:03.891 I/AndroidRuntime(10810): Leaving lock profiling enabled
+01-02 14:32:05.599 I/AlarmManager( 9891): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 199155]
+01-02 14:32:05.675 I/AndroidRuntime(10869): VM exiting with result code 0, cleanup skipped.
+01-02 14:32:05.737 I/AndroidRuntime(10887): VM exiting with result code 0, cleanup skipped.
+01-02 14:32:05.807 I/AndroidRuntime(10905): VM exiting with result code 0, cleanup skipped.
+01-02 14:32:06.247 I/AndroidRuntime(10931): Using default boot image
+01-02 14:32:06.248 I/AndroidRuntime(10931): Leaving lock profiling enabled
+01-02 14:32:08.346 I/AndroidRuntime(10956): Using default boot image
+01-02 14:32:08.346 I/AndroidRuntime(10956): Leaving lock profiling enabled
+01-02 14:32:14.137 I/A       ( 5310): NGA Sync: MDD Task: MDD.MAINTENANCE.PERIODIC.GCM.TASK done.
+01-02 14:32:14.519 I/AndroidRuntime(11042): Using default boot image
+01-02 14:32:14.519 I/AndroidRuntime(11042): Leaving lock profiling enabled
