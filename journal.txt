@@ -406,3 +406,13 @@
 01-02 13:33:07.009 I/NetworkScheduler.Stats( 2833): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 841 uptime_millis: 841 exec_start_elapsed_seconds: 274 [CONTEXT service_id=218 ]
 01-02 13:33:09.051 I/AndroidRuntime( 8646): Using default boot image
 01-02 13:33:09.051 I/AndroidRuntime( 8646): Leaving lock profiling enabled
+01-02 13:33:15.791 I/NotificationListener( 2727): Handling notification state refresh for fr.echoid.app#0
+01-02 13:33:16.406 I/ActivityTaskManager( 2340): START u0 {flg=0x10000000 xflg=0x5 cmp=fr.echoid.app/.Ecran (has extras)} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=2
+01-02 13:33:18.115 I/NetworkScheduler.Stats( 2833): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 286 [CONTEXT service_id=218 ]
+01-02 13:33:18.416 I/NetworkScheduler.Stats( 2833): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 314 uptime_millis: 314 exec_start_elapsed_seconds: 286 [CONTEXT service_id=218 ]
+01-02 13:33:21.415 I/AndroidRuntime( 8857): Using default boot image
+01-02 13:33:21.415 I/AndroidRuntime( 8857): Leaving lock profiling enabled
+01-02 13:33:22.564 I/NetworkScheduler.Stats( 2833): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 291 [CONTEXT service_id=218 ]
+01-02 13:33:22.567 I/NetworkScheduler.Stats( 2833): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 39 uptime_millis: 39 exec_start_elapsed_seconds: 291 [CONTEXT service_id=218 ]
+01-02 13:33:23.913 I/AppsFilter( 2340): interaction: PackageSetting{b50f2a3 fr.echoid.app/10217} -> PackageSetting{17deddb com.google.android.apps.photos/10163} BLOCKED
+01-02 13:33:25.455 I/AppsFilter( 2340): interaction: PackageSetting{b50f2a3 fr.echoid.app/10217} -> PackageSetting{d6cad5b com.google.android.apps.photos/10163} BLOCKED
