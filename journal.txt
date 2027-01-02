@@ -403,3 +403,13 @@
 01-02 13:51:59.645 I/fr.echoid.app( 8107): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
 01-02 13:52:01.129 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 210 [CONTEXT service_id=218 ]
 01-02 13:52:01.542 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 294 uptime_millis: 294 exec_start_elapsed_seconds: 210 [CONTEXT service_id=218 ]
+01-02 13:52:07.318 I/AndroidRuntime( 8576): Using default boot image
+01-02 13:52:07.318 I/AndroidRuntime( 8576): Leaving lock profiling enabled
+01-02 13:52:09.967 I/AndroidRuntime( 8419): VM exiting with result code 0, cleanup skipped.
+01-02 13:52:10.078 I/NotificationListener( 2993): Handling notification state refresh for fr.echoid.app#0
+01-02 13:52:10.294 I/ActivityTaskManager( 2635): START u0 {flg=0x10000000 xflg=0x5 cmp=fr.echoid.app/.Ecran (has extras)} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=2
+01-02 13:52:11.154 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 220 [CONTEXT service_id=218 ]
+01-02 13:52:11.236 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 181 uptime_millis: 181 exec_start_elapsed_seconds: 220 [CONTEXT service_id=218 ]
+01-02 13:52:13.338 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 222 [CONTEXT service_id=218 ]
+01-02 13:52:13.343 I/NetworkScheduler.Stats( 3133): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 7 uptime_millis: 7 exec_start_elapsed_seconds: 222 [CONTEXT service_id=218 ]
+01-02 13:52:24.026 I/NotificationListener( 2993): Handling notification state refresh for fr.echoid.app#0
