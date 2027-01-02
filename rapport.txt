@@ -4,3 +4,5 @@
   72 s  — Chrome montre : six ouvertures, sans une image blanche
   99 s        1 : {"prete":true,"noir":[1974,1974],"lumiere":541}
  114 s        2 : {"prete":true,"noir":[1805,1805],"lumiere":541}
+ 129 s        3 : {"prete":true,"noir":[1957,1957],"lumiere":541}
+ 145 s        4 : {"prete":true,"noir":[2949,2949],"lumiere":541}
