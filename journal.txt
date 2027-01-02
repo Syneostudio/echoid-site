@@ -487,3 +487,12 @@
 01-02 13:36:29.765 W/fr.echoid.app(13698): Known variants: atom, sandybridge, silvermont, kabylake, default
 01-02 13:36:29.797 W/ziparchive(13698): Unable to open '/data/app/~~s_5RHvjm6h9c2PCUWc9Kmg==/fr.echoid.app-hfTCGwrVMT8FLkJLSHvaqQ==/base.dm': No such file or directory
 01-02 13:36:29.797 W/ziparchive(13698): Unable to open '/data/app/~~s_5RHvjm6h9c2PCUWc9Kmg==/fr.echoid.app-hfTCGwrVMT8FLkJLSHvaqQ==/base.dm': No such file or directory
+01-02 13:36:30.760 W/ziparchive( 4381): Unable to open '/data/app/~~s_5RHvjm6h9c2PCUWc9Kmg==/fr.echoid.app-hfTCGwrVMT8FLkJLSHvaqQ==/base.dm': No such file or directory
+01-02 13:36:30.760 I/ActivityTaskManager( 4381): Displayed fr.echoid.app/.Ecran: +1s79ms
+01-02 13:36:31.347 W/InputManager-JNI( 4381): Input channel object 'a5fb3c1 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:36:33.012 I/AndroidRuntime(13871): Using default boot image
+01-02 13:36:33.013 I/AndroidRuntime(13871): Leaving lock profiling enabled
+01-02 13:36:40.086 I/ActivityTaskManager( 4381): START u0 {act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=echoid://alertes/... flg=0x14000000 pkg=fr.echoid.app cmp=fr.echoid.app/.Accueil (has extras)} from uid 10125
+01-02 13:36:45.440 I/GoogleInputMethodService( 5194): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 13:36:50.410 I/AndroidRuntime(14021): Using default boot image
+01-02 13:36:50.410 I/AndroidRuntime(14021): Leaving lock profiling enabled

@@ -67,3 +67,5 @@
  425 s  RATÉ  Chrome montre : il refuse d’abord, puis il choisit : la page ne répond plus
 
  425 s  — Chrome montre : bloquées dans les réglages
+ 437 s  oui   la page le sait, et propose la touche : Une notification sur cet appareil Les notifications d’ECHOID sont bloquées sur cet appareil. Les permettre Un e-mail jamais le soir à chaque fois L’essentiel : messages, questions, et ce qui change au
+ 441 s  oui   la touche ouvre le réglage d’ECHOID : com.android.settings/.Settings$AppNotificationSettingsActivity}
