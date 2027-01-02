@@ -217,3 +217,22 @@
 01-02 14:52:23.896 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 82 [CONTEXT service_id=218 ]
 01-02 14:52:23.901 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 16 uptime_millis: 16 exec_start_elapsed_seconds: 82 [CONTEXT service_id=218 ]
 01-02 14:52:24.122 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 82 [CONTEXT service_id=218 ]
+01-02 14:52:24.180 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 71 uptime_millis: 71 exec_start_elapsed_seconds: 82 [CONTEXT service_id=218 ]
+01-02 14:52:24.501 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 82 [CONTEXT service_id=218 ]
+01-02 14:52:24.562 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 118 uptime_millis: 118 exec_start_elapsed_seconds: 82 [CONTEXT service_id=218 ]
+01-02 14:52:24.645 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 82 [CONTEXT service_id=218 ]
+01-02 14:52:24.666 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 75 uptime_millis: 75 exec_start_elapsed_seconds: 82 [CONTEXT service_id=218 ]
+01-02 14:52:24.692 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 83 [CONTEXT service_id=218 ]
+01-02 14:52:24.728 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 51 uptime_millis: 51 exec_start_elapsed_seconds: 83 [CONTEXT service_id=218 ]
+01-02 14:52:26.596 I/AndroidRuntime( 8005): Using default boot image
+01-02 14:52:26.597 I/AndroidRuntime( 8005): Leaving lock profiling enabled
+01-02 14:52:29.930 I/AndroidRuntime( 8032): Using default boot image
+01-02 14:52:29.931 I/AndroidRuntime( 8032): Leaving lock profiling enabled
+01-02 14:52:31.078 I/BlockstoreStorage( 7178): Clearing Blockstore Data for package fr.echoid.app [CONTEXT service_id=258 ]
+01-02 14:52:33.813 I/AndroidRuntime( 8119): Using default boot image
+01-02 14:52:33.813 I/AndroidRuntime( 8119): Leaving lock profiling enabled
+01-02 14:52:35.769 I/JobSchedulerImpl( 4273): JobSchedulerImpl.schedule():91 Schedule task: mdd_periodical_task_MDD.MAINTENANCE.PERIODIC.GCM.TASK (id=-1115903610). Success.
+01-02 14:52:38.576 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 96 [CONTEXT service_id=218 ]
+01-02 14:52:38.845 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 41 uptime_millis: 41 exec_start_elapsed_seconds: 96 [CONTEXT service_id=218 ]
+01-02 14:52:39.075 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 97 [CONTEXT service_id=218 ]
+01-02 14:52:39.287 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 355 uptime_millis: 355 exec_start_elapsed_seconds: 97 [CONTEXT service_id=218 ]
