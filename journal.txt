@@ -344,3 +344,25 @@
 01-02 13:22:34.297 W/ActivityTaskManager( 2611): Activity pause timeout for ActivityRecord{237044157 u0 fr.echoid.app/.Ecran t10}
 01-02 13:22:34.989 I/AndroidRuntime( 6747): Using default boot image
 01-02 13:22:34.990 I/AndroidRuntime( 6747): Leaving lock profiling enabled
+01-02 13:22:36.256 I/fr.echoid.app( 6699): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+01-02 13:22:36.955 I/NetworkScheduler.Stats( 3105): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 126 [CONTEXT service_id=218 ]
+01-02 13:22:36.956 I/NetworkScheduler.Stats( 3105): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:7 result: 3 elapsed_millis: 13 uptime_millis: 13 exec_start_elapsed_seconds: 126 [CONTEXT service_id=218 ]
+01-02 13:22:36.966 I/NetworkScheduler.Stats( 3105): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 126 [CONTEXT service_id=218 ]
+01-02 13:22:36.975 I/NetworkScheduler.Stats( 3105): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 11 uptime_millis: 11 exec_start_elapsed_seconds: 126 [CONTEXT service_id=218 ]
+01-02 13:22:37.263 I/NetworkScheduler.Stats( 3105): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 126 [CONTEXT service_id=218 ]
+01-02 13:22:37.314 I/NetworkScheduler.Stats( 3105): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 66 uptime_millis: 66 exec_start_elapsed_seconds: 126 [CONTEXT service_id=218 ]
+01-02 13:22:37.481 I/GrantPermissionsViewModel( 3162): Logged buttons presented and clicked permissionGroupName=android.permission-group.NOTIFICATIONS uid=10217 selectedPrecision=0 package=fr.echoid.app presentedButtons=9 clickedButton=1 isPermissionRationaleShown=false sessionId=6122228141845593577 targetSdk=36
+01-02 13:22:37.484 I/GrantPermissionsViewModel( 3162): Permission grant result requestId=6122228141845593577 callingUid=10217 callingPackage=fr.echoid.app permission=android.permission.POST_NOTIFICATIONS isImplicit=false result=4 isPermissionRationaleShown=falseisPackageRestrictedByEnhancedConfirmation=false
+01-02 13:22:37.654 I/ImeTracker( 2611): fr.echoid.app:7a0192be: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 13:22:37.659 I/ImeTracker( 6699): fr.echoid.app:7a0192be: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 13:22:37.660 I/GoogleInputMethodService( 3326): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 13:22:37.661 W/PackageConfigPersister( 2611): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 13:22:38.704 I/NetworkScheduler.Stats( 3105): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 128 [CONTEXT service_id=218 ]
+01-02 13:22:39.457 I/NetworkScheduler.Stats( 3105): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 807 uptime_millis: 807 exec_start_elapsed_seconds: 128 [CONTEXT service_id=218 ]
+01-02 13:22:41.068 I/AndroidRuntime( 7036): Using default boot image
+01-02 13:22:41.068 I/AndroidRuntime( 7036): Leaving lock profiling enabled
+01-02 13:22:41.981 I/LPGcmTaskChimeraService( 3515): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 13:22:42.516 I/NetworkScheduler.Stats( 3105): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 131 [CONTEXT service_id=218 ]
+01-02 13:22:42.527 I/NetworkScheduler.Stats( 3105): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 25 uptime_millis: 25 exec_start_elapsed_seconds: 131 [CONTEXT service_id=218 ]
+01-02 13:22:52.631 I/NetworkScheduler.Stats( 3105): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 142 [CONTEXT service_id=218 ]
+01-02 13:22:52.633 I/NetworkScheduler.Stats( 3105): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 5 uptime_millis: 5 exec_start_elapsed_seconds: 142 [CONTEXT service_id=218 ]
