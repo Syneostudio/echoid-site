@@ -33,3 +33,8 @@
  360 s        [21_12] Internet, AndroidWifi | Internet,AndroidWifi | Internet | Bluetooth, Activé | Bluetooth. | Bluetooth | Lampe de poche, Désactivé | Lampe de poche | Ne pas déranger, Désactivé | Ne pas déranger. | Ne pas déranger | Silencieux | Effacer toutes les notifications silencieuses | Chrome | • | Il y a 3 minutes | Réduire | ECHOID.apk | Téléchargement terminé • 48,49 Ko | Système Android | Développer | 2 | Console série activ
  374 s        touché : null
  381 s        [21_13] Internet, AndroidWifi | Internet,AndroidWifi | Internet | Bluetooth, Activé | Bluetooth. | Bluetooth | Lampe de poche, Désactivé | Lampe de poche | Ne pas déranger, Désactivé | Ne pas déranger. | Ne pas déranger | Silencieux | Effacer toutes les notifications silencieuses | Chrome | • | Il y a 3 minutes | Réduire | ECHOID.apk | Téléchargement terminé • 48,49 Ko | Système Android | Développer | 2 | Console série activ
+ 395 s        touché : null
+ 395 s  RATÉ  la 1.1 prend la place de la 1.0, comme le ferait le patron : Télécharger quand même > Ouvrir > Paramètres > source >  >  >  >  >  >  >  >  > 
+ 395 s        touchés : Télécharger quand même > Ouvrir > Paramètres > source >  >  >  >  >  >  >  >  > 
+ 396 s  oui   la vraie application, prise sur le site, s’installe : Success
+ 403 s        [22_installee] Internet, AndroidWifi | Internet,AndroidWifi | Internet | Bluetooth, Activé | Bluetooth. | Bluetooth | Lampe de poche, Désactivé | Lampe de poche | Ne pas déranger, Désactivé | Ne pas déranger. | Ne pas déranger | Silencieux | Effacer toutes les notifications silencieuses | Chrome | • | Il y a 3 minutes | Réduire | ECHOID.apk | Téléchargement terminé • 48,49 Ko | Système Android | Développer | 2 | Console série activ
