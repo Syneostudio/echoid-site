@@ -258,3 +258,28 @@
 01-02 14:34:09.746 I/NetworkScheduler.Stats(10781): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 6 uptime_millis: 6 exec_start_elapsed_seconds: 138 [CONTEXT service_id=218 ]
 01-02 14:34:16.369 W/PhenotypeConfigurationU(10781): Update for unknown DeviceConfig package com.google.android.gms.gcm [CONTEXT service_id=204 ]
 01-02 14:34:16.369 W/PhenotypeConfigurationU(10781): bwix: No package exists for config package: com.google.android.gms.gcm
+01-02 14:34:19.423 I/AndroidRuntime(11388): VM exiting with result code 0, cleanup skipped.
+01-02 14:34:19.467 I/NetworkScheduler.Stats(10781): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 147 [CONTEXT service_id=218 ]
+01-02 14:34:19.473 I/NetworkScheduler.Stats(10781): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 22 uptime_millis: 22 exec_start_elapsed_seconds: 147 [CONTEXT service_id=218 ]
+01-02 14:34:22.720 I/NetworkScheduler.Stats(10781): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 150 [CONTEXT service_id=218 ]
+01-02 14:34:22.723 I/NetworkScheduler.Stats(10781): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 6 uptime_millis: 6 exec_start_elapsed_seconds: 150 [CONTEXT service_id=218 ]
+01-02 14:34:23.998 I/A       ( 5308): NGA Sync: MDD Task: MDD.MAINTENANCE.PERIODIC.GCM.TASK done.
+01-02 14:34:28.053 W/PhenotypeConfigurationU(10781): Update for unknown DeviceConfig package com.google.android.gms.gcm [CONTEXT service_id=204 ]
+01-02 14:34:28.053 W/PhenotypeConfigurationU(10781): bwix: No package exists for config package: com.google.android.gms.gcm
+01-02 14:34:29.033 I/PTCommittedOperation(10781): Receive new configuration for com.google.android.gms.gcm
+01-02 14:34:29.107 I/NetworkScheduler.Stats(10781): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 157 [CONTEXT service_id=218 ]
+01-02 14:34:29.240 I/MlBenchmarkInstaller(10810): COMMITTED Extra package name: com.google.android.gms.gcm [CONTEXT service_id=340 ]
+01-02 14:34:29.298 I/NetworkScheduler.Stats(10781): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 207 uptime_millis: 207 exec_start_elapsed_seconds: 157 [CONTEXT service_id=218 ]
+01-02 14:34:29.380 I/LPGcmTaskChimeraService(10810): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 14:34:30.808 I/MlBenchmarkInstaller(10810): COMMITTED Extra package name: com.google.android.gms.gcm [CONTEXT service_id=340 ]
+01-02 14:34:30.944 I/NetworkScheduler.Stats(10781): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 159 [CONTEXT service_id=218 ]
+01-02 14:34:31.165 I/NetworkScheduler.Stats(10781): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 240 uptime_millis: 240 exec_start_elapsed_seconds: 159 [CONTEXT service_id=218 ]
+01-02 14:34:31.180 I/AndroidRuntime(11527): VM exiting with result code 0, cleanup skipped.
+01-02 14:34:31.203 I/NetworkScheduler.Stats(10781): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 159 [CONTEXT service_id=218 ]
+01-02 14:34:31.219 I/NetworkScheduler.Stats(10781): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 19 uptime_millis: 19 exec_start_elapsed_seconds: 159 [CONTEXT service_id=218 ]
+01-02 14:34:34.287 I/PTCommittedOperation(10781): Receive new configuration for com.google.android.gms.gcm
+01-02 14:34:34.341 I/AndroidRuntime(11548): VM exiting with result code 0, cleanup skipped.
+01-02 14:34:34.407 I/AndroidRuntime(11571): VM exiting with result code 0, cleanup skipped.
+01-02 14:34:34.456 I/AndroidRuntime(11589): VM exiting with result code 0, cleanup skipped.
+01-02 14:34:34.519 I/AndroidRuntime(11607): VM exiting with result code 0, cleanup skipped.
+01-02 14:34:37.800 I/AndroidRuntime(11625): VM exiting with result code 0, cleanup skipped.
