@@ -4,3 +4,4 @@
  108 s  — Chrome montre : il refuse d’abord, puis il choisit
  114 s  oui   il refuse
  125 s  oui   les choix restent là
+ 128 s  oui   il choisit : le téléphone redemande
