@@ -131,3 +131,5 @@ WARNING      | adb command '/usr/local/lib/android/sdk/platform-tools/adb -s emu
 WARNING      | adb command '/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell cmd overlay enable-exclusive --user 0 --category com.android.systemui.emulation.pixel_6 ' failed: 'cmd: Failure calling service overlay: Broken pipe (32)'
 WARNING      | adb command '/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell cmd overlay enable-exclusive --user 0 --category com.android.systemui.emulation.pixel_6 ' failed: 'cmd: Failure calling service overlay: Broken pipe (32)'
 WARNING      | adb command '/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell cmd overlay enable-exclusive --user current --category com.android.systemui.emulation.pixel_6 ' failed: 'cmd: Failure calling service overlay: Broken pipe (32)'
+INFO         | Created VkInstance:0x563caecc6000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x563caecc6000 for application:'' engine:''.
