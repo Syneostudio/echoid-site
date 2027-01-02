@@ -1,0 +1,9 @@
+01-02 14:01:57.417 I/        (    0): AVX version of gcm_enc/dec engaged.
+01-02 14:02:06.090 I/AndroidRuntime(  345): Using default boot image
+01-02 14:02:06.090 I/AndroidRuntime(  345): Leaving lock profiling enabled
+01-02 14:02:09.500 W/PackageParsing(  528): Ignoring duplicate uses-permissions/uses-permissions-sdk-m: com.google.android.c2dm.permission.RECEIVE in package: com.google.android.gm at: Binary XML file line #309
+01-02 14:02:19.867 I/AndroidRuntime(  995): VM exiting with result code 0, cleanup skipped.
+01-02 14:02:32.265 I/AndroidRuntime( 2862): Using default boot image
+01-02 14:02:32.266 I/AndroidRuntime( 2862): Leaving lock profiling enabled
+01-02 14:02:34.433 I/AndroidRuntime( 3156): VM exiting with result code 0, cleanup skipped.
+01-02 14:02:56.891 I/AlarmManager( 3622): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 64884]
