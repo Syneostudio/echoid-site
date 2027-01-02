@@ -75,3 +75,52 @@
 01-02 14:33:18.933 I/GCM-GMS ( 3408): Got GMS registration
 01-02 14:33:19.224 I/SafetyLabelChangedBroadcastReceiver( 3038): received broadcast packageName: fr.echoid.app, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
 01-02 14:33:19.635 I/NetworkScheduler.Stats( 2960): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 3269 uptime_millis: 3269 exec_start_elapsed_seconds: 97 [CONTEXT service_id=218 ]
+01-02 14:33:21.790 I/ActivityManager( 2442): Killing 5015:com.android.chrome:privileged_process0/u0a161 (adj 0): stop com.android.chrome due to from pid 5303
+01-02 14:33:21.794 I/ActivityManager( 2442): Killing 4906:com.android.chrome/u0a161 (adj 0): stop com.android.chrome due to from pid 5303
+01-02 14:33:21.961 I/ActivityManager( 2442): Killing 4743:fr.echoid.app/u0a216 (adj 700): kill background
+01-02 14:33:22.102 I/WindowManager( 2442): WIN DEATH: Window{73b958b u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:33:22.294 W/UsageStatsService( 2442): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 174428213)
+01-02 14:33:22.687 I/NetworkScheduler.Stats( 2960): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 103 [CONTEXT service_id=218 ]
+01-02 14:33:23.355 I/AppsFilter( 2442): interaction: PackageSetting{9a01b8b fr.echoid.app/10216} -> PackageSetting{bbccfd5 com.google.android.settings.intelligence/10135} BLOCKED
+01-02 14:33:23.361 I/AppsFilter( 2442): interaction: PackageSetting{9a01b8b fr.echoid.app/10216} -> PackageSetting{a7593ea com.google.android.settings.intelligence/10135} BLOCKED
+01-02 14:33:23.370 I/AlarmManager( 2960): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 116176]
+01-02 14:33:23.491 I/NetworkScheduler.Stats( 2960): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 1632 uptime_millis: 1632 exec_start_elapsed_seconds: 103 [CONTEXT service_id=218 ]
+01-02 14:33:24.818 I/ActivityTaskManager( 2442): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 cmp=fr.echoid.app/.Ecran} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=2
+01-02 14:33:24.893 I/ActivityManager( 2442): Start proc 5364:fr.echoid.app/u0a216 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:33:25.090 I/fr.echoid.app( 5364): Late-enabling -Xcheck:jni
+01-02 14:33:25.187 I/fr.echoid.app( 5364): Using CollectorTypeCMC GC.
+01-02 14:33:25.187 W/fr.echoid.app( 5364): Unexpected CPU variant for x86: x86_64.
+01-02 14:33:25.187 W/fr.echoid.app( 5364): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+01-02 14:33:25.815 I/fr.echoid.app( 5364): AssetManager2(0x781a41418938) locale list changing from [] to [fr-FR]
+01-02 14:33:25.988 I/fr.echoid.app( 5364): AssetManager2(0x781a4141c7b8) locale list changing from [] to [fr-FR]
+01-02 14:33:26.835 I/ActivityTaskManager( 2442): Displayed fr.echoid.app/.Ecran for user 0: +2s23ms
+01-02 14:33:27.032 I/ImeTracker( 2442): fr.echoid.app:64cfc17f: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 14:33:27.096 I/ImeTracker( 5364): fr.echoid.app:64cfc17f: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 14:33:27.124 I/GoogleInputMethodService( 3173): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 14:33:27.149 W/PackageConfigPersister( 2442): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 14:33:27.218 I/AppsFilter( 2442): interaction: PackageSetting{9a01b8b fr.echoid.app/10216} -> PackageSetting{b038454 com.google.android.settings.intelligence/10135} BLOCKED
+01-02 14:33:28.155 I/fr.echoid.app( 5364): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+01-02 14:33:28.540 I/AppsFilter( 2442): interaction: PackageSetting{9a01b8b fr.echoid.app/10216} -> PackageSetting{a5fbcea com.google.android.settings.intelligence/10135} BLOCKED
+01-02 14:33:31.202 I/Authzen ( 3408): [AuthZenEventHandler] Handling event: com.google.android.gms.gcm.REGISTERED
+01-02 14:33:31.308 I/GCM-GMS ( 3408): Registering GMS for direct boot.
+01-02 14:33:31.544 I/GCoreUlr( 2960): GCM registration ID changed: Intent { act=com.google.android.gms.gcm.REGISTERED flg=0x10 xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/com.google.android.location.reporting.service.GcmRegistrationReceiver (has extras) }
+01-02 14:33:33.206 I/NetworkScheduler.Stats( 2960): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 110 [CONTEXT service_id=218 ]
+01-02 14:33:34.293 I/AppsFilter( 2442): interaction: PackageSetting{9a01b8b fr.echoid.app/10216} -> PackageSetting{d0e5f85 com.google.android.apps.messaging/10146} BLOCKED
+01-02 14:33:34.817 I/AppsFilter( 2442): interaction: PackageSetting{9a01b8b fr.echoid.app/10216} -> PackageSetting{6d875bc com.google.android.apps.safetyhub/10137} BLOCKED
+01-02 14:33:35.546 I/AlarmManager( 2960): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 139352]
+01-02 14:33:35.624 I/NewModuleOp( 3408): Enable component: com.google.android.gms.languageprofile.GcmReceiverService [CONTEXT service_id=167 ]
+01-02 14:33:35.633 I/NewModuleOp( 3408): Enable component: com.google.android.gms.languageprofile.GcmTaskService [CONTEXT service_id=167 ]
+01-02 14:33:35.641 I/NewModuleOp( 3408): Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+01-02 14:33:35.656 I/LPGcmTaskChimeraService( 3408): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 14:33:35.722 I/Icing   ( 3408): MaintenanceDriver: Registering all GCM Tasks.
+01-02 14:33:35.940 I/GCM-GMS ( 3408): Got GMS direct boot token.
+01-02 14:33:36.596 I/NetworkScheduler.Stats( 2960): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 6863 uptime_millis: 6863 exec_start_elapsed_seconds: 110 [CONTEXT service_id=218 ]
+01-02 14:33:37.212 I/NetworkScheduler.Stats( 2960): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 117 [CONTEXT service_id=218 ]
+01-02 14:33:37.806 I/AppsFilter( 2442): interaction: PackageSetting{9a01b8b fr.echoid.app/10216} -> PackageSetting{682ae95 com.google.android.apps.messaging/10146} BLOCKED
+01-02 14:33:37.806 I/AppsFilter( 2442): interaction: PackageSetting{9a01b8b fr.echoid.app/10216} -> PackageSetting{313ebaa com.google.android.apps.safetyhub/10137} BLOCKED
+01-02 14:33:38.807 I/AppsFilter( 2442): interaction: PackageSetting{9a01b8b fr.echoid.app/10216} -> PackageSetting{e14c3aa com.google.android.apps.messaging/10146} BLOCKED
+01-02 14:33:39.677 I/ActivityManager( 2442): Killing 5555:com.android.chrome:privileged_process0/u0a161 (adj 0): stop com.android.chrome due to from pid 6080
+01-02 14:33:39.679 I/ActivityManager( 2442): Killing 5415:com.android.chrome/u0a161 (adj 0): stop com.android.chrome due to from pid 6080
+01-02 14:33:41.271 I/NetworkScheduler.Stats( 2960): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 2539 uptime_millis: 2539 exec_start_elapsed_seconds: 117 [CONTEXT service_id=218 ]
+01-02 14:33:42.455 W/NetworkScheduler( 2960): Immediate task was not started com.google.android.gms/.tapandpay.gcmtask.TapAndPayGcmTaskService{u=0 tag="hce.dynamic_aid_registration.oneoff" trigger=window{start=0s,end=1s,earliest=-3s,latest=-2s} requirements=[NET_ANY,PREFERRED_CHARGING] attributes=[] scheduled=-3s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=PENDING retries=0 client_lib=GMS_TASK_SCHEDULER-252635000}. Rescheduling immediate tasks can cause excessive battery drain.
+01-02 14:33:42.468 I/ActivityTaskManager( 2442): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 cmp=fr.echoid.app/.Ecran} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=2
