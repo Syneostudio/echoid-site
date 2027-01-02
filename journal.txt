@@ -182,3 +182,24 @@
 01-02 14:53:14.259 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 129 [CONTEXT service_id=218 ]
 01-02 14:53:16.108 I/NetworkScheduler.Stats( 2866): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 2727 uptime_millis: 2727 exec_start_elapsed_seconds: 129 [CONTEXT service_id=218 ]
 01-02 14:53:20.459 W/NetworkScheduler( 2866): Immediate task was not started com.google.android.gms/.tapandpay.gcmtask.TapAndPayGcmTaskService{u=0 tag="hce.dynamic_aid_registration.oneoff" trigger=window{start=0s,end=1s,earliest=-2s,latest=-1s} requirements=[NET_ANY,PREFERRED_CHARGING] attributes=[] scheduled=-2s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=PENDING retries=0 client_lib=GMS_TASK_SCHEDULER-252635000}. Rescheduling immediate tasks can cause excessive battery drain.
+01-02 14:53:25.699 I/AndroidRuntime( 5794): Using default boot image
+01-02 14:53:25.699 I/AndroidRuntime( 5794): Leaving lock profiling enabled
+01-02 14:53:35.355 W/BugleRcsEngine( 5826): There is already an FCM tickle listener for message: Request re-configuration! [CONTEXT thread_id=66 ]
+01-02 14:53:35.356 W/BugleRcsEngine( 5826): There is already an FCM tickle listener for message: Reset Provisioning Engine! [CONTEXT thread_id=66 ]
+01-02 14:53:35.356 W/BugleRcsEngine( 5826): There is already an FCM tickle listener for message: Send keep-alive! [CONTEXT thread_id=66 ]
+01-02 14:53:36.526 I/GCM     ( 3305): Checking if the GCM ID is available and maybe schedule a task to register GMS if not.
+01-02 14:53:36.526 I/GCM-GMS ( 3305): Scheduling task to register GMS
+01-02 14:53:37.980 I/GCM     ( 3305): Checking if the GCM ID is available and maybe schedule a task to register GMS if not.
+01-02 14:53:37.980 I/GCM-GMS ( 3305): Scheduling task to register GMS
+01-02 14:53:38.182 I/GCM     ( 3305): Checking if the GCM ID is available and maybe schedule a task to register GMS if not.
+01-02 14:53:38.182 I/GCM-GMS ( 3305): Scheduling task to register GMS
+01-02 14:53:41.271 I/GCM     ( 3305): Checking if the GCM ID is available and maybe schedule a task to register GMS if not.
+01-02 14:53:41.271 I/GCM-GMS ( 3305): Scheduling task to register GMS
+01-02 14:53:41.285 I/GCM     ( 3305): Checking if the GCM ID is available and maybe schedule a task to register GMS if not.
+01-02 14:53:41.285 I/GCM-GMS ( 3305): Scheduling task to register GMS
+01-02 14:53:41.982 I/GCM     ( 3305): Checking if the GCM ID is available and maybe schedule a task to register GMS if not.
+01-02 14:53:41.982 I/GCM-GMS ( 3305): Scheduling task to register GMS
+01-02 14:53:42.023 I/GCM     ( 3305): Checking if the GCM ID is available and maybe schedule a task to register GMS if not.
+01-02 14:53:42.023 I/GCM-GMS ( 3305): Scheduling task to register GMS
+01-02 14:53:42.491 I/AndroidRuntime( 6203): Using default boot image
+01-02 14:53:42.491 I/AndroidRuntime( 6203): Leaving lock profiling enabled
