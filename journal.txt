@@ -220,3 +220,31 @@
 01-02 14:34:19.680 W/PackageConfigPersister( 2442): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
 01-02 14:34:25.160 I/NetworkScheduler.Stats( 2960): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 166 [CONTEXT service_id=218 ]
 01-02 14:34:25.300 I/NetworkScheduler.Stats( 2960): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 606 uptime_millis: 606 exec_start_elapsed_seconds: 166 [CONTEXT service_id=218 ]
+01-02 14:34:26.360 I/NetworkScheduler.Stats( 2960): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 167 [CONTEXT service_id=218 ]
+01-02 14:34:26.495 I/NetworkScheduler.Stats( 2960): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 3 elapsed_millis: 285 uptime_millis: 285 exec_start_elapsed_seconds: 167 [CONTEXT service_id=218 ]
+01-02 14:34:27.177 I/NetworkScheduler.Stats( 2960): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 168 [CONTEXT service_id=218 ]
+01-02 14:34:27.290 I/NetworkScheduler.Stats( 2960): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 116 uptime_millis: 116 exec_start_elapsed_seconds: 168 [CONTEXT service_id=218 ]
+01-02 14:34:28.646 I/NetworkScheduler.Stats( 2960): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 170 [CONTEXT service_id=218 ]
+01-02 14:34:28.827 I/NetworkScheduler.Stats( 2960): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 195 uptime_millis: 195 exec_start_elapsed_seconds: 170 [CONTEXT service_id=218 ]
+01-02 14:34:30.434 I/LPGcmTaskChimeraService( 3408): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 14:34:33.156 I/ActivityManager( 2442): Killing 7698:com.android.chrome:privileged_process0/u0a161 (adj 200): stop com.android.chrome due to from pid 8010
+01-02 14:34:33.162 I/ActivityManager( 2442): Killing 7587:com.android.chrome/u0a161 (adj 200): stop com.android.chrome due to from pid 8010
+01-02 14:34:33.568 I/ActivityManager( 2442): Killing 6937:fr.echoid.app/u0a216 (adj 700): kill background
+01-02 14:34:33.613 W/UsageStatsService( 2442): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 174428213)
+01-02 14:34:33.791 I/WindowManager( 2442): WIN DEATH: Window{2f89d59 u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:34:36.212 I/ActivityTaskManager( 2442): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 xflg=0x4 cmp=fr.echoid.app/.Ecran} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=2
+01-02 14:34:36.224 I/ActivityManager( 2442): Start proc 8046:fr.echoid.app/u0a216 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:34:36.248 I/fr.echoid.app( 8046): Late-enabling -Xcheck:jni
+01-02 14:34:36.296 I/fr.echoid.app( 8046): Using CollectorTypeCMC GC.
+01-02 14:34:36.300 W/fr.echoid.app( 8046): Unexpected CPU variant for x86: x86_64.
+01-02 14:34:36.300 W/fr.echoid.app( 8046): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+01-02 14:34:36.423 I/fr.echoid.app( 8046): AssetManager2(0x781a41418938) locale list changing from [] to [fr-FR]
+01-02 14:34:36.485 I/fr.echoid.app( 8046): AssetManager2(0x781a4141c7b8) locale list changing from [] to [fr-FR]
+01-02 14:34:37.101 I/ActivityTaskManager( 2442): Displayed fr.echoid.app/.Ecran for user 0: +892ms
+01-02 14:34:37.274 I/ImeTracker( 2442): fr.echoid.app:48eaedf4: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 14:34:37.276 I/ImeTracker( 8046): fr.echoid.app:48eaedf4: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 14:34:37.289 I/GoogleInputMethodService( 3173): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 14:34:37.294 W/PackageConfigPersister( 2442): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 14:34:37.941 I/fr.echoid.app( 8046): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+01-02 14:34:44.558 I/NetworkScheduler.Stats( 2960): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 186 [CONTEXT service_id=218 ]
+01-02 14:34:44.560 I/NetworkScheduler.Stats( 2960): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 6 uptime_millis: 6 exec_start_elapsed_seconds: 186 [CONTEXT service_id=218 ]
