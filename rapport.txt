@@ -33,3 +33,8 @@
  357 s        [21_12] Signal Wi-Fi excellent | Signal : bon | Batterie en charge : 100 %. | 100 % | Activé | Internet,AndroidWifi | Internet | Bluetooth. | Bluetooth | Désactivé | Lampe de poche | Ne pas déranger. | Ne pas déranger | Sam. 2 janv. | Système Android | Réduire | Configurer le clavier physique | Appuyer pour sélectionner la langue et la disposition | Notifications silencieuses | Console série activée | Les performances sont a
  373 s        touché : null
  379 s        [21_13] Signal Wi-Fi excellent | Signal excellent | Batterie en charge : 100 %. | 100 % | Activé | Internet,AndroidWifi | Internet | Bluetooth. | Bluetooth | Désactivé | Lampe de poche | Ne pas déranger. | Ne pas déranger | Sam. 2 janv. | Système Android | Réduire | Configurer le clavier physique | Appuyer pour sélectionner la langue et la disposition | Notifications silencieuses | Console série activée | Les performances so
+ 396 s        touché : null
+ 396 s  RATÉ  la 1.1 prend la place de la 1.0, comme le ferait le patron : source >  >  >  >  >  >  >  >  >  >  >  > 
+ 396 s        touchés : source >  >  >  >  >  >  >  >  >  >  >  > 
+ 396 s  oui   la vraie application, prise sur le site, s’installe : Success
+ 404 s        [22_installee] Signal Wi-Fi excellent | Signal excellent | Batterie en charge : 100 %. | 100 % | Activé | Internet,AndroidWifi | Internet | Bluetooth. | Bluetooth | Désactivé | Lampe de poche | Ne pas déranger. | Ne pas déranger | Sam. 2 janv. | Système Android | Réduire | Configurer le clavier physique | Appuyer pour sélectionner la langue et la disposition | Notifications silencieuses | Console série activée | Les performances so

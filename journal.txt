@@ -434,3 +434,51 @@
 01-02 14:57:11.063 I/AndroidRuntime(11585): Leaving lock profiling enabled
 01-02 14:57:13.045 I/AndroidRuntime(11604): Using default boot image
 01-02 14:57:13.045 I/AndroidRuntime(11604): Leaving lock profiling enabled
+01-02 14:57:15.530 I/AndroidRuntime(11624): Using default boot image
+01-02 14:57:15.530 I/AndroidRuntime(11624): Leaving lock profiling enabled
+01-02 14:57:18.015 I/AndroidRuntime(11647): Using default boot image
+01-02 14:57:18.015 I/AndroidRuntime(11647): Leaving lock profiling enabled
+01-02 14:57:20.510 I/AndroidRuntime(11687): Using default boot image
+01-02 14:57:20.510 I/AndroidRuntime(11687): Leaving lock profiling enabled
+01-02 14:57:22.994 I/AndroidRuntime(11706): Using default boot image
+01-02 14:57:22.994 I/AndroidRuntime(11706): Leaving lock profiling enabled
+01-02 14:57:25.486 I/AndroidRuntime(11726): Using default boot image
+01-02 14:57:25.486 I/AndroidRuntime(11726): Leaving lock profiling enabled
+01-02 14:57:27.594 I/ActivityManager( 3514): Force stopping fr.echoid.app appid=10146 user=-1: installPackageLI
+01-02 14:57:27.594 I/ActivityManager( 3514): Killing 5574:fr.echoid.app/u0a146 (adj 0): stop fr.echoid.app due to installPackageLI
+01-02 14:57:27.595 I/PackageManager( 3514): Update package fr.echoid.app code path from /data/app/~~sni84X2XxE1sb4CDIyMYgg==/fr.echoid.app-Vhpwgm17lLV14yAOoakNBg== to /data/app/~~N35hkfX3SYkVCSHlMXSHoA==/fr.echoid.app-L-rYvNSJ6QqEJjl1e88uxw==; Retain data and using new
+01-02 14:57:27.595 W/ActivityTaskManager( 3514): Force removing ActivityRecord{7b2781e u0 fr.echoid.app/.Ecran t9 f}}: app died, no saved state
+01-02 14:57:27.606 W/InputManager-JNI( 3514): Input channel object 'c0ae060 fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 14:57:27.646 I/PackageDexOptimizer( 3514): Running dexopt (dexoptNeeded=1) on: /data/app/~~N35hkfX3SYkVCSHlMXSHoA==/fr.echoid.app-L-rYvNSJ6QqEJjl1e88uxw==/base.apk pkg=fr.echoid.app isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/~~N35hkfX3SYkVCSHlMXSHoA==/fr.echoid.app-L-rYvNSJ6QqEJjl1e88uxw==/oat classLoaderContext=PCL[]{}
+01-02 14:57:27.677 W/dex2oat64(11753): /apex/com.android.art/bin/dex2oat64 --zip-fd=8 --zip-location=base.apk --oat-fd=9 --oat-location=/data/app/~~N35hkfX3SYkVCSHlMXSHoA==/fr.echoid.app-L-rYvNSJ6QqEJjl1e88uxw==/oat/x86_64/base.odex --input-vdex-fd=-1 --output-vdex-fd=10 --swap-fd=11 --classpath-dir=/data/app/~~N35hkfX3SYkVCSHlMXSHoA==/fr.echoid.app-L-rYvNSJ6QqEJjl1e88uxw== --class-loader-context=PCL[]{} --compact-dex-level=none --instruction-set=x86_64 --instruction-set-features=default --instruction-set-variant=x86_64 --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:36 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m
+01-02 14:57:27.677 I/dex2oat64(11753): /apex/com.android.art/bin/dex2oat64 --input-vdex-fd=-1 --output-vdex-fd=10 --classpath-dir=/data/app/~~N35hkfX3SYkVCSHlMXSHoA==/fr.echoid.app-L-rYvNSJ6QqEJjl1e88uxw== --class-loader-context=PCL[]{} --compact-dex-level=none --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info
+01-02 14:57:27.860 I/ActivityManager( 3514): Force stopping fr.echoid.app appid=10146 user=0: pkg removed
+01-02 14:57:27.920 I/MediaProvider( 4212): Invalidating LocalCallingIdentity cache for package fr.echoid.app. Reason: package android.intent.action.PACKAGE_REMOVED
+01-02 14:57:27.920 I/GsaVoiceInteractionSrv( 4228): O received Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:fr.echoid.app flg=0x4000010 (has extras) }
+01-02 14:57:27.937 W/BroadcastQueue( 3514): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+01-02 14:57:27.938 W/BroadcastQueue( 3514): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+01-02 14:57:27.938 W/BroadcastQueue( 3514): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+01-02 14:57:27.955 I/Telecom ( 3514): CarModeTracker: Package fr.echoid.app is not tracked.: SSH.oR@AJ4
+01-02 14:57:27.963 I/MediaProvider( 4212): Invalidating LocalCallingIdentity cache for package fr.echoid.app. Reason: package android.intent.action.PACKAGE_ADDED
+01-02 14:57:27.968 W/BroadcastQueue( 3514): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+01-02 14:57:27.969 I/GsaVoiceInteractionSrv( 4228): O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) }
+01-02 14:57:27.978 W/BroadcastQueue( 3514): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+01-02 14:57:27.978 W/BroadcastQueue( 3514): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+01-02 14:57:27.978 W/BroadcastQueue( 3514): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+01-02 14:57:27.978 W/BroadcastQueue( 3514): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+01-02 14:57:27.993 W/BroadcastQueue( 3514): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+01-02 14:57:27.993 W/BroadcastQueue( 3514): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+01-02 14:57:27.993 W/BroadcastQueue( 3514): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:fr.echoid.app flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+01-02 14:57:28.017 I/GsaVoiceInteractionSrv( 4228): O received Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:fr.echoid.app flg=0x4000010 (has extras) }
+01-02 14:57:28.087 E/VerityUtils( 3514): Failed to measure fs-verity, errno 1: /data/app/~~N35hkfX3SYkVCSHlMXSHoA==/fr.echoid.app-L-rYvNSJ6QqEJjl1e88uxw==/base.apk
+01-02 14:57:28.108 E/VerityUtils( 3514): Failed to measure fs-verity, errno 1: /data/app/~~N35hkfX3SYkVCSHlMXSHoA==/fr.echoid.app-L-rYvNSJ6QqEJjl1e88uxw==/base.apk
+01-02 14:57:28.122 I/FontLog ( 8736): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 14:57:28.213 W/SQLiteLog( 8835): (28) double-quoted string literal: "fr.echoid.app"
+01-02 14:57:33.208 I/AndroidRuntime(11838): Using default boot image
+01-02 14:57:33.208 I/AndroidRuntime(11838): Leaving lock profiling enabled
+01-02 14:57:35.202 I/AndroidRuntime(11859): Using default boot image
+01-02 14:57:35.202 I/AndroidRuntime(11859): Leaving lock profiling enabled
+01-02 14:57:35.222 I/NetworkScheduler.Stats( 8736): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 401 [CONTEXT service_id=218 ]
+01-02 14:57:35.227 I/NetworkScheduler.Stats( 8736): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 27 uptime_millis: 27 exec_start_elapsed_seconds: 401 [CONTEXT service_id=218 ]
+01-02 14:57:35.351 I/NetworkScheduler.Stats( 8736): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 401 [CONTEXT service_id=218 ]
+01-02 14:57:35.377 I/NetworkScheduler.Stats( 8736): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 26 uptime_millis: 26 exec_start_elapsed_seconds: 401 [CONTEXT service_id=218 ]
