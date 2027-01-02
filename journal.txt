@@ -575,3 +575,34 @@
 01-02 14:22:01.905 I/NetworkScheduler.Stats( 8920): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 235 uptime_millis: 235 exec_start_elapsed_seconds: 225 [CONTEXT service_id=218 ]
 01-02 14:22:02.751 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 756962]
 01-02 14:22:05.974 I/AppsFilter( 3028): interaction: PackageSetting{927cde8 fr.echoid.app/10193} -> PackageSetting{9d641f com.google.android.contacts/10154} BLOCKED
+01-02 14:22:11.787 I/PTCommittedOperation( 8920): Receive new configuration for com.google.android.gms.gcm
+01-02 14:22:11.797 I/MlBenchmarkInstaller( 9015): COMMITTED Extra package name: com.google.android.gms.gcm [CONTEXT service_id=340 ]
+01-02 14:22:11.798 W/PhenotypeConfigurationU( 8920): Update for unknown DeviceConfig package com.google.android.gms.gcm [CONTEXT service_id=204 ]
+01-02 14:22:11.798 W/PhenotypeConfigurationU( 8920): bwix: No package exists for config package: com.google.android.gms.gcm
+01-02 14:22:13.085 I/LPGcmTaskChimeraService( 9015): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 14:22:13.940 I/AppsFilter( 3028): interaction: PackageSetting{927cde8 fr.echoid.app/10193} -> PackageSetting{16f196a com.google.android.contacts/10154} BLOCKED
+01-02 14:22:21.308 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 805519]
+01-02 14:22:21.314 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 365525]
+01-02 14:22:21.357 W/GCM     ( 8920): Invalid request, no callback for what: 3
+01-02 14:22:21.982 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 806193]
+01-02 14:22:24.177 I/AppsFilter( 3028): interaction: PackageSetting{927cde8 fr.echoid.app/10193} -> PackageSetting{ad67406 com.google.android.contacts/10154} BLOCKED
+01-02 14:22:24.491 I/NetworkScheduler.Stats( 8920): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 248 [CONTEXT service_id=218 ]
+01-02 14:22:24.733 W/NetworkScheduler( 8920): Immediate task was not started com.google.android.gms/.tapandpay.gcmtask.TapAndPayGcmTaskService{u=0 tag="hce.dynamic_aid_registration.oneoff" trigger=window{start=0s,end=1s,earliest=0s,latest=0s} requirements=[NET_ANY,PREFERRED_CHARGING] attributes=[] scheduled=0s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=PENDING retries=0 client_lib=GMS_TASK_SCHEDULER-231818000}. Rescheduling immediate tasks can cause excessive battery drain.
+01-02 14:22:24.830 W/NetworkScheduler( 8920): Running in whitelist mode. Ignoring task: com.google.android.gms/.tapandpay.gcmtask.TapAndPayGcmTaskService{u=0 tag="keyguard.check" trigger=window{period=3600s,flex=1200s,earliest=2399s,latest=3599s} requirements=[NET_CONNECTED,PREFERRED_CHARGING] attributes=[PERSISTED,RECURRING] scheduled=0s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=UNKNOWN retries=0 client_lib=GMS_TASK_SCHEDULER-231818000} [CONTEXT service_id=218 ]
+01-02 14:22:25.184 I/NetworkScheduler.Stats( 8920): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 758 uptime_millis: 758 exec_start_elapsed_seconds: 248 [CONTEXT service_id=218 ]
+01-02 14:22:25.242 I/ActivityManager( 3028): Killing 8293:com.android.chrome:privileged_process0/u0a150 (adj 700): stop com.android.chrome due to from pid 9971
+01-02 14:22:25.249 I/ActivityManager( 3028): Killing 8237:com.android.chrome/u0a150 (adj 700): stop com.android.chrome due to from pid 9971
+01-02 14:22:25.451 I/ActivityManager( 3028): Killing 8060:fr.echoid.app/u0a193 (adj 900): kill background
+01-02 14:22:25.454 W/UsageStatsService( 3028): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 118846913)
+01-02 14:22:25.481 I/WindowManager( 3028): WIN DEATH: Window{7db884d u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:22:25.484 W/InputManager-JNI( 3028): Input channel object '7db884d fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 14:22:27.122 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 811332]
+01-02 14:22:27.129 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 371339]
+01-02 14:22:27.168 I/ActivityManager( 3028): Start proc 9995:fr.echoid.app/u0a193 for broadcast {fr.echoid.app/fr.echoid.app.Reception}
+01-02 14:22:27.196 I/fr.echoid.app( 9995): Late-enabling -Xcheck:jni
+01-02 14:22:27.219 I/fr.echoid.app( 9995): Using CollectorTypeCC GC.
+01-02 14:22:27.220 W/fr.echoid.app( 9995): Unexpected CPU variant for x86: x86_64.
+01-02 14:22:27.220 W/fr.echoid.app( 9995): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+01-02 14:22:27.297 W/ziparchive( 9995): Unable to open '/data/app/~~4rU-IyOsyZu9G-bFx9k9sA==/fr.echoid.app-UaMx0Ll2w-phHxK3l2_jEQ==/base.dm': No such file or directory
+01-02 14:22:27.297 W/ziparchive( 9995): Unable to open '/data/app/~~4rU-IyOsyZu9G-bFx9k9sA==/fr.echoid.app-UaMx0Ll2w-phHxK3l2_jEQ==/base.dm': No such file or directory
+01-02 14:22:27.438 W/GCM     ( 8920): Invalid request, no callback for what: 3
