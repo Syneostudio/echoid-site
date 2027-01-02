@@ -428,3 +428,46 @@
 01-02 13:57:19.096 I/WindowManager( 4276): WIN DEATH: Window{aaf93b2 u0 fr.echoid.app/fr.echoid.app.Secours}
 01-02 13:57:19.096 W/InputManager-JNI( 4276): Input channel object 'aaf93b2 fr.echoid.app/fr.echoid.app.Secours (client)' was disposed without first being removed with the input manager!
 01-02 13:57:21.680 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 884363]
+01-02 13:57:41.810 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 904493]
+01-02 13:57:41.814 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 464496]
+01-02 13:57:41.823 I/ActivityManager( 4276): Start proc 12009:fr.echoid.app/u0a174 for broadcast {fr.echoid.app/fr.echoid.app.Reception}
+01-02 13:57:41.827 I/fr.echoid.app(12009): Late-enabling -Xcheck:jni
+01-02 13:57:41.843 I/fr.echoid.app(12009): Using CollectorTypeCC GC.
+01-02 13:57:41.844 W/fr.echoid.app(12009): Unexpected CPU variant for x86: x86_64.
+01-02 13:57:41.844 W/fr.echoid.app(12009): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 13:57:41.885 W/ziparchive(12009): Unable to open '/data/app/~~XjEVIerWKy0mEtf0StE4bQ==/fr.echoid.app-YljzHTrhom4GVWIjF4YrTg==/base.dm': No such file or directory
+01-02 13:57:41.885 W/ziparchive(12009): Unable to open '/data/app/~~XjEVIerWKy0mEtf0StE4bQ==/fr.echoid.app-YljzHTrhom4GVWIjF4YrTg==/base.dm': No such file or directory
+01-02 13:57:41.910 W/GCM     ( 9526): Invalid request, no callback for what: 3
+01-02 13:57:42.167 W/BroadcastQueue( 4276): Background execution not allowed: receiving Intent { act=android.intent.action.ACTION_POWER_CONNECTED flg=0x4000010 (has extras) } to com.google.android.gms/.gcm.nts.SchedulerReceiver
+01-02 13:57:42.213 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 904896]
+01-02 13:57:42.530 I/ActivityManager( 4276): Force stopping fr.echoid.app appid=10174 user=0: clear data
+01-02 13:57:42.530 I/WindowManager( 4276):   Force removing ActivityRecord{4bca500 u0 fr.echoid.app/.Secours} t9}
+01-02 13:57:42.543 I/ActivityManager( 4276): Killing 12009:fr.echoid.app/u0a174 (adj 905): stop fr.echoid.app due to clear data
+01-02 13:57:42.825 I/ActivityManager( 4276): Force stopping fr.echoid.app appid=10174 user=-1: clearApplicationUserData
+01-02 13:57:42.909 I/ActivityTaskManager( 4276): START u0 {act=android.intent.action.VIEW dat=echoid://ouvrir/... flg=0x10000000 pkg=fr.echoid.app cmp=fr.echoid.app/.Accueil (has extras)} from uid 2000
+01-02 13:57:43.114 I/ActivityManager( 4276): Start proc 12136:fr.echoid.app/u0a174 for next-top-activity {fr.echoid.app/fr.echoid.app.Accueil}
+01-02 13:57:43.154 I/fr.echoid.app(12136): Late-enabling -Xcheck:jni
+01-02 13:57:43.208 I/fr.echoid.app(12136): Using CollectorTypeCC GC.
+01-02 13:57:43.208 W/fr.echoid.app(12136): Unexpected CPU variant for x86: x86_64.
+01-02 13:57:43.208 W/fr.echoid.app(12136): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 13:57:43.289 I/Icing   ( 9609): doRemovePackageData fr.echoid.app
+01-02 13:57:43.525 W/ziparchive(12136): Unable to open '/data/app/~~XjEVIerWKy0mEtf0StE4bQ==/fr.echoid.app-YljzHTrhom4GVWIjF4YrTg==/base.dm': No such file or directory
+01-02 13:57:43.525 W/ziparchive(12136): Unable to open '/data/app/~~XjEVIerWKy0mEtf0StE4bQ==/fr.echoid.app-YljzHTrhom4GVWIjF4YrTg==/base.dm': No such file or directory
+01-02 13:57:43.655 I/ActivityTaskManager( 4276): START u0 {act=android.intent.action.VIEW dat=echoid://ouvrir/... flg=0x10000000 pkg=fr.echoid.app cmp=fr.echoid.app/.Secours (has extras)} from uid 10174
+01-02 13:57:43.749 W/fr.echoid.app(12136): Entry not found
+01-02 13:57:43.784 W/fr.echoid.app(12136): Accessing hidden method Landroid/os/Trace;->isTagEnabled(J)Z (unsupported, reflection, allowed)
+01-02 13:57:43.784 W/fr.echoid.app(12136): Accessing hidden method Landroid/os/Trace;->traceBegin(JLjava/lang/String;)V (unsupported, reflection, allowed)
+01-02 13:57:43.784 W/fr.echoid.app(12136): Accessing hidden method Landroid/os/Trace;->traceEnd(J)V (unsupported, reflection, allowed)
+01-02 13:57:43.784 W/fr.echoid.app(12136): Accessing hidden method Landroid/os/Trace;->asyncTraceBegin(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+01-02 13:57:43.784 W/fr.echoid.app(12136): Accessing hidden method Landroid/os/Trace;->asyncTraceEnd(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+01-02 13:57:43.808 I/cr_VariationsUtils(12136): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed_new"
+01-02 13:57:43.808 I/cr_VariationsUtils(12136): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed"
+01-02 13:57:44.147 W/fr.echoid.app(12136): Accessing hidden method Landroid/media/AudioManager;->getOutputLatency(I)I (unsupported, reflection, allowed)
+01-02 13:57:45.932 W/ziparchive( 4276): Unable to open '/data/app/~~XjEVIerWKy0mEtf0StE4bQ==/fr.echoid.app-YljzHTrhom4GVWIjF4YrTg==/base.dm': No such file or directory
+01-02 13:57:45.951 I/ActivityTaskManager( 4276): Displayed fr.echoid.app/.Secours: +3s24ms
+01-02 13:57:46.002 I/GoogleInputMethodService( 5260): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 13:57:46.703 W/InputManager-JNI( 4276): Input channel object 'c171f6a Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:57:51.230 I/AndroidRuntime(12280): Using default boot image
+01-02 13:57:51.230 I/AndroidRuntime(12280): Leaving lock profiling enabled
+01-02 13:57:53.805 I/GoogleInputMethodService( 5260): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 13:57:56.454 I/fr.echoid.app(12136): Compiler allocated 4355KB to compile void android.view.ViewRootImpl.performTraversals()
