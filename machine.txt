@@ -28,3 +28,18 @@ runner      3093  305 29.1 7542512 4772096 ?     Sl   13:20   5:23 /usr/local/li
 runner      3181  4.6  0.2 1068260 36908 ?       Sl   13:20   0:04 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
 root         405  2.3  0.0   5572  4708 ?        Ss   13:18   0:05 /usr/lib/linux-tools/7.0.0-1024-azure/hv_kvp_daemon -n
 root        2619  2.2  0.7 1439924 116320 ?      Sl   13:18   0:04 /tmp/provjobd799129140
+[   11.306772] audit: type=1400 audit(1798895899.321:189): apparmor="DENIED" operation="sendmsg" class="file" profile="systemd-detect-virt" name="/att/systemd-detect-virt/run/systemd/notify" pid=1334 comm="systemd-detect-" requested_mask="w" denied_mask="w" fsuid=0 ouid=0
+[   11.592684] loop0: detected capacity change from 0 to 8
+[   11.649871] NET: Registered PF_QIPCRTR protocol family
+[   11.792758] audit: type=1400 audit(1798895899.807:190): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/usr/lib/snapd/snap-confine" pid=1472 comm="apparmor_parser"
+[   12.576877] audit: type=1400 audit(1798895900.591:191): apparmor="STATUS" operation="profile_load" profile="unconfined" name="docker-default" pid=1577 comm="apparmor_parser"
+[   12.852028] Initializing XFRM netlink socket
+[   12.870704] bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
+[   13.584982] systemd-fstab-generator[1893]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   18.188206] systemd-fstab-generator[2113]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   18.510567] systemd-fstab-generator[2185]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   18.837193] systemd-fstab-generator[2269]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   19.811869] systemd-fstab-generator[2567]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[   20.095230] Adding 3145724k swap on /swapfile.  Priority:-1 extents:6 across:9265148k 
+[   49.116736] hv_balloon: Max. dynamic memory size: 16384 MB
+[  127.622162] kvm: kvm [3093]: vcpu0, guest rIP: 0xffffffff9dcc0474 Unhandled WRMSR(0xc0010007) = 0xffff

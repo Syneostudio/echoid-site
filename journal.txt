@@ -140,3 +140,4 @@
 01-02 13:21:50.880 I/MediaProvider( 4196): Begin Intent { act=android.intent.action.PACKAGE_DATA_CLEARED dat=package:fr.echoid.app flg=0x1000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
 01-02 13:21:50.882 I/MediaProvider( 4196): End Intent { act=android.intent.action.PACKAGE_DATA_CLEARED dat=package:fr.echoid.app flg=0x1000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
 01-02 13:21:50.891 I/NetworkScheduler.Stats( 3946): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 23 uptime_millis: 23 exec_start_elapsed_seconds: 96 [CONTEXT service_id=218 ]
+01-02 13:21:57.828 W/GCM     ( 3946): Failed sending response to request: 1
