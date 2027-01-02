@@ -167,3 +167,108 @@
 01-02 13:31:29.753 W/SQLiteLog( 5444): (28) double-quoted string literal: "fr.echoid.app"
 01-02 13:31:29.800 W/AlarmManager( 4381): Package fr.echoid.app, uid 10175 lost permission to set exact alarms!
 01-02 13:31:30.028 I/FontLog ( 5083): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 13:31:30.086 I/ActivityTaskManager( 4381): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} from uid 2000
+01-02 13:31:30.103 I/ActivityManager( 4381): Start proc 8426:fr.echoid.app/u0a175 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:31:30.142 I/fr.echoid.app( 8426): Late-enabling -Xcheck:jni
+01-02 13:31:30.187 I/fr.echoid.app( 8426): Using CollectorTypeCC GC.
+01-02 13:31:30.187 W/fr.echoid.app( 8426): Unexpected CPU variant for x86: x86_64.
+01-02 13:31:30.187 W/fr.echoid.app( 8426): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 13:31:30.633 W/ziparchive( 8426): Unable to open '/data/app/~~s_5RHvjm6h9c2PCUWc9Kmg==/fr.echoid.app-hfTCGwrVMT8FLkJLSHvaqQ==/base.dm': No such file or directory
+01-02 13:31:30.637 W/ziparchive( 8426): Unable to open '/data/app/~~s_5RHvjm6h9c2PCUWc9Kmg==/fr.echoid.app-hfTCGwrVMT8FLkJLSHvaqQ==/base.dm': No such file or directory
+01-02 13:31:30.899 W/fr.echoid.app( 8426): Entry not found
+01-02 13:31:30.906 I/AppsFilter( 4381): interaction: PackageSetting{c436dae fr.echoid.app/10175} -> PackageSetting{6b4e74f com.google.android.settings.intelligence/10106} BLOCKED
+01-02 13:31:30.907 I/AppsFilter( 4381): interaction: PackageSetting{c436dae fr.echoid.app/10175} -> PackageSetting{f9abedc com.google.android.settings.intelligence/10106} BLOCKED
+01-02 13:31:30.991 W/fr.echoid.app( 8426): Accessing hidden method Landroid/os/Trace;->isTagEnabled(J)Z (unsupported, reflection, allowed)
+01-02 13:31:30.991 W/fr.echoid.app( 8426): Accessing hidden method Landroid/os/Trace;->traceBegin(JLjava/lang/String;)V (unsupported, reflection, allowed)
+01-02 13:31:30.991 W/fr.echoid.app( 8426): Accessing hidden method Landroid/os/Trace;->traceEnd(J)V (unsupported, reflection, allowed)
+01-02 13:31:30.991 W/fr.echoid.app( 8426): Accessing hidden method Landroid/os/Trace;->asyncTraceBegin(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+01-02 13:31:30.991 W/fr.echoid.app( 8426): Accessing hidden method Landroid/os/Trace;->asyncTraceEnd(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+01-02 13:31:31.295 W/fr.echoid.app( 8426): Accessing hidden method Landroid/media/AudioManager;->getOutputLatency(I)I (unsupported, reflection, allowed)
+01-02 13:31:31.771 W/ziparchive( 4381): Unable to open '/data/app/~~s_5RHvjm6h9c2PCUWc9Kmg==/fr.echoid.app-hfTCGwrVMT8FLkJLSHvaqQ==/base.dm': No such file or directory
+01-02 13:31:31.784 I/ActivityTaskManager( 4381): Displayed fr.echoid.app/.Ecran: +1s682ms
+01-02 13:31:31.899 I/GoogleInputMethodService( 5194): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 13:31:32.519 W/InputManager-JNI( 4381): Input channel object 'bbdbb25 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:31:33.418 I/AppsFilter( 4381): interaction: PackageSetting{c436dae fr.echoid.app/10175} -> PackageSetting{33da59e com.google.android.gm/10144} BLOCKED
+01-02 13:31:33.418 I/AppsFilter( 4381): interaction: PackageSetting{c436dae fr.echoid.app/10175} -> PackageSetting{fe9d87f com.google.android.setupwizard/10113} BLOCKED
+01-02 13:31:33.419 I/AppsFilter( 4381): interaction: PackageSetting{c436dae fr.echoid.app/10175} -> PackageSetting{7c2104c com.google.android.apps.photos/10143} BLOCKED
+01-02 13:31:33.419 I/AppsFilter( 4381): interaction: PackageSetting{c436dae fr.echoid.app/10175} -> PackageSetting{ab6be4c com.google.android.projection.gearhead/10108} BLOCKED
+01-02 13:31:36.154 I/AndroidRuntime( 8879): Using default boot image
+01-02 13:31:36.154 I/AndroidRuntime( 8879): Leaving lock profiling enabled
+01-02 13:31:37.537 E/AndroidRuntime( 8879): FATAL EXCEPTION: UiAutomation
+01-02 13:31:37.537 E/AndroidRuntime( 8879): PID: 8879
+01-02 13:31:37.537 E/AndroidRuntime( 8879): java.lang.RuntimeException: Bad file descriptor
+01-02 13:31:37.537 E/AndroidRuntime( 8879): 	at android.os.BinderProxy.transactNative(Native Method)
+01-02 13:31:37.537 E/AndroidRuntime( 8879): 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+01-02 13:31:37.537 E/AndroidRuntime( 8879): 	at android.accessibilityservice.IAccessibilityServiceConnection$Stub$Proxy.findAccessibilityNodeInfoByAccessibilityId(IAccessibilityServiceConnection.java:1072)
+01-02 13:31:37.537 E/AndroidRuntime( 8879): 	at android.view.accessibility.AccessibilityInteractionClient.findAccessibilityNodeInfoByAccessibilityId(AccessibilityInteractionClient.java:599)
+01-02 13:31:37.537 E/AndroidRuntime( 8879): 	at android.view.accessibility.AccessibilityNodeInfo.refresh(AccessibilityNodeInfo.java:1074)
+01-02 13:31:37.537 E/AndroidRuntime( 8879): 	at android.view.accessibility.AccessibilityCache$AccessibilityNodeRefresher.refreshNode(AccessibilityCache.java:888)
+01-02 13:31:37.537 E/AndroidRuntime( 8879): 	at android.view.accessibility.AccessibilityCache.onAccessibilityEvent(AccessibilityCache.java:294)
+01-02 13:31:37.537 E/AndroidRuntime( 8879): 	at android.view.accessibility.AccessibilityInteractionClient.onAccessibilityEvent(AccessibilityInteractionClient.java:1041)
+01-02 13:31:37.537 E/AndroidRuntime( 8879): 	at android.accessibilityservice.AccessibilityService$IAccessibilityServiceClientWrapper.executeMessage(AccessibilityService.java:2974)
+01-02 13:31:37.537 E/AndroidRuntime( 8879): 	at com.android.internal.os.HandlerCaller$MyHandler.handleMessage(HandlerCaller.java:44)
+01-02 13:31:37.537 E/AndroidRuntime( 8879): 	at android.os.Handler.dispatchMessage(Handler.java:106)
+01-02 13:31:37.537 E/AndroidRuntime( 8879): 	at android.os.Looper.loopOnce(Looper.java:201)
+01-02 13:31:37.537 E/AndroidRuntime( 8879): 	at android.os.Looper.loop(Looper.java:288)
+01-02 13:31:37.537 E/AndroidRuntime( 8879): 	at android.os.HandlerThread.run(HandlerThread.java:67)
+01-02 13:31:37.537 E/AndroidRuntime( 8879): Error reporting crash
+01-02 13:31:37.537 E/AndroidRuntime( 8879): java.lang.RuntimeException: Bad file descriptor
+01-02 13:31:37.537 E/AndroidRuntime( 8879): 	at android.os.BinderProxy.transactNative(Native Method)
+01-02 13:31:37.537 E/AndroidRuntime( 8879): 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+01-02 13:31:37.537 E/AndroidRuntime( 8879): 	at android.os.IServiceManager$Stub$Proxy.checkService(IServiceManager.java:421)
+01-02 13:31:37.537 E/AndroidRuntime( 8879): 	at android.os.ServiceManagerProxy.getService(ServiceManagerNative.java:63)
+01-02 13:31:37.537 E/AndroidRuntime( 8879): 	at android.os.ServiceManager.rawGetService(ServiceManager.java:372)
+01-02 13:31:37.537 E/AndroidRuntime( 8879): 	at android.os.ServiceManager.getService(ServiceManager.java:147)
+01-02 13:31:37.537 E/AndroidRuntime( 8879): 	at android.app.ActivityManager$1.create(ActivityManager.java:4690)
+01-02 13:31:37.537 E/AndroidRuntime( 8879): 	at android.app.ActivityManager$1.create(ActivityManager.java:4687)
+01-02 13:31:37.537 E/AndroidRuntime( 8879): 	at android.util.Singleton.get(Singleton.java:43)
+01-02 13:31:37.537 E/AndroidRuntime( 8879): 	at android.app.ActivityManager.getService(ActivityManager.java:4678)
+01-02 13:31:37.537 E/AndroidRuntime( 8879): 	at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:156)
+01-02 13:31:37.537 E/AndroidRuntime( 8879): 	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1073)
+01-02 13:31:37.537 E/AndroidRuntime( 8879): 	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1068)
+01-02 13:31:37.537 E/AndroidRuntime( 8879): 	at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+01-02 13:31:38.696 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 133 [CONTEXT service_id=218 ]
+01-02 13:31:38.726 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 45 uptime_millis: 45 exec_start_elapsed_seconds: 133 [CONTEXT service_id=218 ]
+01-02 13:31:38.928 I/RecoverableKeyStoreGms( 5444): [RecoverableKeyStoreGmsInitOperation] com.google.android.gms.auth.folsom.service.GcmReceiverService is already enabled. Ignore.
+01-02 13:31:39.343 I/NewModuleOp( 5444): Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+01-02 13:31:39.345 I/LPGcmTaskChimeraService( 5444): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 13:31:39.623 I/ActivityManager( 4381): Force stopping fr.echoid.app appid=10175 user=0: clear data
+01-02 13:31:39.625 I/ActivityManager( 4381): Killing 8426:fr.echoid.app/u0a175 (adj 700): stop fr.echoid.app due to clear data
+01-02 13:31:39.635 W/ActivityTaskManager( 4381): Force removing ActivityRecord{437d833 u0 fr.echoid.app/.Ecran} t8 f}}: app died, no saved state
+01-02 13:31:39.636 W/InputManager-JNI( 4381): Input channel object '34b92b4 fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 13:31:39.840 I/ActivityManager( 4381): Force stopping fr.echoid.app appid=10175 user=-1: clearApplicationUserData
+01-02 13:31:41.356 I/ActivityTaskManager( 4381): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} from uid 2000
+01-02 13:31:41.493 W/UsageStatsService( 4381): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 13747106)
+01-02 13:31:41.496 I/ActivityManager( 4381): Start proc 9020:fr.echoid.app/u0a175 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:31:41.511 I/fr.echoid.app( 9020): Late-enabling -Xcheck:jni
+01-02 13:31:41.557 I/fr.echoid.app( 9020): Using CollectorTypeCC GC.
+01-02 13:31:41.558 W/fr.echoid.app( 9020): Unexpected CPU variant for x86: x86_64.
+01-02 13:31:41.558 W/fr.echoid.app( 9020): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 13:31:41.808 W/ziparchive( 9020): Unable to open '/data/app/~~s_5RHvjm6h9c2PCUWc9Kmg==/fr.echoid.app-hfTCGwrVMT8FLkJLSHvaqQ==/base.dm': No such file or directory
+01-02 13:31:41.808 W/ziparchive( 9020): Unable to open '/data/app/~~s_5RHvjm6h9c2PCUWc9Kmg==/fr.echoid.app-hfTCGwrVMT8FLkJLSHvaqQ==/base.dm': No such file or directory
+01-02 13:31:43.230 I/AndroidRuntime( 9083): Using default boot image
+01-02 13:31:43.230 I/AndroidRuntime( 9083): Leaving lock profiling enabled
+01-02 13:31:43.840 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 137 [CONTEXT service_id=218 ]
+01-02 13:31:43.842 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 1216 uptime_millis: 1216 exec_start_elapsed_seconds: 137 [CONTEXT service_id=218 ]
+01-02 13:31:44.028 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 138 [CONTEXT service_id=218 ]
+01-02 13:31:44.182 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 194 uptime_millis: 194 exec_start_elapsed_seconds: 138 [CONTEXT service_id=218 ]
+01-02 13:31:44.478 W/InputManager-JNI( 4381): Input channel object 'e4f4afd Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:31:45.166 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 139 [CONTEXT service_id=218 ]
+01-02 13:31:45.176 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 119 uptime_millis: 119 exec_start_elapsed_seconds: 139 [CONTEXT service_id=218 ]
+01-02 13:31:45.234 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 139 [CONTEXT service_id=218 ]
+01-02 13:31:45.247 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 25 uptime_millis: 25 exec_start_elapsed_seconds: 139 [CONTEXT service_id=218 ]
+01-02 13:31:45.271 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 140 [CONTEXT service_id=218 ]
+01-02 13:31:45.286 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 22 uptime_millis: 22 exec_start_elapsed_seconds: 140 [CONTEXT service_id=218 ]
+01-02 13:31:45.301 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 140 [CONTEXT service_id=218 ]
+01-02 13:31:45.313 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 20 uptime_millis: 20 exec_start_elapsed_seconds: 140 [CONTEXT service_id=218 ]
+01-02 13:31:45.337 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 140 [CONTEXT service_id=218 ]
+01-02 13:31:45.339 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 7 uptime_millis: 7 exec_start_elapsed_seconds: 140 [CONTEXT service_id=218 ]
+01-02 13:31:45.355 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 140 [CONTEXT service_id=218 ]
+01-02 13:31:45.357 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 8 uptime_millis: 8 exec_start_elapsed_seconds: 140 [CONTEXT service_id=218 ]
+01-02 13:31:45.381 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 140 [CONTEXT service_id=218 ]
+01-02 13:31:45.383 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 7 uptime_millis: 7 exec_start_elapsed_seconds: 140 [CONTEXT service_id=218 ]
+01-02 13:31:45.401 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 140 [CONTEXT service_id=218 ]
+01-02 13:31:45.406 I/NetworkScheduler.Stats( 5083): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 10 uptime_millis: 10 exec_start_elapsed_seconds: 140 [CONTEXT service_id=218 ]
+01-02 13:31:45.980 I/GoogleInputMethodService( 5194): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 13:31:50.160 I/AndroidRuntime( 9418): Using default boot image
+01-02 13:31:50.160 I/AndroidRuntime( 9418): Leaving lock profiling enabled
