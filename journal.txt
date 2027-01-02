@@ -534,3 +534,12 @@
 01-02 14:21:23.997 I/NetworkScheduler.Stats( 8920): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 108 uptime_millis: 108 exec_start_elapsed_seconds: 188 [CONTEXT service_id=218 ]
 01-02 14:21:24.425 I/AndroidRuntime( 9128): Using default boot image
 01-02 14:21:24.425 I/AndroidRuntime( 9128): Leaving lock profiling enabled
+01-02 14:21:30.519 I/AppsFilter( 3028): interaction: PackageSetting{927cde8 fr.echoid.app/10193} -> PackageSetting{91f3d0 com.google.android.contacts/10154} BLOCKED
+01-02 14:21:32.369 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 726567]
+01-02 14:21:32.445 W/ChimeraUtils( 8920): Module com.google.android.gms.gcm missing resource null(0)
+01-02 14:21:32.456 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 726667]
+01-02 14:21:32.530 W/GCM     ( 8920): Invalid request, no callback for what: 3
+01-02 14:21:46.076 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 740286]
+01-02 14:21:46.098 W/ChimeraUtils( 8920): Module com.google.android.gms.gcm missing resource null(0)
+01-02 14:21:46.126 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: FcmRetry type: 2 triggerAtMillis: 330326]
+01-02 14:21:46.195 W/GCM     ( 8920): Invalid request, no callback for what: 3
