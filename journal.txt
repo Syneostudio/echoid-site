@@ -335,3 +335,10 @@
 01-02 13:55:10.665 I/AppsFilter( 2179): interaction: PackageSetting{27ca90b fr.echoid.app/10216} -> PackageSetting{ae882d4 com.google.android.photopicker/10209} BLOCKED
 01-02 13:55:11.357 I/RecognitionServiceImpl( 3781): RecognitionService#logStartListening: callingApp: fr.echoid.app, locale: fr-FR
 01-02 13:55:11.647 I/BaseS3HeaderProducer( 3781): [RS][S3] triggerApplicationId: fr.echoid.app
+01-02 13:55:19.932 I/NetworkScheduler.Stats( 2684): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 199 [CONTEXT service_id=218 ]
+01-02 13:55:19.966 I/NetworkScheduler.Stats( 2684): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 84 uptime_millis: 84 exec_start_elapsed_seconds: 199 [CONTEXT service_id=218 ]
+01-02 13:55:21.353 I/NetworkScheduler.Stats( 2684): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 201 [CONTEXT service_id=218 ]
+01-02 13:55:21.382 I/NetworkScheduler.Stats( 2684): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 42 uptime_millis: 42 exec_start_elapsed_seconds: 201 [CONTEXT service_id=218 ]
+01-02 13:55:23.809 I/LPGcmTaskChimeraService( 3142): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 13:55:30.783 I/NetworkScheduler.Stats( 2684): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 210 [CONTEXT service_id=218 ]
+01-02 13:55:30.788 I/NetworkScheduler.Stats( 2684): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 19 uptime_millis: 19 exec_start_elapsed_seconds: 210 [CONTEXT service_id=218 ]

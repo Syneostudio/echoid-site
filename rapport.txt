@@ -29,3 +29,4 @@
  190 s  oui   le téléphone demande, puis le micro s’ouvre : 1
 
  190 s  — Sans Chrome : lui parler
+ 201 s  RATÉ  elle écrit ce qu’on lui dit : [{"souci":"no-speech"},{"fin":true}]

@@ -52,3 +52,9 @@ runner      2631  332 31.3 6876784 5123164 ?     Sl   13:51  10:43 /usr/local/li
 runner      3387  100  0.0  10096  4280 ?        R    13:55   0:00 ps aux --sort=-%cpu
 runner      2731  6.8  0.2 1067472 39696 ?       Sl   13:51   0:13 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
 runner      3373  6.3  0.2 637348 47716 ?        Sl   13:55   0:00 python3 parler.py phrase.wav
+13:55:34
+Mem:           15983        5910        1683          56        8789       10072
+runner      2631  328 31.3 6921504 5125476 ?     Sl   13:51  11:46 /usr/local/lib/android/sdk/emulator/qemu/linux-x86_64/qemu-syst
+runner      3420  100  0.0  10096  4280 ?        R    13:55   0:00 ps aux --sort=-%cpu
+runner      2731 10.3  0.2 1067472 38248 ?       Sl   13:51   0:22 /usr/local/lib/android/sdk/emulator/netsimd --host-dns=127.0.0.
+root        2122  2.4  0.7 1439924 116352 ?      Sl   13:49   0:08 /tmp/provjobd2358141427
