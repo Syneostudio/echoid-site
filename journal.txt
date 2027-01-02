@@ -188,3 +188,13 @@
 01-02 14:35:57.324 I/NetworkScheduler.Stats( 9217): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 207 [CONTEXT service_id=218 ]
 01-02 14:35:57.333 I/NetworkScheduler.Stats( 9217): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 18 uptime_millis: 18 exec_start_elapsed_seconds: 207 [CONTEXT service_id=218 ]
 01-02 14:35:58.258 I/LPGcmTaskChimeraService( 9290): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 14:36:01.760 I/AndroidRuntime( 9958): VM exiting with result code 0, cleanup skipped.
+01-02 14:36:01.881 I/AndroidRuntime( 9977): VM exiting with result code 0, cleanup skipped.
+01-02 14:36:01.951 I/AndroidRuntime( 9995): VM exiting with result code 0, cleanup skipped.
+01-02 14:36:02.420 W/PhenotypeConfigurationU( 9217): Update for unknown DeviceConfig package com.google.android.gms.gcm [CONTEXT service_id=204 ]
+01-02 14:36:02.420 W/PhenotypeConfigurationU( 9217): bwix: No package exists for config package: com.google.android.gms.gcm
+01-02 14:36:03.484 I/MlBenchmarkInstaller( 9290): COMMITTED Extra package name: com.google.android.gms.gcm [CONTEXT service_id=340 ]
+01-02 14:36:03.606 I/NetworkScheduler.Stats( 9217): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 213 [CONTEXT service_id=218 ]
+01-02 14:36:03.638 I/NetworkScheduler.Stats( 9217): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 24 uptime_millis: 24 exec_start_elapsed_seconds: 213 [CONTEXT service_id=218 ]
+01-02 14:36:12.189 I/PTCommittedOperation( 9217): Receive new configuration for com.google.android.gms.gcm
+01-02 14:36:12.236 I/A       ( 5635): NGA Sync: MDD Task: MDD.MAINTENANCE.PERIODIC.GCM.TASK done.
