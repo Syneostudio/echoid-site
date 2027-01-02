@@ -191,3 +191,13 @@
 01-02 13:45:40.008 I/NetworkScheduler.Stats( 8054): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 18 uptime_millis: 18 exec_start_elapsed_seconds: 165 [CONTEXT service_id=218 ]
 01-02 13:45:40.677 I/AppsFilter( 3223): interaction: PackageSetting{66d5834 fr.echoid.app/10192} -> PackageSetting{f025a8e com.google.android.contacts/10154} BLOCKED
 01-02 13:45:41.719 I/LPGcmTaskChimeraService( 8115): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 13:45:46.918 I/NetworkScheduler.Stats( 8054): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 172 [CONTEXT service_id=218 ]
+01-02 13:45:46.950 I/NetworkScheduler.Stats( 8054): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 45 uptime_millis: 45 exec_start_elapsed_seconds: 172 [CONTEXT service_id=218 ]
+01-02 13:45:54.633 I/NetworkScheduler.Stats( 8054): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 180 [CONTEXT service_id=218 ]
+01-02 13:45:54.670 I/NetworkScheduler.Stats( 8054): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 45 uptime_millis: 45 exec_start_elapsed_seconds: 180 [CONTEXT service_id=218 ]
+01-02 13:45:55.109 I/NetworkScheduler.Stats( 8054): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 180 [CONTEXT service_id=218 ]
+01-02 13:45:55.146 I/NetworkScheduler.Stats( 8054): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 53 uptime_millis: 53 exec_start_elapsed_seconds: 180 [CONTEXT service_id=218 ]
+01-02 13:45:55.282 I/AppsFilter( 3223): interaction: PackageSetting{66d5834 fr.echoid.app/10192} -> PackageSetting{b5818b7 com.google.android.contacts/10154} BLOCKED
+01-02 13:45:57.594 I/A       ( 4276): NGA Sync: MDD Task: MDD.MAINTENANCE.PERIODIC.GCM.TASK done.
+01-02 13:46:02.400 I/NetworkScheduler.Stats( 8054): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 188 [CONTEXT service_id=218 ]
+01-02 13:46:02.465 I/NetworkScheduler.Stats( 8054): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 73 uptime_millis: 73 exec_start_elapsed_seconds: 188 [CONTEXT service_id=218 ]
