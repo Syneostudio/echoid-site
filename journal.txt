@@ -617,3 +617,4 @@
 01-02 13:36:01.880 I/NetworkScheduler.Stats( 7854): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 38 uptime_millis: 38 exec_start_elapsed_seconds: 448 [CONTEXT service_id=218 ]
 01-02 13:36:01.924 I/NetworkScheduler.Stats( 7854): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 448 [CONTEXT service_id=218 ]
 01-02 13:36:01.926 I/NetworkScheduler.Stats( 7854): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 12 uptime_millis: 12 exec_start_elapsed_seconds: 448 [CONTEXT service_id=218 ]
+01-02 13:36:13.511 I/AlarmManager( 7854): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 1020517]

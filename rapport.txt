@@ -10,3 +10,12 @@
  367 s  RATÉ  Chrome montre : la première fois : la page ne répond pas
 
  368 s  — Chrome montre : vos alertes
+ 458 s  RATÉ  Chrome montre : vos alertes : la page ne répond pas
+
+ 458 s  — Chrome montre : une alerte sous ses yeux
+ 458 s  RATÉ  Chrome montre : une alerte sous ses yeux : Cannot read properties of undefined (reading 'adresse')
+
+ 458 s  — Chrome montre : une alerte, ECHOID derrière
+ 461 s  RATÉ  Chrome montre : une alerte, ECHOID derrière : Cannot read properties of undefined (reading 'adresse')
+
+ 461 s  — Chrome montre : le téléphone dort
