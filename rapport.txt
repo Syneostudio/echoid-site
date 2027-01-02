@@ -10,3 +10,13 @@
 
  184 s  — Sans Chrome : recevoir les alertes
  189 s  oui   le téléphone demande l’accord
+ 193 s  oui   Google donne une adresse à ce téléphone : {"debut":"https://fcm.googleapis.com/fcm/send/cybC","nom":"Un téléphone, avec l’application","quoi":"essentiel","longueurs":[87,22]}
+ 195 s        connected=mtalk.google.com/142.251.167.188,port=5228 | streamId=2/1,connects=1,failedLogins=0,lastConnectionDurationS=0 | connectTime=00:57/00:00 | connectionsLimit: 15
+ 195 s  oui   redemandée, la même adresse : cybCV9a8-Hc:AP… et cybCV9a8-Hc:AP…
+
+ 195 s  — Sans Chrome : une alerte illisible
+ 195 s        (l’application, 0 s après l'inscription : acceptée)
+ 196 s        (l’application : « Essai 101 » montrée)
+ 198 s  oui   même illisible, elle sonne, et l’application était fermée : 170 ms
+
+ 198 s  — Sans Chrome : le clavier et la touche retour

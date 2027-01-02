@@ -261,3 +261,74 @@
 01-02 13:55:03.744 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 186 [CONTEXT service_id=218 ]
 01-02 13:55:03.754 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 23 uptime_millis: 23 exec_start_elapsed_seconds: 186 [CONTEXT service_id=218 ]
 01-02 13:55:04.913 I/GoogleInputMethodService( 5260): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 13:55:10.819 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 753501]
+01-02 13:55:11.110 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 753792]
+01-02 13:55:11.206 W/GCM     ( 9526): Invalid request, no callback for what: 3
+01-02 13:55:11.618 I/AlarmManager( 9526): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 214300]
+01-02 13:55:11.852 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.droidguard.DroidGuardGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 194 [CONTEXT service_id=218 ]
+01-02 13:55:11.868 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.droidguard.DroidGuardGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 214 uptime_millis: 214 exec_start_elapsed_seconds: 194 [CONTEXT service_id=218 ]
+01-02 13:55:11.987 I/Icing   ( 9609): MaintenanceDriver: Registering all GCM Tasks.
+01-02 13:55:11.994 I/NewModuleOp( 9609): Enable component: com.google.android.gms.languageprofile.GcmReceiverService [CONTEXT service_id=167 ]
+01-02 13:55:11.995 I/NewModuleOp( 9609): Enable component: com.google.android.gms.languageprofile.GcmTaskService [CONTEXT service_id=167 ]
+01-02 13:55:11.995 I/NewModuleOp( 9609): Schedule LanguageProfileGcmTaskChimeraService tasks. [CONTEXT service_id=167 ]
+01-02 13:55:11.995 I/LPGcmTaskChimeraService( 9609): Scheduling sync task. [CONTEXT service_id=167 ]
+01-02 13:55:12.205 I/ActivityManager( 4276): Killing 10450:fr.echoid.app/u0a174 (adj 700): kill background
+01-02 13:55:12.210 W/UsageStatsService( 4276): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Secours event : 23 instanceId : 266074519)
+01-02 13:55:12.261 I/WindowManager( 4276): WIN DEATH: Window{8934865 u0 fr.echoid.app/fr.echoid.app.Secours}
+01-02 13:55:12.261 W/InputManager-JNI( 4276): Input channel object '8934865 fr.echoid.app/fr.echoid.app.Secours (client)' was disposed without first being removed with the input manager!
+01-02 13:55:12.444 I/ActivityManager( 4276): Start proc 10761:fr.echoid.app/u0a174 for broadcast {fr.echoid.app/fr.echoid.app.Reception}
+01-02 13:55:12.466 I/fr.echoid.app(10761): Late-enabling -Xcheck:jni
+01-02 13:55:12.511 I/fr.echoid.app(10761): Using CollectorTypeCC GC.
+01-02 13:55:12.511 W/fr.echoid.app(10761): Unexpected CPU variant for x86: x86_64.
+01-02 13:55:12.511 W/fr.echoid.app(10761): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 13:55:12.865 W/ziparchive(10761): Unable to open '/data/app/~~XjEVIerWKy0mEtf0StE4bQ==/fr.echoid.app-YljzHTrhom4GVWIjF4YrTg==/base.dm': No such file or directory
+01-02 13:55:12.865 W/ziparchive(10761): Unable to open '/data/app/~~XjEVIerWKy0mEtf0StE4bQ==/fr.echoid.app-YljzHTrhom4GVWIjF4YrTg==/base.dm': No such file or directory
+01-02 13:55:13.037 W/ECHOID  (10761): Alerte illisible
+01-02 13:55:13.037 W/ECHOID  (10761): java.lang.NullPointerException: Attempt to get length of null array
+01-02 13:55:13.037 W/ECHOID  (10761): 	at fr.echoid.app.Cles.ouvrir(Cles.java:48)
+01-02 13:55:13.037 W/ECHOID  (10761): 	at fr.echoid.app.Reception.lire(Reception.java:48)
+01-02 13:55:13.037 W/ECHOID  (10761): 	at fr.echoid.app.Reception.lambda$onReceive$0(Reception.java:35)
+01-02 13:55:13.037 W/ECHOID  (10761): 	at fr.echoid.app.Reception$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+01-02 13:55:13.037 W/ECHOID  (10761): 	at java.lang.Thread.run(Thread.java:1012)
+01-02 13:55:13.183 W/GCM     ( 9526): Invalid request, no callback for what: 3
+01-02 13:55:13.523 I/ActivityManager( 4276): Force stopping fr.echoid.app appid=10174 user=0: from pid 10827
+01-02 13:55:13.523 I/WindowManager( 4276):   Force removing ActivityRecord{87f7784 u0 fr.echoid.app/.Secours} t7}
+01-02 13:55:13.554 I/ActivityManager( 4276): Killing 10761:fr.echoid.app/u0a174 (adj 905): stop fr.echoid.app due to from pid 10827
+01-02 13:55:13.769 W/NotificationService( 4276): No vibration for canceled notification 0|fr.echoid.app|1|echoid|10174
+01-02 13:55:13.887 I/ActivityTaskManager( 4276): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Secours (has extras)} from uid 2000
+01-02 13:55:13.933 I/ActivityManager( 4276): Start proc 10849:fr.echoid.app/u0a174 for next-top-activity {fr.echoid.app/fr.echoid.app.Secours}
+01-02 13:55:13.942 I/fr.echoid.app(10849): Late-enabling -Xcheck:jni
+01-02 13:55:13.982 I/fr.echoid.app(10849): Using CollectorTypeCC GC.
+01-02 13:55:13.983 W/fr.echoid.app(10849): Unexpected CPU variant for x86: x86_64.
+01-02 13:55:13.983 W/fr.echoid.app(10849): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 13:55:14.243 W/ziparchive(10849): Unable to open '/data/app/~~XjEVIerWKy0mEtf0StE4bQ==/fr.echoid.app-YljzHTrhom4GVWIjF4YrTg==/base.dm': No such file or directory
+01-02 13:55:14.243 W/ziparchive(10849): Unable to open '/data/app/~~XjEVIerWKy0mEtf0StE4bQ==/fr.echoid.app-YljzHTrhom4GVWIjF4YrTg==/base.dm': No such file or directory
+01-02 13:55:14.684 W/fr.echoid.app(10849): Entry not found
+01-02 13:55:14.745 W/fr.echoid.app(10849): Accessing hidden method Landroid/os/Trace;->isTagEnabled(J)Z (unsupported, reflection, allowed)
+01-02 13:55:14.745 W/fr.echoid.app(10849): Accessing hidden method Landroid/os/Trace;->traceBegin(JLjava/lang/String;)V (unsupported, reflection, allowed)
+01-02 13:55:14.745 W/fr.echoid.app(10849): Accessing hidden method Landroid/os/Trace;->traceEnd(J)V (unsupported, reflection, allowed)
+01-02 13:55:14.745 W/fr.echoid.app(10849): Accessing hidden method Landroid/os/Trace;->asyncTraceBegin(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+01-02 13:55:14.745 W/fr.echoid.app(10849): Accessing hidden method Landroid/os/Trace;->asyncTraceEnd(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+01-02 13:55:15.584 W/fr.echoid.app(10849): Accessing hidden method Landroid/media/AudioManager;->getOutputLatency(I)I (unsupported, reflection, allowed)
+01-02 13:55:16.816 W/ziparchive( 4276): Unable to open '/data/app/~~XjEVIerWKy0mEtf0StE4bQ==/fr.echoid.app-YljzHTrhom4GVWIjF4YrTg==/base.dm': No such file or directory
+01-02 13:55:16.816 I/ActivityTaskManager( 4276): Displayed fr.echoid.app/.Secours: +2s929ms
+01-02 13:55:16.971 I/GoogleInputMethodService( 5260): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 13:55:17.775 W/InputManager-JNI( 4276): Input channel object '304807e Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 13:55:18.352 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 201 [CONTEXT service_id=218 ]
+01-02 13:55:18.356 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 20 uptime_millis: 20 exec_start_elapsed_seconds: 201 [CONTEXT service_id=218 ]
+01-02 13:55:18.406 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 201 [CONTEXT service_id=218 ]
+01-02 13:55:18.415 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 22 uptime_millis: 22 exec_start_elapsed_seconds: 201 [CONTEXT service_id=218 ]
+01-02 13:55:18.444 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 201 [CONTEXT service_id=218 ]
+01-02 13:55:18.461 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 22 uptime_millis: 22 exec_start_elapsed_seconds: 201 [CONTEXT service_id=218 ]
+01-02 13:55:18.508 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 201 [CONTEXT service_id=218 ]
+01-02 13:55:18.523 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 27 uptime_millis: 27 exec_start_elapsed_seconds: 201 [CONTEXT service_id=218 ]
+01-02 13:55:18.614 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 201 [CONTEXT service_id=218 ]
+01-02 13:55:18.618 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 19 uptime_millis: 19 exec_start_elapsed_seconds: 201 [CONTEXT service_id=218 ]
+01-02 13:55:18.679 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 201 [CONTEXT service_id=218 ]
+01-02 13:55:18.687 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 26 uptime_millis: 26 exec_start_elapsed_seconds: 201 [CONTEXT service_id=218 ]
+01-02 13:55:18.741 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 201 [CONTEXT service_id=218 ]
+01-02 13:55:18.787 I/NetworkScheduler.Stats( 9526): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 58 uptime_millis: 58 exec_start_elapsed_seconds: 201 [CONTEXT service_id=218 ]
+01-02 13:55:23.807 I/fr.echoid.app(10849): Compiler allocated 4355KB to compile void android.view.ViewRootImpl.performTraversals()
+01-02 13:55:25.566 I/GoogleInputMethodService( 5260): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0xc0a1(WebEditText) imeOptions=0x12000004 privateImeOptions=null actionName=SEND actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 13:55:25.570 I/GoogleInputMethodService( 5260): GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0xc0a1(WebEditText) imeOptions=0x12000004 privateImeOptions=null actionName=SEND actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 13:55:25.630 I/AndroidIME( 5260): AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0xc0a1(WebEditText) imeOptions=0x12000004 privateImeOptions=null actionName=SEND actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null, IncognitoMode = false, DeviceLocked = false
