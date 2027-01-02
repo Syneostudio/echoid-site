@@ -352,3 +352,14 @@
 01-02 14:54:24.273 I/ImeTracker( 4934): fr.echoid.app:9744a6e2: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
 01-02 14:54:27.173 I/AndroidRuntime( 7018): Using default boot image
 01-02 14:54:27.173 I/AndroidRuntime( 7018): Leaving lock profiling enabled
+01-02 14:54:30.747 I/artd    ( 7040): GetBestInfo: odex next to the dex file (/data/app/~~QzfrNAeoKHZ_pHIRrmxNAg==/fr.echoid.app-Fa_I56RNPxJnTuIyBtCmUA==/oat/x86_64/base.odex) is kOatUpToDate with filter 'verify' executable 'false'
+01-02 14:54:30.943 I/AndroidRuntime( 7044): Using default boot image
+01-02 14:54:30.943 I/AndroidRuntime( 7044): Leaving lock profiling enabled
+01-02 14:54:33.813 I/AndroidRuntime( 7060): Using default boot image
+01-02 14:54:33.813 I/AndroidRuntime( 7060): Leaving lock profiling enabled
+01-02 14:54:37.615 I/AndroidRuntime( 7090): Using default boot image
+01-02 14:54:37.615 I/AndroidRuntime( 7090): Leaving lock profiling enabled
+01-02 14:54:41.097 I/AndroidRuntime( 7106): Using default boot image
+01-02 14:54:41.097 I/AndroidRuntime( 7106): Leaving lock profiling enabled
+01-02 14:54:44.577 I/AndroidRuntime( 7121): Using default boot image
+01-02 14:54:44.577 I/AndroidRuntime( 7121): Leaving lock profiling enabled
