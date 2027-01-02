@@ -319,3 +319,11 @@
 01-02 14:22:14.878 I/AndroidRuntime(10769): Using default boot image
 01-02 14:22:14.878 I/AndroidRuntime(10769): Leaving lock profiling enabled
 01-02 14:22:17.682 I/A       ( 5688): NGA Sync: MDD Task: MDD.MAINTENANCE.PERIODIC.GCM.TASK done.
+01-02 14:22:23.293 I/NetworkScheduler.Stats( 8941): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 193 [CONTEXT service_id=218 ]
+01-02 14:22:23.297 W/TapAndPay( 8941): 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-02 14:22:23.305 I/NetworkScheduler.Stats( 8941): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 24 uptime_millis: 24 exec_start_elapsed_seconds: 193 [CONTEXT service_id=218 ]
+01-02 14:22:32.854 I/NetworkScheduler.Stats( 8941): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 203 [CONTEXT service_id=218 ]
+01-02 14:22:32.857 I/NetworkScheduler.Stats( 8941): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 7 uptime_millis: 7 exec_start_elapsed_seconds: 203 [CONTEXT service_id=218 ]
+01-02 14:22:37.996 I/AlarmManager( 8941): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 768197]
+01-02 14:22:38.090 I/AlarmManager( 8941): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 768291]
+01-02 14:22:38.151 W/GCM     ( 8941): Invalid request, no callback for what: 3
