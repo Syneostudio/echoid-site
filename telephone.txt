@@ -127,3 +127,9 @@ INFO         | Increasing screen off timeout, logcat buffer size to 2M.
 INFO         | Changing language, country or locale...
 INFO         | Changing locale to fr-FR
 INFO         | Restarting framework.
+INFO         | Created VkInstance:0x55d18ceac800 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x55d18ceac800 for application:'' engine:''.
+ERROR        | bad color buffer handle 416
+INFO         | Created VkInstance:0x55d199580000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x55d199580000 for application:'' engine:''.
+INFO         | Created VkInstance:0x55d18cea9800 for application:'' engine:''.
