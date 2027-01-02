@@ -18,3 +18,6 @@
  223 s        touché : Télécharger quand même
  230 s        [21_06] ECHOID pour Android | ECHOID | La même application, et votre téléphone vous prévient tout de suite, même quand il dort. | Installer | 1 | Télécharger quand même  | s’il le demande | 2 | Ouvrir  | en haut de l’écran | 3 | ECHOID.apk  | si une liste s’ouvre | 4 | Paramètres | 5 | Autoriser depuis cette source | 6 | Installer  | ou Mettre à jour | Elle est déjà installée | Accueil | La connexion est sécurisée | syneostu
  234 s        touché : Ouvrir
+ 243 s        [21_07] Chrome | Pour votre sécurité, l'installation d'applis inconnues provenant de cette source n'est pas autorisée sur ce téléphone actuellement. Vous pouvez modifier cette option dans les paramètres. | Annuler | Paramètres
+ 248 s        touché : Paramètres
+ 255 s        [21_08] Installation d'applis inconnues | Parcourir vers le haut | Chrome | 109.0.5414.123 | Autoriser depuis cette source | Votre téléphone et vos données personnelles sont plus vulnérables aux attaques d'applis inconnues. En installant des applis depuis cette source, vous reconnaissez être responsable de tout dommage causé à votre téléphone ou de toute perte de données pouvant découler de leur utilisation.
