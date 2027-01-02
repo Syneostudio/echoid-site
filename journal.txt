@@ -871,3 +871,7 @@
 01-02 14:25:58.111 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2172322]
 01-02 14:25:58.112 E/WakeLock( 8920): GCM_CONN_ALARM release without a matched acquire!
 01-02 14:25:58.130 I/AlarmManager( 8920): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2172341]
+01-02 14:26:35.111 I/Launcher.IconCache( 3507): Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:26:41.941 I/NetworkScheduler.Stats( 8920): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 506 [CONTEXT service_id=218 ]
+01-02 14:26:41.947 W/TapAndPay( 8920): 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-02 14:26:41.964 I/NetworkScheduler.Stats( 8920): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 30 uptime_millis: 30 exec_start_elapsed_seconds: 506 [CONTEXT service_id=218 ]
