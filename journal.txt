@@ -39,3 +39,30 @@
 01-02 13:53:14.170 I/ActivityManager( 4276): Force stopping fr.echoid.app appid=10174 user=0: clear data
 01-02 13:53:14.171 I/ActivityManager( 4276): Force stopping fr.echoid.app appid=10174 user=-1: clearApplicationUserData
 01-02 13:53:14.262 I/ActivityTaskManager( 4276): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} from uid 2000
+01-02 13:53:21.511 W/BroadcastQueue( 4276): Target SDK mismatch: receiver ActivityInfo{ad2aeb0 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4276, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:53:25.020 I/Launcher.IconCache( 4768): Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:53:33.407 I/AlarmManager( 4982): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 102480]
+01-02 13:53:33.703 E/WakeLock( 4982): GCM_HB_ALARM release without a matched acquire!
+01-02 13:53:33.703 W/WakeLock( 4982): GCM_HB_ALARM counter does not exist
+01-02 13:53:33.810 W/BroadcastQueue( 4276): Target SDK mismatch: receiver ActivityInfo{f78a1f6 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4276, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:53:33.810 W/BroadcastQueue( 4276): Target SDK mismatch: receiver ActivityInfo{35d52cd com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4276, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:53:33.837 E/WakeLock( 4982): GCM_HB_ALARM release without a matched acquire!
+01-02 13:53:33.837 W/WakeLock( 4982): GCM_HB_ALARM counter does not exist
+01-02 13:53:33.908 I/GCM-GMS ( 5079): Scheduling task to register GMS
+01-02 13:53:36.231 I/NetworkScheduler.Stats( 4982): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 98 [CONTEXT service_id=218 ]
+01-02 13:53:36.691 I/NetworkScheduler.Stats( 4982): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 397 uptime_millis: 397 exec_start_elapsed_seconds: 98 [CONTEXT service_id=218 ]
+01-02 13:53:37.078 I/NetworkScheduler.Stats( 4982): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 99 [CONTEXT service_id=218 ]
+01-02 13:53:37.081 I/GCM-GMS ( 5079): Registering GMS for direct boot.
+01-02 13:53:37.139 W/GCM-GMS ( 5079): Failed to get direct boot token: java.io.IOException: AUTHENTICATION_FAILED
+01-02 13:53:37.149 I/NetworkScheduler.Stats( 4982): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 3 elapsed_millis: 311 uptime_millis: 311 exec_start_elapsed_seconds: 99 [CONTEXT service_id=218 ]
+01-02 13:53:37.706 I/NetworkScheduler.Stats( 4982): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 100 [CONTEXT service_id=218 ]
+01-02 13:53:37.767 I/NetworkScheduler.Stats( 4982): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 252 uptime_millis: 252 exec_start_elapsed_seconds: 100 [CONTEXT service_id=218 ]
+01-02 13:53:38.364 I/NetworkScheduler.Stats( 4982): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 100 [CONTEXT service_id=218 ]
+01-02 13:53:38.377 I/GCM-GMS ( 5079): Registering GMS 745476177629
+01-02 13:53:38.407 W/GCM-GMS ( 5079): Failed to get registration: java.io.IOException: AUTHENTICATION_FAILED
+01-02 13:53:38.417 I/NetworkScheduler.Stats( 4982): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 3 elapsed_millis: 141 uptime_millis: 141 exec_start_elapsed_seconds: 100 [CONTEXT service_id=218 ]
+01-02 13:53:39.854 E/WakeLock( 4982): GCM_HB_ALARM release without a matched acquire!
+01-02 13:53:39.854 W/WakeLock( 4982): GCM_HB_ALARM counter does not exist
+01-02 13:53:39.870 E/WakeLock( 4982): GCM_HB_ALARM release without a matched acquire!
+01-02 13:53:39.870 W/WakeLock( 4982): GCM_HB_ALARM counter does not exist
+01-02 13:53:39.876 I/AlarmManager( 4982): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 115338]
