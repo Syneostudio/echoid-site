@@ -20,3 +20,55 @@
 01-02 14:10:24.776 W/GCM-GMS ( 1433): Failed to get registration: java.io.IOException: AUTHENTICATION_FAILED
 01-02 14:10:24.807 I/NetworkScheduler.Stats( 1204): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 3 elapsed_millis: 111 uptime_millis: 111 exec_start_elapsed_seconds: 37 [CONTEXT service_id=218 ]
 01-02 14:10:24.950 W/BroadcastQueue(  493): Target SDK mismatch: receiver ActivityInfo{3b80da9 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=493, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 14:10:29.186 E/WakeLock( 1204): GCM_HB_ALARM release without a matched acquire!
+01-02 14:10:29.186 W/WakeLock( 1204): GCM_HB_ALARM counter does not exist
+01-02 14:10:29.241 E/WakeLock( 1204): GCM_HB_ALARM release without a matched acquire!
+01-02 14:10:29.241 W/WakeLock( 1204): GCM_HB_ALARM counter does not exist
+01-02 14:10:29.248 I/AlarmManager( 1204): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 52132]
+01-02 14:10:31.159 I/AndroidRuntime( 4130): Using default boot image
+01-02 14:10:31.159 I/AndroidRuntime( 4130): Leaving lock profiling enabled
+01-02 14:10:32.811 I/AndroidRuntime( 4400): VM exiting with result code 0, cleanup skipped.
+01-02 14:10:43.257 I/GCM-GMS ( 5396): Scheduling task to register GMS
+01-02 14:10:43.609 I/AlarmManager( 4891): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 57764]
+01-02 14:10:43.642 E/WakeLock( 4891): GCM_HB_ALARM release without a matched acquire!
+01-02 14:10:43.642 W/WakeLock( 4891): GCM_HB_ALARM counter does not exist
+01-02 14:10:43.663 E/WakeLock( 4891): GCM_HB_ALARM release without a matched acquire!
+01-02 14:10:43.663 W/WakeLock( 4891): GCM_HB_ALARM counter does not exist
+01-02 14:10:44.220 W/BroadcastQueue( 4193): Target SDK mismatch: receiver ActivityInfo{9603e3f com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4193, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 14:10:44.223 W/BroadcastQueue( 4193): Target SDK mismatch: receiver ActivityInfo{c247f5b com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4193, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 14:10:44.223 W/BroadcastQueue( 4193): Target SDK mismatch: receiver ActivityInfo{9c80736 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4193, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 14:10:46.568 I/NetworkScheduler.Stats( 4891): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 57 [CONTEXT service_id=218 ]
+01-02 14:10:46.806 I/SdkSandboxManager( 4193): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10174, mPackageName='fr.echoid.app'}
+01-02 14:10:46.909 I/ActivityManager( 4193): Force stopping fr.echoid.app appid=10174 user=0: from pid 7039
+01-02 14:10:46.933 W/BackupTransportManager( 4193): Package fr.echoid.app enabled setting: 0
+01-02 14:10:46.976 I/ActivityManager( 4193): Force stopping fr.echoid.app appid=10174 user=-1: deletePackageX
+01-02 14:10:47.130 W/GCM     ( 4891): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 14:10:47.131 E/FontLog ( 4891): Failed to load meta-data for fr.echoid.app [CONTEXT service_id=132 ]
+01-02 14:10:47.131 E/FontLog ( 4891): android.content.pm.PackageManager$NameNotFoundException: fr.echoid.app
+01-02 14:10:47.132 W/GCM     ( 4891): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 14:10:47.137 I/PackageIntentOperation( 5396): android.content.pm.PackageManager$NameNotFoundException: fr.echoid.app
+01-02 14:10:47.167 W/zjm     ( 5396): Couldn't find application info for package fr.echoid.app
+01-02 14:10:47.378 I/NetworkScheduler.Stats( 4891): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 120 uptime_millis: 120 exec_start_elapsed_seconds: 57 [CONTEXT service_id=218 ]
+01-02 14:10:47.386 I/ActivityManager( 4193): Force stopping fr.echoid.app appid=10174 user=0: pkg removed
+01-02 14:10:47.434 W/WifiService( 4193): Couldn't get PackageInfo for package:fr.echoid.app
+01-02 14:10:47.437 I/PasspointManager( 4193): No app ops listener found for fr.echoid.app
+01-02 14:10:47.442 I/RollbackManager( 4193): broadcast=ACTION_PACKAGE_FULLY_REMOVED pkg=fr.echoid.app
+01-02 14:10:47.442 W/WifiService( 4193): Couldn't get PackageInfo for package:fr.echoid.app
+01-02 14:10:47.443 I/PasspointManager( 4193): No app ops listener found for fr.echoid.app
+01-02 14:10:47.448 I/GameManagerService( 4193): Disabling downscale for fr.echoid.app
+01-02 14:10:47.480 I/Telecom ( 4193): CarModeTracker: Package fr.echoid.app is not tracked.: SSH.oR@ALk
+01-02 14:10:47.481 I/ConditionProviders( 4193): Disallowing condition provider fr.echoid.app (userSet: true)
+01-02 14:10:47.686 I/SdkSandboxManager( 4193): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10175, mPackageName='fr.echoid.app'}
+01-02 14:10:47.700 I/ActivityTaskManager( 4193): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} from uid 2000
+01-02 14:10:47.781 I/ActivityManager( 4193): Start proc 7125:fr.echoid.app/u0a175 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:10:47.787 I/fr.echoid.app( 7125): Late-enabling -Xcheck:jni
+01-02 14:10:47.809 I/AiAiEcho( 5048): EchoSearch: AppFetcherImpl is initialized with [19] apps [time=1, reason=fr.echoid.app is added]
+01-02 14:10:47.869 I/fr.echoid.app( 7125): Using CollectorTypeCC GC.
+01-02 14:10:47.869 W/fr.echoid.app( 7125): Unexpected CPU variant for x86: x86_64.
+01-02 14:10:47.869 W/fr.echoid.app( 7125): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 14:10:48.097 I/NetworkScheduler.Stats( 4891): Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 60 [CONTEXT service_id=218 ]
+01-02 14:10:48.099 E/UninstallPackageIntentO( 5396): Package still installed fr.echoid.app
+01-02 14:10:48.152 W/BackupTransportManager( 4193): Package fr.echoid.app enabled setting: 0
+01-02 14:10:48.249 W/ziparchive( 7125): Unable to open '/data/app/~~JvNo8iGvN0BbxATILGNViw==/fr.echoid.app-pmSrjmaWoWuxrNH5t5R1Hw==/base.dm': No such file or directory
+01-02 14:10:48.249 W/ziparchive( 7125): Unable to open '/data/app/~~JvNo8iGvN0BbxATILGNViw==/fr.echoid.app-pmSrjmaWoWuxrNH5t5R1Hw==/base.dm': No such file or directory
+01-02 14:10:48.277 I/BlockstoreStorage( 5396): Clearing all the Blockstore Data for package fr.echoid.app [CONTEXT service_id=258 ]
