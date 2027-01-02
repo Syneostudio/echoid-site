@@ -76,3 +76,11 @@
  439 s  oui   permises, la page le sait au retour : granted
 
  439 s  — Chrome montre : arriver d’un autre navigateur
+ 449 s  oui   il passe son lien : http://localhost:4180/?exemple&fige
+ 450 s  oui   l’application prévient, et l’ancien navigateur ne sonne plus : [["Un téléphone, avec l’application","tout"]]
+
+ 450 s  — Chrome montre : sans internet
+ 461 s  oui   elle le dit
+ 462 s  oui   ECHOID s’ouvre dès qu’il revient
+
+ 467 s  — Chrome montre : la vraie lumière
