@@ -779,3 +779,26 @@
 01-02 13:56:37.044 I/NetworkScheduler.Stats( 7754): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 464 [CONTEXT service_id=218 ]
 01-02 13:56:37.117 I/NetworkScheduler.Stats( 7754): Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 167 uptime_millis: 167 exec_start_elapsed_seconds: 464 [CONTEXT service_id=218 ]
 01-02 13:56:38.187 E/ActivityTaskManager( 3326): setVisibility=false while transition is not collecting or finishing ActivityRecord{d3bf210 u0 fr.echoid.app/.Ecran t18} caller=com.android.server.wm.ActivityRecord.setVisibility:5287 com.android.server.wm.ActivityRecord.makeInvisible:6077 com.android.server.wm.EnsureActivitiesVisibleHelper.setActivityVisibilityState:226 com.android.server.wm.EnsureActivitiesVisibleHelper.process:144 com.android.server.wm.TaskFragment.updateActivityVisibilities:1157 com.android.server.wm.Task.lambda$ensureActivitiesVisible$20:4878 com.android.server.wm.Task.$r8$lambda$glAS06h6u0gde7lZWW7SuxTbP1w:0 com.android.server.wm.Task$$ExternalSyntheticLambda16.accept:0 
+01-02 13:56:48.322 E/WakeLock( 7754): GCM_HB_ALARM release without a matched acquire!
+01-02 13:56:48.322 W/WakeLock( 7754): GCM_HB_ALARM counter does not exist
+01-02 13:56:48.587 E/WakeLock( 7754): GCM_HB_ALARM release without a matched acquire!
+01-02 13:56:48.590 W/WakeLock( 7754): GCM_HB_ALARM counter does not exist
+01-02 13:56:48.592 I/AlarmManager( 7754): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 479002]
+01-02 13:56:48.593 E/WakeLock( 7754): GCM_CONN_ALARM release without a matched acquire!
+01-02 13:56:51.234 W/fr.echoid.app(12620): Cleared Reference was only reachable from finalizer (only reported once)
+01-02 13:56:54.584 I/AlarmManager( 7754): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2192002]
+01-02 13:56:54.589 I/AlarmManager( 7754): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2192007]
+01-02 13:56:54.616 I/AlarmManager( 7754): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2192035]
+01-02 13:56:54.617 E/WakeLock( 7754): GCM_CONN_ALARM release without a matched acquire!
+01-02 13:56:54.628 I/AlarmManager( 7754): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2192047]
+01-02 13:56:54.628 I/AlarmManager( 7754): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2192047]
+01-02 13:56:54.629 E/WakeLock( 7754): GCM_CONN_ALARM release without a matched acquire!
+01-02 13:56:54.629 W/WakeLock( 7754): GCM_CONN_ALARM counter does not exist
+01-02 13:56:54.629 I/AlarmManager( 7754): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2192048]
+01-02 13:56:54.630 I/AlarmManager( 7754): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2192049]
+01-02 13:56:54.648 E/WakeLock( 7754): GCM_HB_ALARM release without a matched acquire!
+01-02 13:56:54.648 W/WakeLock( 7754): GCM_HB_ALARM counter does not exist
+01-02 13:56:54.938 I/AlarmManager( 7754): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2192356]
+01-02 13:56:55.001 I/AlarmManager( 7754): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2192419]
+01-02 13:56:55.001 E/WakeLock( 7754): GCM_CONN_ALARM release without a matched acquire!
+01-02 13:56:55.016 I/AlarmManager( 7754): setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 2192435]
