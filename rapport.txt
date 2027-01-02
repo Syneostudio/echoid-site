@@ -7,3 +7,7 @@
  155 s        [20_la_page] Vue Web | Ouvrir la page d'accueil | La connexion est sécurisée | syneostudio.github.io/echoid-site/app/android/ | Nouvel onglet | Voir 1 onglet | Personnaliser et contrôler Google Chrome
  159 s  oui   « Installer »
  166 s        [21_01] ECHOID pour Android | ECHOID | La même application, et votre téléphone vous prévient tout de suite, même quand il dort. | Installer | 1 | Télécharger quand même  | s’il le demande | 2 | Ouvrir  | en haut de l’écran | 3 | ECHOID.apk  | si une liste s’ouvre | 4 | Paramètres | 5 | Autoriser depuis cette source | 6 | Installer  | ou Mettre à jour | Elle est déjà installée | Ouvrir la page d'accueil | La connexion est séc
+ 170 s        touché : Ouvrir
+ 177 s        [21_02] Téléchargements | Paramètres | Rechercher | Fermer | Utilisation de 48,49 Ko sur 5,80 Go | À l'instant | ECHOID.apk | 49,65 ko • syneostudio.github.io | Options pour ECHOID.apk
+ 181 s        touché : ECHOID.apk
+ 188 s        [21_03] Chrome | Pour votre sécurité, l'installation d'applis inconnues provenant de cette source n'est pas autorisée sur ce téléphone actuellement. Vous pouvez modifier cette option dans les paramètres. | Annuler | Paramètres
