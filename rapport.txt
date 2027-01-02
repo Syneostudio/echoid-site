@@ -46,3 +46,7 @@
  229 s        pile : Task{b637fce #11 type=standard A=10193:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tr < Hist  #1: u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity t11} < Hist  #0: u0 fr.echoid.app/.Ecran t11} < Hist  #0: u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7} < Task{b637fce #11 type=standard A=10193:fr.echoid.app U=0 visible=true visibleRequested=true mode=fullscreen tr
 
  229 s  — Chrome montre : la touche retour
+ 291 s  RATÉ  Chrome montre : la touche retour : la page ne répond plus
+
+ 292 s  — Chrome montre : Chrome se met à jour, puis notre programme s’arrête
+ 294 s        pile : Hist  #0: u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7}
