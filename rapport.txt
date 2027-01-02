@@ -15,3 +15,4 @@
  212 s        [21_03] ECHOID | Votre lien personnel | Ce lien ne marche plus. Demandez-en un autre. | Le reprendre dans Chrome | Entrer
  229 s        touché : null
  238 s        [21_04] Silencieux | Effacer toutes les notifications silencieuses | Chrome | • | Il y a 1 minute | Réduire | ECHOID.apk | Téléchargement terminé • 48,49 Ko | Système Android | Il y a 2 minutes | Développer | 2 | AT Translated Set 2 keyboard configuré | Disposition du clavier définie sur Français. Appuyez pour la modifier. | Console série activée | Les performances sont affectées. Pour désactiver la console série, vérifiez l
+ 254 s        touché : null
