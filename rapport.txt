@@ -2,3 +2,6 @@
   87 s  oui   elle s’installe : Success
 
   87 s  — enquête : la touche retour
+ 117 s        au départ : 0 dans [auto_toplevel:/?exemple], a été touchée : false, longueur 1, état null
+ 122 s        au salon, du doigt : 1 dans [auto_toplevel:/?exemple, link:/?exemple], a été touchée : true, longueur 2, état {"ecran":"salon"}
+ 126 s        1. application, du doigt : toujours ECHOID, agenda
