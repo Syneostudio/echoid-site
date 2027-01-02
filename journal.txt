@@ -293,3 +293,29 @@
 01-02 14:21:55.581 I/ActivityTaskManager( 4437): Displayed fr.echoid.app/.Ecran: +1s199ms
 01-02 14:21:55.677 I/GoogleInputMethodService( 5276): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
 01-02 14:21:56.310 W/InputManager-JNI( 4437): Input channel object 'd4cddcb Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 14:22:01.294 I/ActivityManager( 4437): Force stopping fr.echoid.app appid=10175 user=0: clear data
+01-02 14:22:01.296 I/ActivityManager( 4437): Killing 10028:fr.echoid.app/u0a175 (adj 0): stop fr.echoid.app due to clear data
+01-02 14:22:01.299 W/ActivityTaskManager( 4437): Force removing ActivityRecord{5521818 u0 fr.echoid.app/.Ecran} t8 f}}: app died, no saved state
+01-02 14:22:01.300 W/UsageStatsService( 4437): Unexpected activity event reported! (fr.echoid.app/fr.echoid.app.Accueil event : 23 instanceId : 189870075)
+01-02 14:22:01.301 W/InputManager-JNI( 4437): Input channel object '55fc59b fr.echoid.app/fr.echoid.app.Ecran (client)' was disposed without first being removed with the input manager!
+01-02 14:22:01.417 I/ActivityManager( 4437): Force stopping fr.echoid.app appid=10175 user=-1: clearApplicationUserData
+01-02 14:22:01.908 I/ActivityManager( 4437): Killing 10173:com.android.chrome:privileged_process0/u0a125 (adj 0): stop com.android.chrome due to clear data
+01-02 14:22:01.922 I/ActivityManager( 4437): Killing 10120:com.android.chrome/u0a125 (adj 0): stop com.android.chrome due to clear data
+01-02 14:22:02.473 I/ActivityTaskManager( 4437): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} from uid 2000
+01-02 14:22:02.579 I/ActivityManager( 4437): Start proc 10375:fr.echoid.app/u0a175 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:22:02.583 I/NetworkScheduler.Stats( 8941): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 172 [CONTEXT service_id=218 ]
+01-02 14:22:02.599 I/fr.echoid.app(10375): Late-enabling -Xcheck:jni
+01-02 14:22:02.637 I/fr.echoid.app(10375): Using CollectorTypeCC GC.
+01-02 14:22:02.637 W/fr.echoid.app(10375): Unexpected CPU variant for x86: x86_64.
+01-02 14:22:02.637 W/fr.echoid.app(10375): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 14:22:02.698 I/Icing   ( 9041): doRemovePackageData fr.echoid.app
+01-02 14:22:02.703 I/NetworkScheduler.Stats( 8941): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 155 uptime_millis: 155 exec_start_elapsed_seconds: 172 [CONTEXT service_id=218 ]
+01-02 14:22:02.853 W/ziparchive(10375): Unable to open '/data/app/~~MB7SrpK_ZRA89JRvj8RR_Q==/fr.echoid.app-8RFHxEE87Evp4dqLxaSKyg==/base.dm': No such file or directory
+01-02 14:22:02.853 W/ziparchive(10375): Unable to open '/data/app/~~MB7SrpK_ZRA89JRvj8RR_Q==/fr.echoid.app-8RFHxEE87Evp4dqLxaSKyg==/base.dm': No such file or directory
+01-02 14:22:03.843 I/AndroidRuntime(10420): Using default boot image
+01-02 14:22:03.843 I/AndroidRuntime(10420): Leaving lock profiling enabled
+01-02 14:22:05.389 W/InputManager-JNI( 4437): Input channel object 'ed4708a Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 14:22:06.394 I/GoogleInputMethodService( 5276): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 14:22:14.878 I/AndroidRuntime(10769): Using default boot image
+01-02 14:22:14.878 I/AndroidRuntime(10769): Leaving lock profiling enabled
+01-02 14:22:17.682 I/A       ( 5688): NGA Sync: MDD Task: MDD.MAINTENANCE.PERIODIC.GCM.TASK done.
