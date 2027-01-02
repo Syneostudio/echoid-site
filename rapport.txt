@@ -21,3 +21,4 @@
  229 s        [21_06] ECHOID | Application installée. | OK | Ouvrir
  229 s  oui   la 1.1 prend la place de la 1.0, comme le ferait le patron : Ouvrir > ECHOID.apk > Paramètres > source > Mettre à jour
  229 s        touchés : Ouvrir > ECHOID.apk > Paramètres > source > Mettre à jour
+ 236 s        [22_installee] ECHOID | Application installée. | OK | Ouvrir

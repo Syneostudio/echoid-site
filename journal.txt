@@ -337,3 +337,38 @@
 01-02 15:00:41.907 I/AndroidRuntime( 7715): Using default boot image
 01-02 15:00:41.907 I/AndroidRuntime( 7715): Leaving lock profiling enabled
 01-02 15:00:44.576 I/artd    ( 6883): GetBestInfo: odex next to the dex file (/data/app/~~juEN2VbTzHYaId_2mRbKaQ==/fr.echoid.app-1o_dujMFTncirXnrw0pCZQ==/oat/x86_64/base.odex) is kOatUpToDate with filter 'verify' executable 'false'
+01-02 15:00:49.912 I/AndroidRuntime( 7737): Using default boot image
+01-02 15:00:49.912 I/AndroidRuntime( 7737): Leaving lock profiling enabled
+01-02 15:00:51.937 I/NetworkScheduler.Stats( 2968): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 233 [CONTEXT service_id=218 ]
+01-02 15:00:51.942 I/AndroidRuntime( 7756): Using default boot image
+01-02 15:00:51.942 I/AndroidRuntime( 7756): Leaving lock profiling enabled
+01-02 15:00:51.947 I/NetworkScheduler.Stats( 2968): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 19 uptime_millis: 19 exec_start_elapsed_seconds: 233 [CONTEXT service_id=218 ]
+01-02 15:00:54.059 I/ActivityTaskManager( 2470): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x34000000 xflg=0x4 pkg=fr.echoid.app cmp=fr.echoid.app/.Ecran} with LAUNCH_SINGLE_TOP from uid 10103 (sr=150844397) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+01-02 15:00:54.122 I/ActivityManager( 2470): Start proc 7826:fr.echoid.app/u0a217 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 15:00:54.207 I/fr.echoid.app( 7826): Using CollectorTypeCMC GC.
+01-02 15:00:54.210 W/fr.echoid.app( 7826): Unexpected CPU variant for x86: x86_64.
+01-02 15:00:54.210 W/fr.echoid.app( 7826): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+01-02 15:00:54.211 E/fr.echoid.app( 7826): Not starting debugger since process cannot load the jdwp agent.
+01-02 15:00:54.284 I/AndroidRuntime( 7822): Using default boot image
+01-02 15:00:54.284 I/AndroidRuntime( 7822): Leaving lock profiling enabled
+01-02 15:00:54.309 I/fr.echoid.app( 7826): AssetManager2(0x713be3e663f8) locale list changing from [] to [fr-FR]
+01-02 15:00:54.907 I/fr.echoid.app( 7826): AssetManager2(0x713be3e59bf8) locale list changing from [] to [fr-FR]
+01-02 15:00:55.046 I/fr.echoid.app( 7826): AssetManager2(0x713be3e5da78) locale list changing from [] to [fr-FR]
+01-02 15:00:55.046 I/fr.echoid.app( 7826): AssetManager2(0x713be3e57038) locale list changing from [] to [fr-FR]
+01-02 15:00:55.046 I/fr.echoid.app( 7826): AssetManager2(0x713be3e57cb8) locale list changing from [] to [fr-FR]
+01-02 15:00:55.046 I/fr.echoid.app( 7826): AssetManager2(0x713be3e63838) locale list changing from [] to [fr-FR]
+01-02 15:00:55.047 W/fr.echoid.app( 7826): Failed to find entry 'classes.dex': Entry not found
+01-02 15:00:55.146 I/cr_VariationsUtils( 7826): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed_new"
+01-02 15:00:55.146 I/cr_VariationsUtils( 7826): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed"
+01-02 15:00:55.212 I/fr.echoid.app( 7826): AssetManager2(0x713be3e57fd8) locale list changing from [] to [fr-FR]
+01-02 15:00:55.215 I/fr.echoid.app( 7826): AssetManager2(0x713be3e65db8) locale list changing from [] to [fr-FR]
+01-02 15:00:55.279 I/fr.echoid.app( 7826): AssetManager2(0x713be3e62578) locale list changing from [] to [fr-FR]
+01-02 15:00:55.690 I/ActivityTaskManager( 2470): Displayed fr.echoid.app/.Ecran for user 0: +1s646ms
+01-02 15:00:57.516 I/NetworkScheduler.Stats( 2968): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 239 [CONTEXT service_id=218 ]
+01-02 15:00:57.520 I/NetworkScheduler.Stats( 2968): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 8 uptime_millis: 8 exec_start_elapsed_seconds: 239 [CONTEXT service_id=218 ]
+01-02 15:00:59.125 I/GrantPermissionsViewModel( 3023): Logged buttons presented and clicked permissionGroupName=android.permission-group.NOTIFICATIONS uid=10217 selectedPrecision=0 package=fr.echoid.app presentedButtons=9 clickedButton=1 isPermissionRationaleShown=false sessionId=-7772756809301559811 targetSdk=36
+01-02 15:00:59.128 I/GrantPermissionsViewModel( 3023): Permission grant result requestId=-7772756809301559811 callingUid=10217 callingPackage=fr.echoid.app permission=android.permission.POST_NOTIFICATIONS isImplicit=false result=4 isPermissionRationaleShown=falseisPackageRestrictedByEnhancedConfirmation=true
+01-02 15:00:59.337 I/ImeTracker( 2470): fr.echoid.app:af5e0841: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 15:00:59.339 I/ImeTracker( 7826): fr.echoid.app:af5e0841: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 15:00:59.356 I/GoogleInputMethodService( 3240): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 15:00:59.367 W/PackageConfigPersister( 2470): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
