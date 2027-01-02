@@ -31,3 +31,46 @@
 01-02 14:44:41.728 W/VvmPkgInstalledRcvr( 2630): carrierVvmPkgAdded: carrier vvm packages doesn't contain fr.echoid.app
 01-02 14:44:42.136 I/AppsFilter( 2271): interaction: PackageSetting{3a81617 com.android.microdroid.empty_payload/10205} -> PackageSetting{59699d4 fr.echoid.app/10216} BLOCKED
 01-02 14:44:42.141 I/ActivityTaskManager( 2271): START u0 {flg=0x10000000 xflg=0x5 cmp=fr.echoid.app/.Ecran (has extras)} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-02 14:44:42.411 I/ActivityManager( 2271): Start proc 4405:fr.echoid.app/u0a216 for top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:44:42.489 I/fr.echoid.app( 4405): Late-enabling -Xcheck:jni
+01-02 14:44:42.616 I/fr.echoid.app( 4405): Using CollectorTypeCMC GC.
+01-02 14:44:42.624 W/fr.echoid.app( 4405): Unexpected CPU variant for x86: x86_64.
+01-02 14:44:42.624 W/fr.echoid.app( 4405): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+01-02 14:44:42.913 I/AppsFilter( 2271): interaction: PackageSetting{59699d4 fr.echoid.app/10216} -> PackageSetting{634627e com.google.android.rkpdapp/10213} BLOCKED
+01-02 14:44:43.186 I/fr.echoid.app( 4405): AssetManager2(0x7be4f0e9e758) locale list changing from [] to [fr-FR]
+01-02 14:44:43.319 E/AppHibernationService( 2271): Package fr.echoid.app is not installed for user 0
+01-02 14:44:43.319 E/AppHibernationService( 2271): Package fr.echoid.app is not installed for any user
+01-02 14:44:43.332 E/AppHibernationService( 2271): Package fr.echoid.app is not installed for user 0
+01-02 14:44:43.332 E/AppHibernationService( 2271): Package fr.echoid.app is not installed for any user
+01-02 14:44:43.430 I/fr.echoid.app( 4405): AssetManager2(0x7be4f0e9cb38) locale list changing from [] to [fr-FR]
+01-02 14:44:44.256 I/ActivityTaskManager( 2271): Displayed fr.echoid.app/.Ecran for user 0: +2s347ms
+01-02 14:44:44.311 W/WakeLock( 2765): GCM_HB_ALARM release without a matched acquire!
+01-02 14:44:44.339 I/SdkSandboxManager( 2271): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10216, mPackageName='fr.echoid.app, mAppProcessToken='null'}
+01-02 14:44:44.363 I/ImeTracker( 2271): fr.echoid.app:932c354e: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+01-02 14:44:44.364 I/ImeTracker( 4405): fr.echoid.app:932c354e: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+01-02 14:44:44.435 I/GoogleInputMethodService( 3015): GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=fr.echoid.app, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+01-02 14:44:44.440 I/AppWidgetServiceImpl( 2271): Updating package stopped masked state for uid 10216 package fr.echoid.app isStopped false
+01-02 14:44:44.442 I/AppWidgetServiceImpl( 2271): Updating package stopped masked state for uid 10216 package fr.echoid.app isStopped false
+01-02 14:44:44.460 W/PackageConfigPersister( 2271): App-specific configuration not found for packageName: fr.echoid.app and userId: 0
+01-02 14:44:44.614 W/WakeLock( 2765): GCM_HB_ALARM counter does not exist
+01-02 14:44:44.642 I/AlarmManager( 2765): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 126338]
+01-02 14:44:45.740 I/AppsFilter( 2271): interaction: PackageSetting{3a81617 com.android.microdroid.empty_payload/10205} -> PackageSetting{59699d4 fr.echoid.app/10216} BLOCKED
+01-02 14:44:45.780 W/hucc    ( 3246): 	at ggcm.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+01-02 14:44:46.243 I/SatelliteAppTracker( 2630): onPackageModified : fr.echoid.app
+01-02 14:44:46.431 W/ECHOID  ( 4405): Inscription : google : AUTHENTICATION_FAILED
+01-02 14:44:46.665 I/FontLog ( 2765): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 14:44:46.667 W/GCM     ( 2765): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 14:44:46.813 I/Blockstore( 3246): [DataStoreImpl] Clearing Blockstore Data for package fr.echoid.app [CONTEXT service_id=258 ]
+01-02 14:44:47.638 I/GCM     ( 3246): Checking if the GCM ID is available and maybe schedule a task to register GMS if not.
+01-02 14:44:47.638 I/GCM-GMS ( 3246): Scheduling task to register GMS
+01-02 14:44:48.001 I/Launcher.IconCache( 2644): Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:44:48.936 I/fr.echoid.app( 4405): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+01-02 14:44:49.182 I/AiAiEcho( 3097): AppFetcherImplV2 updateApps package:[fr.echoid.app], userId:[0], reason:[package is added.].
+01-02 14:44:51.639 I/SafetyLabelChangedBroadcastReceiver( 2816): received broadcast packageName: fr.echoid.app, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+01-02 14:44:52.930 I/ActivityManager( 2271): Start proc 4830:com.android.nfc/1027 for broadcast {com.android.nfc/com.android.nfc.NfcMigrationBootCompleteReceiver}
+01-02 14:44:52.945 I/AppsFilter( 2271): interaction: PackageSetting{59699d4 fr.echoid.app/10216} -> PackageSetting{64bf1b7 com.android.camera2/10153} BLOCKED
+01-02 14:44:52.945 I/AppsFilter( 2271): interaction: PackageSetting{59699d4 fr.echoid.app/10216} -> PackageSetting{c38508d com.google.android.rkpdapp/10213} BLOCKED
+01-02 14:44:55.956 I/AiAiEcho( 3097): AppIndexer Package:[fr.echoid.app] UserProfile:[0] Enabled:[true].
+01-02 14:44:55.956 I/AiAiEcho( 3097): AppFetcherImplV2 updateApps package:[fr.echoid.app], userId:[0], reason:[package is updated.].
+01-02 14:44:59.456 I/GCM-GMS ( 3246): Registering GMS 745476177629
+01-02 14:45:03.107 I/GCM-GMS ( 3246): Scheduling task to register GMS
