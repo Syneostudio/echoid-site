@@ -356,3 +356,31 @@
 01-02 14:54:10.328 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.droidguard.DroidGuardGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 104 uptime_millis: 104 exec_start_elapsed_seconds: 188 [CONTEXT service_id=218 ]
 01-02 14:54:12.094 I/AndroidRuntime( 9530): Using default boot image
 01-02 14:54:12.094 I/AndroidRuntime( 9530): Leaving lock profiling enabled
+01-02 14:54:19.347 I/AndroidRuntime( 9559): Using default boot image
+01-02 14:54:19.347 I/AndroidRuntime( 9559): Leaving lock profiling enabled
+01-02 14:54:21.344 I/AndroidRuntime( 9579): Using default boot image
+01-02 14:54:21.344 I/AndroidRuntime( 9579): Leaving lock profiling enabled
+01-02 14:54:21.359 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 199 [CONTEXT service_id=218 ]
+01-02 14:54:21.360 I/NetworkScheduler.Stats( 7108): Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 16 uptime_millis: 16 exec_start_elapsed_seconds: 199 [CONTEXT service_id=218 ]
+01-02 14:54:23.360 I/ActivityTaskManager( 3391): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=fr.echoid.app cmp=fr.echoid.app/.Ecran} with LAUNCH_SINGLE_TOP from uid 10094 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+01-02 14:54:23.396 I/AndroidRuntime( 9630): Using default boot image
+01-02 14:54:23.396 I/AndroidRuntime( 9630): Leaving lock profiling enabled
+01-02 14:54:23.422 I/fr.echoid.app( 9633): Using CollectorTypeCC GC.
+01-02 14:54:23.422 W/fr.echoid.app( 9633): Unexpected CPU variant for x86: x86_64.
+01-02 14:54:23.422 W/fr.echoid.app( 9633): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+01-02 14:54:23.423 E/fr.echoid.app( 9633): Not starting debugger since process cannot load the jdwp agent.
+01-02 14:54:23.430 I/ActivityManager( 3391): Start proc 9633:fr.echoid.app/u0a193 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 14:54:23.520 I/fr.echoid.app( 9633): Failed to add image file: Failed to find OatDexFile for DexFile /data/app/~~gmk69GBLX4gZksc6JG4NNA==/fr.echoid.app-ZwTfIl76VR71XA_vmWp-_w==/base.apk (canonical path /data/app/~~gmk69GBLX4gZksc6JG4NNA==/fr.echoid.app-ZwTfIl76VR71XA_vmWp-_w==/base.apk) in OatFile /data/app/~~4AUvTSM8BrinXnLNOCinXA==/fr.echoid.app-cWb1LkwmA6CeKNpkYRd4bw==/oat/x86_64/base.odex
+01-02 14:54:24.465 W/fr.echoid.app( 9633): Entry not found
+01-02 14:54:24.502 I/cr_VariationsUtils( 9633): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed_new"
+01-02 14:54:24.502 I/cr_VariationsUtils( 9633): Failed reading seed file "/data/user/0/fr.echoid.app/app_webview/variations_seed"
+01-02 14:54:25.692 I/ActivityTaskManager( 3391): Displayed fr.echoid.app/.Ecran for user 0: +2s316ms
+01-02 14:54:25.718 I/ImeTracker( 3391): fr.echoid.app:2e59eef2: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-02 14:54:25.718 I/ImeTracker( 3391): fr.echoid.app:2e59eef2: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-02 14:54:25.730 I/GoogleInputMethodService( 4273): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=0 fieldName=null extras=null}, false)
+01-02 14:54:26.242 I/AndroidRuntime( 9763): Using default boot image
+01-02 14:54:26.242 I/AndroidRuntime( 9763): Leaving lock profiling enabled
+01-02 14:54:26.431 W/InputManager-JNI( 3391): Input channel object '2e05151 Splash Screen fr.echoid.app (client)' was disposed without first being removed with the input manager!
+01-02 14:54:28.935 I/ImeTracker( 3391): fr.echoid.app:27ee6f18: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-02 14:54:28.935 I/ImeTracker( 3391): fr.echoid.app:27ee6f18: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-02 14:54:28.944 I/GoogleInputMethodService( 4273): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=0 fieldName=null extras=null}, false)
