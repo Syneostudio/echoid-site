@@ -7,3 +7,6 @@
 
  310 s  — Chrome montre : la première fois
  337 s  RATÉ  le téléphone demande l’accord
+ 427 s  RATÉ  Chrome montre : la première fois : la page ne répond pas
+
+ 428 s  — Chrome montre : vos alertes
