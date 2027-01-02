@@ -30,3 +30,45 @@
 01-02 13:44:16.599 I/AndroidRuntime( 4023): Using default boot image
 01-02 13:44:16.599 I/AndroidRuntime( 4023): Leaving lock profiling enabled
 01-02 13:44:18.692 I/AndroidRuntime( 4297): VM exiting with result code 0, cleanup skipped.
+01-02 13:44:24.091 W/BroadcastQueue( 4087): Target SDK mismatch: receiver ActivityInfo{50a4ff8 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4087, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:44:26.222 I/SdkSandboxManager( 4087): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10174, mPackageName='fr.echoid.app'}
+01-02 13:44:26.311 I/ActivityManager( 4087): Force stopping fr.echoid.app appid=10174 user=0: from pid 5204
+01-02 13:44:26.732 W/BackupTransportManager( 4087): Package fr.echoid.app enabled setting: 0
+01-02 13:44:26.877 I/ActivityTaskManager( 4087): START u0 {flg=0x10000000 cmp=fr.echoid.app/.Ecran (has extras)} from uid 2000
+01-02 13:44:26.895 I/ActivityManager( 4087): Start proc 5387:fr.echoid.app/u0a174 for next-top-activity {fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:44:26.900 I/fr.echoid.app( 5387): Late-enabling -Xcheck:jni
+01-02 13:44:26.963 I/fr.echoid.app( 5387): Using CollectorTypeCC GC.
+01-02 13:44:26.963 W/fr.echoid.app( 5387): Unexpected CPU variant for x86: x86_64.
+01-02 13:44:26.963 W/fr.echoid.app( 5387): Known variants: atom, sandybridge, silvermont, kabylake, default
+01-02 13:44:27.195 W/ziparchive( 5387): Unable to open '/data/app/~~O5xl6q4dbDpJwYZ6n_3Z-w==/fr.echoid.app-1fQJrmqTr0RR4A6JtzlqaQ==/base.dm': No such file or directory
+01-02 13:44:27.195 W/ziparchive( 5387): Unable to open '/data/app/~~O5xl6q4dbDpJwYZ6n_3Z-w==/fr.echoid.app-1fQJrmqTr0RR4A6JtzlqaQ==/base.dm': No such file or directory
+01-02 13:44:27.641 W/ziparchive( 4087): Unable to open '/data/app/~~O5xl6q4dbDpJwYZ6n_3Z-w==/fr.echoid.app-1fQJrmqTr0RR4A6JtzlqaQ==/base.dm': No such file or directory
+01-02 13:44:27.642 I/ActivityTaskManager( 4087): Displayed fr.echoid.app/.Ecran: +771ms
+01-02 13:44:27.726 I/WindowManager( 4087): Screen frozen for +3s264ms due to Window{cc2cea8 u0 fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:44:28.181 I/GoogleInputMethodService( 5003): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 13:44:29.281 I/AlarmManager( 4777): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 72528]
+01-02 13:44:29.336 I/FontLog ( 4777): Package fr.echoid.app has no metadata [CONTEXT service_id=132 ]
+01-02 13:44:29.337 W/GCM     ( 4777): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 13:44:29.339 W/GCM     ( 4777): Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-02 13:44:29.487 I/BlockstoreStorage( 5337): Clearing Blockstore Data for package fr.echoid.app [CONTEXT service_id=258 ]
+01-02 13:44:29.812 W/ECHOID  ( 5387): Inscription : google : AUTHENTICATION_FAILED
+01-02 13:44:29.861 E/WakeLock( 4777): GCM_HB_ALARM release without a matched acquire!
+01-02 13:44:29.861 W/WakeLock( 4777): GCM_HB_ALARM counter does not exist
+01-02 13:44:30.631 I/Launcher.IconCache( 4535): Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{fr.echoid.app/fr.echoid.app.Ecran}
+01-02 13:44:30.680 E/WakeLock( 4777): GCM_HB_ALARM release without a matched acquire!
+01-02 13:44:30.680 W/WakeLock( 4777): GCM_HB_ALARM counter does not exist
+01-02 13:44:33.403 I/GCM-GMS ( 5337): Scheduling task to register GMS
+01-02 13:44:33.786 E/WakeLock( 4777): GCM_HB_ALARM release without a matched acquire!
+01-02 13:44:33.786 W/WakeLock( 4777): GCM_HB_ALARM counter does not exist
+01-02 13:44:34.100 E/WakeLock( 4777): GCM_HB_ALARM release without a matched acquire!
+01-02 13:44:34.100 W/WakeLock( 4777): GCM_HB_ALARM counter does not exist
+01-02 13:44:34.101 I/AlarmManager( 4777): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 78812]
+01-02 13:44:37.296 W/BroadcastQueue( 4087): Target SDK mismatch: receiver ActivityInfo{26bdd34 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4087, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:44:37.296 W/BroadcastQueue( 4087): Target SDK mismatch: receiver ActivityInfo{61dbda3 com.google.android.gms.gcm.ServiceAutoStarter} targets 33 but delivery restricted to [0, 23] broadcasting Intent { act=android.net.conn.CONNECTIVITY_CHANGE flg=0x4200010 (has extras) } from android (pid=4087, uid=1000) to com.google.android.gms/.gcm.ServiceAutoStarter
+01-02 13:44:40.595 E/WakeLock( 4777): GCM_HB_ALARM release without a matched acquire!
+01-02 13:44:40.595 W/WakeLock( 4777): GCM_HB_ALARM counter does not exist
+01-02 13:44:40.881 I/AppsFilter( 4087): interaction: PackageSetting{2c9730f fr.echoid.app/10174} -> PackageSetting{d6ebf9c com.google.android.apps.messaging/10111} BLOCKED
+01-02 13:44:40.881 I/AppsFilter( 4087): interaction: PackageSetting{2c9730f fr.echoid.app/10174} -> PackageSetting{5314da5 com.google.android.settings.intelligence/10107} BLOCKED
+01-02 13:44:40.981 E/WakeLock( 4777): GCM_HB_ALARM release without a matched acquire!
+01-02 13:44:40.981 W/WakeLock( 4777): GCM_HB_ALARM counter does not exist
+01-02 13:44:40.989 I/AlarmManager( 4777): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 92213]

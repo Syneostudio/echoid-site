@@ -1,0 +1,4 @@
+  68 s  Android 13 (33), WebView 109.0.5414.123, Google 23.18.18 (190800-535401451), Chrome 109.0.5414.123, dictée googletts.google-speech-apk_20230123.02_p3.506463867
+  69 s  oui   elle s’installe : Success
+
+  69 s  — enquête : la touche retour
