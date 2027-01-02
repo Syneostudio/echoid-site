@@ -129,3 +129,12 @@ INFO         | Changing locale to fr-FR
 INFO         | Restarting framework.
 INFO         | Created VkInstance:0x56478561d800 for application:'' engine:''.
 INFO         | Destroyed VkInstance:0x56478561d800 for application:'' engine:''.
+ERROR        | bad color buffer handle 325
+INFO         | Created VkInstance:0x56479b0cc000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x56479b0cc000 for application:'' engine:''.
+INFO         | Created VkInstance:0x5647856d9000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x5647856d9000 for application:'' engine:''.
+INFO         | Created VkInstance:0x564786097800 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x564786097800 for application:'' engine:''.
+INFO         | Created VkInstance:0x564786097800 for application:'Chromium' engine:''.
+INFO         | Created VkDevice:0x5647886f8000 for application:'Chromium' instance:0x564786097800. ASTC emulation:on CPU decoding:off. Protected memory:off
