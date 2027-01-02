@@ -499,3 +499,5 @@
 01-02 13:34:40.043 I/AndroidRuntime( 9668): Leaving lock profiling enabled
 01-02 13:34:43.001 I/AndroidRuntime( 9684): Using default boot image
 01-02 13:34:43.001 I/AndroidRuntime( 9684): Leaving lock profiling enabled
+01-02 13:35:35.865 I/NetworkScheduler.Stats( 2833): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 424 [CONTEXT service_id=218 ]
+01-02 13:35:35.877 I/NetworkScheduler.Stats( 2833): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 68 uptime_millis: 68 exec_start_elapsed_seconds: 424 [CONTEXT service_id=218 ]
