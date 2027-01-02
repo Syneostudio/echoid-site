@@ -11,3 +11,8 @@
  177 s        [21_02] Téléchargements | Paramètres | Rechercher | Fermer | Utilisation de 48,49 Ko sur 5,80 Go | À l'instant | ECHOID.apk | 49,65 ko • syneostudio.github.io | Options pour ECHOID.apk
  181 s        touché : ECHOID.apk
  188 s        [21_03] Chrome | Pour votre sécurité, l'installation d'applis inconnues provenant de cette source n'est pas autorisée sur ce téléphone actuellement. Vous pouvez modifier cette option dans les paramètres. | Annuler | Paramètres
+ 192 s        touché : Paramètres
+ 199 s        [21_04] Chrome | 133.0.6943.137 | Autoriser depuis cette source | Votre téléphone et vos données personnelles sont plus vulnérables aux attaques d'applis inconnues. En installant des applis depuis cette source, vous reconnaissez être responsable de tout dommage causé à votre téléphone ou de toute perte de données pouvant découler de leur utilisation. | Revenir en haut de la page | Installation d'applis inconnues
+ 203 s        touché : Autoriser depuis cette source
+ 208 s        [21_04b] ECHOID | Voulez-vous mettre à jour cette appli ? | Annuler | Mettre à jour
+ 210 s        (il revient tout seul)
