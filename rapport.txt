@@ -4,3 +4,7 @@
   71 s  — le vrai chemin, depuis le site
   79 s  oui   la vraie 1.0 est là, comme sur son téléphone : Success
   93 s        [19_la_1_0] 
+ 107 s        [20_la_page] Vue Web | Accueil | La connexion est sécurisée. Informations sur le site | syneostudio.github.io/echoid-site/app/android/ | 1 onglet ouvert, appuyez pour changer d'onglet | Plus d'options
+ 112 s  oui   « Installer »
+ 119 s        [21_01] ECHOID pour Android | ECHOID | La même application, et votre téléphone vous prévient tout de suite, même quand il dort. | 1 | Télécharger quand même  | s’il le demande | 2 | Ouvrir  | en haut de l’écran | 3 | ECHOID.apk  | si une liste s’ouvre | 4 | Paramètres | 5 | Autoriser depuis cette source | 6 | Installer  | ou Mettre à jour | Elle est déjà installée | Accueil | La connexion est sécurisée. Informations sur le s
+ 123 s        touché : Autoriser depuis cette source
