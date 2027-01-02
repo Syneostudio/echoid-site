@@ -10,3 +10,7 @@
  165 s        touché : Télécharger quand même
  173 s        [21_02] ECHOID pour Android | ECHOID | La même application, et votre téléphone vous prévient tout de suite, même quand il dort. | Installer | 1 | Télécharger quand même  | s’il le demande | 2 | Ouvrir  | en haut de l’écran | 3 | ECHOID.apk  | si une liste s’ouvre | 4 | Paramètres | 5 | Autoriser depuis cette source | 6 | Installer  | ou Mettre à jour | Elle est déjà installée | Accueil | La connexion est sécurisée | syneostu
  190 s        touché : null
+ 196 s        [21_03] ECHOID pour Android | ECHOID | La même application, et votre téléphone vous prévient tout de suite, même quand il dort. | Installer | 1 | Télécharger quand même  | s’il le demande | 2 | Ouvrir  | en haut de l’écran | 3 | ECHOID.apk  | si une liste s’ouvre | 4 | Paramètres | 5 | Autoriser depuis cette source | 6 | Installer  | ou Mettre à jour | Elle est déjà installée | Accueil | La connexion est sécurisée | syneostu
+ 201 s        touché : Installer
+ 207 s        [21_04] Télécharger de nouveau le fichier ? | Nom de fichier déjà attribué | ECHOID (1).apk | Téléchargements | Ne plus afficher | Annuler | Télécharger
+ 212 s        touché : Télécharger
