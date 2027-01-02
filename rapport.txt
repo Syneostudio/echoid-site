@@ -38,3 +38,8 @@
  395 s        touchés : Télécharger quand même > Ouvrir > Paramètres > source >  >  >  >  >  >  >  >  > 
  396 s  oui   la vraie application, prise sur le site, s’installe : Success
  403 s        [22_installee] Internet, AndroidWifi | Internet,AndroidWifi | Internet | Bluetooth, Activé | Bluetooth. | Bluetooth | Lampe de poche, Désactivé | Lampe de poche | Ne pas déranger, Désactivé | Ne pas déranger. | Ne pas déranger | Silencieux | Effacer toutes les notifications silencieuses | Chrome | • | Il y a 3 minutes | Réduire | ECHOID.apk | Téléchargement terminé • 48,49 Ko | Système Android | Développer | 2 | Console série activ
+ 452 s        [23_ouverte] Internet, AndroidWifi | Internet,AndroidWifi | Internet | Bluetooth, Activé | Bluetooth. | Bluetooth | Lampe de poche, Désactivé | Lampe de poche | Ne pas déranger, Désactivé | Ne pas déranger. | Ne pas déranger | Silencieux | Effacer toutes les notifications silencieuses | Chrome | • | Il y a 4 minutes | Réduire | ECHOID.apk | Téléchargement terminé • 48,49 Ko | Système Android | Développer | 2 | Console série activ
+ 454 s  RATÉ  Chrome montre ECHOID en plein écran, sans sa barre : ["com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity","pas de barre"]
+ 456 s  RATÉ  … avec le lien gardé par Chrome (un faux, ici : ECHOID le refuse)
+
+ 456 s  4 réussis, 3 ratés
