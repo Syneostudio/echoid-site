@@ -271,3 +271,29 @@
 01-02 14:54:09.040 I/AndroidRuntime(10940): VM exiting with result code 0, cleanup skipped.
 01-02 14:54:09.094 I/AndroidRuntime(10958): VM exiting with result code 0, cleanup skipped.
 01-02 14:54:09.156 I/AndroidRuntime(10976): VM exiting with result code 0, cleanup skipped.
+01-02 14:54:12.052 I/AndroidRuntime(11025): VM exiting with result code 0, cleanup skipped.
+01-02 14:54:12.180 I/AndroidRuntime(11044): VM exiting with result code 0, cleanup skipped.
+01-02 14:54:12.343 I/AndroidRuntime(11068): VM exiting with result code 0, cleanup skipped.
+01-02 14:54:12.477 I/AndroidRuntime(11087): VM exiting with result code 0, cleanup skipped.
+01-02 14:54:12.610 I/AndroidRuntime(11104): VM exiting with result code 0, cleanup skipped.
+01-02 14:54:12.686 I/AndroidRuntime(11122): Using default boot image
+01-02 14:54:12.686 I/AndroidRuntime(11122): Leaving lock profiling enabled
+01-02 14:54:13.816 I/NetworkScheduler.Stats(10344): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 192 [CONTEXT service_id=218 ]
+01-02 14:54:14.153 I/NetworkScheduler.Stats(10344): Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 349 uptime_millis: 349 exec_start_elapsed_seconds: 192 [CONTEXT service_id=218 ]
+01-02 14:54:14.186 I/AlarmManager(10344): setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 212952]
+01-02 14:54:14.306 I/AndroidRuntime(11200): VM exiting with result code 0, cleanup skipped.
+01-02 14:54:14.421 I/AndroidRuntime(11224): VM exiting with result code 0, cleanup skipped.
+01-02 14:54:14.450 I/MlBenchmarkInstaller(10425): COMMITTED Extra package name: com.google.android.gms.gcm [CONTEXT service_id=340 ]
+01-02 14:54:14.765 I/AndroidRuntime(11245): Using default boot image
+01-02 14:54:14.765 I/AndroidRuntime(11245): Leaving lock profiling enabled
+01-02 14:54:18.792 I/GoogleInputMethodService( 5312): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=fr.echoid.app fieldId=-1 fieldName=null extras=null}, false)
+01-02 14:54:20.267 I/A       ( 5742): NGA Sync: MDD Task: MDD.MAINTENANCE.PERIODIC.GCM.TASK done.
+01-02 14:54:21.935 I/AndroidRuntime(11336): Using default boot image
+01-02 14:54:21.937 I/AndroidRuntime(11336): Leaving lock profiling enabled
+01-02 14:54:25.628 I/AndroidRuntime(11366): Using default boot image
+01-02 14:54:25.628 I/AndroidRuntime(11366): Leaving lock profiling enabled
+01-02 14:54:26.441 I/PTCommittedOperation(10344): Receive new configuration for com.google.android.gms.gcm
+01-02 14:54:26.548 I/NetworkScheduler.Stats(10344): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 205 [CONTEXT service_id=218 ]
+01-02 14:54:26.577 I/NetworkScheduler.Stats(10344): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 167 uptime_millis: 167 exec_start_elapsed_seconds: 205 [CONTEXT service_id=218 ]
+01-02 14:54:29.913 I/AndroidRuntime(11407): Using default boot image
+01-02 14:54:29.913 I/AndroidRuntime(11407): Leaving lock profiling enabled
